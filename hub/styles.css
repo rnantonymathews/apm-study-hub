@@ -130,11 +130,14 @@
   background: var(--surface-soft);
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
-html, body {
+html,
+body {
   margin: 0;
   padding: 0;
   min-height: 100%;
@@ -309,6 +312,7 @@ html, body {
     width: 34px;
     height: 34px;
   }
+
   .timer-btn-badge {
     font-size: 0.66rem;
   }
@@ -318,7 +322,10 @@ html, body {
 }
 
 /* Buttons & Inputs */
-button, input, select, textarea {
+button,
+input,
+select,
+textarea {
   font-family: inherit;
 }
 
@@ -458,8 +465,15 @@ button, input, select, textarea {
 }
 
 @keyframes fadeUp {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .section-hero {
@@ -752,7 +766,8 @@ button, input, select, textarea {
   box-shadow: var(--shadow-sm);
 }
 
-.pdf-nav-group, .pdf-zoom-group {
+.pdf-nav-group,
+.pdf-zoom-group {
   display: flex;
   align-items: center;
   gap: 6px;
@@ -815,7 +830,8 @@ button, input, select, textarea {
   pointer-events: none;
 }
 
-.pdf-loading, .pdf-error {
+.pdf-loading,
+.pdf-error {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -838,7 +854,9 @@ button, input, select, textarea {
 }
 
 @keyframes spin {
-  to { transform: rotate(360deg); }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 /* ==================== WRITE Q&A SESSION ==================== */
@@ -985,7 +1003,8 @@ button, input, select, textarea {
   flex-shrink: 0;
 }
 
-.quiz-text-input, .quiz-textarea {
+.quiz-text-input,
+.quiz-textarea {
   width: 100%;
   padding: 12px 14px;
   border-radius: 12px;
@@ -998,7 +1017,8 @@ button, input, select, textarea {
   outline: none;
 }
 
-.quiz-text-input:focus, .quiz-textarea:focus {
+.quiz-text-input:focus,
+.quiz-textarea:focus {
   border-color: var(--accent);
   background: #FFFFFF;
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
@@ -1186,7 +1206,8 @@ button, input, select, textarea {
   gap: 8px;
 }
 
-.fc-index, .fc-source {
+.fc-index,
+.fc-source {
   font-size: 0.76rem;
   font-weight: 600;
   color: var(--ink-subtle);
@@ -1305,13 +1326,15 @@ button, input, select, textarea {
 }
 
 /* Discussions */
-.discussions-list, .explanations-list {
+.discussions-list,
+.explanations-list {
   display: flex;
   flex-direction: column;
   gap: 14px;
 }
 
-.discussion-card, .explain-card {
+.discussion-card,
+.explain-card {
   padding: 18px;
   border-radius: var(--radius-md);
   background: var(--surface);
@@ -1319,7 +1342,8 @@ button, input, select, textarea {
   box-shadow: var(--shadow-sm);
 }
 
-.discussion-card.highlighted, .explain-card.highlighted {
+.discussion-card.highlighted,
+.explain-card.highlighted {
   border-color: var(--accent);
   box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15), var(--shadow-md);
 }
@@ -1389,21 +1413,27 @@ button, input, select, textarea {
   border-color: rgba(5, 150, 105, 0.2);
 }
 
-.explain-box.pos h4 { color: var(--emerald); }
+.explain-box.pos h4 {
+  color: var(--emerald);
+}
 
 .explain-box.neg {
   background: #FFF1F2;
   border-color: rgba(225, 29, 72, 0.2);
 }
 
-.explain-box.neg h4 { color: var(--rose); }
+.explain-box.neg h4 {
+  color: var(--rose);
+}
 
 .explain-box.pitfall {
   background: #FFFBEB;
   border-color: rgba(217, 119, 6, 0.24);
 }
 
-.explain-box.pitfall h4 { color: var(--amber); }
+.explain-box.pitfall h4 {
+  color: var(--amber);
+}
 
 /* ==================== FLOATING GLASS DOCK & BOTTOM-RIGHT AI ==================== */
 .bottom-chrome {
@@ -1606,27 +1636,43 @@ button, input, select, textarea {
 
 .ai-fab {
   position: relative;
-  overflow: hidden;
+  overflow: visible;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  height: 52px;
-  width: 78px;
-  min-width: 78px;
+  height: 54px;
+  width: 82px;
+  min-width: 82px;
+  margin-bottom: 4px;
   padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: transform 0.16s ease;
+}
+
+.robo-shell {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 10px;
+  width: 100%;
+  height: 100%;
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.48);
   background: linear-gradient(135deg, #2563EB 0%, #0F766E 100%);
-  color: #FFFFFF;
-  cursor: pointer;
   box-shadow:
     0 12px 28px rgba(37, 99, 235, 0.34),
     inset 0 2px 5px rgba(255, 255, 255, 0.34),
     inset 0 -4px 8px rgba(15, 23, 42, 0.24);
-  transition: transform 0.16s ease, box-shadow 0.16s ease;
+  transition: box-shadow 0.16s ease;
 }
 
-.ai-fab::before {
+.robo-shell::before {
   content: "";
   position: absolute;
   inset: 2px 14px auto 14px;
@@ -1644,13 +1690,13 @@ button, input, select, textarea {
   justify-content: center;
   gap: 11px;
   will-change: transform;
-  animation: roboLook 7.5s cubic-bezier(0.45, 0.05, 0.35, 1) infinite;
+  animation: roboLook 9s cubic-bezier(0.45, 0.05, 0.35, 1) infinite;
 }
 
 .robo-eye {
   display: block;
-  width: 8.5px;
-  height: 20px;
+  width: 7.5px;
+  height: 17px;
   border-radius: 999px;
   background: linear-gradient(90deg, #E0F2FE 0%, #FFFFFF 36%, #FFFFFF 70%, #CFFAFE 100%);
   box-shadow:
@@ -1662,37 +1708,203 @@ button, input, select, textarea {
   animation: roboBlink 4.8s ease-in-out infinite;
 }
 
+.robo-book-wrap {
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  transform: translateX(-50%);
+  width: 62px;
+  height: 29px;
+  z-index: 3;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 6px rgba(15, 23, 42, 0.28));
+}
+
+.robo-book-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  animation: roboBookBreath 3.6s ease-in-out infinite;
+}
+
+.robo-flip-page {
+  opacity: 0;
+  transform-box: view-box;
+  transform-origin: 32px 18px;
+}
+
+.robo-paw-left,
+.robo-paw-right {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+}
+
+.ai-fab.turning-next .robo-flip-page {
+  animation: roboPageFlipNext 0.68s cubic-bezier(0.35, 0.05, 0.25, 1);
+}
+
+.ai-fab.turning-prev .robo-flip-page {
+  animation: roboPageFlipPrev 0.68s cubic-bezier(0.35, 0.05, 0.25, 1);
+}
+
+.ai-fab.turning-next .robo-paw-right {
+  animation: roboRightPawTurnNext 0.68s cubic-bezier(0.35, 0.05, 0.25, 1);
+}
+
+.ai-fab.turning-prev .robo-paw-right {
+  animation: roboRightPawTurnPrev 0.68s cubic-bezier(0.35, 0.05, 0.25, 1);
+}
+
+@keyframes roboBookBreath {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-0.8px);
+  }
+}
+
+@keyframes roboPageFlipNext {
+  0% {
+    opacity: 0;
+    transform: scaleX(1) translateY(0);
+  }
+  18% {
+    opacity: 1;
+    transform: scaleX(0.95) translateY(-1px);
+  }
+  48% {
+    opacity: 1;
+    transform: scaleX(0.18) skewY(-14deg) translateY(-4px);
+  }
+  72% {
+    opacity: 1;
+    transform: scaleX(-0.92) translateY(-0.5px);
+  }
+  92%, 100% {
+    opacity: 0;
+    transform: scaleX(-1);
+  }
+}
+
+@keyframes roboPageFlipPrev {
+  0% {
+    opacity: 0;
+    transform: scaleX(-1) translateY(0);
+  }
+  18% {
+    opacity: 1;
+    transform: scaleX(-0.94) translateY(-1px);
+  }
+  48% {
+    opacity: 1;
+    transform: scaleX(0.18) skewY(14deg) translateY(-4px);
+  }
+  72% {
+    opacity: 1;
+    transform: scaleX(0.94) translateY(-0.5px);
+  }
+  92%, 100% {
+    opacity: 0;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes roboRightPawTurnNext {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  20% {
+    transform: translate(-5px, -8px) rotate(-18deg);
+  }
+  48% {
+    transform: translate(-21px, -12px) rotate(-32deg);
+  }
+  72% {
+    transform: translate(-31px, -5px) rotate(-14deg);
+  }
+  92%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+}
+
+@keyframes roboRightPawTurnPrev {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  22% {
+    transform: translate(-29px, -6px) rotate(14deg);
+  }
+  50% {
+    transform: translate(-18px, -12px) rotate(24deg);
+  }
+  74% {
+    transform: translate(-4px, -6px) rotate(-8deg);
+  }
+  92%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+}
+
 @keyframes roboLook {
-  0%, 16% {
+
+  0%,
+  10% {
     transform: translate3d(0, 0, 0) rotate(0deg);
   }
-  22%, 34% {
-    transform: translate3d(-9px, -2px, 0) rotate(-3deg);
+
+  15%,
+  23% {
+    transform: translate3d(-5px, 3.5px, 0) rotate(-2deg);
   }
-  40%, 48% {
-    transform: translate3d(0, 0.5px, 0) rotate(0deg);
+
+  29%,
+  37% {
+    transform: translate3d(5px, 3.5px, 0) rotate(2deg);
   }
-  54%, 66% {
-    transform: translate3d(9px, -1.5px, 0) rotate(3deg);
+
+  43%,
+  51% {
+    transform: translate3d(-3px, 4px, 0) rotate(-1deg);
   }
-  72%, 82% {
-    transform: translate3d(5px, 3px, 0) rotate(1.5deg);
+
+  58%,
+  69% {
+    transform: translate3d(-8px, -2px, 0) rotate(-3deg);
   }
-  88%, 100% {
+
+  76%,
+  86% {
+    transform: translate3d(8px, -1.5px, 0) rotate(3deg);
+  }
+
+  92%,
+  100% {
     transform: translate3d(0, 0, 0) rotate(0deg);
   }
 }
 
 @keyframes roboBlink {
-  0%, 40%, 48%, 82%, 87%, 91%, 96%, 100% {
+
+  0%,
+  40%,
+  48%,
+  82%,
+  87%,
+  91%,
+  96%,
+  100% {
     transform: scaleY(1) scaleX(1);
   }
+
   44% {
     transform: scaleY(0.14) scaleX(1.1);
   }
+
   85% {
     transform: scaleY(0.14) scaleX(1.1);
   }
+
   93.5% {
     transform: scaleY(0.16) scaleX(1.08);
   }
@@ -1700,6 +1912,9 @@ button, input, select, textarea {
 
 .ai-fab:hover {
   transform: translateY(-2px) scale(1.04);
+}
+
+.ai-fab:hover .robo-shell {
   box-shadow:
     0 16px 34px rgba(37, 99, 235, 0.42),
     inset 0 2px 6px rgba(255, 255, 255, 0.4),
@@ -1717,15 +1932,20 @@ button, input, select, textarea {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .robo-face,
   .robo-eye,
-  .robo-cloud-bubble {
-    animation: none;
+  .robo-cloud-bubble,
+  .robo-book-svg,
+  .robo-flip-page,
+  .robo-paw-right {
+    animation: none !important;
   }
 }
 
 /* ==================== AI CHAT DRAWER ==================== */
-.drawer-backdrop, .modal-backdrop {
+.drawer-backdrop,
+.modal-backdrop {
   position: fixed;
   inset: 0;
   z-index: 60;
@@ -1765,7 +1985,9 @@ button, input, select, textarea {
   color: var(--ink);
 }
 
-.ai-spark { color: var(--accent); }
+.ai-spark {
+  color: var(--accent);
+}
 
 .ai-scope-note {
   font-size: 0.72rem;
@@ -2041,18 +2263,31 @@ button, input, select, textarea {
   .hide-xs {
     display: none;
   }
+
   .ai-fab {
     padding: 0;
-    width: 70px;
-    min-width: 70px;
-    height: 48px;
+    width: 72px;
+    min-width: 72px;
+    height: 49px;
   }
+
+  .robo-shell {
+    padding-top: 8px;
+  }
+
   .robo-face {
     gap: 9px;
   }
+
   .robo-eye {
-    width: 7px;
-    height: 17px;
+    width: 6.5px;
+    height: 15px;
+  }
+
+  .robo-book-wrap {
+    width: 54px;
+    height: 25px;
+    bottom: -5px;
   }
 }
 
@@ -2188,7 +2423,8 @@ button, input, select, textarea {
   border-bottom: 1px solid var(--border-strong);
 }
 
-.cbe-tools-left, .cbe-tools-right {
+.cbe-tools-left,
+.cbe-tools-right {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
@@ -2291,7 +2527,7 @@ button, input, select, textarea {
   min-width: 0;
 }
 
-.cbe-pane + .cbe-pane {
+.cbe-pane+.cbe-pane {
   border-top: 1px solid var(--border-strong);
 }
 
@@ -2318,7 +2554,8 @@ button, input, select, textarea {
   font-size: 0.82rem;
 }
 
-.cbe-doc-content th, .cbe-doc-content td {
+.cbe-doc-content th,
+.cbe-doc-content td {
   border: 1px solid #CBD5E1;
   padding: 6px 8px;
   text-align: left;
@@ -2607,7 +2844,7 @@ button, input, select, textarea {
     grid-template-columns: 1fr 1fr;
   }
 
-  .cbe-stage.split .cbe-pane + .cbe-pane {
+  .cbe-stage.split .cbe-pane+.cbe-pane {
     border-top: none;
     border-left: 1px solid var(--border-strong);
   }

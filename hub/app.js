@@ -247,6 +247,8 @@ class ApmStudyHubApp {
     this.roboBubbleHideTimer = null;
     this.roboBubbleNextTimer = null;
     this.roboReminderInterval = null;
+    this.lastReaderPage = null;
+    this.roboPageTurnTimer = null;
 
     this.reader = new PdfChapterReader(
       {
@@ -270,6 +272,10 @@ class ApmStudyHubApp {
               ? 'Longbook'
               : 'Kaplan Study Text';
           document.getElementById('pdfDocMeta').textContent = `${modeLabel} · Page ${page} of ${total}`;
+          if (this.lastReaderPage !== null && page !== this.lastReaderPage) {
+            this._triggerRoboPageTurn(page > this.lastReaderPage ? 'next' : 'prev');
+          }
+          this.lastReaderPage = page;
         },
         onProgressSave: (page, total) => {
           if (!this.currentChapterObj || this.currentDocKind === 'longbook') return;
@@ -609,6 +615,22 @@ class ApmStudyHubApp {
     this.roboBubbleHideTimer = setTimeout(() => this._dismissRoboBubble(), 10000);
   }
 
+  _triggerRoboPageTurn(direction = 'next') {
+    const fab = document.getElementById('aiFabBtn');
+    if (!fab) return;
+    if (this.roboPageTurnTimer) {
+      clearTimeout(this.roboPageTurnTimer);
+      this.roboPageTurnTimer = null;
+    }
+    fab.classList.remove('turning-next', 'turning-prev');
+    void fab.offsetWidth;
+    fab.classList.add(direction === 'prev' ? 'turning-prev' : 'turning-next');
+    this.roboPageTurnTimer = setTimeout(() => {
+      fab.classList.remove('turning-next', 'turning-prev');
+      this.roboPageTurnTimer = null;
+    }, 700);
+  }
+
   _dismissRoboBubble() {
     const bubble = document.getElementById('roboCloudBubble');
     const fab = document.getElementById('aiFabBtn');
@@ -781,6 +803,7 @@ class ApmStudyHubApp {
 
     document.getElementById('pdfBackBtn').addEventListener('click', () => {
       this.reader.destroy();
+      this.lastReaderPage = null;
       this.currentChapterObj = null;
       document.getElementById('read-pdf-view').classList.add('hidden');
       if (this.openedFromLongbooks) {
@@ -1008,6 +1031,7 @@ class ApmStudyHubApp {
     document.getElementById('pdfDocSourceToggle').classList.add('hidden');
     document.getElementById('pdfChapterFormulasBtn').classList.add('hidden');
 
+    this.lastReaderPage = null;
     this.reader.load(lb.url, 1);
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
@@ -1046,6 +1070,7 @@ class ApmStudyHubApp {
     }
 
     this._renderStarterChips();
+    this.lastReaderPage = null;
     this.reader.load(targetUrl, page);
     window.scrollTo({ top: 0, behavior: 'instant' });
   }

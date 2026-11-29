@@ -159,7 +159,7 @@ export class PdfChapterReader {
           }
         }
       },
-      { root: null, rootMargin: '320px 0px', threshold: [0.1, 0.4, 0.7] }
+      { root: null, rootMargin: '320px 0px', threshold: [0.05, 0.2, 0.4, 0.6, 0.8] }
     );
 
     for (const slot of this.el.pagesContainer.children) {
