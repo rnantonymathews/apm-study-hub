@@ -108,6 +108,42 @@ async function callOpenAICompatible({ baseUrl, apiKey, model, systemPrompt, user
   return json?.choices?.[0]?.message?.content || '';
 }
 
+async function callGeminiTts({ apiKey, model, text, voiceName = 'Kore' }) {
+  const m = model || 'gemini-2.5-flash-preview-tts';
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+  const promptText = `Read clearly, warmly, and at a steady educational audiobook pace:\n\n${text}`;
+  const resp = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      contents: [{ role: 'user', parts: [{ text: promptText }] }],
+      generationConfig: {
+        responseModalities: ['AUDIO'],
+        speechConfig: {
+          voiceConfig: {
+            prebuiltVoiceConfig: { voiceName: voiceName || 'Kore' },
+          },
+        },
+      },
+    }),
+  });
+  const json = await resp.json();
+  if (!resp.ok) {
+    throw new Error(json?.error?.message || `Gemini TTS HTTP ${resp.status}`);
+  }
+  const parts = json?.candidates?.[0]?.content?.parts || [];
+  const audioPart = parts.find((p) => p?.inlineData?.data);
+  if (!audioPart?.inlineData?.data) {
+    throw new Error('Gemini TTS returned no audio data.');
+  }
+  return {
+    audioBase64: audioPart.inlineData.data,
+    mimeType: audioPart.inlineData.mimeType || 'audio/L16;codec=pcm;rate=24000',
+    model: m,
+    voiceName,
+  };
+}
+
 async function runLlm(payload, systemPrompt, userPrompt) {
   const env = loadEnvFile();
   const provider = payload.provider || (env.GEMINI_API_KEY ? 'gemini' : env.OPENAI_API_KEY ? 'openai' : 'gemini');
@@ -231,6 +267,26 @@ const server = http.createServer(async (req, res) => {
       const payload = await readBodyJson(req);
       const text = await runLlm(payload, payload.systemPrompt || '', payload.userPrompt || '');
       return sendJson(res, 200, { text });
+    } catch (err) {
+      return sendJson(res, 400, { error: err.message });
+    }
+  }
+
+  if (req.method === 'POST' && urlPath === '/api/ai/tts') {
+    try {
+      const payload = await readBodyJson(req);
+      const env = loadEnvFile();
+      const apiKey = payload.apiKey || env.GEMINI_API_KEY || '';
+      if (!apiKey) {
+        return sendJson(res, 400, { error: 'No Gemini API key configured for TTS.' });
+      }
+      const tts = await callGeminiTts({
+        apiKey,
+        model: payload.model || env.GEMINI_TTS_MODEL || 'gemini-2.5-flash-preview-tts',
+        text: payload.text || '',
+        voiceName: payload.voiceName || 'Kore',
+      });
+      return sendJson(res, 200, tts);
     } catch (err) {
       return sendJson(res, 400, { error: err.message });
     }

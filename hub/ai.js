@@ -117,6 +117,75 @@ export class ApmAiEngine {
     return false;
   }
 
+  _getGeminiTtsKey() {
+    if (this.settings.provider === 'gemini' && this.settings.apiKey) return this.settings.apiKey;
+    if (this.settings.apiKey && String(this.settings.apiKey).startsWith('AIza')) return this.settings.apiKey;
+    return '';
+  }
+
+  hasGeminiTtsConfigured() {
+    return Boolean(this.serverStatus.hasServerGeminiKey || this._getGeminiTtsKey());
+  }
+
+  async synthesizeSpeech(text, { voiceName = 'Kore', model = 'gemini-2.5-flash-preview-tts' } = {}) {
+    const cleanText = String(text || '').trim();
+    if (!cleanText) throw new Error('No narration text provided.');
+    const userGeminiKey = this._getGeminiTtsKey();
+
+    // 1. Local dev server proxy (supports server .env GEMINI_API_KEY or client key)
+    if (this.serverStatus.serverOnline && (this.serverStatus.hasServerGeminiKey || userGeminiKey)) {
+      const resp = await fetch('./api/ai/tts', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          text: cleanText,
+          voiceName,
+          model,
+          apiKey: userGeminiKey,
+        }),
+      });
+      const json = await resp.json();
+      if (!resp.ok) throw new Error(json.error || `TTS HTTP ${resp.status}`);
+      return json;
+    }
+
+    // 2. Direct browser call when hosted statically (e.g. GitHub Pages PWA)
+    if (!userGeminiKey) {
+      throw new Error('No Gemini API key configured');
+    }
+
+    const promptText = `Read clearly, warmly, and at a steady educational audiobook pace:\n\n${cleanText}`;
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(userGeminiKey)}`;
+    const resp = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        contents: [{ role: 'user', parts: [{ text: promptText }] }],
+        generationConfig: {
+          responseModalities: ['AUDIO'],
+          speechConfig: {
+            voiceConfig: {
+              prebuiltVoiceConfig: { voiceName },
+            },
+          },
+        },
+      }),
+    });
+    const json = await resp.json();
+    if (!resp.ok) throw new Error(json?.error?.message || `Gemini TTS HTTP ${resp.status}`);
+    const parts = json?.candidates?.[0]?.content?.parts || [];
+    const audioPart = parts.find((p) => p?.inlineData?.data);
+    if (!audioPart?.inlineData?.data) {
+      throw new Error('Gemini TTS returned no audio data.');
+    }
+    return {
+      audioBase64: audioPart.inlineData.data,
+      mimeType: audioPart.inlineData.mimeType || 'audio/L16;codec=pcm;rate=24000',
+      model,
+      voiceName,
+    };
+  }
+
   async ensureCorpus() {
     if (this.chunks) return this.chunks;
     if (this.loadingPromise) return this.loadingPromise;

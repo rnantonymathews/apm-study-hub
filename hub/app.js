@@ -225,10 +225,14 @@ class ApmStudyHubApp {
     this.fcDeck = [];
     this.fcIndex = 0;
 
-    // Audiobook state
+    // Audiobook state (Gemini TTS + device fallback)
     this.audioTracks = [];
     this.audioTrackIdx = 0;
     this.isSpeaking = false;
+    this.audioMode = 'idle'; // 'idle' | 'loading' | 'gemini-playing' | 'gemini-paused' | 'speech'
+    this.audioRequestToken = 0;
+    this.geminiAudioCache = new Map();
+    this.geminiAudioEl = typeof Audio !== 'undefined' ? new Audio() : null;
 
     this.deferredInstallPrompt = null;
 
@@ -1882,8 +1886,22 @@ class ApmStudyHubApp {
     document.getElementById('audioStopBtn').addEventListener('click', () => this._stopAudio());
     document.getElementById('audioPrevBtn').addEventListener('click', () => this._stepAudioTrack(-1));
     document.getElementById('audioNextBtn').addEventListener('click', () => this._stepAudioTrack(1));
+    document.getElementById('audioVoice').addEventListener('change', () => {
+      if (this.audioMode !== 'idle') {
+        this._stopAudio();
+        this._playCurrentAudioTrack();
+      }
+    });
     document.getElementById('audioSpeed').addEventListener('change', () => {
-      if (this.isSpeaking) {
+      const rate = parseFloat(document.getElementById('audioSpeed').value || '1');
+      if (this.geminiAudioEl && (this.audioMode === 'gemini-playing' || this.audioMode === 'gemini-paused')) {
+        this.geminiAudioEl.playbackRate = rate;
+        if (this.audioMode === 'gemini-playing') {
+          const track = this.audioTracks[this.audioTrackIdx];
+          const voice = document.getElementById('audioVoice')?.value || 'Kore';
+          document.getElementById('audioTrackStatus').textContent = `Gemini TTS (${voice}) · ${track?.title || ''} at ${rate}× speed...`;
+        }
+      } else if (this.audioMode === 'speech') {
         this._stopAudio();
         this._playCurrentAudioTrack();
       }
@@ -2059,60 +2077,225 @@ class ApmStudyHubApp {
     });
   }
 
+  _base64AudioToObjectUrl(base64, mimeType = 'audio/L16;codec=pcm;rate=24000') {
+    const binStr = atob(base64);
+    const bytes = new Uint8Array(binStr.length);
+    for (let i = 0; i < binStr.length; i++) {
+      bytes[i] = binStr.charCodeAt(i);
+    }
+
+    if (/wav|mp3|mpeg|ogg|mp4|aac/i.test(mimeType) && !/pcm|l16/i.test(mimeType)) {
+      return URL.createObjectURL(new Blob([bytes], { type: mimeType }));
+    }
+
+    const rateMatch = /rate=(\d+)/i.exec(mimeType);
+    const sampleRate = rateMatch ? Number(rateMatch[1]) : 24000;
+    const wavBuffer = new ArrayBuffer(44 + bytes.byteLength);
+    const view = new DataView(wavBuffer);
+    const writeStr = (offset, str) => {
+      for (let i = 0; i < str.length; i++) view.setUint8(offset + i, str.charCodeAt(i));
+    };
+
+    writeStr(0, 'RIFF');
+    view.setUint32(4, 36 + bytes.byteLength, true);
+    writeStr(8, 'WAVE');
+    writeStr(12, 'fmt ');
+    view.setUint32(16, 16, true);
+    view.setUint16(20, 1, true);
+    view.setUint16(22, 1, true);
+    view.setUint32(24, sampleRate, true);
+    view.setUint32(28, sampleRate * 2, true);
+    view.setUint16(32, 2, true);
+    view.setUint16(34, 16, true);
+    writeStr(36, 'data');
+    view.setUint32(40, bytes.byteLength, true);
+    new Uint8Array(wavBuffer, 44).set(bytes);
+
+    return URL.createObjectURL(new Blob([wavBuffer], { type: 'audio/wav' }));
+  }
+
+  _primeAudioElement() {
+    if (!this.geminiAudioEl) return;
+    try {
+      // Unlock playback during user click before async Gemini TTS fetch completes
+      this.geminiAudioEl.src = 'data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQIAAAAAAA==';
+      this.geminiAudioEl.play().catch(() => {});
+    } catch {
+      // Ignore unlock failures
+    }
+  }
+
   _toggleAudioPlay() {
-    if (!('speechSynthesis' in window)) {
-      document.getElementById('audioTrackStatus').textContent = 'Speech synthesis is not supported by this browser.';
+    if (this.audioMode === 'loading') {
+      this._stopAudio();
       return;
     }
-    if (this.isSpeaking) {
+    if (this.audioMode === 'gemini-playing' && this.geminiAudioEl) {
+      this.geminiAudioEl.pause();
+      this.audioMode = 'gemini-paused';
+      this.isSpeaking = false;
+      document.getElementById('audioPlayBtn').textContent = '▶ Resume';
+      document.getElementById('audioTrackStatus').textContent = 'Paused Gemini TTS narration.';
+      this._renderAudioTrackList();
+      return;
+    }
+    if (this.audioMode === 'gemini-paused' && this.geminiAudioEl) {
+      this.geminiAudioEl.play().catch(() => {});
+      this.audioMode = 'gemini-playing';
+      this.isSpeaking = true;
+      const track = this.audioTracks[this.audioTrackIdx];
+      const voice = document.getElementById('audioVoice')?.value || 'Kore';
+      const rate = parseFloat(document.getElementById('audioSpeed').value || '1');
+      document.getElementById('audioPlayBtn').textContent = '⏸ Pause';
+      document.getElementById('audioTrackStatus').textContent = `Gemini TTS (${voice}) · ${track?.title || ''} at ${rate}× speed...`;
+      this._renderAudioTrackList();
+      return;
+    }
+    if (this.audioMode === 'speech' || this.isSpeaking) {
       this._stopAudio();
     } else {
       this._playCurrentAudioTrack();
     }
   }
 
-  _playCurrentAudioTrack() {
-    if (!('speechSynthesis' in window)) return;
+  async _playCurrentAudioTrack() {
     const track = this.audioTracks[this.audioTrackIdx];
     if (!track) return;
+
+    const token = ++this.audioRequestToken;
+    const voice = document.getElementById('audioVoice')?.value || 'Kore';
+    const rate = parseFloat(document.getElementById('audioSpeed').value || '1');
+    const cacheKey = `${track.chapter}-${voice}`;
+
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+
+    if (!this.ai.hasGeminiTtsConfigured() || !this.geminiAudioEl) {
+      this._playSpeechFallback(track, 'Device speech voice (add Gemini API key in Settings ⚙️ for Gemini TTS).');
+      return;
+    }
+
+    try {
+      let audioUrl = this.geminiAudioCache.get(cacheKey);
+      if (!audioUrl) {
+        this._primeAudioElement();
+        this.audioMode = 'loading';
+        this.isSpeaking = true;
+        document.getElementById('audioPlayBtn').textContent = '⏳ Generating...';
+        document.getElementById('audioTrackStatus').textContent = `Generating Gemini TTS (${voice}) audio for ${track.title}...`;
+        this._renderAudioTrackList();
+
+        const res = await this.ai.synthesizeSpeech(track.script, {
+          voiceName: voice,
+          model: 'gemini-2.5-flash-preview-tts',
+        });
+        if (token !== this.audioRequestToken) return;
+
+        audioUrl = this._base64AudioToObjectUrl(res.audioBase64, res.mimeType);
+        this.geminiAudioCache.set(cacheKey, audioUrl);
+      }
+
+      if (token !== this.audioRequestToken) return;
+
+      const el = this.geminiAudioEl;
+      el.onended = null;
+      el.onerror = null;
+      el.src = audioUrl;
+      el.currentTime = 0;
+      el.playbackRate = rate;
+
+      el.onended = () => {
+        if (token !== this.audioRequestToken) return;
+        this.audioMode = 'idle';
+        this.isSpeaking = false;
+        document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
+        document.getElementById('audioTrackStatus').textContent = `Finished ${track.title} (Gemini TTS · ${voice}).`;
+        this._renderAudioTrackList();
+      };
+
+      el.onerror = () => {
+        if (token !== this.audioRequestToken) return;
+        this.audioMode = 'idle';
+        this.isSpeaking = false;
+        document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
+        document.getElementById('audioTrackStatus').textContent = 'Audio playback error.';
+        this._renderAudioTrackList();
+      };
+
+      await el.play();
+      if (token !== this.audioRequestToken) return;
+      this.audioMode = 'gemini-playing';
+      this.isSpeaking = true;
+      document.getElementById('audioPlayBtn').textContent = '⏸ Pause';
+      document.getElementById('audioTrackStatus').textContent = `Gemini TTS (${voice}) · ${track.title} at ${rate}× speed...`;
+      this._renderAudioTrackList();
+    } catch (err) {
+      if (token !== this.audioRequestToken) return;
+      this.audioMode = 'idle';
+      this.isSpeaking = false;
+      this._playSpeechFallback(track, `Gemini TTS fallback (${err.message}) — using device speech.`);
+    }
+  }
+
+  _playSpeechFallback(track, statusPrefix = '') {
+    if (!('speechSynthesis' in window)) {
+      document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
+      document.getElementById('audioTrackStatus').textContent = statusPrefix || 'Speech synthesis is not supported by this browser.';
+      return;
+    }
 
     window.speechSynthesis.cancel();
     const utter = new SpeechSynthesisUtterance(track.script);
     utter.rate = parseFloat(document.getElementById('audioSpeed').value || '1');
     utter.onstart = () => {
+      this.audioMode = 'speech';
       this.isSpeaking = true;
       document.getElementById('audioPlayBtn').textContent = '⏸ Stop';
-      document.getElementById('audioTrackStatus').textContent = `Narrating ${track.title} at ${utter.rate}× speed...`;
+      document.getElementById('audioTrackStatus').textContent = statusPrefix || `Narrating ${track.title} at ${utter.rate}× speed...`;
       this._renderAudioTrackList();
     };
     utter.onend = () => {
+      this.audioMode = 'idle';
       this.isSpeaking = false;
       document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
       document.getElementById('audioTrackStatus').textContent = 'Finished chapter track.';
       this._renderAudioTrackList();
     };
     utter.onerror = () => {
+      this.audioMode = 'idle';
       this.isSpeaking = false;
       document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
+      this._renderAudioTrackList();
     };
 
     window.speechSynthesis.speak(utter);
   }
 
   _stopAudio() {
+    this.audioRequestToken++;
+    if (this.geminiAudioEl) {
+      this.geminiAudioEl.onended = null;
+      this.geminiAudioEl.onerror = null;
+      this.geminiAudioEl.pause();
+      try {
+        this.geminiAudioEl.currentTime = 0;
+      } catch {
+        // Ignore if unloaded
+      }
+    }
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    this.audioMode = 'idle';
     this.isSpeaking = false;
     document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
-    document.getElementById('audioTrackStatus').textContent = 'Paused / Ready to narrate.';
+    document.getElementById('audioTrackStatus').textContent = 'Stopped / Ready to narrate.';
     this._renderAudioTrackList();
   }
 
   _stepAudioTrack(delta) {
     if (!this.audioTracks.length) return;
     this.audioTrackIdx = (this.audioTrackIdx + delta + this.audioTracks.length) % this.audioTracks.length;
-    const wasPlaying = this.isSpeaking;
+    const wasActive = this.audioMode !== 'idle' || this.isSpeaking;
     this._stopAudio();
-    if (wasPlaying) this._playCurrentAudioTrack();
+    if (wasActive) this._playCurrentAudioTrack();
   }
 
   _renderFormulas() {

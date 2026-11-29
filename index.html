@@ -339,15 +339,22 @@
       <div id="think-audiobooks" class="think-panel">
         <div class="audio-player-card">
           <div class="audio-now-playing">
-            <div class="eyebrow">Speech Study Audiobook</div>
+            <div class="eyebrow">Gemini TTS Audiobook · gemini-2.5-flash-preview-tts</div>
             <h2 id="audioTrackTitle" class="chapter-title">Select a Chapter Track</h2>
-            <p id="audioTrackStatus" class="section-desc">Uses your device's built-in speech synthesis to narrate chapter concepts &amp; definitions.</p>
+            <p id="audioTrackStatus" class="section-desc">Narrates chapters with Gemini natural neural voice (falls back to device voice offline or without key).</p>
           </div>
           <div class="audio-controls-row">
             <button id="audioPrevBtn" class="pill-btn" type="button">⏮ Prev</button>
             <button id="audioPlayBtn" class="btn-primary" type="button">▶ Play Chapter</button>
             <button id="audioStopBtn" class="pill-btn" type="button">⏹ Stop</button>
             <button id="audioNextBtn" class="pill-btn" type="button">Next ⏭</button>
+            <select id="audioVoice" class="select-pill" aria-label="Gemini TTS Voice">
+              <option value="Kore" selected>Voice: Kore</option>
+              <option value="Puck">Voice: Puck</option>
+              <option value="Aoede">Voice: Aoede</option>
+              <option value="Charon">Voice: Charon</option>
+              <option value="Fenrir">Voice: Fenrir</option>
+            </select>
             <select id="audioSpeed" class="select-pill" aria-label="Playback speed">
               <option value="0.85">0.85×</option>
               <option value="1" selected>1.0×</option>
