@@ -1,0 +1,263 @@
+[
+  {
+    "id": "disc-01",
+    "chapter": 3,
+    "topic": "Minimax Regret vs Expected Value in Strategic Risk",
+    "title": "How Should a Management Accountant Think About Minimax Regret in a One-Off Launch?",
+    "scenario": "A medium-sized electronics firm is deciding whether to build a small, medium, or large factory for a brand-new AI wearable (a one-off investment with no historical data). Demand could be Low, Medium, or High, and the board cannot assign reliable probabilities. Under a payoff matrix, the Large factory wins biggest in High demand ($12m) but loses −$4m in Low demand; Medium earns $5m/$6m/$7m; Small earns $3m/$3.5m/$4m.",
+    "promptQuestion": "Before revealing the analysis: Should you recommend Expected Value, Maximax, Maximin, or Minimax Regret—and how do you advise the board professionally?",
+    "maThinking": [
+      "First, distinguish RISK from UNCERTAINTY: because no reliable probabilities exist for a brand-new one-off product, Expected Value (EV) is mathematically fragile and misleading ('an average that will never occur on a single launch').",
+      "Construct the Regret (Opportunity Loss) Table: for each demand state, subtract every option's payoff from the BEST payoff in that state. High demand best = $12m (Small regrets $9m, Medium regrets $5m, Large regrets $0). Low demand best = $3m (Large regrets $7m).",
+      "Identify the WORST regret for each option and MINIMISE it: Medium's worst regret is only $5m (vs $9m for Small and $7m for Large). Thus Minimax Regret chooses the Medium factory!",
+      "Think commercially like a management accountant: Minimax Regret avoids the 'I wish we hadn't done that' boardroom post-mortem—neither recklessly chasing $12m (Maximax, preferred by VCs) nor hiding in Small (Maximin, preferred by distressed boards fearing bankruptcy).",
+      "Always tie the final recommendation to STAKEHOLDER RISK APPETITE: if a −$4m Low-demand loss would breach debt covenants, lenders force Maximin; if shareholders hold diversified portfolios, they lean towards risk-neutral/optimistic upside."
+    ],
+    "keyTakeaway": "Never present a decision rule mechanically in APM. State why EV fails on one-off uncertain projects, interpret the regret table as 'minimising maximum opportunity loss', and link the final choice to cash survival and stakeholder risk appetite.",
+    "source": "Study Text Ch 3 (pp. 53–68) · Babi Ch 3 (pp. 1–5)"
+  },
+  {
+    "id": "disc-02",
+    "chapter": 11,
+    "topic": "ROI vs Residual Income vs EVA™",
+    "title": "Why a High-ROI Division Rejects a Value-Creating Project",
+    "scenario": "Division X currently earns $3.0m operating profit on an ageing asset base of $10.0m (NBV), giving an impressive ROI of 30%. Group WACC is 12%. A new automation upgrade costing $4.0m would earn $0.8m annual profit (20% return). Division X's manager plans to reject it, even though the group board wants it approved.",
+    "promptQuestion": "How do you diagnose this conflict and redesign the divisional appraisal metric?",
+    "maThinking": [
+      "Spot the dysfunctional ROI mathematics immediately: accepting the $4.0m project adds $0.8m/$4.0m = 20% incremental return, diluting Division X's overall ROI from 30% down to ($3.8m ÷ $14.0m) = 27.1%. Because the manager's bonus depends on ROI %, rational self-interest triggers rejection!",
+      "Check group impact: 20% > 12% group WACC! Rejecting the project destroys $0.8m − ($4.0m × 12%) = +$320k per year of genuine shareholder wealth.",
+      "Show how Residual Income (RI) restores Goal Congruence: under RI, existing RI = $3.0m − ($10m × 12%) = $1.80m; with the new project RI = $3.8m − ($14m × 12%) = $2.12m (+$320k!). The manager now wants to accept!",
+      "Elevate to APM Strategic Professional level with EVA™ & Asset Age warnings: Division X's 30% ROI was artificially inflated by old depreciated NBV assets! Using Gross Book Value (or Replacement Cost in EVA) and charging WACC on adjusted capital plus adding back R&D/staff training fixes BOTH short-termism and asset-age distortion.",
+      "Finally, apply Responsibility Accounting: evaluate the MANAGER on Controllable Profit/RI, and the DIVISION as an investment unit on Traceable Profit/EVA."
+    ],
+    "keyTakeaway": "ROI creates goal-congruence failure above current divisional ROI and rewards letting assets rot to zero NBV. RI fixes project-acceptance alignment; EVA goes further by fixing accounting distortions.",
+    "source": "Study Text Ch 11 (pp. 347–374) · Babi Ch 11 (pp. 3–8)"
+  },
+  {
+    "id": "disc-03",
+    "chapter": 4,
+    "topic": "Mendelow Matrix & Environmental Management Accounting",
+    "title": "Hidden & Contingent Costs When Local Activists Mobilise",
+    "scenario": "A chemical processor treats toxic wastewater disposal ($400k/yr) and compliance testing ($120k/yr) inside general factory overheads allocated on direct labour hours. Local residents previously seemed passive (low power), so management kept communications minimal. Following a river leak rumour, residents formed a coalition with national environmental NGOs and local media.",
+    "promptQuestion": "How should the management accountant re-evaluate both stakeholder strategy and product costing?",
+    "maThinking": [
+      "Diagnose the dynamic shift on Mendelow's Matrix: residents & NGOs jumped from Quadrant B (High Interest / Low Power — Keep Informed) or A straight into Quadrant D (Key Players — High Power / High Interest) by forming coalitions and mobilising media/regulators. Minimal effort is now catastrophic!",
+      "Expose the Conventional Overhead Black Hole: lumping $520k environmental costs into labour-hour overheads cross-subsidises dirty chemical lines (underpriced, overproduced) while overpricing clean lines!",
+      "Apply the US EPA 4-tier framework: $520k of lab testing/permits are Hidden Costs; future river dredging fines or tank leaks are Contingent Costs; boycotts & lost contracts are Reputational Costs.",
+      "Recommend EMA solutions: (1) Environmental ABC allocating effluent treatment by toxic kg/litres; (2) Input-Output Mass Balance (Input kg − Output kg = Loss kg) + Flow Cost Accounting to see raw material + system cost lost in waste; (3) Shift PAF quality spend toward Environmental Prevention (double-lined tanks) to slash External Failure.",
+      "Apply stakeholder resolution techniques: Co-optation (community advisory panel), Transparent Integrated Reporting (<IR> Natural & Social Capitals), or Side Payments (local remediation fund)."
+    ],
+    "keyTakeaway": "Mendelow positions are never static—ignoring Quadrant B groups drives coalition jumps to Quadrant D. Meanwhile, EMA pulls Hidden and Contingent costs out of general overheads so dirty products pay their true footprint.",
+    "source": "Study Text Ch 4 (pp. 69–108) · Babi Ch 4 (pp. 1–10)"
+  },
+  {
+    "id": "disc-04",
+    "chapter": 5,
+    "topic": "Beyond Budgeting vs Incremental & Zero-Based Budgeting",
+    "title": "Why Traditional Annual Budgets Fail in Fast-Changing Tech Markets",
+    "scenario": "A rapidly growing SaaS & hardware company builds its annual budget every October using Incremental Budgeting (+5% on last year). Product lifecycles are 9 months, component prices fluctuate 25% quarterly, and divisional managers routinely spend leftover Q4 travel budgets in December so next year's baseline isn't cut.",
+    "promptQuestion": "Evaluate why incremental budgeting is breaking down and advise which alternative fits best.",
+    "maThinking": [
+      "Identify the behavioural & strategic flaws of Incremental Budgeting: encourages 'use-it-or-lose-it' budget slack, locks in historic inefficiencies, ignores external market shifts, and promotes rigid internal focus.",
+      "Test Rolling Budgets: adding a fresh quarter as each quarter expires keeps a permanent 12-month forward view suited to volatile pricing—though requires ongoing finance effort.",
+      "Test Zero-Based Budgeting (ZBB) selectively: ideal for discretionary overhead/marketing departments where legacy bloat sits—forces decision packages ranked by cost-benefit—but too time-consuming to run across every core line annually.",
+      "Evaluate Beyond Budgeting: replaces fixed annual contracts with relative peer/market KPIs, rolling forecasts, and empowered local autonomy—excellent for innovative SaaS teams, provided managers have maturity and clear ethical governance.",
+      "Recommend a hybrid practical path: Rolling cash/demand forecasts + selective ZBB reviews of support overheads + Beyond Budgeting relative benchmarks for innovation teams."
+    ],
+    "keyTakeaway": "No single budgeting method fits every function. Match Rolling/Beyond Budgeting to volatile fast-moving units, and apply ZBB selectively to bloated discretionary overheads.",
+    "source": "Study Text Ch 5 (pp. 109–166) · Babi Ch 5 (pp. 2–8)"
+  },
+  {
+    "id": "disc-05",
+    "chapter": 5,
+    "topic": "Planning vs Operational Variances & Interdependence",
+    "title": "When a 'Favourable' Material Price Variance Wrecks Overall Profit",
+    "scenario": "A procurement manager hit a $45,000 Favourable Material Price Variance by switching to a cheaper steel supplier during a period when global steel spot prices actually rose 10%. That same month, factory scrap surged, causing a $72,000 Adverse Material Usage Variance and $20,000 Adverse Labour Efficiency Variance.",
+    "promptQuestion": "How should the management accountant appraise the procurement manager vs production supervisor?",
+    "maThinking": [
+      "Spot Variance Interdependence immediately: a favourable price variance (+$45k) triggered $92k of downstream adverse usage & labour efficiency losses (net −$47k value destroyed!). Appraising procurement purely on Material Price Variance rewards destructive cost-cutting.",
+      "Apply Planning vs Operational split: because global steel spot prices rose 10% (an uncontrollable exogenous shock), update the standard price ex-post to get the Planning Price Variance (uncontrollable) vs true Operational Price Variance (even bigger on paper, showing how steeply they under-bought quality!).",
+      "Protect the Production Supervisor under Responsibility Accounting: they should NOT be penalised for adverse usage/efficiency caused by substandard steel bought by procurement—or idle time caused by late deliveries.",
+      "Recommend holistic KPIs: pair Material Price with Incoming Rejection Rate, Material Yield Variance, and joint procurement-production quality SLAs."
+    ],
+    "keyTakeaway": "Never evaluate a single variance in isolation. Always investigate causal chains across Price → Usage/Yield → Labour Efficiency → External Quality, and separate uncontrollable Planning shifts from Operational execution.",
+    "source": "Study Text Ch 5 (pp. 135–160) · Babi Ch 5 (pp. 5–6) · Formula Sheet"
+  },
+  {
+    "id": "disc-06",
+    "chapter": 6,
+    "topic": "BPR vs Automation & Porter's Value Chain",
+    "title": "Why Automating a Broken Legacy Process Is NOT BPR",
+    "scenario": "An insurance company takes 18 days to process claims across 5 sequential handoffs between underwriting, regional clerks, fraud checks, and payouts. Management proposes buying expensive RPA software to digitise the exact same 5-step paper forms.",
+    "promptQuestion": "Why would a management accountant challenge 'paving the cowpaths' and propose genuine BPR instead?",
+    "maThinking": [
+      "Cite Babi Ch 6's golden rule: 'Automating an existing process is NOT Business Process Re-engineering (BPR)!' Digitising redundant handoffs just makes bad processes run faster.",
+      "Apply BPR principles: tear up the 5-department sequence, design around the WHOLE end-to-end customer outcome ('single claim case manager' empowered with instant ERP/CRM access and automated triage rules), aiming for a dramatic leap from 18 days to < 48 hours.",
+      "Map Porter's Value Chain: identify which steps truly create customer margin (fast accurate payout, clear communication) vs pure non-value-adding handoffs/queues.",
+      "Address cultural & HR risks: BPR triggers redundancy fears, skill gaps, and staff resistance—requiring change management, retraining, and updated process-based KPIs (cycle time, first-contact resolution) instead of old departmental silo counts."
+    ],
+    "keyTakeaway": "BPR means fundamental clean-sheet process redesign centred on customer outcomes and cross-functional integration—not layering new IT over old departmental silos.",
+    "source": "Study Text Ch 6 (pp. 167–204) · Babi Ch 6 (pp. 8–10)"
+  },
+  {
+    "id": "disc-07",
+    "chapter": 7,
+    "topic": "Big Data 5Vs, Predictive Analytics & Algorithmic Ethics",
+    "title": "Using Social Media & AI Pricing Without Falling Into Black-Box Traps",
+    "scenario": "A retail bank wants to scrape customer social media posts and combine them with credit-card logs in a cloud data warehouse to train an automated 'black-box' loan pricing algorithm. Marketing expects instant predictive targeting; Legal warns about GDPR and opaque credit denials.",
+    "promptQuestion": "How should the management accountant evaluate Big Data's value against veracity, security, and CDR risks?",
+    "maThinking": [
+      "Frame via the 5 Vs: Volume & Velocity (real-time transaction streams) + Variety (unstructured social text) bring competitive Value—BUT social media suffers low VERACITY (noise, sarcasm, fake profiles, sample bias).",
+      "Distinguish Analytics levels: moving from Descriptive/Diagnostic dashboards to Predictive & Prescriptive automated loan pricing raises accountability stakes drastically.",
+      "Apply Data Ethics & Corporate Digital Responsibility (CDR): GDPR demands lawful purpose, data minimisation, accuracy, and consent—scraping unrelated social feeds risks severe regulatory fines and reputational fallout.",
+      "Challenge 'Black Box' AI: under Explainable AI standards, customers and regulators can demand WHY a loan was refused, and biased historical training data risks unlawful discrimination.",
+      "Advise balanced controls: ERP integration first to fix internal Data Silos, strict access/encryption controls, human-in-the-loop oversight, and testing correlation ≠ causation before pricing decisions."
+    ],
+    "keyTakeaway": "Big Data only creates sustainable performance value when Veracity, GDPR compliance, Explainable AI, and cost-versus-benefit (ACCURATE criteria) govern predictive models.",
+    "source": "Study Text Ch 7 (pp. 205–272) · Babi Ch 7 (pp. 9–17)"
+  },
+  {
+    "id": "disc-08",
+    "chapter": 8,
+    "topic": "Performance Reports, Visualisation & Misleading Narratives",
+    "title": "Spotting Spin and Overload in Board Performance Packs",
+    "scenario": "A struggling retail chain sends a 45-page monthly board report packed with 80 unranked metrics. The CEO's narrative highlights 'Record +12% online sales growth!' alongside a truncated-Y-axis bar chart making a 1.5% margin dip look negligible, while hiding that online returns doubled and in-store footfall dropped 14%.",
+    "promptQuestion": "Evaluate this report using APM's 4 design pillars and quantitative/narrative pitfalls.",
+    "maThinking": [
+      "Test the 4 Report Design Considerations: fails Audience & Layout (45 pages / 80 KPIs = severe Information Overload burying strategic CSFs).",
+      "Catch Quantitative Presentation Traps (Babi Ch 8): (1) Truncated/distorted chart axes visually distort scale; (2) Selective use of figures (+12% online revenue cherry-picked while hiding 14% store decline and rising returns); (3) Looking at revenue growth in isolation without net margin or cash conversion; (4) Missing external industry benchmark/comparator.",
+      "Catch Narrative Spin: optimistic spin obscures underlying causes and destroys board trust and strategic control.",
+      "Redesign recommendation: concise 2-page Executive Dashboard tiered by strategic vs operational users, anchored to CSFs/Balanced Scorecard, full zero-based consistent axes, paired FPIs + NFPIs, and objective balanced commentary explaining root causes and corrective actions."
+    ],
+    "keyTakeaway": "A great performance report matches Purpose & Audience, trims noise to vital CSF-linked KPIs, uses honest un-truncated visuals, and backs numbers with candid root-cause narrative.",
+    "source": "Study Text Ch 8 (pp. 273–294) · Babi Ch 8 (pp. 1–7)"
+  },
+  {
+    "id": "disc-09",
+    "chapter": 9,
+    "topic": "Hopwood's Management Styles & Dysfunctional Reward Gaming",
+    "title": "When Budget-Constrained Appraisal Fuels Gaming and Absenteeism",
+    "scenario": "A regional hotel chain evaluates general managers using Hopwood's Budget-Constrained style: missing quarterly budgeted profit by even 1% forfeits the manager's entire bonus. Soon after, maintenance is postponed, linen replacements drop, guest complaint scores climb, and housekeeping staff absenteeism hits 11%.",
+    "promptQuestion": "Analyse the behavioural breakdown and design a healthier appraisal & reward framework.",
+    "maThinking": [
+      "Diagnose Hopwood's Budget-Constrained Style: rigid focus on short-term accounting budget creates intense job stress, poor peer cooperation, data manipulation, and classic Dysfunctional Behaviours.",
+      "Name exact dysfunctional symptoms from Ch 9: Short-termism/Myopia (deferring essential hotel maintenance), Tunnel Vision (obsessing on quarterly cost cuts while ignoring guest satisfaction), and Gaming/Misrepresentation.",
+      "Connect HR & Quality NFPIs: 11% Absenteeism Rate signals staff burnout under impossible pressure, feeding directly into falling service quality (simultaneity/heterogeneity in services!).",
+      "Recommend shifting toward Hopwood's Profit-Conscious Style (or Non-Accounting blend): focus on long-term sustainable value, flex budgets for volume/controllability, adopt a balanced reward mix (team + individual, linking bonuses to Guest NPS, Quality Audits, and Staff Retention alongside controllable profit) with SMART achievable targets."
+    ],
+    "keyTakeaway": "'What gets measured, gets done'—a narrow Budget-Constrained reward rule guarantees short-term gaming. Balance controllable financial targets with leading quality and staff NFPIs.",
+    "source": "Study Text Ch 9 (pp. 295–316) · Babi Ch 9 (pp. 2–9)"
+  },
+  {
+    "id": "disc-10",
+    "chapter": 10,
+    "topic": "Profitability vs Liquidity, Gearing & Overtrading",
+    "title": "Why a Company Posting Record EPS and 28% Growth Might Collapse Next Quarter",
+    "scenario": "A B2B machinery manufacturer increased revenue 35% and EPS 22% this year. However, receivables jumped from 42 to 85 days, inventory holding rose to 110 days, Quick Ratio dropped from 1.1:1 to 0.52:1, payables stretched to 95 days, and interest cover fell from 6.5× to 1.6× after taking a floating-rate overdraft.",
+    "promptQuestion": "Synthesise Profitability, Liquidity, and Gearing signals to advise the board urgently.",
+    "maThinking": [
+      "Look past flattering EPS & Revenue growth: classic OVERTRADING! Rapid sales expansion without matching long-term capital is draining cash into bloated receivables (85 days) and slow inventory (110 days).",
+      "Interpret Liquidity gap: Current Ratio looks artificially propped up by 110 days of illiquid stock, while Quick Ratio (0.52:1) screams immediate cash crisis; 95-day payables warn suppliers may halt critical deliveries.",
+      "Assess Double Risk (Financial + Operational Gearing): Interest cover collapsing to 1.6× leaves razor-thin safety against any interest rate hike or mild sales dip—banks may recall the overdraft or enforce covenants.",
+      "Recommend concrete action: tighten credit vetting & invoice collection immediately, adopt JIT/lean inventory reduction to release cash, refinance short-term overdraft into long-term equity/structured debt (lowering financial risk), and appraise capital projects via NPV/cash flow instead of chasing vanity EPS."
+    ],
+    "keyTakeaway": "Profit is not cash. Always triangulate Profitability (ROCE/EPS) with Working Capital Days, Quick Ratio, Interest Cover, and Gearing—overtrading kills profitable growing firms.",
+    "source": "Study Text Ch 10 (pp. 317–346) · Babi Ch 10 (pp. 3–8)"
+  },
+  {
+    "id": "disc-11",
+    "chapter": 11,
+    "topic": "Transfer Pricing & Group Goal Congruence",
+    "title": "Setting Transfer Prices When Intermediate External Markets Have Spare vs Full Capacity",
+    "scenario": "Division A makes micro-components ($30 variable cost, external market price $50, full capacity at 10,000 units). Division B wants 2,000 components internally to build a premium device selling for $110 after $45 further processing. If Division A transfers at $50, Division B refuses because $50 + $45 = $95 still makes $15 profit—wait: what if Division B's external selling price drops to $88, or Division A actually has spare capacity?",
+    "promptQuestion": "Walk through the economic transfer pricing rule at full capacity vs spare capacity.",
+    "maThinking": [
+      "Apply the Golden Transfer Pricing Formula: Minimum Transfer Price = Marginal Cost ($30) + Lost Opportunity Cost per unit.",
+      "Case 1 — Division A at FULL CAPACITY: every internal transfer displaces an external $50 sale (losing $20 contribution!). So Minimum TP = $30 + $20 = $50. If Division B only gets $88 selling price ($88 − $45 processing = $43 net value < $50 external market), the GROUP loses $7/unit by processing further—better for A to sell externally at $50!",
+      "Case 2 — Division A has SPARE CAPACITY (no lost external sales): Opportunity cost = $0! Minimum TP = $30 marginal cost. Even at $88 final price, net group contribution is $88 − $45 − $30 = +$13/unit! Yet if A insists on charging $50 market price, B rejects ($88 − $95 = −$7) and the group loses $13/unit!",
+      "Solve both Profit & Autonomy via Dual Pricing or Two-Part Tariff: transfer units at $30 marginal cost plus a fixed annual capacity lump-sum fee (or negotiated split between $30 and $43) so BOTH divisions earn fair profit and choose the group-optimal action."
+    ],
+    "keyTakeaway": "At full capacity, market price achieves goal congruence. With spare capacity, market-based transfer pricing breaks goal congruence—use marginal cost + fixed fee (two-part tariff) or dual pricing.",
+    "source": "Study Text Ch 11 (pp. 350–365)"
+  },
+  {
+    "id": "disc-12",
+    "chapter": 12,
+    "topic": "Not-for-Profit Value for Money (3Es) & League Table Distortion",
+    "title": "Why Publishing Hospital Waiting-Time League Tables Backfired",
+    "scenario": "A public health ministry ranks regional hospitals in a national league table weighted heavily on 'ER patients seen within 4 hours' and 'Elective surgery volume', cutting funding for bottom-quartile hospitals. Hospital X now keeps ambulances waiting outside the ER doors before logging arrival times and prioritises simple routine surgeries over complex urgent cases.",
+    "promptQuestion": "Evaluate Hospital X's performance under VFM (3Es) and the dangers of public league tables.",
+    "maThinking": [
+      "Diagnose NFP Challenges: public hospitals juggle multiple conflicting stakeholder objectives (clinical quality, zero wait times, emergency readiness, budget austerity) with hard-to-quantify outcomes.",
+      "Spot League Table Gaming & Measure Fixation (Babi Ch 12): holding ambulances outside triggers distorted reporting ('creative reporting') and cherry-picking easy cases—hitting the 4-hour target while actively harming patient survival!",
+      "Assess via the 3 Es: (1) Economy: buying cheapest supplies/cleaning contracts might raise hospital infection rates; (2) Efficiency: higher routine surgeries per theatre hour looks efficient only until complex patients suffer; (3) Effectiveness: true mission outcome (mortality rate, readmission rate, patient recovery) is worsening!",
+      "Recommend reform: replace single-metric funding penalties with balanced VFM scorecards (clinical outcomes + risk-adjusted mortality + access + staff safety), adjust league tables for case-mix complexity, and publish context rather than crude ranks."
+    ],
+    "keyTakeaway": "In NFPOs, ranking complex human outcomes in crude league tables drives gaming and sub-optimisation. Always evaluate Economy, Efficiency, and Effectiveness together—cheaper inputs (Economy) often ruin Effectiveness!",
+    "source": "Study Text Ch 12 (pp. 375–396) · Babi Ch 12 (pp. 1–5)"
+  },
+  {
+    "id": "disc-13",
+    "chapter": 13,
+    "topic": "Fitzgerald & Moon Building Block Model vs Balanced Scorecard",
+    "title": "Designing Performance Management for a Service Business (SHIP)",
+    "scenario": "A nationwide logistics & courier service struggles to apply standard manufacturing budgets. Drivers rush deliveries, causing damaged parcels; customers complain about unpredictable delivery windows; and top dispatch staff quit due to opaque bonus criteria.",
+    "promptQuestion": "Why does Fitzgerald & Moon's Building Block Model outperform purely financial KPIs in services?",
+    "maThinking": [
+      "Diagnose Service Characteristics (SHIP): Simultaneity (delivery happens live in front of customer), Heterogeneity (driver attitude varies quality), Intangibility (reliability/speed perception), and Perishability (empty van space today cannot be stored for tomorrow).",
+      "Apply the 6 Dimensions (Results vs Determinants): Financial Performance & Competitiveness are downstream RESULTS; Quality, Flexibility, Resource Utilisation, and Innovation are the upstream DETERMINANTS that drive future results!",
+      "Set concrete Determinants for the courier: Quality = % undamaged on-time deliveries & NPS; Flexibility = same-day re-routing responsiveness; Resource Utilisation = van load factor / drops per route; Innovation = live GPS tracking features.",
+      "Crucially apply Standards (Ownership, Achievability, Fairness) and Rewards (Clarity, Motivation, Controllability): unlike Balanced Scorecard, Building Block explicitly links KPIs to HR rewards—ensuring drivers aren't punished for urban traffic delays outside their control while rewarding damage-free on-time delivery."
+    ],
+    "keyTakeaway": "For service businesses (SHIP), Fitzgerald & Moon goes beyond the Balanced Scorecard by connecting upstream operational Determinants to downstream Financial Results AND integrating fair, controllable HR Rewards.",
+    "source": "Study Text Ch 13 (pp. 397–438) · Babi Ch 13 (pp. 3–6)"
+  },
+  {
+    "id": "disc-14",
+    "chapter": 14,
+    "topic": "Target Costing, Cost Gap & PAF Quality Costs",
+    "title": "Closing a $14 Cost Gap Without Triggering External Failure",
+    "scenario": "An appliance maker plans a smart coffee brewer at a competitive market price of $140 needing a 25% profit margin. Currently estimated production cost is $119. Engineering suggests closing the cost gap by cutting inspection staff and buying cheaper plastic heating valves.",
+    "promptQuestion": "Calculate the Target Cost & Cost Gap, and critique Engineering's shortcut using Value Analysis & PAF.",
+    "maThinking": [
+      "Compute Target Cost at 25% Margin: $140 × (1 − 0.25) = $105.00. (Desired profit = $35/unit).",
+      "Compute Cost Gap: Estimated $119 − Target $105 = +$14.00 positive cost gap (too expensive to launch profitably yet).",
+      "Critique Engineering's dangerous proposal via PAF Quality Costs: slashing inspection (Appraisal) and using cheap valves destroys product reliability—triggering warranty claims, product recalls, and brand collapse (External Failure costs are exponentially larger than Prevention/Appraisal savings!).",
+      "Propose legitimate Target Costing gap-closers: Value Analysis / Value Engineering (strip cosmetic features customers don't value while protecting heating reliability!), JIT purchasing to eliminate warehousing waste, supplier partnerships, design simplification (fewer parts/fasteners), and Kaizen once launched."
+    ],
+    "keyTakeaway": "Never close a Target Cost Gap by sacrificing customer-valued core quality—Value Analysis removes non-value-added complexity while safeguarding Prevention & Appraisal.",
+    "source": "Study Text Ch 14 (pp. 439–470) · Babi Ch 14 (pp. 1–5) · Formula Sheet"
+  },
+  {
+    "id": "disc-15",
+    "chapter": 14,
+    "topic": "Six Sigma DMAIC & JIT Trade-Offs",
+    "title": "Implementing Six Sigma & JIT in High-Stakes Service Operations",
+    "scenario": "A telecom operator faces 18,000 billing errors per million invoices and runs a rigid JIT call-centre staffing schedule with zero spare capacity. After a viral tariff change, call queues spiked to 45 minutes and customer churn doubled.",
+    "promptQuestion": "How do DMAIC and Lean/JIT trade-offs apply to billing quality and service capacity?",
+    "maThinking": [
+      "Benchmark Billing Quality: 18,000 defects per million is far worse than Six Sigma's ≤ 3.4 DPMO standard—meaning massive Rework, Billing Disputes (Internal/External Failure), and falling NPS.",
+      "Walk through DMAIC systematically: Define (billing accuracy SLA & churn problem), Measure (current error rate by tariff type), Analyse (root cause of tariff-sync bugs), Improve (automated validation & Black Belt system fix), Control (live SPC error dashboards).",
+      "Critique extreme 'Zero-Slack' JIT in volatile services: unlike predictable factory lines, service demand arrives simultaneously (SHIP) and cannot be stored! Zero capacity buffer left zero resilience when tariff queries spiked.",
+      "Advise balanced Lean: eliminate genuine 7 Wastes (rework, duplicated data entry, waiting transfers) while keeping cross-trained flexible staff reserves and predictive analytics staffing buffers."
+    ],
+    "keyTakeaway": "Apply Six Sigma DMAIC where defect failure destroys customer trust, and adapt JIT carefully in service firms where perishable simultaneous demand requires flexible capacity buffers.",
+    "source": "Study Text Ch 14 (pp. 445–465) · Babi Ch 14 (pp. 2–6)"
+  },
+  {
+    "id": "disc-16",
+    "chapter": 11,
+    "topic": "Value-Based Management (VBM) & Value Drivers",
+    "title": "Cascading Shareholder Value Down to Everyday Shop-Floor Actions",
+    "scenario": "A logistics conglomerate announces 'We are adopting Value-Based Management (VBM)' and tells warehouse supervisors their new KPI is Group MVA/EVA. Supervisors have no idea how warehouse picking affects EVA or WACC, and continue tracking only short-term monthly overtime budgets.",
+    "promptQuestion": "Using the 4 Steps of VBM, explain why implementation stalled and how to cascade Value Drivers.",
+    "maThinking": [
+      "Spot the disconnect: Group EVA/MVA is an overarching apex metric, NOT an actionable daily shop-floor target! Staff cannot manage WACC or stock-market MVA directly.",
+      "Apply VBM's 4 Implementation Steps (Babi Ch 11): (1) Strategy Development — choose EVA as overall metric and map operational VALUE DRIVERS; (2) Performance Targets — set short + long-term financial & non-financial targets on those drivers; (3) Operational Plans — assign driver targets to specific staff; (4) Performance Measures & Rewards — align bonuses to controllable drivers.",
+      "Translate EVA into warehouse Value Drivers: faster on-time dispatch → higher Customer Retention → higher revenue & NOPAT; lower damaged-stock rate → lower scrap; leaner JIT inventory days → lower Adjusted Capital Employed × WACC!",
+      "Address change costs: upgrade MIS/ERP to track non-financial value drivers reliably and educate managers so VBM doesn't remain an empty boardroom slogan."
+    ],
+    "keyTakeaway": "VBM succeeds only when overarching value metrics (EVA/NPV) are translated down into specific, controllable financial and non-financial Value Drivers for every operational team.",
+    "source": "Study Text Ch 11 (pp. 365–374) · Babi Ch 11 (pp. 8–10)"
+  }
+]

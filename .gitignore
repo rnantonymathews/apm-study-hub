@@ -1,0 +1,13 @@
+.env
+.env.*
+.netlify/
+node_modules/
+*.zip
+.DS_Store
+Thumbs.db
+
+# Exclude redundant full Study Text & non-app personal study files (already indexed in hub/data/corpus-chunks.json)
+00_Source_Materials/*.pdf
+00_Source_Materials/*.md
+PocketNote_Chapter 4.*
+Studyplan.xlsx

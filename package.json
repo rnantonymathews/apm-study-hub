@@ -1,0 +1,11 @@
+{
+  "name": "apm-study-hub",
+  "version": "1.0.0",
+  "description": "Mobile-first PWA for ACCA Advanced Performance Management (APM) study materials",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node hub/server.mjs",
+    "build:data": "uv run --with openpyxl --with pypdf --with fonttools python hub/scripts/build_corpus.py"
+  }
+}

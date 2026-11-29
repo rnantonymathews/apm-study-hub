@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#F4F7FB" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="APM Study Hub" />
+  <title>APM Study Hub — ACCA Advanced Performance Management</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./hub/icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./hub/icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./hub/vendor/pdfjs/pdf_viewer.css" />
+  <link rel="stylesheet" href="./hub/styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Top App Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img src="./hub/icons/icon.svg" alt="APM Study Hub" class="brand-logo" width="32" height="32" />
+        <div class="brand-text">
+          <span class="brand-title">APM Study Hub</span>
+          <span class="brand-sub">ACCA 2026–27 · Bright PWA</span>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="installBtn" class="pill-btn pill-btn-accent hidden" type="button" title="Install as App">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Install</span>
+        </button>
+        <button id="settingsBtn" class="pill-btn" type="button" aria-label="AI and App Settings">
+          <span class="status-dot" id="aiStatusDot"></span>
+          <span id="aiModeBadge">Grounded AI</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="main-shell" id="mainShell">
+    <!-- ==================== READ VIEW ==================== -->
+    <section id="view-read" class="view active" aria-labelledby="tab-read">
+      <div id="read-chapters-view">
+        <div class="section-hero">
+          <div>
+            <p class="eyebrow">Kaplan Study Text 2026–27</p>
+            <h1 class="section-title">Read Chapters</h1>
+            <p class="section-desc">Tap any chapter block to open and read the full chapter PDF directly in-app.</p>
+          </div>
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="chapterSearch" type="search" placeholder="Search chapter or topic..." autocomplete="off" />
+          </div>
+        </div>
+
+        <div id="continueReadingCard" class="continue-card hidden"></div>
+        <div id="chaptersGrid" class="chapters-grid" aria-live="polite"></div>
+      </div>
+
+      <!-- In-App PDF Reader View -->
+      <div id="read-pdf-view" class="pdf-reader-wrap hidden">
+        <div class="pdf-toolbar">
+          <button id="pdfBackBtn" class="pill-btn" type="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 18-6-6 6-6"/></svg>
+            <span>Chapters</span>
+          </button>
+          <div class="pdf-title-wrap">
+            <div id="pdfDocTitle" class="pdf-doc-title">Chapter</div>
+            <div id="pdfDocMeta" class="pdf-doc-meta">Page 1 of 1</div>
+          </div>
+          <div class="pdf-toolbar-actions">
+            <div id="pdfDocSourceToggle" class="segmented-mini hidden">
+              <button type="button" data-doc-kind="study" class="active">Study Text</button>
+              <button type="button" data-doc-kind="babi">Babi Notes</button>
+            </div>
+            <button id="pdfAskAiBtn" class="pill-btn pill-btn-accent" type="button" title="Ask AI about this chapter">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg>
+              <span class="hide-xs">Ask AI</span>
+            </button>
+            <a id="pdfExternalLink" class="pill-btn" target="_blank" rel="noopener" title="Open raw PDF in browser tab">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="pdf-controls-bar">
+          <div class="pdf-nav-group">
+            <button id="pdfPrevPage" class="icon-btn" type="button" aria-label="Previous page">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <label class="page-jump-wrap">
+              <span>Page</span>
+              <input id="pdfPageInput" type="number" min="1" value="1" inputmode="numeric" />
+              <span id="pdfPageTotal">/ 1</span>
+            </label>
+            <button id="pdfNextPage" class="icon-btn" type="button" aria-label="Next page">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="pdf-zoom-group">
+            <button id="pdfZoomOut" class="icon-btn" type="button" aria-label="Zoom out">−</button>
+            <button id="pdfZoomFit" class="pill-btn-mini" type="button">Fit</button>
+            <button id="pdfZoomIn" class="icon-btn" type="button" aria-label="Zoom in">+</button>
+          </div>
+        </div>
+
+        <div id="pdfLoading" class="pdf-loading hidden">
+          <div class="spinner"></div>
+          <span>Loading PDF pages...</span>
+        </div>
+        <div id="pdfError" class="pdf-error hidden"></div>
+        <div id="pdfPagesContainer" class="pdf-pages-container"></div>
+      </div>
+    </section>
+
+    <!-- ==================== WRITE VIEW ==================== -->
+    <section id="view-write" class="view" aria-labelledby="tab-write">
+      <div class="section-hero">
+        <div>
+          <p class="eyebrow">AI-Validated Practice</p>
+          <h1 class="section-title">Write Q&amp;A Session</h1>
+          <p class="section-desc">10 fresh random questions per session across Multiple Choice, Multiple Select, Fill in the Blank, Definitions &amp; 1–2 Paragraph Scenarios.</p>
+        </div>
+        <div class="write-top-controls">
+          <select id="writeChapterFilter" class="select-pill" aria-label="Filter quiz chapter">
+            <option value="all">All Sources (Random Mix)</option>
+          </select>
+          <button id="newQuizBtn" class="btn-primary" type="button">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+            <span>New 10 Questions</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="write-summary-strip" id="writeSummaryStrip">
+        <div class="stat-pill"><span>Answered</span><strong id="writeAnsweredCount">0 / 10</strong></div>
+        <div class="stat-pill"><span>Validated</span><strong id="writeValidatedCount">0 / 10</strong></div>
+        <div class="stat-pill stat-pill-emerald"><span>Score</span><strong id="writeScorePct">—</strong></div>
+        <button id="validateAllBtn" class="pill-btn pill-btn-accent" type="button">Validate All Answers</button>
+      </div>
+
+      <div id="quizContainer" class="quiz-list"></div>
+    </section>
+
+    <!-- ==================== THINK VIEW ==================== -->
+    <section id="view-think" class="view" aria-labelledby="tab-think">
+      <div class="section-hero">
+        <div>
+          <p class="eyebrow">Conceptual Mastery</p>
+          <h1 class="section-title">Think &amp; Master</h1>
+          <p class="section-desc">Definitions, Master Formula Sheet, Management Accountant case discussions, and deep formula mechanics.</p>
+        </div>
+      </div>
+
+      <div class="think-subtabs" role="tablist" aria-label="Think sections">
+        <button class="subtab active" role="tab" aria-selected="true" data-think-tab="flashcards" type="button">Flashcards</button>
+        <button class="subtab" role="tab" aria-selected="false" data-think-tab="formulas" type="button">Formulas</button>
+        <button class="subtab" role="tab" aria-selected="false" data-think-tab="discussions" type="button">Discussions</button>
+        <button class="subtab" role="tab" aria-selected="false" data-think-tab="explanations" type="button">Explanations</button>
+      </div>
+
+      <!-- 3A. FLASHCARDS -->
+      <div id="think-flashcards" class="think-panel active">
+        <div class="toolbar-row">
+          <select id="fcChapterFilter" class="select-pill" aria-label="Filter flashcards by chapter">
+            <option value="all">All Chapters (77 Definitions)</option>
+          </select>
+          <label class="toggle-chip">
+            <input type="checkbox" id="fcUnmasteredOnly" />
+            <span>Review Only</span>
+          </label>
+          <button id="fcShuffleBtn" class="pill-btn" type="button">Shuffle</button>
+          <span class="mastery-counter" id="fcMasteryCounter">0 / 77 Mastered</span>
+        </div>
+
+        <div class="flashcard-stage">
+          <div id="flashcardCard" class="flashcard" tabindex="0" role="button" aria-label="Flip flashcard">
+            <div class="flashcard-face flashcard-front">
+              <div class="fc-top">
+                <span class="badge-pill" id="fcChapterBadge">Chapter 1</span>
+                <span class="fc-index" id="fcIndexLabel">1 / 77</span>
+              </div>
+              <div class="fc-term" id="fcTerm">Loading...</div>
+              <div class="fc-hint" id="fcHint"></div>
+              <div class="fc-tap-prompt">Tap card or press Space to flip</div>
+            </div>
+            <div class="flashcard-face flashcard-back">
+              <div class="fc-top">
+                <span class="badge-pill badge-emerald" id="fcChapterBadgeBack">Definition</span>
+                <span class="fc-source" id="fcSource"></span>
+              </div>
+              <div class="fc-definition" id="fcDefinition"></div>
+              <div class="fc-tap-prompt">Tap to flip back</div>
+            </div>
+          </div>
+
+          <div class="fc-actions">
+            <button id="fcPrevBtn" class="pill-btn" type="button">← Prev</button>
+            <button id="fcReviewBtn" class="pill-btn pill-btn-amber" type="button">Review Again</button>
+            <button id="fcKnowBtn" class="pill-btn pill-btn-emerald" type="button">Know It ✓</button>
+            <button id="fcNextBtn" class="pill-btn" type="button">Next →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3B. FORMULAS -->
+      <div id="think-formulas" class="think-panel">
+        <div class="toolbar-row">
+          <div class="search-box search-box-sm">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="formulaSearch" type="search" placeholder="Search formulas (EVA, ROI, variance, margin)..." />
+          </div>
+          <select id="formulaChapterFilter" class="select-pill" aria-label="Filter formulas by chapter">
+            <option value="all">All Formula Chapters</option>
+          </select>
+          <button id="toggleVarianceSheetBtn" class="pill-btn" type="button">Variance Quick Sheet</button>
+        </div>
+
+        <div id="quickVarianceCard" class="quick-variance-card hidden"></div>
+        <div id="formulasContainer" class="formulas-grid"></div>
+      </div>
+
+      <!-- 3C. DISCUSSIONS -->
+      <div id="think-discussions" class="think-panel">
+        <div class="toolbar-row">
+          <select id="discChapterFilter" class="select-pill" aria-label="Filter case discussions by chapter">
+            <option value="all">All Case Studies</option>
+          </select>
+          <button id="randomDiscBtn" class="btn-primary" type="button">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+            <span>Random Case Study</span>
+          </button>
+        </div>
+        <div id="discussionsContainer" class="discussions-list"></div>
+      </div>
+
+      <!-- 3D. EXPLANATIONS -->
+      <div id="think-explanations" class="think-panel">
+        <div class="toolbar-row">
+          <div class="search-box search-box-sm">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="explainSearch" type="search" placeholder="Filter formula explanations..." />
+          </div>
+          <select id="explainChapterFilter" class="select-pill" aria-label="Filter explanations by chapter">
+            <option value="all">All Chapters</option>
+          </select>
+        </div>
+        <div id="explanationsContainer" class="explanations-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Glass Bottom Dock + Bottom-Right AI Button -->
+  <div class="bottom-chrome">
+    <div class="bottom-chrome-inner">
+      <div class="dock-spacer" aria-hidden="true"></div>
+
+      <nav class="glass-dock" aria-label="Primary Navigation">
+        <button id="tab-read" class="dock-item active" data-view="read" type="button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          <span>Read</span>
+        </button>
+        <button id="tab-write" class="dock-item" data-view="write" type="button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          <span>Write</span>
+        </button>
+        <button id="tab-think" class="dock-item" data-view="think" type="button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+          <span>Think</span>
+        </button>
+      </nav>
+
+      <div class="ai-fab-slot">
+        <button id="aiFabBtn" class="ai-fab" type="button" aria-label="Open APM Source AI Chat" title="Ask APM Source AI">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>
+          <span class="ai-fab-label">AI</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- AI Chat Drawer / Sheet -->
+  <div id="aiBackdrop" class="drawer-backdrop hidden"></div>
+  <aside id="aiDrawer" class="ai-drawer hidden" aria-label="APM Source AI Assistant">
+    <div class="ai-drawer-header">
+      <div>
+        <div class="ai-drawer-title">
+          <span class="ai-spark">✦</span> APM Source AI
+        </div>
+        <div class="ai-scope-note">Restricted strictly to Study Text, Babi Notes, Formula Sheet &amp; Exam Kit</div>
+      </div>
+      <div class="ai-header-btns">
+        <button id="aiClearBtn" class="pill-btn-mini" type="button">Clear</button>
+        <button id="aiOpenSettingsBtn" class="pill-btn-mini" type="button">API Key</button>
+        <button id="aiCloseBtn" class="icon-btn" type="button" aria-label="Close AI chat">✕</button>
+      </div>
+    </div>
+
+    <div id="aiMessages" class="ai-messages"></div>
+
+    <div id="aiStarterChips" class="ai-chips"></div>
+
+    <form id="aiForm" class="ai-input-bar">
+      <textarea id="aiInput" rows="1" placeholder="Ask anything from your APM sources..." required></textarea>
+      <button id="aiSendBtn" class="ai-send-btn" type="submit" aria-label="Send message">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      </button>
+    </form>
+  </aside>
+
+  <!-- Settings Modal -->
+  <div id="settingsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="settingsTitle">AI &amp; Study Hub Settings</h2>
+        <button id="settingsCloseBtn" class="icon-btn" type="button" aria-label="Close settings">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-note">
+          <strong>Strict Source Grounding:</strong> Both AI Chat and Write Answer Validation always retrieve evidence strictly from your authorized APM sources (<code>ilovepdf_split-range</code>, <code>Babi</code>, <code>Study Text</code>, and <code>Exam Kit</code>).
+        </p>
+
+        <label class="field-label">
+          <span>AI Provider Mode</span>
+          <select id="settingProvider" class="field-input">
+            <option value="grounded">Built-in Grounded Source Engine (Offline / No Key)</option>
+            <option value="gemini">Google Gemini API (Live LLM Grading &amp; Chat)</option>
+            <option value="openai">OpenAI / Compatible API (or Local Ollama)</option>
+          </select>
+        </label>
+
+        <div id="apiFieldsWrap" class="api-fields hidden">
+          <label class="field-label">
+            <span>API Key <small id="serverKeyHint"></small></span>
+            <input id="settingApiKey" type="password" class="field-input" placeholder="Paste Gemini or OpenAI API key (stored locally in browser)" autocomplete="off" />
+          </label>
+          <label class="field-label">
+            <span>Model Name</span>
+            <input id="settingModel" type="text" class="field-input" placeholder="e.g. gemini-2.5-flash or gpt-4o-mini" />
+          </label>
+          <label class="field-label hidden" id="baseUrlWrap">
+            <span>Base URL (OpenAI / Ollama)</span>
+            <input id="settingBaseUrl" type="url" class="field-input" placeholder="https://api.openai.com/v1 or http://localhost:11434/v1" />
+          </label>
+        </div>
+
+        <div class="modal-actions-row">
+          <button id="resetProgressBtn" class="pill-btn pill-btn-rose" type="button">Reset Study Progress</button>
+          <button id="saveSettingsBtn" class="btn-primary" type="button">Save Settings</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./hub/app.js"></script>
+</body>
+</html>

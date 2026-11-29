@@ -1,0 +1,1665 @@
+[
+  {
+    "id": "q-mcq-01",
+    "type": "mcq",
+    "chapter": 3,
+    "topic": "Risk vs Uncertainty",
+    "prompt": "Which statement accurately distinguishes 'risk' from 'uncertainty' in ACCA APM?",
+    "options": [
+      "Risk involves multiple possible outcomes where reliable probabilities are known; uncertainty involves multiple outcomes where probabilities are unknown.",
+      "Risk only applies to downside losses, whereas uncertainty applies to upside gains.",
+      "Risk can only be managed using Expected Values, whereas uncertainty requires NPV sensitivity.",
+      "Risk relates solely to internal endogenous variables, whereas uncertainty relates to exogenous variables."
+    ],
+    "correctIndex": 0,
+    "modelAnswer": "Risk exists when multiple future outcomes are possible and probabilities can be assigned to each; uncertainty exists when multiple outcomes are possible but reliable probabilities cannot be assigned.",
+    "source": "Study Text Ch 3 (p. 54) · Babi Ch 3 (p. 1)"
+  },
+  {
+    "id": "q-mcq-02",
+    "type": "mcq",
+    "chapter": 3,
+    "topic": "Minimax Regret",
+    "prompt": "A management accountant uses the Minimax Regret criterion. What does 'regret' represent?",
+    "options": [
+      "The worst monetary loss in the payoff table.",
+      "The opportunity cost of not selecting the highest-paying option for a particular future state.",
+      "The standard deviation divided by Expected Value.",
+      "The difference between Maximax and Maximin payoffs."
+    ],
+    "correctIndex": 1,
+    "modelAnswer": "Regret is the opportunity loss (cost) of not having picked the best possible decision for a given state of nature. Minimax Regret selects the option that minimises the maximum possible regret.",
+    "source": "Babi Ch 3 (p. 3) · Study Text Ch 3"
+  },
+  {
+    "id": "q-mcq-03",
+    "type": "mcq",
+    "chapter": 4,
+    "topic": "Mendelow's Matrix",
+    "prompt": "Under Mendelow's Power-Interest Matrix, how should an organisation manage stakeholders with High Power and Low Interest?",
+    "options": [
+      "Key Players — involve closely in strategic decision-making",
+      "Keep Informed — send regular communications to gain advocacy",
+      "Keep Satisfied — meet legal/contractual expectations without overloading them",
+      "Minimal Effort — monitor passively with minimal resource"
+    ],
+    "correctIndex": 2,
+    "modelAnswer": "High Power / Low Interest stakeholders (Quadrant C) should be 'Kept Satisfied'—meet their core expectations and compliance covenants so they remain reassured and do not shift into High Interest (Key Players).",
+    "source": "Babi Ch 4 (p. 1) · Study Text Ch 4"
+  },
+  {
+    "id": "q-mcq-04",
+    "type": "mcq",
+    "chapter": 4,
+    "topic": "US EPA Environmental Costs",
+    "prompt": "Environmental compliance audit fees, effluent testing lab costs, and transport permit fees routinely buried in general factory overheads are classified by the US EPA as:",
+    "options": [
+      "Conventional costs",
+      "Hidden costs",
+      "Contingent costs",
+      "Reputational costs"
+    ],
+    "correctIndex": 1,
+    "modelAnswer": "Hidden costs are environmental expenses (compliance audits, permits, testing labs, training) that exist now but are routinely misclassified and submerged in general overheads.",
+    "source": "Study Text Ch 4 · Babi Ch 4 (p. 7)"
+  },
+  {
+    "id": "q-mcq-05",
+    "type": "mcq",
+    "chapter": 5,
+    "topic": "Learning Curve",
+    "prompt": "Under Wright's Learning Curve model (y = axᵇ), what does 'y' represent?",
+    "options": [
+      "The exact time taken to produce the x-th individual unit",
+      "The cumulative total time for all x units",
+      "The cumulative average time (or cost) per unit across all x units produced",
+      "The fixed overhead absorption rate per unit"
+    ],
+    "correctIndex": 2,
+    "modelAnswer": "In y = axᵇ, 'y' is the cumulative average time or cost per unit across cumulative output 'x'. To find the total time, multiply y × x.",
+    "source": "Master Formula Sheet Ch 5 · Babi Ch 5 (p. 10)"
+  },
+  {
+    "id": "q-mcq-06",
+    "type": "mcq",
+    "chapter": 5,
+    "topic": "Planning vs Operational Variances",
+    "prompt": "Which statement correctly describes a Planning Variance?",
+    "options": [
+      "Actual result minus Revised standard result",
+      "Revised standard result minus Original standard result",
+      "Actual result minus Original budgeted result",
+      "Budgeted fixed overhead minus Actual fixed overhead"
+    ],
+    "correctIndex": 1,
+    "modelAnswer": "Planning variance = Revised standard result − Original standard result, capturing uncontrollable errors/shifts in the original standard.",
+    "source": "Master Formula Sheet Ch 5 · Babi Ch 5 (p. 6)"
+  },
+  {
+    "id": "q-mcq-07",
+    "type": "mcq",
+    "chapter": 6,
+    "topic": "Business Process Re-engineering",
+    "prompt": "Which statement about Business Process Re-engineering (BPR) is TRUE according to Kaplan APM?",
+    "options": [
+      "BPR means automating existing manual tasks step-by-step without changing roles.",
+      "BPR focuses on small, continuous incremental improvements on the shop floor.",
+      "BPR requires fundamental rethinking and radical redesign of end-to-end processes.",
+      "BPR eliminates the need for Management Information Systems."
+    ],
+    "correctIndex": 2,
+    "modelAnswer": "BPR is fundamental, radical redesign of whole processes to achieve dramatic gains—simply automating an existing broken process is NOT BPR (whereas incremental improvement is Kaizen).",
+    "source": "Babi Ch 6 (pp. 9–10) · Study Text Ch 6"
+  },
+  {
+    "id": "q-mcq-08",
+    "type": "mcq",
+    "chapter": 7,
+    "topic": "Data Analytics Levels",
+    "prompt": "Which level of data analytics combines predictive modelling with AI/ML to answer 'What action should be taken?'",
+    "options": [
+      "Descriptive analysis",
+      "Diagnostic analysis",
+      "Predictive analysis",
+      "Prescriptive analysis"
+    ],
+    "correctIndex": 3,
+    "modelAnswer": "Prescriptive analysis recommends optimal decisions/actions using predictive insights alongside AI and machine learning.",
+    "source": "Babi Ch 7 (pp. 12–13)"
+  },
+  {
+    "id": "q-mcq-09",
+    "type": "mcq",
+    "chapter": 9,
+    "topic": "Hopwood's Management Styles",
+    "prompt": "Under Hopwood's framework, which appraisal style evaluates managers primarily on their ability to meet short-term accounting budget targets rigidly, often triggering high stress and gaming?",
+    "options": [
+      "Profit-conscious style",
+      "Budget-constrained style",
+      "Non-accounting style",
+      "Beyond-budgeting style"
+    ],
+    "correctIndex": 1,
+    "modelAnswer": "Hopwood's Budget-Constrained style rigidly ties manager appraisal to hitting short-term budget targets, creating job tension, manipulation, and poor colleague relations.",
+    "source": "Babi Ch 9 (p. 2) · Study Text Ch 9"
+  },
+  {
+    "id": "q-mcq-10",
+    "type": "mcq",
+    "chapter": 10,
+    "topic": "Excel NPV Function",
+    "prompt": "In ACCA CBE spreadsheets, how must you correctly compute Net Present Value when cell B2 holds the Year 0 initial investment (negative) and C2:F2 hold Years 1–4 cash flows?",
+    "options": [
+      "=NPV(rate, B2:F2)",
+      "=NPV(rate, C2:F2) + B2",
+      "=NPV(rate, C2:F2) - B2",
+      "=PV(rate, B2:F2)"
+    ],
+    "correctIndex": 1,
+    "modelAnswer": "Excel's NPV() function assumes the first value inside the range occurs at Year 1, not Year 0. Thus =NPV(rate, C2:F2) + B2 (adding the negative Year 0 cash flow outside) is correct.",
+    "source": "Master Formula Sheet Ch 10 (Row 70) · Babi Ch 10 (p. 6)"
+  },
+  {
+    "id": "q-mcq-11",
+    "type": "mcq",
+    "chapter": 11,
+    "topic": "EVA™ Calculation",
+    "prompt": "When computing Economic Value Added (EVA™), how should value-building advertising, R&D, and employee training expenditure be treated?",
+    "options": [
+      "Expensed in full inside NOPAT and excluded from Capital Employed",
+      "Added back to operating profit in NOPAT and capitalised into Adjusted Capital Employed",
+      "Deducted from Adjusted Capital Employed only",
+      "Ignored completely as non-cash items"
+    ],
+    "correctIndex": 1,
+    "modelAnswer": "In Kaplan's EVA™ adjustments, current R&D/advertising/training spending is added back to NOPAT (net of amortisation of prior capitalised amounts) and capitalised into opening Adjusted Capital Employed so managers don't cut long-term value builders.",
+    "source": "Babi Ch 11 (p. 7) · Master Formula Sheet Ch 11"
+  },
+  {
+    "id": "q-mcq-12",
+    "type": "mcq",
+    "chapter": 12,
+    "topic": "Value for Money (3Es)",
+    "prompt": "A state hospital buys surgical gloves at 15% lower cost, resulting in higher tearing rates and longer theatre setup times. Which VFM dimension improved on paper, and which was harmed?",
+    "options": [
+      "Effectiveness improved; Economy harmed",
+      "Economy improved on cost; Efficiency & Effectiveness harmed",
+      "Efficiency improved; Economy harmed",
+      "All three Es improved equally"
+    ],
+    "correctIndex": 1,
+    "modelAnswer": "Input purchase cost dropped (apparent Economy gain), yet tearing slowed operations (Efficiency harmed) and compromised clinical outcomes (Effectiveness harmed).",
+    "source": "Babi Ch 12 (pp. 1–3) · Study Text Ch 12"
+  },
+  {
+    "id": "q-mcq-13",
+    "type": "mcq",
+    "chapter": 13,
+    "topic": "Net Promoter Score (NPS)",
+    "prompt": "In a customer survey of 200 clients, 110 score 9–10, 50 score 7–8, and 40 score 0–6. What is the Net Promoter Score (NPS)?",
+    "options": [
+      "+70%",
+      "+35%",
+      "+46.7%",
+      "+55%"
+    ],
+    "correctIndex": 1,
+    "modelAnswer": "% Promoters = 110/200 = 55%. % Detractors = 40/200 = 20%. Passives (50) remain in the total 200 denominator! NPS = 55% − 20% = +35%.",
+    "source": "Master Formula Sheet Ch 7 & 13 · Babi Ch 13 (p. 2)"
+  },
+  {
+    "id": "q-mcq-14",
+    "type": "mcq",
+    "chapter": 14,
+    "topic": "Target Costing & Cost Gap",
+    "prompt": "A smartwatch has a competitive selling price of $200, desired profit margin of 25% on selling price, and estimated production cost of $162. What is the Cost Gap?",
+    "options": [
+      "$12 (positive — requires cost reduction)",
+      "−$12 (negative — target already met)",
+      "$38 (positive — requires cost reduction)",
+      "$2 (positive — requires cost reduction)"
+    ],
+    "correctIndex": 0,
+    "modelAnswer": "Target cost = $200 × (1 − 0.25) = $150. Cost gap = Estimated cost ($162) − Target cost ($150) = +$12 positive cost gap requiring Value Analysis / cost reduction.",
+    "source": "Master Formula Sheet Ch 14 · Babi Ch 14 (pp. 3–4)"
+  },
+  {
+    "id": "q-mcq-15",
+    "type": "mcq",
+    "chapter": 14,
+    "topic": "Material Allowance for Wastage",
+    "prompt": "Each finished unit needs 4.5 kg net material. Normal production wastage is 10% of GROSS material input. How much gross material must be budgeted per unit?",
+    "options": [
+      "4.95 kg",
+      "5.00 kg",
+      "4.05 kg",
+      "4.55 kg"
+    ],
+    "correctIndex": 1,
+    "modelAnswer": "Material allowance = Net required × 100 ÷ (100 − Wastage %) = 4.5 × 100 ÷ 90 = 5.00 kg gross.",
+    "source": "Master Formula Sheet Ch 14 (Row 109)"
+  },
+  {
+    "id": "q-mcq-16",
+    "type": "mcq",
+    "chapter": 11,
+    "topic": "Controllable vs Traceable Profit",
+    "prompt": "Which profit figure should senior management use when evaluating a divisional MANAGER's personal performance bonus?",
+    "options": [
+      "Divisional operating profit after allocated head-office costs",
+      "Controllable operating profit (excluding head-office & uncontrollable fixed costs)",
+      "Net profit after corporate tax and group interest",
+      "Gross profit only"
+    ],
+    "correctIndex": 1,
+    "modelAnswer": "Under Responsibility Accounting, appraise the MANAGER on Controllable Profit (only revenues/costs they control) and appraise the DIVISION as a business unit on Traceable Profit.",
+    "source": "Babi Ch 11 (p. 2) · Study Text Ch 11"
+  },
+  {
+    "id": "q-multi-01",
+    "type": "multi",
+    "chapter": 6,
+    "topic": "Service Characteristics (SHIP)",
+    "prompt": "Select ALL four defining characteristics of service industries (SHIP) that create performance measurement challenges:",
+    "options": [
+      "Simultaneity (produced and consumed at the same time)",
+      "Heterogeneity (service quality varies across staff & deliveries)",
+      "Standardisation (identical physical inventory stored in warehouses)",
+      "Intangibility (cannot be physically touched or weighed)",
+      "Perishability (unused capacity today cannot be stockpiled)"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "modelAnswer": "SHIP stands for Simultaneity, Heterogeneity, Intangibility, and Perishability.",
+    "source": "Babi Ch 6 (p. 7) · Study Text Ch 6"
+  },
+  {
+    "id": "q-multi-02",
+    "type": "multi",
+    "chapter": 4,
+    "topic": "Integrated Reporting (<IR>) Capitals",
+    "prompt": "Which of the following belong to the SIX Capitals of Integrated Reporting (<IR>)? (Select all that apply)",
+    "options": [
+      "Natural Capital",
+      "Intellectual Capital",
+      "Political Capital",
+      "Social and Relationship Capital",
+      "Manufactured Capital"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "modelAnswer": "The six <IR> capitals are Financial, Manufactured, Intellectual, Human, Social & Relationship, and Natural Capital. ('Political Capital' is not one of the six.)",
+    "source": "Babi Ch 4 (p. 5) · Study Text Ch 4"
+  },
+  {
+    "id": "q-multi-03",
+    "type": "multi",
+    "chapter": 7,
+    "topic": "Big Data 5 Vs",
+    "prompt": "Select ALL items that are part of the '5 Vs' of Big Data:",
+    "options": [
+      "Volume",
+      "Velocity",
+      "Variance",
+      "Veracity",
+      "Value"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "modelAnswer": "The 5 Vs of Big Data are Volume, Velocity, Variety, Veracity, and Value. ('Variance' is statistical dispersion, not one of the 5 Vs.)",
+    "source": "Babi Ch 7 (p. 9) · Study Text Ch 7"
+  },
+  {
+    "id": "q-multi-04",
+    "type": "multi",
+    "chapter": 13,
+    "topic": "Balanced Scorecard Perspectives",
+    "prompt": "Select ALL FOUR perspectives of Kaplan and Norton's traditional Balanced Scorecard:",
+    "options": [
+      "Financial perspective",
+      "Customer perspective",
+      "Environmental & Regulatory perspective",
+      "Internal Business Process perspective",
+      "Learning / Innovation & Growth perspective"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "modelAnswer": "The 4 Balanced Scorecard perspectives are Financial, Customer, Internal Business Processes, and Learning/Innovation & Growth. (Indeed, a common APM criticism is that the traditional BSC can omit explicit ESG/competitor perspectives unless adapted!)",
+    "source": "Babi Ch 13 (pp. 3–5) · Study Text Ch 13"
+  },
+  {
+    "id": "q-multi-05",
+    "type": "multi",
+    "chapter": 13,
+    "topic": "Fitzgerald & Moon Building Block Model",
+    "prompt": "In Fitzgerald and Moon's Building Block Model, which of the following are the 'Determinants' (upstream drivers of future success)? (Select all that apply)",
+    "options": [
+      "Quality of service",
+      "Financial performance",
+      "Flexibility",
+      "Resource utilisation",
+      "Innovation"
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "modelAnswer": "Quality, Flexibility, Resource Utilisation, and Innovation are the 4 upstream Determinants; Competitiveness and Financial Performance are the 2 downstream Results.",
+    "source": "Babi Ch 13 (p. 5) · Study Text Ch 13"
+  },
+  {
+    "id": "q-multi-06",
+    "type": "multi",
+    "chapter": 9,
+    "topic": "Dysfunctional Behaviours",
+    "prompt": "Which of the following are recognised dysfunctional behaviours triggered by poorly designed KPI/reward systems? (Select all that apply)",
+    "options": [
+      "Gaming (manipulating timing/decisions just to trigger a bonus)",
+      "Short-termism / Myopia (cutting R&D or maintenance for current profit)",
+      "Goal congruence (aligning divisional and corporate wealth)",
+      "Tunnel vision (ignoring vital unmeasured areas like ESG or morale)",
+      "Ossification (clinging to outdated metrics that stifle change)"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "modelAnswer": "Gaming, Short-termism (Myopia), Tunnel Vision, Ossification, Misrepresentation, Sub-optimisation, Misinterpretation, and Measure Fixation are all dysfunctional behaviours. Goal congruence is the desired positive alignment!",
+    "source": "Babi Ch 9 (pp. 8–9) · Study Text Ch 9"
+  },
+  {
+    "id": "q-multi-07",
+    "type": "multi",
+    "chapter": 11,
+    "topic": "EVA™ NOPAT Adjustments",
+    "prompt": "When converting Controllable Operating Profit into NOPAT under Kaplan's EVA™ method, which items are ADDED BACK? (Select all that apply)",
+    "options": [
+      "Accounting depreciation",
+      "Increase in doubtful debt / warranty provisions",
+      "Cash taxes paid",
+      "Current-year R&D, advertising, and staff training expenses",
+      "Interest paid"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "modelAnswer": "Add back accounting depreciation, increases in provisions, non-cash expenses, and value-building R&D/advertising/training; deduct economic depreciation, amortisation of prior capitalised R&D, and cash taxes (adjusted for interest tax shield). Interest is reflected in WACC, not NOPAT.",
+    "source": "Babi Ch 11 (p. 7) · Master Formula Sheet Ch 11"
+  },
+  {
+    "id": "q-multi-08",
+    "type": "multi",
+    "chapter": 14,
+    "topic": "Lean MIS — 5 Ss",
+    "prompt": "Select ALL items belonging to the '5 Ss' of Lean workplace and MIS organisation:",
+    "options": [
+      "Structure (Sort)",
+      "Systemise (Simplify)",
+      "Sub-optimise",
+      "Sanitise (Scan)",
+      "Standardise & Self-Discipline (Sustain)"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "modelAnswer": "The 5 Ss are Structure (Sort), Systemise (Simplify), Sanitise (Scan), Standardise, and Self-Discipline (Sustain).",
+    "source": "Babi Ch 7 (p. 6) & Ch 14 (p. 6)"
+  },
+  {
+    "id": "q-multi-09",
+    "type": "multi",
+    "chapter": 15,
+    "topic": "Professional Skills in APM",
+    "prompt": "Select ALL FOUR Professional Skills assessed for 20 marks in the ACCA APM examination:",
+    "options": [
+      "Communication",
+      "Analysis and evaluation",
+      "Audit verification",
+      "Scepticism",
+      "Commercial acumen"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "modelAnswer": "The four Professional Skills in APM are Communication, Analysis and evaluation, Scepticism, and Commercial acumen.",
+    "source": "Study Text Ch 15 (p. 474) · Exam Kit (P.11)"
+  },
+  {
+    "id": "q-multi-10",
+    "type": "multi",
+    "chapter": 4,
+    "topic": "Resolving Stakeholder Conflicts",
+    "prompt": "Which managerial strategies are used to resolve or balance conflicting stakeholder demands? (Select all that apply)",
+    "options": [
+      "Satisficing (reaching acceptable compromise thresholds)",
+      "Sequential attention (prioritising different stakeholders across time)",
+      "Side payments (offering alternative community/compensation benefits)",
+      "Ignoring High-Power stakeholders permanently",
+      "Exercise of power (senior leadership forcing a decision to break deadlock)"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "modelAnswer": "Satisficing, Sequential attention, Side payments, Negotiation, and Exercise of power are recognised conflict-resolution strategies in Ch 4.",
+    "source": "Babi Ch 4 (p. 2) · Study Text Ch 4"
+  },
+  {
+    "id": "q-multi-11",
+    "type": "multi",
+    "chapter": 14,
+    "topic": "7 Wastes of Lean",
+    "prompt": "Which of the following are part of the 7 Wastes targeted by Lean principles? (Select all that apply)",
+    "options": [
+      "Over-production",
+      "Waiting (idle delays)",
+      "Preventive maintenance",
+      "Defective units",
+      "Over-processing (unnecessary non-value-adding steps)"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "modelAnswer": "The 7 Wastes are Over-production, Inventory, Waiting, Defective units, Motion, Transportation, and Over-processing. Preventive maintenance prevents waste!",
+    "source": "Babi Ch 14 (p. 6)"
+  },
+  {
+    "id": "q-multi-12",
+    "type": "multi",
+    "chapter": 1,
+    "topic": "Types of Benchmarking",
+    "prompt": "Which of the following are standard categories of Benchmarking in APM? (Select all that apply)",
+    "options": [
+      "Internal benchmarking (comparing branches/divisions within the same group)",
+      "Competitor benchmarking (comparing against direct industry rivals)",
+      "Functional benchmarking (comparing best-in-class processes across unrelated industries)",
+      "Retroactive guessing (fabricating industry averages)"
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "modelAnswer": "Internal, Competitor, and Functional (generic/process) benchmarking are the three primary forms evaluated in APM Ch 1.",
+    "source": "Babi Ch 1 (pp. 4–5) · Study Text Ch 1"
+  },
+  {
+    "id": "q-blank-01",
+    "type": "blank",
+    "chapter": 14,
+    "topic": "Six Sigma Benchmark",
+    "prompt": "Fill in the blank: Six Sigma targets fewer than ____ defects per million opportunities (DPMO).",
+    "acceptedAnswers": [
+      "3.4",
+      "3.4 dpmo"
+    ],
+    "modelAnswer": "3.4 defects per million opportunities (99.99966% defect-free).",
+    "source": "Master Formula Sheet Ch 14 (Row 112) · Babi Ch 14 (p. 2)"
+  },
+  {
+    "id": "q-blank-02",
+    "type": "blank",
+    "chapter": 11,
+    "topic": "EVA™ Formula",
+    "prompt": "Fill in the blank: EVA = NOPAT − (Adjusted capital employed × ____).",
+    "acceptedAnswers": [
+      "wacc",
+      "weighted average cost of capital"
+    ],
+    "modelAnswer": "WACC (Weighted Average Cost of Capital).",
+    "source": "Master Formula Sheet Ch 11 (Row 87)"
+  },
+  {
+    "id": "q-blank-03",
+    "type": "blank",
+    "chapter": 13,
+    "topic": "Net Promoter Score",
+    "prompt": "Fill in the blank: Net Promoter Score (NPS) = % ____ − % Detractors.",
+    "acceptedAnswers": [
+      "promoters",
+      "promoters (9-10)",
+      "promoters (9–10)"
+    ],
+    "modelAnswer": "% Promoters (customers scoring 9 or 10 out of 10).",
+    "source": "Master Formula Sheet Ch 13 (Row 94) · Babi Ch 13 (p. 2)"
+  },
+  {
+    "id": "q-blank-04",
+    "type": "blank",
+    "chapter": 14,
+    "topic": "Target Costing",
+    "prompt": "Fill in the blank: Cost Gap = Estimated cost − ____.",
+    "acceptedAnswers": [
+      "target cost",
+      "target"
+    ],
+    "modelAnswer": "Target cost. (A positive cost gap means estimated cost exceeds target cost.)",
+    "source": "Master Formula Sheet Ch 14 (Row 103)"
+  },
+  {
+    "id": "q-blank-05",
+    "type": "blank",
+    "chapter": 10,
+    "topic": "Operational Gearing",
+    "prompt": "Fill in the blank: Operational Gearing = ____ ÷ Profit before interest and tax (PBIT).",
+    "acceptedAnswers": [
+      "contribution",
+      "total contribution"
+    ],
+    "modelAnswer": "Contribution.",
+    "source": "Master Formula Sheet Ch 10 (Row 82)"
+  },
+  {
+    "id": "q-blank-06",
+    "type": "blank",
+    "chapter": 3,
+    "topic": "Normal Distribution Rule",
+    "prompt": "Fill in the blank: Under a Normal Distribution, approximately ____% of observations fall within one standard deviation of the mean.",
+    "acceptedAnswers": [
+      "68",
+      "68%"
+    ],
+    "modelAnswer": "68%.",
+    "source": "Babi Ch 3 (p. 2)"
+  },
+  {
+    "id": "q-blank-07",
+    "type": "blank",
+    "chapter": 4,
+    "topic": "Triple Bottom Line",
+    "prompt": "Fill in the blank: Elkington's Triple Bottom Line measures organisational sustainability across the 3Ps: People, ____, and Profit.",
+    "acceptedAnswers": [
+      "planet"
+    ],
+    "modelAnswer": "Planet (environmental performance).",
+    "source": "Babi Ch 4 (p. 2) · Study Text Ch 4"
+  },
+  {
+    "id": "q-blank-08",
+    "type": "blank",
+    "chapter": 10,
+    "topic": "Sensitivity Analysis",
+    "prompt": "Fill in the blank: For an NPV decision, Sensitivity (%) = (Current NPV ÷ ____ of cash flows relating to the variable) × 100.",
+    "acceptedAnswers": [
+      "present value",
+      "pv"
+    ],
+    "modelAnswer": "Present value (PV) of cash flows relating to the variable.",
+    "source": "Master Formula Sheet Ch 3 & Ch 10"
+  },
+  {
+    "id": "q-blank-09",
+    "type": "blank",
+    "chapter": 4,
+    "topic": "Input-Output Analysis",
+    "prompt": "Fill in the blank: Material Loss = Material Input − ____.",
+    "acceptedAnswers": [
+      "product output",
+      "output",
+      "good output",
+      "finished output"
+    ],
+    "modelAnswer": "Product output.",
+    "source": "Master Formula Sheet Ch 4 (Row 13)"
+  },
+  {
+    "id": "q-blank-10",
+    "type": "blank",
+    "chapter": 14,
+    "topic": "Six Sigma DMAIC",
+    "prompt": "Fill in the blank: The five steps of Six Sigma DMAIC are Define, Measure, ____, Improve, and Control.",
+    "acceptedAnswers": [
+      "analyse",
+      "analyze"
+    ],
+    "modelAnswer": "Analyse (or Analyze).",
+    "source": "Babi Ch 14 (pp. 2–3)"
+  },
+  {
+    "id": "q-blank-11",
+    "type": "blank",
+    "chapter": 10,
+    "topic": "Quick Ratio",
+    "prompt": "Fill in the blank: Quick Ratio (Acid Test) = (Current Assets − ____) ÷ Current Liabilities.",
+    "acceptedAnswers": [
+      "inventory",
+      "stock",
+      "inventories"
+    ],
+    "modelAnswer": "Inventory (stock).",
+    "source": "Master Formula Sheet Ch 10 (Row 73)"
+  },
+  {
+    "id": "q-blank-12",
+    "type": "blank",
+    "chapter": 5,
+    "topic": "Learning Curve Exponent",
+    "prompt": "Fill in the blank: In the learning curve formula y = axᵇ, the exponent b equals log(r) ÷ ____.",
+    "acceptedAnswers": [
+      "log(2)",
+      "log 2",
+      "log2"
+    ],
+    "modelAnswer": "log(2).",
+    "source": "Master Formula Sheet Ch 5 (Row 26)"
+  },
+  {
+    "id": "q-blank-13",
+    "type": "blank",
+    "chapter": 11,
+    "topic": "Market Value Added",
+    "prompt": "Fill in the blank: MVA = Market value of the organisation's capital − ____.",
+    "acceptedAnswers": [
+      "capital invested",
+      "invested capital",
+      "book capital"
+    ],
+    "modelAnswer": "Capital invested.",
+    "source": "Master Formula Sheet Ch 11 (Row 92)"
+  },
+  {
+    "id": "q-blank-14",
+    "type": "blank",
+    "chapter": 2,
+    "topic": "Gap Analysis",
+    "prompt": "Fill in the blank: A ____ gap is the difference between forecast future performance and long-term target performance.",
+    "acceptedAnswers": [
+      "planning",
+      "performance"
+    ],
+    "modelAnswer": "Planning gap.",
+    "source": "Babi Ch 2 (p. 3) · Study Text Ch 2"
+  },
+  {
+    "id": "q-def-01",
+    "type": "define",
+    "chapter": 1,
+    "topic": "CSFs and KPIs",
+    "prompt": "Define Critical Success Factors (CSFs) and explain how they relate to Key Performance Indicators (KPIs).",
+    "rubricPoints": [
+      "CSFs are the vital areas where things must go right for an organisation to achieve its strategic objectives/mission",
+      "KPIs are the quantifiable/assessable measures used to track whether CSFs are being achieved",
+      "Objectives set what to achieve -> CSFs set what must go right -> KPIs measure achievement"
+    ],
+    "keyConceptGroups": [
+      [
+        "critical success factor",
+        "csf",
+        "must go right",
+        "vital area"
+      ],
+      [
+        "key performance indicator",
+        "kpi",
+        "measure",
+        "quantifiable",
+        "track"
+      ],
+      [
+        "objective",
+        "mission",
+        "goal",
+        "achieve",
+        "cascade"
+      ]
+    ],
+    "modelAnswer": "Critical Success Factors (CSFs) are the vital areas where things must go right for an organisation to achieve its mission and strategic objectives. Key Performance Indicators (KPIs) are the specific measures used to monitor and determine whether those CSFs are being achieved.",
+    "source": "Babi Ch 1 (pp. 1–4) · Study Text Ch 1"
+  },
+  {
+    "id": "q-def-02",
+    "type": "define",
+    "chapter": 4,
+    "topic": "Environmental Management Accounting",
+    "prompt": "Define Environmental Management Accounting (EMA) and distinguish between MEMA and PEMA.",
+    "rubricPoints": [
+      "Identification, collection, analysis, and use of environmental information for internal decision-making and cost control",
+      "MEMA (Monetary EMA): environment-related costs, savings, revenues, and fines expressed in financial/currency terms",
+      "PEMA (Physical EMA): physical flows of materials, energy, water, waste, and emissions in physical units (kg, kWh, tonnes)"
+    ],
+    "keyConceptGroups": [
+      [
+        "identify",
+        "collect",
+        "internal decision",
+        "control",
+        "reduce"
+      ],
+      [
+        "monetary",
+        "mema",
+        "financial",
+        "cost",
+        "currency",
+        "dollar"
+      ],
+      [
+        "physical",
+        "pema",
+        "kg",
+        "energy",
+        "water",
+        "waste",
+        "emission"
+      ]
+    ],
+    "modelAnswer": "EMA is the identification, collection, analysis, and use of financial and non-financial environmental information for internal decision-making and cost reduction. It comprises Monetary EMA (MEMA: environment-related costs, savings, and fines in currency) and Physical EMA (PEMA: physical flows of materials, water, energy, and waste in kg/litres/tonnes).",
+    "source": "Study Text Ch 4 · Babi Ch 4 (p. 8)"
+  },
+  {
+    "id": "q-def-03",
+    "type": "define",
+    "chapter": 5,
+    "topic": "Zero-Based Budgeting (ZBB)",
+    "prompt": "Define Zero-Based Budgeting (ZBB) and list its four main implementation steps.",
+    "rubricPoints": [
+      "Every expenditure item must be justified from scratch ('zero base') as if starting anew; without approval allowance is zero",
+      "Identify decision units",
+      "Define decision packages (alternative ways/levels to perform activities)",
+      "Evaluate and rank packages via cost-benefit analysis and allocate resources"
+    ],
+    "keyConceptGroups": [
+      [
+        "zero",
+        "scratch",
+        "justified",
+        "approve"
+      ],
+      [
+        "decision unit"
+      ],
+      [
+        "decision package"
+      ],
+      [
+        "rank",
+        "cost-benefit",
+        "cost benefit",
+        "allocate",
+        "priority"
+      ]
+    ],
+    "modelAnswer": "ZBB requires every cost element to be justified from a zero base as if the activity were being undertaken for the first time (otherwise allowance is zero). Its 4 steps are: (1) Identify decision units, (2) Define decision packages, (3) Evaluate & rank packages using cost-benefit analysis, and (4) Allocate resources by priority.",
+    "source": "Babi Ch 5 (pp. 3–4) · Study Text Ch 5"
+  },
+  {
+    "id": "q-def-04",
+    "type": "define",
+    "chapter": 5,
+    "topic": "Beyond Budgeting",
+    "prompt": "Define Beyond Budgeting and identify its core organisational principles.",
+    "rubricPoints": [
+      "Management model intended to replace traditional rigid annual budgeting",
+      "Decentralised empowerment / local autonomy replacing centralised hierarchy",
+      "Uses rolling forecasts, relative performance targets/benchmarks, and adaptive resource allocation"
+    ],
+    "keyConceptGroups": [
+      [
+        "replace",
+        "traditional budget",
+        "annual budget",
+        "fixed budget"
+      ],
+      [
+        "decentrali",
+        "empower",
+        "autonom",
+        "local"
+      ],
+      [
+        "rolling",
+        "relative",
+        "adapt",
+        "benchmark"
+      ]
+    ],
+    "modelAnswer": "Beyond Budgeting is an adaptive management model that replaces traditional rigid annual budgets. It shifts away from centralised top-down control towards empowered local teams governed by rolling forecasts, relative peer/market benchmarks, and continuous adaptive resource allocation.",
+    "source": "Babi Ch 5 (p. 8) · Study Text Ch 5"
+  },
+  {
+    "id": "q-def-05",
+    "type": "define",
+    "chapter": 6,
+    "topic": "Porter's Value Chain",
+    "prompt": "Define Porter's Value Chain and distinguish its Primary Activities from Support Activities.",
+    "rubricPoints": [
+      "Analyses sequential internal activities to identify where customer value and margin are created",
+      "Primary activities directly transform and deliver products/services: Inbound Logistics, Operations, Outbound Logistics, Marketing & Sales, Service",
+      "Support activities enable primary ones: Firm Infrastructure, HR Management, Technology Development, Procurement"
+    ],
+    "keyConceptGroups": [
+      [
+        "margin",
+        "value",
+        "activit"
+      ],
+      [
+        "primary",
+        "inbound",
+        "operations",
+        "outbound",
+        "marketing",
+        "service"
+      ],
+      [
+        "support",
+        "secondary",
+        "infrastructure",
+        "human resource",
+        "procurement",
+        "technology"
+      ]
+    ],
+    "modelAnswer": "Porter's Value Chain disaggregates an organisation into value-adding activities that generate margin. Primary activities (Inbound logistics, Operations, Outbound logistics, Marketing & Sales, Service) create and deliver the product; Support activities (Infrastructure, HR, Technology development, Procurement) underpin primary activities.",
+    "source": "Babi Ch 6 (p. 8) · Study Text Ch 6"
+  },
+  {
+    "id": "q-def-06",
+    "type": "define",
+    "chapter": 11,
+    "topic": "Goal Congruence & Responsibility Accounting",
+    "prompt": "Define 'Goal Congruence' and 'Responsibility Accounting' in divisional performance management.",
+    "rubricPoints": [
+      "Goal Congruence: when decisions made by divisional managers in their own self-interest also align with the best interests of the whole group/shareholders",
+      "Responsibility Accounting: structuring an organisation into cost/profit/investment centres and holding managers accountable only for items they control"
+    ],
+    "keyConceptGroups": [
+      [
+        "goal congruence",
+        "self-interest",
+        "whole",
+        "group",
+        "align"
+      ],
+      [
+        "responsibility accounting",
+        "centre",
+        "center",
+        "control",
+        "controllable"
+      ]
+    ],
+    "modelAnswer": "Goal congruence occurs when divisional managers acting in their own self-interest simultaneously make decisions that benefit the whole organisation. Responsibility accounting divides a business into cost, profit, or investment centres so managers are evaluated solely on costs, revenues, and assets under their control.",
+    "source": "Babi Ch 11 (pp. 1–2) · Study Text Ch 11"
+  },
+  {
+    "id": "q-def-07",
+    "type": "define",
+    "chapter": 12,
+    "topic": "Value for Money (3Es)",
+    "prompt": "Define Value for Money (VFM) in Not-for-Profit Organisations by explaining each of the 3 Es.",
+    "rubricPoints": [
+      "Economy: acquiring inputs of appropriate quality at minimum cost",
+      "Efficiency: maximising output obtained from a given level of inputs (input-to-output ratio)",
+      "Effectiveness: extent to which intended organisational objectives and outcomes are achieved"
+    ],
+    "keyConceptGroups": [
+      [
+        "economy",
+        "input",
+        "cost",
+        "cheapest",
+        "acquire"
+      ],
+      [
+        "efficiency",
+        "output",
+        "resource",
+        "maximise",
+        "optimise"
+      ],
+      [
+        "effectiveness",
+        "objective",
+        "outcome",
+        "mission",
+        "goal"
+      ]
+    ],
+    "modelAnswer": "Value for Money (VFM) assesses whether NFP funds deliver optimal benefit across 3 Es: Economy (acquiring inputs of acceptable quality at lowest cost), Efficiency (converting inputs into maximum outputs), and Effectiveness (achieving the organisation's core mission and outcomes).",
+    "source": "Babi Ch 12 (p. 3) · Study Text Ch 12"
+  },
+  {
+    "id": "q-def-08",
+    "type": "define",
+    "chapter": 14,
+    "topic": "PAF Quality Cost Categories",
+    "prompt": "Define the four categories of quality cost under the PAF (Prevention-Appraisal-Failure) model.",
+    "rubricPoints": [
+      "Prevention costs: stopping defects from occurring (training, design, supplier audits)",
+      "Appraisal costs: inspecting/testing to detect defects before dispatch",
+      "Internal failure costs: scrap, rework, downtime caught BEFORE reaching customers",
+      "External failure costs: warranty claims, recalls, lost sales caught AFTER reaching customers"
+    ],
+    "keyConceptGroups": [
+      [
+        "prevention",
+        "prevent",
+        "stop",
+        "design",
+        "training"
+      ],
+      [
+        "appraisal",
+        "inspect",
+        "test",
+        "detect"
+      ],
+      [
+        "internal failure",
+        "before",
+        "scrap",
+        "rework"
+      ],
+      [
+        "external failure",
+        "after",
+        "customer",
+        "warranty",
+        "recall"
+      ]
+    ],
+    "modelAnswer": "PAF splits quality costs into Conformance (Prevention: preventing defects via design/training; Appraisal: inspecting/testing inputs & output) and Non-Conformance (Internal Failure: scrap/rework caught BEFORE delivery; External Failure: warranty/recalls/brand damage occurring AFTER delivery to customers).",
+    "source": "Babi Ch 14 (pp. 1–2) · Master Formula Sheet Ch 14"
+  },
+  {
+    "id": "q-def-09",
+    "type": "define",
+    "chapter": 14,
+    "topic": "Target Costing vs Kaizen Costing",
+    "prompt": "Define Target Costing and distinguish it from Kaizen Costing.",
+    "rubricPoints": [
+      "Target Costing: market-driven cost ceiling calculated BEFORE launch as Competitive Selling Price minus Desired Profit",
+      "Kaizen Costing: small, continuous incremental cost reductions DURING ongoing manufacturing/production",
+      "Target focuses on design/pre-production commitment; Kaizen focuses on shop-floor efficiency post-launch"
+    ],
+    "keyConceptGroups": [
+      [
+        "target cost",
+        "selling price",
+        "desired profit",
+        "design",
+        "before"
+      ],
+      [
+        "kaizen",
+        "incremental",
+        "continuous",
+        "small",
+        "during production",
+        "process"
+      ]
+    ],
+    "modelAnswer": "Target Costing sets an allowable cost before product launch by subtracting desired profit from a competitive market selling price (Target Cost = Selling Price − Desired Profit), driving Value Analysis at the design stage. Kaizen Costing focuses on small, ongoing incremental cost reductions during active production.",
+    "source": "Babi Ch 14 (pp. 3–4) · Study Text Ch 14"
+  },
+  {
+    "id": "q-def-10",
+    "type": "define",
+    "chapter": 7,
+    "topic": "Data Silos & ERP",
+    "prompt": "Define 'Data Silos' and explain how an Enterprise Resource Planning (ERP) system resolves them.",
+    "rubricPoints": [
+      "Data silos: isolated departmental databases that fail to share consistent information across functions",
+      "Causes duplication, inconsistent KPIs, delayed reporting, and poor cross-functional coordination",
+      "ERP integrates finance, operations, HR, CRM, and supply chain onto one unified corporate database ('single version of the truth')"
+    ],
+    "keyConceptGroups": [
+      [
+        "silo",
+        "isolated",
+        "separate",
+        "department",
+        "not shared"
+      ],
+      [
+        "duplicat",
+        "inconsistent",
+        "delay",
+        "conflict"
+      ],
+      [
+        "erp",
+        "unified",
+        "single",
+        "integrat",
+        "shared database"
+      ]
+    ],
+    "modelAnswer": "Data silos occur when individual departments maintain separate, incompatible databases, causing duplicated work, inconsistent figures, and slow decision-making. An ERP system resolves silos by integrating finance, operations, supply chain, HR, and CRM on a unified real-time database.",
+    "source": "Babi Ch 7 (pp. 2–3) · Study Text Ch 7"
+  },
+  {
+    "id": "q-def-11",
+    "type": "define",
+    "chapter": 9,
+    "topic": "Tunnel Vision vs Measure Fixation",
+    "prompt": "Define and distinguish between 'Tunnel Vision' and 'Measure Fixation' in performance management.",
+    "rubricPoints": [
+      "Tunnel Vision: undue focus solely on measured KPIs to the detriment of important unmeasured strategic areas (e.g. ignoring staff morale or sustainability)",
+      "Measure Fixation: obsessing over hitting the numerical metric itself rather than achieving the underlying strategic objective (e.g. gaming how waiting times are logged)"
+    ],
+    "keyConceptGroups": [
+      [
+        "tunnel vision",
+        "measured",
+        "unmeasured",
+        "neglect",
+        "ignore"
+      ],
+      [
+        "measure fixation",
+        "metric",
+        "number",
+        "underlying objective",
+        "spirit"
+      ]
+    ],
+    "modelAnswer": "Tunnel vision occurs when managers focus exclusively on what is measured (e.g. short-term ROCE) while neglecting critical unmeasured areas (e.g. employee training or quality). Measure fixation occurs when staff chase the literal KPI formula rather than its intended underlying purpose (e.g. delaying ER triage check-in to beat a 4-hour wait metric).",
+    "source": "Babi Ch 9 (p. 9) · Study Text Ch 9"
+  },
+  {
+    "id": "q-def-12",
+    "type": "define",
+    "chapter": 11,
+    "topic": "Economic Value Added (EVA™) & MVA",
+    "prompt": "Define Economic Value Added (EVA™) and explain its relationship to Market Value Added (MVA).",
+    "rubricPoints": [
+      "EVA = NOPAT − (Adjusted Capital Employed × WACC), measuring cash-adjusted residual economic wealth created",
+      "Positive EVA means returns beat total market cost of capital; negative EVA means value destruction",
+      "MVA (Market Value − Capital Invested) represents the cumulative present value of expected future EVAs"
+    ],
+    "keyConceptGroups": [
+      [
+        "nopat",
+        "adjusted capital",
+        "wacc"
+      ],
+      [
+        "positive",
+        "value created",
+        "wealth",
+        "destroy"
+      ],
+      [
+        "mva",
+        "market value",
+        "future eva",
+        "accumulated"
+      ]
+    ],
+    "modelAnswer": "EVA™ measures genuine economic profit above total financing cost: EVA = NOPAT − (Adjusted Capital Employed × WACC). Positive EVA shows shareholder wealth creation. MVA (Market Value − Capital Invested) represents the stock market's valuation of accumulated/expected future EVAs.",
+    "source": "Babi Ch 11 (pp. 6–9) · Master Formula Sheet Ch 11"
+  },
+  {
+    "id": "q-para-01",
+    "type": "paragraph",
+    "chapter": 3,
+    "topic": "Minimax Regret & Risk Appetite",
+    "prompt": "A family-owned manufacturer with high existing debt is evaluating a one-off factory expansion with three capacity sizes under uncertain demand (no reliable probabilities). Write 1–2 paragraphs advising the board on choosing between Maximax, Maximin, Expected Value, and Minimax Regret.",
+    "rubricPoints": [
+      "Reject Expected Value because it is a one-off decision with unknown probabilities (uncertainty, not risk)",
+      "Contrast Maximax (optimistic/risk-seeking, chases peak upside regardless of catastrophic loss) vs Maximin (pessimistic/risk-averse, protects worst-case floor)",
+      "Explain Minimax Regret (minimises maximum opportunity loss if demand surges/falls, balanced regret avoidance)",
+      "Conclude commercially using stakeholder risk appetite: high existing debt favours Maximin (protecting covenant survival) unless downside is survivable, in which case Minimax Regret prevents missed strategic upside"
+    ],
+    "keyConceptGroups": [
+      [
+        "expected value",
+        "ev",
+        "one-off",
+        "probabilit",
+        "uncertain"
+      ],
+      [
+        "maximax",
+        "optimistic",
+        "risk-seeking",
+        "maximin",
+        "pessimistic",
+        "risk-averse",
+        "worst"
+      ],
+      [
+        "minimax regret",
+        "opportunity loss",
+        "regret"
+      ],
+      [
+        "debt",
+        "stakeholder",
+        "risk appetite",
+        "survival",
+        "covenant",
+        "recommend"
+      ]
+    ],
+    "modelAnswer": "Because this is a one-off expansion without reliable demand probabilities (uncertainty rather than measurable risk), Expected Value is inappropriate since an arithmetic average cannot occur on a single trial and lacks objective probabilities. Maximax appeals only to aggressive, risk-seeking investors (such as venture capitalists) because it ignores severe downside losses, whereas Maximin focuses conservatively on maximising the worst-case payoff.\n\nMinimax Regret offers a balanced alternative by calculating opportunity losses across each demand state and selecting the option that minimises the worst regret—protecting the family board from major post-decision remorse if market demand surges. However, given the company's high existing debt, a management accountant must prioritise stakeholder risk appetite: if the worst-case loss under the larger options threatens loan covenants or solvency, Maximin must override Minimax Regret to protect business survival.",
+    "source": "Study Text Ch 3 (pp. 53–68) · Babi Ch 3 (pp. 3–5)"
+  },
+  {
+    "id": "q-para-02",
+    "type": "paragraph",
+    "chapter": 11,
+    "topic": "ROI vs RI Dysfunctional Behaviour",
+    "prompt": "Division K uses Return on Investment (ROI) based on Net Book Value (NBV) to award manager bonuses. Its current ROI is 24%, Group WACC is 11%, and the manager just rejected a safe automation project returning 17% while postponing machine replacements. In 1–2 paragraphs, evaluate why this occurred and recommend improvements.",
+    "rubricPoints": [
+      "Explain Goal Congruence failure: 17% > 11% WACC (wealth-creating for group), yet 17% < 24% existing ROI so accepting lowers divisional ROI and hurts manager's bonus",
+      "Explain NBV Asset-Age Distortion: delaying machine replacement lets NBV fall via depreciation, artificially inflating ROI without operational improvement",
+      "Recommend Residual Income (RI) or EVA™: deducting an imputed cost of capital (11%) makes any >11% project increase RI (+6% spread), restoring goal congruence",
+      "Suggest Gross Book Value or Replacement Cost (EVA) plus non-financial asset-health/quality KPIs and separate Controllable vs Traceable appraisal"
+    ],
+    "keyConceptGroups": [
+      [
+        "17%",
+        "24%",
+        "dilut",
+        "goal congruence",
+        "reject",
+        "wacc",
+        "11%"
+      ],
+      [
+        "nbv",
+        "net book value",
+        "depreciat",
+        "age",
+        "postpon",
+        "delay"
+      ],
+      [
+        "residual income",
+        "ri",
+        "eva",
+        "cost of capital",
+        "positive"
+      ],
+      [
+        "gross",
+        "replacement",
+        "controllable",
+        "traceable",
+        "nfpi"
+      ]
+    ],
+    "modelAnswer": "Evaluating Division K on NBV-based ROI creates two severe dysfunctional behaviours. First, it causes goal-congruence failure: although the automation project earns 17%—well above the 11% group cost of capital and therefore value-creating—it is below Division K's existing 24% ROI, so accepting it pulls the division's average ROI down and penalises the manager's bonus. Second, using Net Book Value incentivises delaying machine replacements, since depreciation shrinks the capital employed denominator each year and artificially inflates ROI.\n\nManagement should replace ROI with Residual Income (RI) or ideally Economic Value Added (EVA™) using Gross Book Value or replacement cost. Under RI/EVA, charging 11% imputed capital cost means the 17% project adds positive net surplus (+6% spread), motivating acceptance. Pairing EVA with operational reliability KPIs and separating controllable managerial profit from traceable divisional profit will curb short-termism.",
+    "source": "Study Text Ch 11 (pp. 347–374) · Babi Ch 11 (pp. 3–8)"
+  },
+  {
+    "id": "q-para-03",
+    "type": "paragraph",
+    "chapter": 4,
+    "topic": "EMA & US EPA Environmental Costs",
+    "prompt": "A chemical manufacturer lumps hazardous waste disposal, regulatory testing, and energy costs into a general factory overhead pool absorbed on direct labour hours. Explain in 1–2 paragraphs why this distorts decision-making and how Environmental Management Accounting (EMA) techniques fix it.",
+    "rubricPoints": [
+      "Explain Overhead Cross-Subsidisation: clean low-polluting products are overpriced while dirty high-polluting products appear falsely profitable and get overproduced",
+      "Reference US EPA Hidden & Contingent costs being invisible to managers",
+      "Propose Environmental ABC (tracing environmental cost pools to causal drivers like toxic kg/disposal runs) and Input-Output Mass Balance / Flow Cost Accounting (exposing purchased materials lost as waste + system costs)",
+      "Highlight Life-Cycle Costing to include future remediation/decommissioning in pricing & investment decisions"
+    ],
+    "keyConceptGroups": [
+      [
+        "cross-subsid",
+        "overhead",
+        "clean",
+        "dirty",
+        "underpric",
+        "overpric"
+      ],
+      [
+        "hidden",
+        "contingent",
+        "reputational",
+        "epa"
+      ],
+      [
+        "abc",
+        "activity-based",
+        "driver",
+        "input-output",
+        "mass balance",
+        "flow cost"
+      ],
+      [
+        "life-cycle",
+        "lifecycle",
+        "decommission",
+        "remediat"
+      ]
+    ],
+    "modelAnswer": "Burying environmental expenses inside a general labour-hour overhead pool creates severe cost distortion and hidden liabilities. Clean, automated products absorb high environmental overhead they did not cause (overpricing them and losing market share), while dirty, waste-intensive products appear artificially cheap and get overproduced. Moreover, traditional accounts overlook Contingent costs (future spills or fines) and Hidden compliance costs.\n\nImplementing EMA techniques restores decision accuracy. Environmental Activity-Based Costing isolates effluent treatment and permit pools and charges them using causal drivers (e.g. hazardous waste volume), exposing true product profitability. Complementing this with Input-Output Mass Balance and Flow Cost Accounting tracks physical material losses (PEMA) alongside wasted processing system costs, while Life-Cycle Costing builds decommissioning liabilities into long-term product pricing.",
+    "source": "Study Text Ch 4 (pp. 88–106) · Babi Ch 4 (pp. 7–10)"
+  },
+  {
+    "id": "q-para-04",
+    "type": "paragraph",
+    "chapter": 8,
+    "topic": "Performance Report Evaluation (Exam Kit style — Soulseat / Curra)",
+    "prompt": "A quarterly board report spans 30 pages of raw spreadsheet tables showing only financial variances against an unflexed annual budget, omitting strategic KPIs, market trends, and narrative commentary. In 1–2 paragraphs, evaluate this report's weaknesses and recommend improvements.",
+    "rubricPoints": [
+      "Assess against the 4 report criteria (Purpose, Audience, Information, Layout) — suffers severe Information Overload for board-level strategic oversight",
+      "Critique unflexed budget comparison (mixes volume variances with price/cost efficiency) and lack of external benchmarks/comparators",
+      "Note missing NFPIs / Balanced Scorecard / CSF links (financial results alone are lagging indicators)",
+      "Recommend a concise executive dashboard with exception reporting, data visualisations (clear un-truncated charts), and balanced objective narrative commentary explaining causes & actions"
+    ],
+    "keyConceptGroups": [
+      [
+        "overload",
+        "audience",
+        "layout",
+        "purpose",
+        "30 page",
+        "board"
+      ],
+      [
+        "flex",
+        "volume",
+        "static",
+        "benchmark",
+        "comparator"
+      ],
+      [
+        "nfpi",
+        "non-financial",
+        "csf",
+        "balanced scorecard",
+        "lagging"
+      ],
+      [
+        "dashboard",
+        "visual",
+        "narrative",
+        "commentary",
+        "exception"
+      ]
+    ],
+    "modelAnswer": "Judged against APM's reporting principles (Purpose, Audience, Information, Layout), a 30-page raw table pack fails the board by causing severe information overload that obscures key strategic priorities. Comparing actuals against an unflexed static budget is misleading whenever sales volumes changed, as it mixes activity shifts with genuine cost control, while omitting external industry benchmarks and purely relying on historical financial figures leaves the board blind to leading non-financial drivers like customer satisfaction or quality.\n\nThe report should be redesigned into a concise 1–2 page executive dashboard structured around the firm's CSFs and Balanced Scorecard, separating strategic trends from operational detail via management-by-exception. Flexed variances, clear un-truncated visual charts, and objective narrative commentary explaining root causes, external context, and corrective action plans will make the pack genuinely decision-useful.",
+    "source": "Study Text Ch 8 (pp. 273–294) · Babi Ch 8 (pp. 1–7) · Exam Kit Q1/Q19"
+  },
+  {
+    "id": "q-para-05",
+    "type": "paragraph",
+    "chapter": 12,
+    "topic": "Not-for-Profit League Tables & VFM",
+    "prompt": "A government funds public universities strictly according to their ranking in a national league table based on graduate employment rate within 6 months and exam pass percentages. Discuss in 1–2 paragraphs the performance management risks and how VFM should be applied instead.",
+    "rubricPoints": [
+      "Explain gaming & dysfunctional behaviour: lowering academic standards to boost pass rates, cherry-picking privileged students, or hiring graduates briefly in low-skill admin roles",
+      "Note league table flaws: rankings reflect relative position only (top-ranked may still perform poorly in absolute terms), ignore regional economic context, and omit unmeasured research/pastoral care (Tunnel Vision)",
+      "Apply VFM 3Es holistically: Economy (cost per student/facility spend), Efficiency (staff-to-student utilisation, completion rate), and Effectiveness (quality of learning, long-term career progression, research impact)"
+    ],
+    "keyConceptGroups": [
+      [
+        "gaming",
+        "lower standard",
+        "cherry",
+        "manipulat",
+        "creative"
+      ],
+      [
+        "relative",
+        "league table",
+        "tunnel vision",
+        "context",
+        "weighting"
+      ],
+      [
+        "economy",
+        "efficiency",
+        "effectiveness",
+        "vfm",
+        "3e"
+      ]
+    ],
+    "modelAnswer": "Tying university funding strictly to two narrow league-table metrics risks serious dysfunctional gaming and tunnel vision. Institutions may lower grading rigour to inflate pass percentages, turn away disadvantaged applicants who face tougher job markets, or offer temporary 6-month campus jobs solely to game employment statistics—while neglecting vital unmeasured missions such as research quality and student wellbeing. Furthermore, league tables show relative rank only, ignore regional labour-market disparities, and apply arbitrary metric weightings.\n\nInstead, performance should be appraised through a broader Value for Money (3Es) framework adjusted for intake context: Economy (prudent procurement and cost per course without harming quality), Efficiency (graduation completion rates and facility utilisation), and Effectiveness (long-term graduate career outcomes, employer satisfaction, and verified academic standards).",
+    "source": "Study Text Ch 12 (pp. 375–396) · Babi Ch 12 (pp. 3–5) · Exam Kit Q31/Q48"
+  },
+  {
+    "id": "q-para-06",
+    "type": "paragraph",
+    "chapter": 13,
+    "topic": "Fitzgerald & Moon Building Block Model",
+    "prompt": "A private dental clinic chain struggles with variable patient waiting times, inconsistent bedside manner across branches, and high receptionist turnover. Explain in 1–2 paragraphs how Fitzgerald and Moon's Building Block Model addresses these issues better than profit-only targets.",
+    "rubricPoints": [
+      "Link to service characteristics (SHIP): Simultaneity, Heterogeneity across dentists/branches, Intangibility of care quality, Perishability of empty appointment slots",
+      "Distinguish Results (Financial & Competitiveness) from the 4 upstream Determinants (Quality of service, Flexibility, Resource utilisation, Innovation)",
+      "Set clear Determinant KPIs (appointment wait time, patient NPS, chair occupancy rate, digital booking adoption)",
+      "Apply Standards (Ownership, Achievability, Fairness) and Rewards (Clarity, Motivation, Controllability) so staff understand and control bonus metrics, cutting turnover"
+    ],
+    "keyConceptGroups": [
+      [
+        "ship",
+        "simultane",
+        "heterogene",
+        "intangib",
+        "perishab"
+      ],
+      [
+        "determinant",
+        "result",
+        "quality",
+        "flexibility",
+        "resource utilisation",
+        "innovation"
+      ],
+      [
+        "standard",
+        "ownership",
+        "achievability",
+        "fairness"
+      ],
+      [
+        "reward",
+        "clarity",
+        "motivation",
+        "controllab"
+      ]
+    ],
+    "modelAnswer": "Dental clinics exhibit classic SHIP service characteristics—care is produced and consumed simultaneously, varies across practitioners (heterogeneity), is largely intangible, and empty chair slots perish immediately. Relying solely on profit targets overlooks the operational drivers of patient loyalty and encourages rushing appointments.\n\nFitzgerald and Moon's Building Block Model directly links upstream Determinants (Quality: patient NPS and clinical audit scores; Flexibility: emergency slot responsiveness; Resource Utilisation: dental chair occupancy; Innovation: online triage/booking) to downstream Financial and Competitiveness Results. Crucially, its Standards (Ownership, Achievability, Fairness) and Rewards (Clarity, Motivation, Controllability) ensure branch staff and receptionists participate in setting realistic KPIs and are rewarded fairly only for factors within their control—improving consistency and reducing staff turnover.",
+    "source": "Study Text Ch 13 (pp. 415–435) · Babi Ch 13 (pp. 5–6)"
+  },
+  {
+    "id": "q-para-07",
+    "type": "paragraph",
+    "chapter": 7,
+    "topic": "Big Data & Algorithmic Ethics (Exam Kit style — Barscobe/Curra)",
+    "prompt": "An insurance company wants to use AI and unstructured Big Data (telematics driving speed, social media feeds, and smart-home sensors) for automated real-time policy pricing. Evaluate the performance management opportunities alongside the data quality and ethical risks in 1–2 paragraphs.",
+    "rubricPoints": [
+      "Opportunities: Volume/Velocity/Variety allow hyper-accurate individual risk pricing (Predictive/Prescriptive analytics), fraud detection, and tailored customer retention",
+      "Data Veracity & Silos risk: social media feeds have low veracity/noise, correlation != causation, and legacy siloed databases can corrupt model inputs",
+      "Ethical, GDPR & CDR issues: customer privacy consent, algorithmic bias against protected groups, and opaque 'black-box' pricing violating Explainable AI principles",
+      "Recommend data governance: GDPR compliance, regular veracity audits, transparent explainable pricing criteria, and human review of edge cases"
+    ],
+    "keyConceptGroups": [
+      [
+        "volume",
+        "velocity",
+        "variety",
+        "predictive",
+        "prescriptive",
+        "pricing",
+        "fraud"
+      ],
+      [
+        "veracity",
+        "noise",
+        "bias",
+        "correlation",
+        "silo"
+      ],
+      [
+        "gdpr",
+        "privacy",
+        "consent",
+        "black box",
+        "explainable",
+        "cdr",
+        "ethic"
+      ],
+      [
+        "control",
+        "audit",
+        "human",
+        "govern"
+      ]
+    ],
+    "modelAnswer": "Leveraging Big Data's Volume, Velocity, and Variety through predictive and prescriptive analytics can sharpen underwriting accuracy—telematics and sensor streams price real driving behaviour rather than crude age brackets, flag fraudulent claims faster, and support dynamic customer retention.\n\nHowever, severe veracity, security, and ethical risks must be managed before deployment. Unstructured social media data is noisy, biased, and prone to spurious correlations, while GDPR and Corporate Digital Responsibility (CDR) require strict consent, data minimisation, and cybersecurity against breaches. Crucially, 'black-box' AI pricing risks unlawful discrimination and customer backlash unless the company enforces Explainable AI standards, independent model validation, and clear human appeal routes.",
+    "source": "Study Text Ch 7 (pp. 235–272) · Babi Ch 7 (pp. 9–17) · Exam Kit Q58/Q59"
+  },
+  {
+    "id": "q-para-08",
+    "type": "paragraph",
+    "chapter": 5,
+    "topic": "Beyond Budgeting & Rolling Forecasts",
+    "prompt": "A fashion e-commerce retailer faces rapid trend shifts and fierce online competition, yet spends 4 months building a rigid annual incremental budget that becomes obsolete by February. In 1–2 paragraphs, advise whether it should adopt Rolling Budgets or full Beyond Budgeting.",
+    "rubricPoints": [
+      "Critique annual incremental budget: slow (4-month cycle), locks in slack/inefficiencies, cannot adapt to rapid fashion seasonality/trends",
+      "Evaluate Rolling Budgets: continuously updates forward 12-month horizon (e.g. quarterly), keeping cash & inventory plans current—though still consumes regular finance effort",
+      "Evaluate Beyond Budgeting: replaces fixed annual contracts with relative KPIs (market share, margin vs rivals), rolling forecasts, and empowered merchandising teams—ideal for agile trends, but requires strong decentralised culture & controls",
+      "Balanced recommendation: implement quarterly Rolling Forecasts immediately for cash/stock agility and pilot Beyond Budgeting relative benchmarks once team accountability is mature"
+    ],
+    "keyConceptGroups": [
+      [
+        "incremental",
+        "rigid",
+        "obsolete",
+        "slack",
+        "4 month",
+        "slow"
+      ],
+      [
+        "rolling",
+        "horizon",
+        "update",
+        "quarter",
+        "cash",
+        "effort"
+      ],
+      [
+        "beyond budgeting",
+        "relative",
+        "decentralis",
+        "empower",
+        "autonom",
+        "culture"
+      ],
+      [
+        "recommend",
+        "pilot",
+        "phased",
+        "forecast"
+      ]
+    ],
+    "modelAnswer": "A four-month annual incremental budgeting cycle is poorly suited to fast-moving fashion e-commerce: it bakes in last year's inefficiencies, encourages budget slack, and anchors managers to obsolete targets once consumer trends shift mid-season.\n\nRolling Budgets immediately fix forecast staleness by adding a fresh future quarter every three months, keeping inventory purchasing and cash-flow planning aligned to current demand. Full Beyond Budgeting goes further by removing fixed annual cost ceilings entirely in favour of empowered buying teams judged on relative peer benchmarks and rolling KPIs. Because shifting straight to Beyond Budgeting risks weak cost discipline if local governance is immature, the retailer should first introduce quarterly rolling forecasts alongside tighter operational cash KPIs, then phase in Beyond Budgeting autonomy for experienced category teams.",
+    "source": "Study Text Ch 5 (pp. 109–155) · Babi Ch 5 (pp. 4–8)"
+  },
+  {
+    "id": "q-para-09",
+    "type": "paragraph",
+    "chapter": 14,
+    "topic": "TQM, PAF Quality Costs & Kaizen",
+    "prompt": "A precision medical device maker currently spends 1% of revenue on Prevention, 2% on Appraisal, 6% on Internal Failure (scrap/rework), and 9% on External Failure (hospital recalls and warranty lawsuits). Explain in 1–2 paragraphs how a TQM and Kaizen programme changes this cost profile.",
+    "rubricPoints": [
+      "Highlight current imbalance: 15% of revenue lost to Non-Conformance (Failure) vs only 3% invested in Conformance (Prevention + Appraisal), plus huge hidden reputational/patient risk",
+      "Explain TQM 'Right First Time' & Prevention shift: increasing Prevention spend (staff training, supplier certification, design-for-quality) initially raises Prevention % (e.g. to 3–4%)",
+      "Explain net payoff: catching root causes early slashes Internal Failure and especially catastrophic External Failure (recalls/lawsuits), driving TOTAL Cost of Quality well below 18%",
+      "Integrate Kaizen Costing & 3Es: continuous incremental process improvements post-launch sustain lower unit defect rates over time"
+    ],
+    "keyConceptGroups": [
+      [
+        "15%",
+        "failure",
+        "non-conformance",
+        "conformance",
+        "3%",
+        "18%"
+      ],
+      [
+        "prevention",
+        "right first time",
+        "training",
+        "supplier",
+        "increase"
+      ],
+      [
+        "external failure",
+        "recall",
+        "total cost",
+        "decrease",
+        "outweigh"
+      ],
+      [
+        "kaizen",
+        "continuous",
+        "incremental",
+        "tqm"
+      ]
+    ],
+    "modelAnswer": "Currently, 15% of revenue (6% internal + 9% external failure) is being destroyed by non-conformance—far outweighing the 3% spent on conformance—and external recalls threaten both patient safety and long-term brand survival. Cutting prevention or appraisal in this state would be disastrous.\n\nAdopting Total Quality Management ('right first time') and Kaizen continuous improvement shifts focus upstream into Prevention—investing in supplier quality audits, employee training, and poka-yoke process controls. Although Prevention spend rises in the short term, preventing defects at source causes scrap, rework, and especially costly hospital recalls to plummet, significantly reducing Total Cost of Quality while strengthening clinical reputation.",
+    "source": "Study Text Ch 14 (pp. 439–470) · Babi Ch 14 (pp. 1–5)"
+  },
+  {
+    "id": "q-para-10",
+    "type": "paragraph",
+    "chapter": 10,
+    "topic": "Profitability vs Liquidity & Gearing Analysis",
+    "prompt": "A wholesale distributor doubled revenue and grew operating profit by 30%, yet its Receivables Days rose from 35 to 78, Payables Days rose from 40 to 88, Quick Ratio dropped to 0.58:1, and Interest Cover fell to 1.5×. Advise the CFO in 1–2 paragraphs on the risks revealed.",
+    "rubricPoints": [
+      "Diagnose Overtrading: rapid revenue growth outpacing long-term working capital financing, causing severe liquidity strain despite accounting profit",
+      "Analyse Working Capital squeeze: slow customer collections (78 days) force stretching suppliers (88 days), risking supply cut-offs, lost early-settlement discounts, and reputational damage",
+      "Interpret Liquidity & Gearing danger: Quick Ratio (0.58:1) shows immediate inability to cover current liabilities without liquidating stock; 1.5× Interest Cover leaves minimal safety against rising interest rates or margin dips",
+      "Recommend corrective actions: tighten customer credit limits/collections, reduce slow stock, convert short-term overdrafts to long-term equity/structured debt, and monitor cash conversion cycle weekly"
+    ],
+    "keyConceptGroups": [
+      [
+        "overtrad",
+        "cash",
+        "profit",
+        "growth"
+      ],
+      [
+        "receivable",
+        "78",
+        "payable",
+        "88",
+        "supplier",
+        "credit"
+      ],
+      [
+        "quick ratio",
+        "0.58",
+        "liquid",
+        "interest cover",
+        "1.5",
+        "gearing",
+        "default"
+      ],
+      [
+        "collect",
+        "equity",
+        "long-term",
+        "working capital"
+      ]
+    ],
+    "modelAnswer": "Despite impressive 30% operating profit growth, these liquidity and gearing ratios exhibit classic symptoms of overtrading. Doubling revenue without matching permanent capital has drained cash into slow-paying customers (receivables stretched from 35 to 78 days), forcing the business to delay supplier payments to 88 days—a dangerous signal that risks losing key suppliers or trade credit.\n\nA Quick Ratio of 0.58:1 shows immediate bills cannot be settled from liquid assets without selling inventory, while Interest Cover falling to 1.5× leaves negligible margin of safety if borrowing rates rise or sales slow. The CFO must urgently tighten credit control and invoice collection, trim slow-moving inventory, pause further rapid expansion, and replace volatile short-term debt with longer-term equity or structured funding.",
+    "source": "Study Text Ch 10 (pp. 330–346) · Babi Ch 10 (pp. 6–8)"
+  },
+  {
+    "id": "q-para-11",
+    "type": "paragraph",
+    "chapter": 9,
+    "topic": "Reward Systems & Executive Share Options",
+    "prompt": "A listed software group proposes paying divisional heads 100% of their annual bonus in cash linked to quarterly EPS, plus granting 1-year Executive Share Options (ESOS). Evaluate this reward package in 1–2 paragraphs.",
+    "rubricPoints": [
+      "Critique quarterly EPS cash bonus: drives short-termism/myopia (cutting R&D or training to inflate current EPS), ignores capital cost & risk, and uses an un-controllable group metric for divisional heads",
+      "Critique 1-year ESOS: vesting in just 1 year encourages short-term share price manipulation (e.g. buybacks or aggressive revenue recognition) rather than multi-year value creation, and external stock market swings mean rewards lack controllability",
+      "Recommend balanced APM redesign: split reward across base pay + medium/long-term incentives (3–5 year vesting ESOS/LTIPs) + controllable divisional EVA/RI and NFPIs (customer retention, innovation, ESG) with clawback/malus rules"
+    ],
+    "keyConceptGroups": [
+      [
+        "eps",
+        "short-term",
+        "myopia",
+        "r&d",
+        "controllab",
+        "group"
+      ],
+      [
+        "esos",
+        "share option",
+        "1-year",
+        "market",
+        "manipulat"
+      ],
+      [
+        "long-term",
+        "3",
+        "eva",
+        "nfpi",
+        "clawback",
+        "balanced",
+        "controllable"
+      ]
+    ],
+    "modelAnswer": "Tying 100% of annual bonuses to quarterly EPS and 1-year share options undermines sustainable shareholder wealth. Divisional heads cannot directly control group-wide EPS or general stock market movements (violating Responsibility Accounting), while chasing quarterly EPS tempts managers to slash vital R&D, marketing, and training (short-termism) or manipulate accounting cut-offs.\n\nSimilarly, a 1-year ESOS vesting window rewards short-lived share price spikes rather than durable competitive advantage and offers asymmetric 'one-way' upside risk. Management should redesign remuneration with a fair fixed base plus a balanced mix of controllable divisional EVA/RI targets, leading non-financial KPIs (customer retention, product quality, ESG), and multi-year (3–5 year) vested equity awards with malus/clawback clauses.",
+    "source": "Study Text Ch 9 (pp. 302–316) · Babi Ch 9 (pp. 4–8)"
+  },
+  {
+    "id": "q-para-12",
+    "type": "paragraph",
+    "chapter": 6,
+    "topic": "Complex Structures — Joint Ventures & Network SLAs",
+    "prompt": "A hardware startup outsources manufacturing, logistics, and customer support to three external partners under a Network (Virtual) structure, while entering a 50/50 Joint Venture in Asia. Discuss in 1–2 paragraphs the key performance management and control challenges.",
+    "rubricPoints": [
+      "Network structure challenges: loss of direct operational visibility/control, reliance on external IT integration & data security, supplier lock-in, and risk to brand reputation if support/delivery fails",
+      "Mitigation for Network: rigorous Service Level Agreements (SLAs) tied to clear KPIs (delivery speed, defect rate, call resolution) with penalty/exit clauses and shared ERP/CRM feeds",
+      "Joint Venture (50/50) challenges: conflicting partner strategic goals, cultural clashes, transfer pricing disputes, and deadlocked control when neither partner holds >50% majority",
+      "Mitigation for JV: clear shareholder agreement specifying governance, aligned KPIs, transparent reporting standards, and dispute-resolution protocols"
+    ],
+    "keyConceptGroups": [
+      [
+        "network",
+        "virtual",
+        "outsourc",
+        "visib",
+        "control",
+        "reputat",
+        "it"
+      ],
+      [
+        "sla",
+        "service level agreement",
+        "kpi",
+        "penalt"
+      ],
+      [
+        "joint venture",
+        "jv",
+        "50/50",
+        "conflict",
+        "deadlock",
+        "culture"
+      ],
+      [
+        "govern",
+        "agreement",
+        "align",
+        "shared"
+      ]
+    ],
+    "modelAnswer": "Operating as a virtual network reduces fixed capital intensity but exposes core brand reputation to partners outside direct hierarchy. Poor factory quality or slow third-party customer support still destroys the startup's brand, while fragmented partner IT systems create data silos and security exposure. Management must enforce tight Service Level Agreements (SLAs) linked to real-time KPIs (on-time dispatch, defect ppm, response time) backed by integrated cloud dashboards and financial remedies.\n\nMeanwhile, a 50/50 Joint Venture introduces distinct planning and control friction: equal ownership risks strategic deadlocks, conflicting profit-vs-growth priorities, cultural mismatches, and disagreements over shared IP or transfer pricing. A formal JV governance charter defining shared CSFs, standardised MIS reporting, and clear escalation rules is essential before launch.",
+    "source": "Study Text Ch 6 (pp. 170–186) · Babi Ch 6 (pp. 4–6)"
+  }
+]

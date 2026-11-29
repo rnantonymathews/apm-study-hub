@@ -1,0 +1,292 @@
+[
+  {
+    "chapter": 1,
+    "title": "Introduction to Performance Management",
+    "syllabusArea": "A · Strategic Management & Value Creation",
+    "filename": "APM Study Text 2026-27 ISDC-30-65.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-30-65.pdf",
+    "babiPdfUrl": "./Babi/Chapter1_Performance_Management_261129_133532.pdf",
+    "pageCount": 36,
+    "bookPageStart": 1,
+    "bookPageEnd": 36,
+    "pdfRangeLabel": "PDF pp. 30–65",
+    "objectives": [
+      "explain the role of strategic performance management in strategic planning and control",
+      "explain the role of performance measurement in checking progress towards the corporate objectives",
+      "compare planning and control between the strategic, tactical and operational levels within a business entity and assess potential conflicts between long-term and short-term decision making",
+      "assess how a mission and strategic aims are cascaded down the organisation via the formulation of goals and objectives",
+      "explain how the content of a mission statement influences an organisation’s approach to its performance measurement and management",
+      "apply critical success factor (CSF) analysis to develop key performance indicators (KPIs) to achieve the organisation’s goals and objectives"
+    ]
+  },
+  {
+    "chapter": 2,
+    "title": "Strategy and Performance",
+    "syllabusArea": "A · Strategic Management & Value Creation",
+    "filename": "APM Study Text 2026-27 ISDC-66-81.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-66-81.pdf",
+    "babiPdfUrl": "./Babi/Chapter2_Strategy_and_Performance_261129_133512.pdf",
+    "pageCount": 16,
+    "bookPageStart": 37,
+    "bookPageEnd": 52,
+    "pdfRangeLabel": "PDF pp. 66–81",
+    "objectives": [
+      "explain the role of strategic performance management in strategic planning and control",
+      "explain the role of performance measurement in checking progress towards the corporate objectives",
+      "evaluate how models such as SWOT, PEST and Porter’s generic strategies may assist in the performance management process",
+      "explain the performance 'planning gap' and evaluate alternative strategies to fill that gap."
+    ]
+  },
+  {
+    "chapter": 3,
+    "title": "Managing Risk and Uncertainty",
+    "syllabusArea": "A · Strategic Management & Value Creation",
+    "filename": "APM Study Text 2026-27 ISDC-82-97.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-82-97.pdf",
+    "babiPdfUrl": "./Babi/Chapter3_Managing_Risk_and_Uncertainty_261129_133444.pdf",
+    "pageCount": 16,
+    "bookPageStart": 53,
+    "bookPageEnd": 68,
+    "pdfRangeLabel": "PDF pp. 82–97",
+    "objectives": [
+      "evaluate how risk and uncertainty play an important role in long-term strategic planning and decision-making, including the impact of the different risk appetites of stakeholders."
+    ]
+  },
+  {
+    "chapter": 4,
+    "title": "Environmental, Social and Governance Factors",
+    "syllabusArea": "A · Strategic Management & Value Creation",
+    "filename": "APM Study Text 2026-27 ISDC-98-137.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-98-137.pdf",
+    "babiPdfUrl": "./Babi/Chapter4_ESG_Factors.pdf",
+    "pageCount": 40,
+    "bookPageStart": 69,
+    "bookPageEnd": 108,
+    "pdfRangeLabel": "PDF pp. 98–137",
+    "objectives": [
+      "assess the ways in which stakeholder groups operate and how they influence an organisation and its performance measurement and performance management systems (e.g. using Mendelow's matrix)",
+      "evaluate how sustainability issues may influence the setting of strategic goals, and how these are translated into business objectives, policies and operations",
+      "evaluate how sustainability objectives may influence the setting of targets, the measurement of targets and the reporting of performance, including integrated reporting (IR) and 3Ps (People, Planet and Profit)",
+      "analyse costs within environmental cost categories (conventional, hidden, contingent, reputational), interpret the results and recommend appropriate action",
+      "evaluate environmental management accounting techniques (lifecycle costing, input-output analysis and activity-based costing)",
+      "assess decisions using lifecycle costing, input-output analysis and activity-based costing calculations, interpret the results and recommend appropriate action."
+    ]
+  },
+  {
+    "chapter": 5,
+    "title": "Budgeting and Control",
+    "syllabusArea": "B · Performance Optimisation",
+    "filename": "APM Study Text 2026-27 ISDC-138-195.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-138-195.pdf",
+    "babiPdfUrl": "./Babi/Chapter5_Budgeting_and_Control.pdf",
+    "pageCount": 58,
+    "bookPageStart": 109,
+    "bookPageEnd": 166,
+    "pdfRangeLabel": "PDF pp. 138–195",
+    "objectives": [
+      "evaluate the relative strengths and weaknesses of budgeting methods and recommend an appropriate method for an organisation",
+      "calculate fixed and flexible, rolling, activity-based, zero-based and incremental budgets and interpret the results for management",
+      "calculate key variances including planning and operational, interpret the results and recommend appropriate action",
+      "evaluate the increased use of non-traditional profit-based performance measures in controlling organisations (e.g. beyond budgeting)",
+      "evaluate the use of activity-based management (ABM), including the application of activity-based costing (ABC), for improving performance."
+    ]
+  },
+  {
+    "chapter": 6,
+    "title": "Business Structure and Performance Management",
+    "syllabusArea": "B · Performance Optimisation",
+    "filename": "APM Study Text 2026-27 ISDC-196-233.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-196-233.pdf",
+    "babiPdfUrl": "./Babi/Chapter6_Business_Structure_and_PM.pdf",
+    "pageCount": 38,
+    "bookPageStart": 167,
+    "bookPageEnd": 204,
+    "pdfRangeLabel": "PDF pp. 196–233",
+    "objectives": [
+      "assess how changing an organisation's structure, culture and strategy will affect its processes, systems and people",
+      "assess how changing an organisation’s structure, culture and strategy will influence the adoption of performance measurement methods and techniques",
+      "assess the impact of the characteristics of service business (SHIP) on performance measurement and management",
+      "assess the use of Business Process Re-engineering (BPR) on systems development and improvements in organisational performance",
+      "evaluate how Porter’s Value Chain can be used to analyse performance across the whole value chain and to recommend value adding performance improvements",
+      "assess the problems encountered in planning, controlling and measuring performance levels, e.g. productivity, profitability, quality and service levels, in complex business structures"
+    ]
+  },
+  {
+    "chapter": 7,
+    "title": "Information Systems and Developments in Technology",
+    "syllabusArea": "D · Data Science & Technology",
+    "filename": "APM Study Text 2026-27 ISDC-234-301.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-234-301.pdf",
+    "babiPdfUrl": "./Babi/Chapter7_Information_Systems_and_Technology.pdf",
+    "pageCount": 68,
+    "bookPageStart": 205,
+    "bookPageEnd": 272,
+    "pdfRangeLabel": "PDF pp. 234–301",
+    "objectives": [
+      "advise on how IT developments may influence performance management systems (e.g. unified corporate databases, data warehouses, process automation, artificial intelligence, radio frequency identification devices (RFID), cloud and network technology)",
+      "explain the issue of data silos and assess the problems they present for the accounting function",
+      "evaluate the use of enterprise resource planning systems (ERPS), knowledge management systems (KMS) and customer relationship management systems (CRMS) to manage performance",
+      "assess the risks to systems and data and recommend methods and controls to protect the security of the technology and information of an organisation",
+      "evaluate whether the management information systems are lean and the value of the information that they provide (e.g. using the 5 Ss)",
+      "assess the development of big data and its impact on performance measurement and management, including the risks and challenges it presents"
+    ]
+  },
+  {
+    "chapter": 8,
+    "title": "Performance Reports for Management",
+    "syllabusArea": "C · Performance Measurement & Control",
+    "filename": "APM Study Text 2026-27 ISDC-302-323.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-302-323.pdf",
+    "babiPdfUrl": "./Babi/Chapter8_Performance_Reports.pdf",
+    "pageCount": 22,
+    "bookPageStart": 273,
+    "bookPageEnd": 294,
+    "pdfRangeLabel": "PDF pp. 302–323",
+    "objectives": [
+      "evaluate the management report, including any narrative commentary, of an organisation, in the light of – its mission goals and objectives – the needs of the users of the report – avoiding the problem of information overload; and – best practice in presentation",
+      "evaluate the use of data visualisation techniques to communicate key performance trends and insights, including charts, graphs, maps and animation",
+      "advise on how the use and presentation of numerical data could be misinterpreted and provide a misleading impression of performance",
+      "advise on how the use and presentation of a narrative commentary could be used to provide a misleading impression of performance",
+      "prepare a useful narrative commentary for a performance report based on the data presented."
+    ]
+  },
+  {
+    "chapter": 9,
+    "title": "Human Resource Aspects of Performance Management",
+    "syllabusArea": "C · Performance Measurement & Control",
+    "filename": "APM Study Text 2026-27 ISDC-324-345.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-324-345.pdf",
+    "babiPdfUrl": "./Babi/Chapter9_HR_Aspects_of_PM.pdf",
+    "pageCount": 22,
+    "bookPageStart": 295,
+    "bookPageEnd": 316,
+    "pdfRangeLabel": "PDF pp. 324–345",
+    "objectives": [
+      "advise on the relationship of Human Resource Management (HRM) to performance management and suitable remuneration methods",
+      "advise on the link between achievement of the corporate strategy and the management of human resources e.g. through Fitzgerald and Moon's Building Block model",
+      "evaluate the different methods of reward practices, including the potential beneficial and adverse consequences of linking reward to performance measurement",
+      "assess the accountability issues that might arise from performance measurement systems",
+      "assess the statement; 'What gets measured, gets done' in the context of performance management and apply it in the context of a performance management scenario",
+      "advise how management style needs to be considered when designing an effective performance measurement system (such as Hopwood’s management styles)."
+    ]
+  },
+  {
+    "chapter": 10,
+    "title": "Financial Performance Measures in the Private Sector",
+    "syllabusArea": "C · Performance Measurement & Control",
+    "filename": "APM Study Text 2026-27 ISDC-346-375.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-346-375.pdf",
+    "babiPdfUrl": "./Babi/Chapter10_Financial_Performance_Private_Sector.pdf",
+    "pageCount": 30,
+    "bookPageStart": 317,
+    "bookPageEnd": 346,
+    "pdfRangeLabel": "PDF pp. 346–375",
+    "objectives": [
+      "explain why the primary objective of financial performance should be concern for shareholders",
+      "calculate and evaluate the appropriateness of different measures of performance, including: – Gross profit and operating profit – Return on Capital Employed (ROCE) – Earnings Per Share (EPS) and Total Shareholder Return (TSR) – Earnings Before Interest, Tax, Depreciation and Amortisation (EBITDA) – Net Present Value (NPV)",
+      "explain why indicators of liquidity and gearing need to be considered in conjunction with profitability and apply the concepts of financial and operational gearing and advise what indicators an organisation should use."
+    ]
+  },
+  {
+    "chapter": 11,
+    "title": "Divisional Performance Appraisal",
+    "syllabusArea": "C · Performance Measurement & Control",
+    "filename": "APM Study Text 2026-27 ISDC-376-403.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-376-403.pdf",
+    "babiPdfUrl": "./Babi/Chapter11_Divisional_Performance_Appraisal.pdf",
+    "pageCount": 28,
+    "bookPageStart": 347,
+    "bookPageEnd": 374,
+    "pdfRangeLabel": "PDF pp. 376–403",
+    "objectives": [
+      "calculate and evaluate the appropriateness of different measures of performance, including: – Return on Investment (ROI) – Residual Income (RI) – Economic Value Added (EVATM)",
+      "evaluate performance measures relevant in a divisionalised organisation structure",
+      "assess the need for separate measures in respect of managerial and divisional performance",
+      "evaluate and apply value-based management (VBM) to performance management."
+    ]
+  },
+  {
+    "chapter": 12,
+    "title": "Performance Management in Not-for-Profit Organisations",
+    "syllabusArea": "C · Performance Measurement & Control",
+    "filename": "APM Study Text 2026-27 ISDC-404-425.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-404-425.pdf",
+    "babiPdfUrl": "./Babi/Chapter12_Performance_Management_NFP.pdf",
+    "pageCount": 22,
+    "bookPageStart": 375,
+    "bookPageEnd": 396,
+    "pdfRangeLabel": "PDF pp. 404–425",
+    "objectives": [
+      "assess the potential problems of multiple objectives in a not- for-profit organisation",
+      "explain the difficulties in measuring outputs when performance is not judged in terms of money or an easily quantifiable objective",
+      "assess the use of league tables in not-for-profit organisation and the resulting effects on performance",
+      "apply and evaluate value for money (VFM) as a measure of performance in not-for-profit organisations, using the 3Es (economy, efficiency and effectiveness)."
+    ]
+  },
+  {
+    "chapter": 13,
+    "title": "Non-Financial Performance Indicators",
+    "syllabusArea": "C · Performance Measurement & Control",
+    "filename": "APM Study Text 2026-27 ISDC-426-467.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-426-467.pdf",
+    "babiPdfUrl": "./Babi/Chapter13_Non_Financial_Performance_Indicators.pdf",
+    "pageCount": 42,
+    "bookPageStart": 397,
+    "bookPageEnd": 438,
+    "pdfRangeLabel": "PDF pp. 426–467",
+    "objectives": [
+      "assess the interaction of non-financial performance indicators with financial performance indicators",
+      "identify and assess the significance of non-financial performance indicators in relation to employees and product/service quality, e.g. customer satisfaction reports, repeat business ratings, customer loyalty, net promoter scores, access and availability",
+      "assess the difficulties in recording, processing and interpreting data on qualitative issues",
+      "assess the significance of brand awareness and brand loyalty and their potential impact on business performance",
+      "apply and evaluate Kaplan and Norton’s Balanced Scorecard (BSC) as an approach to performance measurement and management",
+      "apply and evaluate performance measurement in service businesses using Fitzgerald and Moon’s Building Block model"
+    ]
+  },
+  {
+    "chapter": 14,
+    "title": "The Role of Quality in Performance Measurement",
+    "syllabusArea": "C · Performance Measurement & Control",
+    "filename": "APM Study Text 2026-27 ISDC-468-499.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-468-499.pdf",
+    "babiPdfUrl": "./Babi/Chapter14_Role_of_Quality_in_Performance_Measurement.pdf",
+    "pageCount": 32,
+    "bookPageStart": 439,
+    "bookPageEnd": 470,
+    "pdfRangeLabel": "PDF pp. 468–499",
+    "objectives": [
+      "evaluate whether the management information systems are lean and the value of the information that they provide (e.g. using the 5 Ss)",
+      "apply and evaluate the following techniques in optimising performance: – Kaizen costing – Target costing – Just-in-time – Six Sigma using tools such as DMAIC – Total Quality Management, and – Cost of quality."
+    ]
+  },
+  {
+    "chapter": 15,
+    "title": "Professional Skills",
+    "syllabusArea": "E · Professional Skills",
+    "filename": "APM Study Text 2026-27 ISDC-500-511.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-500-511.pdf",
+    "babiPdfUrl": null,
+    "pageCount": 12,
+    "bookPageStart": 471,
+    "bookPageEnd": 482,
+    "pdfRangeLabel": "PDF pp. 500–511",
+    "objectives": [
+      "Overview of ACCA Professional Skills (Section E): Communication, Analysis & Evaluation, Scepticism, and Commercial Acumen (20 marks across Sections A & B)."
+    ]
+  },
+  {
+    "chapter": 16,
+    "title": "Employability and Technology Skills",
+    "syllabusArea": "E · Employability & Technology",
+    "filename": "APM Study Text 2026-27 ISDC-512-528.pdf",
+    "pdfUrl": "./00_Source_Materials/ilovepdf_split-range/APM Study Text 2026-27 ISDC-512-528.pdf",
+    "babiPdfUrl": null,
+    "pageCount": 17,
+    "bookPageStart": 483,
+    "bookPageEnd": 499,
+    "pdfRangeLabel": "PDF pp. 512–528",
+    "objectives": [
+      "Overview of ACCA Employability & Technology Skills: CBE workspace tools, spreadsheet functions, and practical software skills for APM."
+    ]
+  }
+]

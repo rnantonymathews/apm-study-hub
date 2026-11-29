@@ -1,0 +1,259 @@
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import { fileURLToPath } from 'node:url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const ROOT = path.resolve(__dirname, '..');
+const PORT = Number(process.env.PORT || 4173);
+
+function loadEnvFile() {
+  const envPath = path.join(ROOT, '.env');
+  const vars = { ...process.env };
+  if (fs.existsSync(envPath)) {
+    const raw = fs.readFileSync(envPath, 'utf8');
+    for (const line of raw.split(/\r?\n/)) {
+      const trimmed = line.trim();
+      if (!trimmed || trimmed.startsWith('#')) continue;
+      const eq = trimmed.indexOf('=');
+      if (eq > 0) {
+        const k = trimmed.slice(0, eq).trim();
+        const v = trimmed.slice(eq + 1).trim().replace(/^['"]|['"]$/g, '');
+        if (!vars[k]) vars[k] = v;
+      }
+    }
+  }
+  return vars;
+}
+
+const MIME_TYPES = {
+  '.html': 'text/html; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.js': 'application/javascript; charset=utf-8',
+  '.mjs': 'application/javascript; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.webmanifest': 'application/manifest+json; charset=utf-8',
+  '.svg': 'image/svg+xml',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.pdf': 'application/pdf',
+  '.xlsx': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+  '.md': 'text/markdown; charset=utf-8',
+};
+
+function sendJson(res, status, data) {
+  const body = JSON.stringify(data);
+  res.writeHead(status, {
+    'Content-Type': 'application/json; charset=utf-8',
+    'Cache-Control': 'no-store',
+  });
+  res.end(body);
+}
+
+async function readBodyJson(req) {
+  const chunks = [];
+  let total = 0;
+  for await (const chunk of req) {
+    total += chunk.length;
+    if (total > 2_000_000) throw new Error('Payload too large');
+    chunks.push(chunk);
+  }
+  return JSON.parse(Buffer.concat(chunks).toString('utf8') || '{}');
+}
+
+async function callGemini({ apiKey, model, systemPrompt, userPrompt, temperature = 0.25 }) {
+  const m = model || 'gemini-2.5-flash';
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+  const resp = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      systemInstruction: { parts: [{ text: systemPrompt }] },
+      contents: [{ role: 'user', parts: [{ text: userPrompt }] }],
+      generationConfig: { temperature },
+    }),
+  });
+  const json = await resp.json();
+  if (!resp.ok) {
+    throw new Error(json?.error?.message || `Gemini HTTP ${resp.status}`);
+  }
+  return json?.candidates?.[0]?.content?.parts?.map((p) => p.text).join('') || '';
+}
+
+async function callOpenAICompatible({ baseUrl, apiKey, model, systemPrompt, userPrompt, temperature = 0.25 }) {
+  const cleanBase = (baseUrl || 'https://api.openai.com/v1').replace(/\/+$/, '');
+  const resp = await fetch(`${cleanBase}/chat/completions`, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      ...(apiKey ? { Authorization: `Bearer ${apiKey}` } : {}),
+    },
+    body: JSON.stringify({
+      model: model || 'gpt-4o-mini',
+      temperature,
+      messages: [
+        { role: 'system', content: systemPrompt },
+        { role: 'user', content: userPrompt },
+      ],
+    }),
+  });
+  const json = await resp.json();
+  if (!resp.ok) {
+    throw new Error(json?.error?.message || `LLM HTTP ${resp.status}`);
+  }
+  return json?.choices?.[0]?.message?.content || '';
+}
+
+async function runLlm(payload, systemPrompt, userPrompt) {
+  const env = loadEnvFile();
+  const provider = payload.provider || (env.GEMINI_API_KEY ? 'gemini' : env.OPENAI_API_KEY ? 'openai' : 'gemini');
+  if (provider === 'openai' || provider === 'custom') {
+    const apiKey = payload.apiKey || env.OPENAI_API_KEY || '';
+    const baseUrl = payload.baseUrl || env.OPENAI_BASE_URL || 'https://api.openai.com/v1';
+    if (!apiKey && !payload.baseUrl) {
+      throw new Error('No OpenAI/custom API key configured');
+    }
+    return callOpenAICompatible({
+      baseUrl,
+      apiKey,
+      model: payload.model || env.OPENAI_MODEL || 'gpt-4o-mini',
+      systemPrompt,
+      userPrompt,
+    });
+  }
+  const apiKey = payload.apiKey || env.GEMINI_API_KEY || '';
+  if (!apiKey) {
+    throw new Error('No Gemini API key configured');
+  }
+  return callGemini({
+    apiKey,
+    model: payload.model || env.GEMINI_MODEL || 'gemini-2.5-flash',
+    systemPrompt,
+    userPrompt,
+  });
+}
+
+function serveStaticFile(req, res, urlPath) {
+  const decoded = decodeURIComponent(urlPath.split('?')[0]);
+  const cleanRel = decoded === '/' ? 'index.html' : decoded.replace(/^\/+/, '');
+  const resolved = path.resolve(ROOT, cleanRel);
+
+  if (!resolved.startsWith(ROOT)) {
+    res.writeHead(403);
+    res.end('Forbidden');
+    return;
+  }
+
+  // Block exposing .env or scripts source unnecessarily
+  if (cleanRel.startsWith('.env') || cleanRel.includes('/.git')) {
+    res.writeHead(404);
+    res.end('Not found');
+    return;
+  }
+
+  let target = resolved;
+  if (fs.existsSync(target) && fs.statSync(target).isDirectory()) {
+    target = path.join(target, 'index.html');
+  }
+  if (!fs.existsSync(target) || !fs.statSync(target).isFile()) {
+    res.writeHead(404);
+    res.end('Not found');
+    return;
+  }
+
+  const stat = fs.statSync(target);
+  const ext = path.extname(target).toLowerCase();
+  const contentType = MIME_TYPES[ext] || 'application/octet-stream';
+  const range = req.headers.range;
+
+  if (range && ext === '.pdf') {
+    const match = /^bytes=(\d*)-(\d*)$/.exec(range);
+    if (!match) {
+      res.writeHead(416, { 'Content-Range': `bytes */${stat.size}` });
+      res.end();
+      return;
+    }
+    const start = match[1] ? Number(match[1]) : 0;
+    const end = match[2] ? Math.min(Number(match[2]), stat.size - 1) : stat.size - 1;
+    if (start > end || start >= stat.size) {
+      res.writeHead(416, { 'Content-Range': `bytes */${stat.size}` });
+      res.end();
+      return;
+    }
+    res.writeHead(206, {
+      'Content-Range': `bytes ${start}-${end}/${stat.size}`,
+      'Accept-Ranges': 'bytes',
+      'Content-Length': end - start + 1,
+      'Content-Type': contentType,
+      'Cache-Control': 'public, max-age=3600',
+    });
+    fs.createReadStream(target, { start, end }).pipe(res);
+    return;
+  }
+
+  res.writeHead(200, {
+    'Content-Type': contentType,
+    'Content-Length': stat.size,
+    'Accept-Ranges': 'bytes',
+    'Cache-Control': ext === '.html' || ext === '.js' ? 'no-cache' : 'public, max-age=3600',
+  });
+  fs.createReadStream(target).pipe(res);
+}
+
+const server = http.createServer(async (req, res) => {
+  const urlPath = req.url || '/';
+
+  if (req.method === 'GET' && urlPath === '/api/ai/status') {
+    const env = loadEnvFile();
+    return sendJson(res, 200, {
+      serverOnline: true,
+      hasServerGeminiKey: Boolean(env.GEMINI_API_KEY),
+      hasServerOpenAIKey: Boolean(env.OPENAI_API_KEY),
+    });
+  }
+
+  if (req.method === 'POST' && urlPath === '/api/ai/chat') {
+    try {
+      const payload = await readBodyJson(req);
+      const text = await runLlm(payload, payload.systemPrompt || '', payload.userPrompt || '');
+      return sendJson(res, 200, { text });
+    } catch (err) {
+      return sendJson(res, 400, { error: err.message });
+    }
+  }
+
+  if (req.method === 'POST' && urlPath === '/api/ai/validate') {
+    try {
+      const payload = await readBodyJson(req);
+      const text = await runLlm(payload, payload.systemPrompt || '', payload.userPrompt || '');
+      return sendJson(res, 200, { text });
+    } catch (err) {
+      return sendJson(res, 400, { error: err.message });
+    }
+  }
+
+  if (req.method === 'GET' || req.method === 'HEAD') {
+    return serveStaticFile(req, res, urlPath);
+  }
+
+  res.writeHead(405);
+  res.end('Method not allowed');
+});
+
+server.listen(PORT, '0.0.0.0', () => {
+  console.log(`\n  APM Study Hub running!`);
+  console.log(`  Local:   http://localhost:${PORT}`);
+  const nets = os.networkInterfaces();
+  for (const name of Object.keys(nets)) {
+    for (const net of nets[name] || []) {
+      if (net.family === 'IPv4' && !net.internal) {
+        console.log(`  Network: http://${net.address}:${PORT}`);
+      }
+    }
+  }
+  console.log(`  Serving authorized ACCA APM workspace from: ${ROOT}\n`);
+});

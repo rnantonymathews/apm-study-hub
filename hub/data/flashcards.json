@@ -1,0 +1,618 @@
+[
+  {
+    "id": "fc-01",
+    "chapter": 1,
+    "term": "Performance Management",
+    "definition": "Activities designed to improve organisational performance and ensure that corporate objectives and strategic goals are achieved.",
+    "source": "Babi Ch 1 · Study Text Ch 1",
+    "hint": "Action-oriented improvement beyond passive measurement"
+  },
+  {
+    "id": "fc-02",
+    "chapter": 1,
+    "term": "Strategic Planning",
+    "definition": "Deciding where an organisation wants to be in the long term (typically 3–10 years) and how it will get there.",
+    "source": "Babi Ch 1 & Ch 2",
+    "hint": "Long-term direction & resource positioning"
+  },
+  {
+    "id": "fc-03",
+    "chapter": 1,
+    "term": "Control",
+    "definition": "Monitoring actual achievement of objectives against plans and suggesting or taking corrective action when variances arise.",
+    "source": "Babi Ch 1",
+    "hint": "Feedback loop comparing actual vs planned"
+  },
+  {
+    "id": "fc-04",
+    "chapter": 1,
+    "term": "Mission",
+    "definition": "The broad overall purpose, direction, and underlying values of an organisation (why it exists and whom it serves).",
+    "source": "Babi Ch 1 · Study Text Ch 1",
+    "hint": "Top of the performance hierarchy"
+  },
+  {
+    "id": "fc-05",
+    "chapter": 1,
+    "term": "Critical Success Factors (CSFs)",
+    "definition": "Vital operational or strategic areas where things must go right for an organisation to achieve its mission and strategic objectives.",
+    "source": "Babi Ch 1 & Ch 13",
+    "hint": "What must go right (Rockart)"
+  },
+  {
+    "id": "fc-06",
+    "chapter": 1,
+    "term": "Key Performance Indicators (KPIs)",
+    "definition": "Quantifiable or assessable measures used to determine whether Critical Success Factors (CSFs) and objectives are being achieved.",
+    "source": "Babi Ch 1 · Study Text Ch 1",
+    "hint": "How CSF achievement is measured"
+  },
+  {
+    "id": "fc-07",
+    "chapter": 1,
+    "term": "Core Competencies",
+    "definition": "Unique internal capabilities and know-how that help an organisation achieve its CSFs and are difficult for competitors to imitate.",
+    "source": "Babi Ch 1",
+    "hint": "Hard-to-copy competitive strengths"
+  },
+  {
+    "id": "fc-08",
+    "chapter": 1,
+    "term": "Benchmarking",
+    "definition": "Identifying best practices (internal, competitive, or functional) and comparing organisational performance against them to identify improvements.",
+    "source": "Babi Ch 1 · Study Text Ch 1",
+    "hint": "Internal, Competitor, or Functional"
+  },
+  {
+    "id": "fc-09",
+    "chapter": 2,
+    "term": "Corporate Appraisal (SWOT)",
+    "definition": "Combining internal analysis (Strengths & Weaknesses) with external analysis (Opportunities & Threats) to guide strategic choice and KPI design.",
+    "source": "Babi Ch 2 · Study Text Ch 2",
+    "hint": "Internal SW + External OT"
+  },
+  {
+    "id": "fc-10",
+    "chapter": 2,
+    "term": "Planning Gap",
+    "definition": "The shortfall between forecast performance (if current trends continue unchanged) and the organisation's long-term target performance.",
+    "source": "Babi Ch 2 · Study Text Ch 2",
+    "hint": "Target performance minus forecast baseline"
+  },
+  {
+    "id": "fc-11",
+    "chapter": 2,
+    "term": "Cost Leadership Strategy",
+    "definition": "Porter's generic strategy aiming to become the lowest-cost producer in an industry through economies of scale, automation, BPR, and cost control.",
+    "source": "Babi Ch 2 · Study Text Ch 2",
+    "hint": "Lowest cost in broad market"
+  },
+  {
+    "id": "fc-12",
+    "chapter": 2,
+    "term": "Differentiation Strategy",
+    "definition": "Porter's generic strategy of offering a unique product or service valued by customers (quality, branding, design, support) that justifies a premium price.",
+    "source": "Babi Ch 2 · Study Text Ch 2",
+    "hint": "Unique value commanding price premium"
+  },
+  {
+    "id": "fc-13",
+    "chapter": 2,
+    "term": "Focus Strategy",
+    "definition": "Concentrating on a specific market niche—either through Cost Focus or Differentiation Focus—rather than serving the entire market.",
+    "source": "Babi Ch 2 · Study Text Ch 2",
+    "hint": "Narrow niche competitive scope"
+  },
+  {
+    "id": "fc-14",
+    "chapter": 3,
+    "term": "Risk",
+    "definition": "A decision situation where multiple possible future outcomes exist and objective/reliable probabilities can be assigned to each outcome.",
+    "source": "Babi Ch 3 · Study Text Ch 3",
+    "hint": "Multiple outcomes + KNOWN probabilities"
+  },
+  {
+    "id": "fc-15",
+    "chapter": 3,
+    "term": "Uncertainty",
+    "definition": "A decision situation where multiple possible future outcomes exist, but reliable probabilities cannot be assigned to those outcomes.",
+    "source": "Babi Ch 3 · Study Text Ch 3",
+    "hint": "Multiple outcomes + UNKNOWN probabilities"
+  },
+  {
+    "id": "fc-16",
+    "chapter": 3,
+    "term": "Exogenous vs Endogenous Variables",
+    "definition": "Exogenous variables are external factors outside management's control (e.g. inflation, competitor pricing); endogenous variables are internal factors within management's control.",
+    "source": "Babi Ch 3",
+    "hint": "External (outside) vs Internal (inside)"
+  },
+  {
+    "id": "fc-17",
+    "chapter": 3,
+    "term": "Maximax Criterion",
+    "definition": "An optimistic, risk-seeking decision rule that selects the alternative with the highest possible maximum payoff.",
+    "source": "Babi Ch 3 · Study Text Ch 3",
+    "hint": "Best of the best payoffs"
+  },
+  {
+    "id": "fc-18",
+    "chapter": 3,
+    "term": "Maximin Criterion",
+    "definition": "A pessimistic, risk-averse decision rule that selects the alternative with the highest minimum (least bad worst-case) payoff.",
+    "source": "Babi Ch 3 · Study Text Ch 3",
+    "hint": "Best of the worst payoffs"
+  },
+  {
+    "id": "fc-19",
+    "chapter": 3,
+    "term": "Minimax Regret Criterion",
+    "definition": "A decision rule that minimises the maximum possible opportunity loss ('regret') of not having chosen the best option for each future state.",
+    "source": "Babi Ch 3 · Study Text Ch 3",
+    "hint": "Minimises worst opportunity loss"
+  },
+  {
+    "id": "fc-20",
+    "chapter": 3,
+    "term": "Regret (Opportunity Loss)",
+    "definition": "The difference between the highest achievable payoff in a given future state of nature and the payoff from the decision actually selected.",
+    "source": "Babi Ch 3 · Study Text Ch 3",
+    "hint": "Best payoff in state − Chosen payoff"
+  },
+  {
+    "id": "fc-21",
+    "chapter": 4,
+    "term": "Stakeholder",
+    "definition": "Any individual or group affected by, or able to influence, an organisation's decisions, activities, and performance outcomes.",
+    "source": "Babi Ch 4 · Study Text Ch 4",
+    "hint": "Internal, Connected, or External"
+  },
+  {
+    "id": "fc-22",
+    "chapter": 4,
+    "term": "Mendelow's Matrix Quadrants",
+    "definition": "Maps stakeholders by Power × Interest: Key Players (High/High — manage closely), Keep Satisfied (High Power/Low Interest), Keep Informed (Low Power/High Interest), Minimal Effort (Low/Low).",
+    "source": "Babi Ch 4 · Study Text Ch 4",
+    "hint": "Power × Interest 2×2 grid"
+  },
+  {
+    "id": "fc-23",
+    "chapter": 4,
+    "term": "Triple Bottom Line (TBL / 3Ps)",
+    "definition": "Reporting and managing performance across three pillars simultaneously: People (social), Planet (environmental), and Profit (economic).",
+    "source": "Babi Ch 4 · Study Text Ch 4",
+    "hint": "People, Planet, Profit"
+  },
+  {
+    "id": "fc-24",
+    "chapter": 4,
+    "term": "Integrated Reporting (<IR>) 6 Capitals",
+    "definition": "A holistic value-creation framework tracking six capitals: Financial, Manufactured, Intellectual, Human, Social & Relationship, and Natural Capital.",
+    "source": "Babi Ch 4 · Study Text Ch 4",
+    "hint": "F-M-I-H-S-N Capitals"
+  },
+  {
+    "id": "fc-25",
+    "chapter": 4,
+    "term": "Environmental Management Accounting (EMA)",
+    "definition": "The identification, collection, analysis, and use of physical (PEMA) and monetary (MEMA) environmental cost/flow information for internal decision-making.",
+    "source": "Babi Ch 4 · Study Text Ch 4",
+    "hint": "Physical flows + Monetary costs"
+  },
+  {
+    "id": "fc-26",
+    "chapter": 4,
+    "term": "US EPA 4 Environmental Cost Tiers",
+    "definition": "Conventional costs (direct materials/energy), Hidden costs (buried in overheads like compliance/permits), Contingent costs (future cleanup/fines), and Reputational/Relationship costs (brand/boycotts).",
+    "source": "Babi Ch 4 · Study Text Ch 4",
+    "hint": "Conventional, Hidden, Contingent, Reputational"
+  },
+  {
+    "id": "fc-27",
+    "chapter": 4,
+    "term": "Input-Output Analysis (Mass Balance)",
+    "definition": "Tracks physical inflows against product outputs and waste/emissions based on conservation of mass: Material Inputs = Good Output + Waste/Loss.",
+    "source": "Babi Ch 4 · Study Text Ch 4",
+    "hint": "What goes in must leave as product or waste"
+  },
+  {
+    "id": "fc-28",
+    "chapter": 4,
+    "term": "Flow Cost Accounting (FCA)",
+    "definition": "Tracks physical material flows and losses across Material costs, System/processing costs, and Delivery/Disposal costs to expose the full cost of waste.",
+    "source": "Babi Ch 4 · Study Text Ch 4",
+    "hint": "Material + System + Delivery/Disposal"
+  },
+  {
+    "id": "fc-29",
+    "chapter": 5,
+    "term": "Incremental Budgeting",
+    "definition": "Setting the new budget by taking the prior period's budget or actual results and adjusting incrementally for inflation and known activity changes.",
+    "source": "Babi Ch 5 · Study Text Ch 5",
+    "hint": "Prior year + inflation/adjustments"
+  },
+  {
+    "id": "fc-30",
+    "chapter": 5,
+    "term": "Zero-Based Budgeting (ZBB)",
+    "definition": "Requiring every expenditure item to be justified from scratch ('zero base') via decision units and ranked cost-benefit packages each cycle.",
+    "source": "Babi Ch 5 · Study Text Ch 5",
+    "hint": "Justify every dollar from zero"
+  },
+  {
+    "id": "fc-31",
+    "chapter": 5,
+    "term": "Rolling Budget",
+    "definition": "A budget continuously updated by dropping the expired period and adding a new future period (e.g. maintaining a 12-month horizon every quarter).",
+    "source": "Babi Ch 5 · Study Text Ch 5",
+    "hint": "Always keeps a constant forward horizon"
+  },
+  {
+    "id": "fc-32",
+    "chapter": 5,
+    "term": "Activity-Based Budgeting (ABB)",
+    "definition": "Preparing budgets based on the expected level of cost-driving activities determined through Activity-Based Costing (ABC).",
+    "source": "Babi Ch 5 · Study Text Ch 5",
+    "hint": "Budgets built backwards from activity drivers"
+  },
+  {
+    "id": "fc-33",
+    "chapter": 5,
+    "term": "Beyond Budgeting",
+    "definition": "A decentralised management model replacing rigid annual fixed budgets with rolling forecasts, relative performance benchmarks, and empowered local teams.",
+    "source": "Babi Ch 5 · Study Text Ch 5",
+    "hint": "Adaptive, decentralised, relative targets"
+  },
+  {
+    "id": "fc-34",
+    "chapter": 5,
+    "term": "Planning vs Operational Variance",
+    "definition": "Planning variance isolates uncontrollable differences between the original and ex-post revised standard; Operational variance measures controllable actual performance against the revised standard.",
+    "source": "Babi Ch 5 · Study Text Ch 5",
+    "hint": "Original→Revised (Planning) vs Revised→Actual (Operational)"
+  },
+  {
+    "id": "fc-35",
+    "chapter": 5,
+    "term": "Wright's Learning Curve Law",
+    "definition": "Every time cumulative production output doubles, cumulative average labour time (and labour cost) per unit falls to a constant percentage (the learning rate).",
+    "source": "Babi Ch 5 · Study Text Ch 5",
+    "hint": "Doubling cumulative output → fixed % drop in average time"
+  },
+  {
+    "id": "fc-36",
+    "chapter": 6,
+    "term": "Network (Virtual) Structure",
+    "definition": "An asset-light organisational form outsourcing non-core activities to partners linked via integrated IT systems and Service Level Agreements (SLAs).",
+    "source": "Babi Ch 6 · Study Text Ch 6",
+    "hint": "Core hub + IT-linked outsourced partners"
+  },
+  {
+    "id": "fc-37",
+    "chapter": 6,
+    "term": "Joint Venture vs Strategic Alliance",
+    "definition": "A Joint Venture creates a separate legal entity jointly owned by partners; a Strategic Alliance is a formal collaborative agreement WITHOUT creating a separate entity.",
+    "source": "Babi Ch 6 · Study Text Ch 6",
+    "hint": "Separate entity (JV) vs Contract only (Alliance)"
+  },
+  {
+    "id": "fc-38",
+    "chapter": 6,
+    "term": "Service Characteristics (SHIP)",
+    "definition": "Four defining traits of services affecting KPIs: Simultaneity (produced & consumed together), Heterogeneity (variable quality), Intangibility (non-physical), and Perishability (cannot store).",
+    "source": "Babi Ch 6 · Study Text Ch 6",
+    "hint": "S-H-I-P"
+  },
+  {
+    "id": "fc-39",
+    "chapter": 6,
+    "term": "Business Process Re-engineering (BPR)",
+    "definition": "The fundamental rethinking and radical redesign of core business processes to achieve dramatic improvements in cost, quality, service, and speed—NOT merely automating old steps.",
+    "source": "Babi Ch 6 · Study Text Ch 6",
+    "hint": "Radical clean-sheet redesign (Hammer & Champy)"
+  },
+  {
+    "id": "fc-40",
+    "chapter": 6,
+    "term": "Porter's Value Chain",
+    "definition": "Breaks an organisation into Primary activities (inbound, operations, outbound, marketing/sales, service) and Support activities (infrastructure, HR, tech, procurement) to locate margin creation.",
+    "source": "Babi Ch 6 · Study Text Ch 6",
+    "hint": "5 Primary + 4 Support activities"
+  },
+  {
+    "id": "fc-41",
+    "chapter": 7,
+    "term": "ACCURATE Information Criteria",
+    "definition": "Eight traits of good management information: Accurate, Complete, Cost-beneficial (cost < benefit), Understandable, Relevant, Adaptable, Timely, and Easy to use.",
+    "source": "Babi Ch 7 · Study Text Ch 7",
+    "hint": "A-C-C-U-R-A-T-E"
+  },
+  {
+    "id": "fc-42",
+    "chapter": 7,
+    "term": "Data Silos",
+    "definition": "Isolated departmental databases that do not share or integrate information across the organisation, causing inconsistent KPIs and slow decision-making.",
+    "source": "Babi Ch 7 · Study Text Ch 7",
+    "hint": "Disconnected departmental islands of data"
+  },
+  {
+    "id": "fc-43",
+    "chapter": 7,
+    "term": "Enterprise Resource Planning (ERP) System",
+    "definition": "A unified enterprise-wide software platform integrating finance, operations, supply chain (SCM), HR, and CRM on a single shared database.",
+    "source": "Babi Ch 7 · Study Text Ch 7",
+    "hint": "Single source of truth eliminating silos"
+  },
+  {
+    "id": "fc-44",
+    "chapter": 7,
+    "term": "Lean MIS — The 5 Ss",
+    "definition": "Applying workplace organisation to information systems: Structure (Sort), Systemise (Simplify), Sanitise (Scan), Standardise, and Self-Discipline (Sustain) to eliminate waste.",
+    "source": "Babi Ch 7 & Ch 14 · Study Text",
+    "hint": "5 Ss applied to information"
+  },
+  {
+    "id": "fc-45",
+    "chapter": 7,
+    "term": "Big Data — The 5 Vs",
+    "definition": "Five defining characteristics of Big Data: Volume (scale), Velocity (real-time speed), Variety (unstructured text/video/sensors), Veracity (accuracy/trust), and Value (actionable insight).",
+    "source": "Babi Ch 7 · Study Text Ch 7",
+    "hint": "Volume, Velocity, Variety, Veracity, Value"
+  },
+  {
+    "id": "fc-46",
+    "chapter": 7,
+    "term": "4 Levels of Data Analytics",
+    "definition": "Descriptive (what happened?), Diagnostic (why did it happen?), Predictive (what will happen next?), and Prescriptive (what action should be taken using AI/ML optimisation?).",
+    "source": "Babi Ch 7 · Study Text Ch 7",
+    "hint": "What → Why → Next → Action"
+  },
+  {
+    "id": "fc-47",
+    "chapter": 7,
+    "term": "Corporate Digital Responsibility (CDR)",
+    "definition": "An organisation's ethical commitment governing how it collects, uses, secures, and retires digital data, AI algorithms, and technology sustainably.",
+    "source": "Babi Ch 7 · Study Text Ch 7",
+    "hint": "Digital ethics + Explainable AI + GDPR"
+  },
+  {
+    "id": "fc-48",
+    "chapter": 8,
+    "term": "4 Considerations in Performance Reports",
+    "definition": "Every management performance report should be designed around: (1) Purpose, (2) Audience, (3) Information (financial + NFPIs), and (4) Layout (avoiding overload).",
+    "source": "Babi Ch 8 · Study Text Ch 8",
+    "hint": "Purpose, Audience, Information, Layout"
+  },
+  {
+    "id": "fc-49",
+    "chapter": 8,
+    "term": "Information Overload",
+    "definition": "Providing managers with excessive, unfiltered data or too many KPIs, obscuring critical variances and impairing decision quality.",
+    "source": "Babi Ch 8 · Study Text Ch 8",
+    "hint": "Too much noise hides the signal"
+  },
+  {
+    "id": "fc-50",
+    "chapter": 8,
+    "term": "Correlation vs Causality Trap",
+    "definition": "Assuming that because two metrics move together statistically (correlation), one directly causes the other—a common pitfall in quantitative reporting.",
+    "source": "Babi Ch 8 · Study Text Ch 8",
+    "hint": "Moving together ≠ cause and effect"
+  },
+  {
+    "id": "fc-51",
+    "chapter": 9,
+    "term": "Hopwood's 3 Management Styles",
+    "definition": "Budget-Constrained (rigid short-term budget hit — high stress & gaming), Profit-Conscious (long-term sustainable profit focus), and Non-Accounting (budgets play minor role).",
+    "source": "Babi Ch 9 · Study Text Ch 9",
+    "hint": "Budget-Constrained, Profit-Conscious, Non-Accounting"
+  },
+  {
+    "id": "fc-52",
+    "chapter": 9,
+    "term": "SMART Targets",
+    "definition": "Effective performance targets should be Specific, Measurable, Attainable (challenging yet achievable), Relevant, and Time-bound.",
+    "source": "Babi Ch 1 & Ch 9",
+    "hint": "S-M-A-R-T"
+  },
+  {
+    "id": "fc-53",
+    "chapter": 9,
+    "term": "What Gets Measured, Gets Done",
+    "definition": "Employees naturally focus effort on the metrics used to appraise and reward them—meaning omitted strategic goals (e.g. ESG or quality) get neglected.",
+    "source": "Babi Ch 9 · Study Text Ch 9",
+    "hint": "Measurement drives attention & behaviour"
+  },
+  {
+    "id": "fc-54",
+    "chapter": 9,
+    "term": "Dysfunctional Behaviour: Gaming & Myopia",
+    "definition": "Gaming is manipulating behaviour to hit KPI targets (e.g. delaying capex to inflate ROI); Short-termism (Myopia) sacrifices long-term health (R&D/training) for immediate results.",
+    "source": "Babi Ch 9 · Study Text Ch 9",
+    "hint": "Tunnel vision, Measure fixation, Ossification, Gaming, Myopia"
+  },
+  {
+    "id": "fc-55",
+    "chapter": 9,
+    "term": "Measure Fixation vs Tunnel Vision",
+    "definition": "Tunnel Vision is concentrating exclusively on measured KPIs while ignoring unmeasured ones; Measure Fixation is obsessing over the metric itself rather than the underlying objective.",
+    "source": "Babi Ch 9 · Study Text Ch 9",
+    "hint": "Ignoring unmeasured goals vs gaming the metric"
+  },
+  {
+    "id": "fc-56",
+    "chapter": 10,
+    "term": "Shareholder Wealth Maximisation",
+    "definition": "The primary financial objective of profit-seeking companies, measured over time via discounted cash flows, dividends, and share price appreciation.",
+    "source": "Babi Ch 10 · Study Text Ch 10",
+    "hint": "Cash flows + risk + time horizon"
+  },
+  {
+    "id": "fc-57",
+    "chapter": 10,
+    "term": "Operational Gearing",
+    "definition": "The proportion of fixed costs in a firm's cost structure (Contribution ÷ PBIT), magnifying the sensitivity of operating profit to sales volume changes.",
+    "source": "Babi Ch 10 · Master Formula Sheet",
+    "hint": "Fixed-cost leverage on PBIT"
+  },
+  {
+    "id": "fc-58",
+    "chapter": 10,
+    "term": "Overtrading",
+    "definition": "Expanding revenue too rapidly without sufficient long-term working capital financing, causing liquidity ratios to collapse despite healthy accounting profits.",
+    "source": "Study Text Ch 10 · Babi Ch 10",
+    "hint": "Profitable growth outrunning cash liquidity"
+  },
+  {
+    "id": "fc-59",
+    "chapter": 11,
+    "term": "Responsibility Accounting",
+    "definition": "Dividing an organisation into responsibility centres (Cost, Profit, Investment) so managers are held accountable ONLY for revenues, costs, and assets they control.",
+    "source": "Babi Ch 11 · Study Text Ch 11",
+    "hint": "Controllability principle"
+  },
+  {
+    "id": "fc-60",
+    "chapter": 11,
+    "term": "Controllable vs Traceable Profit",
+    "definition": "Controllable profit assesses the DIVISIONAL MANAGER (excludes head-office and uncontrollable costs); Traceable profit assesses the DIVISION as an economic unit (deducts attributable fixed costs).",
+    "source": "Babi Ch 11 · Study Text Ch 11",
+    "hint": "Manager appraisal vs Division viability"
+  },
+  {
+    "id": "fc-61",
+    "chapter": 11,
+    "term": "Goal Congruence",
+    "definition": "Alignment where decisions made by divisional managers in their own self-interest simultaneously serve the best interests of the whole company.",
+    "source": "Babi Ch 11 · Study Text Ch 11",
+    "hint": "Divisional interest = Group interest"
+  },
+  {
+    "id": "fc-62",
+    "chapter": 11,
+    "term": "Economic Value Added (EVA™)",
+    "definition": "Cash-adjusted operating profit after tax (NOPAT) minus a full market-weighted charge for adjusted capital employed (Adjusted Capital × WACC).",
+    "source": "Babi Ch 11 · Master Formula Sheet",
+    "hint": "NOPAT − (Adjusted Capital × WACC)"
+  },
+  {
+    "id": "fc-63",
+    "chapter": 11,
+    "term": "Value-Based Management (VBM)",
+    "definition": "A holistic management philosophy aligning strategy, targets, operational plans, and incentives around key Value Drivers that maximise long-term shareholder value.",
+    "source": "Babi Ch 11 · Study Text Ch 11",
+    "hint": "4 steps: Strategy → Targets → Plans → Measures"
+  },
+  {
+    "id": "fc-64",
+    "chapter": 11,
+    "term": "Transfer Pricing Objectives",
+    "definition": "Setting internal prices between divisions to achieve goal congruence, preserve divisional autonomy, fairly appraise performance, and optimise group tax/cash flows.",
+    "source": "Study Text Ch 11",
+    "hint": "Marginal cost + Opportunity cost (when at capacity)"
+  },
+  {
+    "id": "fc-65",
+    "chapter": 12,
+    "term": "Value for Money (VFM) — The 3 Es",
+    "definition": "Not-for-profit performance framework balancing Economy (input cost vs quality), Efficiency (outputs per unit of input), and Effectiveness (achieving mission outcomes).",
+    "source": "Babi Ch 12 · Study Text Ch 12",
+    "hint": "Economy (inputs), Efficiency (process), Effectiveness (outcomes)"
+  },
+  {
+    "id": "fc-66",
+    "chapter": 12,
+    "term": "League Tables in NFPOs",
+    "definition": "Published rankings comparing public/non-profit institutions (e.g. hospitals, schools) on standard KPIs—useful for accountability, but risky for gaming, cherry-picking, and distortion.",
+    "source": "Babi Ch 12 · Study Text Ch 12",
+    "hint": "Relative rank ≠ absolute quality; triggers gaming"
+  },
+  {
+    "id": "fc-67",
+    "chapter": 12,
+    "term": "Cost-Benefit Analysis (CBA)",
+    "definition": "Appraising public/NFP decisions by assigning monetary values to both tangible and intangible social/environmental benefits and costs to test net social benefit.",
+    "source": "Babi Ch 12 · Study Text Ch 12",
+    "hint": "Quantifying social benefits vs social costs"
+  },
+  {
+    "id": "fc-68",
+    "chapter": 13,
+    "term": "Balanced Scorecard (Kaplan & Norton)",
+    "definition": "Measures strategy across 4 linked perspectives: Financial, Customer, Internal Business Processes, and Learning/Innovation & Growth.",
+    "source": "Babi Ch 13 · Study Text Ch 13",
+    "hint": "4 Perspectives: Financial, Customer, Internal, Innovation"
+  },
+  {
+    "id": "fc-69",
+    "chapter": 13,
+    "term": "Fitzgerald & Moon Building Block Model",
+    "definition": "Service-sector framework comprising 6 Dimensions (Financial, Competitiveness; plus 4 determinants: Quality, Flexibility, Resource Utilisation, Innovation), 3 Standards (Ownership, Achievability, Fairness), and 3 Rewards (Clarity, Motivation, Controllability).",
+    "source": "Babi Ch 13 · Study Text Ch 13",
+    "hint": "6 Dimensions · 3 Standards · 3 Rewards"
+  },
+  {
+    "id": "fc-70",
+    "chapter": 13,
+    "term": "Performance Pyramid (Lynch & Cross)",
+    "definition": "Links corporate vision down through business units, operating systems, and departments while operational KPIs (quality, delivery, cycle time, waste) flow upward.",
+    "source": "Babi Ch 13 · Study Text Ch 13",
+    "hint": "Objectives cascade DOWN · Measures flow UP"
+  },
+  {
+    "id": "fc-71",
+    "chapter": 14,
+    "term": "PAF Quality Cost Model",
+    "definition": "Categorises quality costs into Conformance (Prevention + Appraisal) and Non-Conformance (Internal Failure before delivery + External Failure after delivery).",
+    "source": "Babi Ch 14 · Study Text Ch 14",
+    "hint": "Prevention + Appraisal vs Internal + External Failure"
+  },
+  {
+    "id": "fc-72",
+    "chapter": 14,
+    "term": "Total Quality Management (TQM)",
+    "definition": "Organisation-wide continuous improvement philosophy focused on getting processes 'right first time', empowering all staff, and aligning suppliers around zero defects.",
+    "source": "Babi Ch 14 · Study Text Ch 14",
+    "hint": "Right first time + Continual improvement"
+  },
+  {
+    "id": "fc-73",
+    "chapter": 14,
+    "term": "Target Costing vs Kaizen Costing",
+    "definition": "Target Costing sets allowable cost BEFORE launch at the design stage (Price − Desired Profit); Kaizen Costing drives small, continuous incremental cost reductions DURING ongoing production.",
+    "source": "Babi Ch 14 · Study Text Ch 14",
+    "hint": "Design-stage cost ceiling vs Production-stage steady squeeze"
+  },
+  {
+    "id": "fc-74",
+    "chapter": 14,
+    "term": "Just-in-Time (JIT)",
+    "definition": "A demand-pull purchasing and production system aiming to eliminate buffer inventory by ordering and producing goods only as customer demand pulls them.",
+    "source": "Babi Ch 14 · Study Text Ch 14",
+    "hint": "Demand-pull aiming for zero inventory"
+  },
+  {
+    "id": "fc-75",
+    "chapter": 14,
+    "term": "Six Sigma & DMAIC",
+    "definition": "Data-driven quality methodology aiming for ≤ 3.4 defects per million opportunities via five structured phases: Define, Measure, Analyse, Improve, Control.",
+    "source": "Babi Ch 14 · Study Text Ch 14",
+    "hint": "D-M-A-I-C · ≤ 3.4 DPMO"
+  },
+  {
+    "id": "fc-76",
+    "chapter": 14,
+    "term": "7 Wastes of Lean (TIMWOOD)",
+    "definition": "Over-production, Inventory, Waiting, Defective units, Motion, Transportation, and Over-processing—all non-value-adding activities to eliminate.",
+    "source": "Babi Ch 14 · Study Text Ch 14",
+    "hint": "Eliminate non-value-adding steps"
+  },
+  {
+    "id": "fc-77",
+    "chapter": 15,
+    "term": "4 ACCA APM Professional Skills",
+    "definition": "Communication (report format, tone, clarity), Analysis & Evaluation (numerical rigour + balanced pros/cons), Scepticism (challenging assumptions/bias), and Commercial Acumen (practical business insight).",
+    "source": "Study Text Ch 15 · Exam Kit P.11",
+    "hint": "20 marks across Section A (10) & Section B (5+5)"
+  }
+]
