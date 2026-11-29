@@ -1267,6 +1267,7 @@ button, input, select, textarea {
   pointer-events: auto;
   flex: 1;
   max-width: 340px;
+  margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 4px;

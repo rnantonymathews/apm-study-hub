@@ -6,6 +6,7 @@ const STORAGE = {
   fcMastered: 'apm_fc_mastered_v1',
   lastRead: 'apm_last_read_v1',
   cbeDrafts: 'apm_cbe_drafts_v1',
+  chapterNotes: 'apm_chapter_notes_v1',
 };
 
 const LONGBOOKS = [
@@ -336,6 +337,7 @@ class ApmStudyHubApp {
     document.querySelectorAll('.view').forEach((sec) => {
       sec.classList.toggle('active', sec.id === `view-${view}`);
     });
+    document.querySelector('.ai-fab-slot').classList.toggle('hidden', view !== 'read');
 
     if (view === 'write' && this.activeExamMode === 'rapid' && prevView !== 'write') {
       const hasDraft = this.quizAnswers.size > 0 && this.quizResults.size < this.quizAnswers.size;
@@ -399,13 +401,8 @@ class ApmStudyHubApp {
       this._renderStarterChips();
     });
 
-    document.getElementById('pdfAskAiBtn').addEventListener('click', () => {
-      const ch = this.currentChapterObj;
-      this._openAiDrawer();
-      if (ch) {
-        document.getElementById('aiInput').value = `Key exam points and definitions in Chapter ${ch.chapter}: ${ch.title}`;
-        document.getElementById('aiInput').focus();
-      }
+    document.getElementById('pdfNotepadBtn').addEventListener('click', () => {
+      this._openReaderNotepad();
     });
 
     document.getElementById('pdfChapterFormulasBtn').addEventListener('click', () => {
@@ -421,6 +418,49 @@ class ApmStudyHubApp {
         this._openChapterPdf(this.currentChapterObj, 1, kind);
       });
     });
+  }
+
+  _openReaderNotepad() {
+    const ch = this.currentChapterObj;
+    const key = ch ? `ch-${ch.chapter}` : (document.getElementById('pdfDocTitle').textContent || 'general');
+    const title = ch ? `Notepad — Ch ${ch.chapter}: ${ch.title}` : `Notepad — ${document.getElementById('pdfDocTitle').textContent}`;
+    const notesMap = loadJsonStorage(STORAGE.chapterNotes, {});
+    const currentText = notesMap[key] || '';
+
+    this._openModal(
+      title,
+      `
+      <p class="section-desc" style="margin:0 0 10px;">Your study notes for this chapter auto-save locally in your browser.</p>
+      <textarea id="readerNotepadArea" rows="12" class="quiz-textarea" placeholder="Write key definitions, formulas, exam traps, or page highlights here...">${escapeHtml(currentText)}</textarea>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap;">
+        <span id="notepadSavedStatus" class="word-count">Saved locally</span>
+        <div style="display:flex;gap:8px;">
+          <button type="button" id="notepadClearBtn" class="pill-btn pill-btn-rose">Clear</button>
+          <button type="button" id="notepadCopyBtn" class="pill-btn pill-btn-accent">Copy Text</button>
+        </div>
+      </div>
+      `
+    );
+
+    const area = document.getElementById('readerNotepadArea');
+    const status = document.getElementById('notepadSavedStatus');
+    area.addEventListener('input', () => {
+      const latest = loadJsonStorage(STORAGE.chapterNotes, {});
+      latest[key] = area.value;
+      localStorage.setItem(STORAGE.chapterNotes, JSON.stringify(latest));
+      status.textContent = `Saved (${area.value.length} chars)`;
+    });
+    document.getElementById('notepadClearBtn').addEventListener('click', () => {
+      area.value = '';
+      area.dispatchEvent(new Event('input'));
+    });
+    document.getElementById('notepadCopyBtn').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(area.value);
+        status.textContent = 'Copied to clipboard ✓';
+      } catch {}
+    });
+    setTimeout(() => area.focus(), 60);
   }
 
   _showChapterFormulasModal(chNum, chTitle = '') {
