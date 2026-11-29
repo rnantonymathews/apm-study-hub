@@ -10,7 +10,14 @@ const STORAGE = {
   chapterNotes: 'apm_chapter_notes_v1',
   todoList: 'apm_todo_list_v1',
   theme: 'apm_theme_v1',
+  roboReminders: 'apm_robo_reminders_v1',
 };
+
+const ROBO_REMINDERS = [
+  { id: 'water', intervalMs: 120 * 60 * 1000, text: 'drink water and stay fresh' },
+  { id: 'exam', intervalMs: 60 * 60 * 1000, text: '1 more week to exam - 9th' },
+  { id: 'phone', intervalMs: 30 * 60 * 1000, text: 'dont use phone' },
+];
 
 const LONGBOOKS = [
   {
@@ -229,7 +236,17 @@ class ApmStudyHubApp {
     this.studyTimerSeconds = 25 * 60;
     this.studyTimerPreset = 25 * 60;
     this.studyTimerRunning = false;
+    this.studyTimerActive = false;
+    this.studyTimerEndAt = null;
     this.studyTimerInterval = null;
+    this.studyAudioCtx = null;
+
+    // Robo cloud speech bubble reminders
+    this.roboBubbleQueue = [];
+    this.roboBubbleActive = false;
+    this.roboBubbleHideTimer = null;
+    this.roboBubbleNextTimer = null;
+    this.roboReminderInterval = null;
 
     this.reader = new PdfChapterReader(
       {
@@ -294,6 +311,8 @@ class ApmStudyHubApp {
     this._renderExplanations();
     this._renderStarterChips();
     this._addWelcomeMessage();
+    this._renderTimerButton();
+    this._initRoboReminders();
   }
 
   _registerPwa() {
@@ -361,11 +380,96 @@ class ApmStudyHubApp {
     return `${m}:${s}`;
   }
 
+  _unlockAudioCtx() {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return null;
+    if (!this.studyAudioCtx) {
+      this.studyAudioCtx = new AudioCtx();
+    }
+    if (this.studyAudioCtx.state === 'suspended') {
+      this.studyAudioCtx.resume().catch(() => {});
+    }
+    return this.studyAudioCtx;
+  }
+
+  _playTimerDoneSound() {
+    try {
+      const ctx = this._unlockAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime + 0.03;
+      const notes = [
+        { start: 0.0, dur: 0.11, freq: 659.25 },
+        { start: 0.18, dur: 0.11, freq: 659.25 },
+        { start: 0.36, dur: 0.11, freq: 659.25 },
+        { start: 0.56, dur: 0.36, freq: 783.99 },
+      ];
+      for (const n of notes) {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(n.freq, now + n.start);
+        gain.gain.setValueAtTime(0.0001, now + n.start);
+        gain.gain.exponentialRampToValueAtTime(0.18, now + n.start + 0.015);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + n.start + n.dur);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now + n.start);
+        osc.stop(now + n.start + n.dur + 0.02);
+      }
+    } catch {
+      // Ignore audio errors when blocked
+    }
+  }
+
+  _renderTimerButton() {
+    const btn = document.getElementById('studyTimerBtn');
+    const icon = document.getElementById('studyTimerIcon');
+    const badge = document.getElementById('studyTimerBadge');
+    if (!btn || !icon || !badge) return;
+
+    if (this.studyTimerActive && this.studyTimerSeconds > 0) {
+      const sec = this.studyTimerSeconds;
+      badge.textContent = sec >= 60 ? `${Math.ceil(sec / 60)}m` : `${sec}s`;
+      icon.classList.add('hidden');
+      badge.classList.remove('hidden');
+      btn.classList.add('active-ring');
+      btn.classList.toggle('timer-paused', !this.studyTimerRunning);
+      btn.title = `Study Timer: ${this._formatStudyTime(sec)}${this.studyTimerRunning ? '' : ' (Paused)'}`;
+    } else {
+      icon.classList.remove('hidden');
+      badge.classList.add('hidden');
+      badge.textContent = '';
+      btn.classList.remove('active-ring', 'timer-paused');
+      btn.title = 'Study Timer';
+    }
+  }
+
+  _tickStudyTimer() {
+    if (!this.studyTimerRunning || !this.studyTimerEndAt) return;
+    this.studyTimerSeconds = Math.max(0, Math.ceil((this.studyTimerEndAt - Date.now()) / 1000));
+    const clock = document.getElementById('studyTimerClock');
+    if (clock) clock.textContent = this._formatStudyTime(this.studyTimerSeconds);
+    this._renderTimerButton();
+
+    if (this.studyTimerSeconds <= 0) {
+      clearInterval(this.studyTimerInterval);
+      this.studyTimerInterval = null;
+      this.studyTimerRunning = false;
+      this.studyTimerActive = false;
+      this.studyTimerEndAt = null;
+      this._renderTimerButton();
+      const sp = document.getElementById('studyTimerStartPause');
+      if (sp) sp.textContent = 'Start';
+      this._playTimerDoneSound();
+    }
+  }
+
   _openStudyTimerModal() {
     const renderTimerBody = () => `
       <div style="text-align:center;padding:8px 0;">
         <div id="studyTimerClock" style="font-family:var(--font-mono);font-size:2.6rem;font-weight:800;letter-spacing:0.04em;">${this._formatStudyTime(this.studyTimerSeconds)}</div>
         <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:14px 0;">
+          <button type="button" class="pill-btn" data-timer-min="1">1 min</button>
           <button type="button" class="pill-btn" data-timer-min="15">15 min</button>
           <button type="button" class="pill-btn" data-timer-min="25">25 min</button>
           <button type="button" class="pill-btn" data-timer-min="50">50 min</button>
@@ -383,13 +487,16 @@ class ApmStudyHubApp {
       const sp = document.getElementById('studyTimerStartPause');
       if (clock) clock.textContent = this._formatStudyTime(this.studyTimerSeconds);
       if (sp) sp.textContent = this.studyTimerRunning ? 'Pause' : 'Start';
-      document.getElementById('studyTimerBtn').classList.toggle('active-ring', this.studyTimerRunning);
+      this._renderTimerButton();
     };
 
     document.querySelectorAll('[data-timer-min]').forEach((btn) => {
       btn.addEventListener('click', () => {
         clearInterval(this.studyTimerInterval);
+        this.studyTimerInterval = null;
         this.studyTimerRunning = false;
+        this.studyTimerActive = false;
+        this.studyTimerEndAt = null;
         this.studyTimerPreset = Number(btn.dataset.timerMin) * 60;
         this.studyTimerSeconds = this.studyTimerPreset;
         syncUi();
@@ -397,33 +504,126 @@ class ApmStudyHubApp {
     });
 
     document.getElementById('studyTimerStartPause').addEventListener('click', () => {
+      this._unlockAudioCtx();
       if (this.studyTimerRunning) {
+        this.studyTimerSeconds = Math.max(0, Math.ceil((this.studyTimerEndAt - Date.now()) / 1000));
         clearInterval(this.studyTimerInterval);
+        this.studyTimerInterval = null;
         this.studyTimerRunning = false;
+        this.studyTimerEndAt = null;
         syncUi();
       } else {
+        if (this.studyTimerSeconds <= 0) {
+          this.studyTimerSeconds = this.studyTimerPreset;
+        }
         this.studyTimerRunning = true;
+        this.studyTimerActive = true;
+        this.studyTimerEndAt = Date.now() + this.studyTimerSeconds * 1000;
         syncUi();
-        this.studyTimerInterval = setInterval(() => {
-          if (this.studyTimerSeconds > 0) {
-            this.studyTimerSeconds--;
-            const clock = document.getElementById('studyTimerClock');
-            if (clock) clock.textContent = this._formatStudyTime(this.studyTimerSeconds);
-          } else {
-            clearInterval(this.studyTimerInterval);
-            this.studyTimerRunning = false;
-            syncUi();
-          }
-        }, 1000);
+        if (this.studyTimerInterval) clearInterval(this.studyTimerInterval);
+        this.studyTimerInterval = setInterval(() => this._tickStudyTimer(), 500);
       }
     });
 
     document.getElementById('studyTimerReset').addEventListener('click', () => {
       clearInterval(this.studyTimerInterval);
+      this.studyTimerInterval = null;
       this.studyTimerRunning = false;
+      this.studyTimerActive = false;
+      this.studyTimerEndAt = null;
       this.studyTimerSeconds = this.studyTimerPreset;
       syncUi();
     });
+  }
+
+  _initRoboReminders() {
+    const bubble = document.getElementById('roboCloudBubble');
+    if (bubble) {
+      bubble.addEventListener('click', (e) => {
+        e.stopPropagation();
+        this._dismissRoboBubble();
+      });
+    }
+
+    const now = Date.now();
+    const saved = loadJsonStorage(STORAGE.roboReminders, null);
+    if (!saved || typeof saved !== 'object') {
+      const fresh = {};
+      for (const r of ROBO_REMINDERS) fresh[r.id] = now;
+      localStorage.setItem(STORAGE.roboReminders, JSON.stringify(fresh));
+    } else {
+      this._checkDueRoboReminders();
+    }
+
+    if (this.roboReminderInterval) clearInterval(this.roboReminderInterval);
+    this.roboReminderInterval = setInterval(() => this._checkDueRoboReminders(), 15000);
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) this._checkDueRoboReminders();
+    });
+  }
+
+  _checkDueRoboReminders() {
+    const now = Date.now();
+    const state = loadJsonStorage(STORAGE.roboReminders, {});
+    let updated = false;
+
+    for (const r of ROBO_REMINDERS) {
+      if (!state[r.id]) {
+        state[r.id] = now;
+        updated = true;
+        continue;
+      }
+      if (now - state[r.id] >= r.intervalMs) {
+        state[r.id] = now;
+        updated = true;
+        if (!this.roboBubbleQueue.some((q) => q.id === r.id)) {
+          this.roboBubbleQueue.push({ id: r.id, text: r.text });
+        }
+      }
+    }
+
+    if (updated) {
+      localStorage.setItem(STORAGE.roboReminders, JSON.stringify(state));
+    }
+    this._showNextRoboBubble();
+  }
+
+  _showNextRoboBubble() {
+    if (this.activeView !== 'read' || this.roboBubbleActive || !this.roboBubbleQueue.length) {
+      return;
+    }
+    const bubble = document.getElementById('roboCloudBubble');
+    const textEl = document.getElementById('roboCloudText');
+    const fab = document.getElementById('aiFabBtn');
+    if (!bubble || !textEl) return;
+
+    const next = this.roboBubbleQueue.shift();
+    this.roboBubbleActive = true;
+    textEl.textContent = next.text;
+    bubble.classList.add('hidden');
+    void bubble.offsetWidth;
+    bubble.classList.remove('hidden');
+    if (fab) fab.classList.add('speaking');
+
+    if (this.roboBubbleHideTimer) clearTimeout(this.roboBubbleHideTimer);
+    this.roboBubbleHideTimer = setTimeout(() => this._dismissRoboBubble(), 10000);
+  }
+
+  _dismissRoboBubble() {
+    const bubble = document.getElementById('roboCloudBubble');
+    const fab = document.getElementById('aiFabBtn');
+    if (this.roboBubbleHideTimer) {
+      clearTimeout(this.roboBubbleHideTimer);
+      this.roboBubbleHideTimer = null;
+    }
+    if (bubble) bubble.classList.add('hidden');
+    if (fab) fab.classList.remove('speaking');
+    this.roboBubbleActive = false;
+
+    if (this.roboBubbleQueue.length) {
+      if (this.roboBubbleNextTimer) clearTimeout(this.roboBubbleNextTimer);
+      this.roboBubbleNextTimer = setTimeout(() => this._showNextRoboBubble(), 450);
+    }
   }
 
   _openTodoModal() {
@@ -526,6 +726,9 @@ class ApmStudyHubApp {
       sec.classList.toggle('active', sec.id === `view-${view}`);
     });
     document.querySelector('.ai-fab-slot').classList.toggle('hidden', view !== 'read');
+    if (view === 'read' && this.roboBubbleQueue.length && !this.roboBubbleActive) {
+      setTimeout(() => this._showNextRoboBubble(), 300);
+    }
 
     if (view === 'write' && this.activeExamMode === 'rapid' && prevView !== 'write') {
       const hasDraft = this.quizAnswers.size > 0 && this.quizResults.size < this.quizAnswers.size;
