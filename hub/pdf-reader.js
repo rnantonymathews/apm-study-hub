@@ -8,6 +8,7 @@ export class PdfChapterReader {
     this.onPageChange = onPageChange || (() => {});
     this.onProgressSave = onProgressSave || (() => {});
     this.pdfDoc = null;
+    this.loadingTask = null;
     this.currentPage = 1;
     this.numPages = 1;
     this.scaleMode = 'fit'; // 'fit' | number
@@ -76,7 +77,10 @@ export class PdfChapterReader {
         url: encodeURI(url),
         cMapPacked: true,
       });
-      this.pdfDoc = await loadingTask.promise;
+      this.loadingTask = loadingTask;
+      const doc = await loadingTask.promise;
+      if (this.loadingTask !== loadingTask) return;
+      this.pdfDoc = doc;
       this.numPages = this.pdfDoc.numPages;
       this.currentPage = Math.max(1, Math.min(startPage || 1, this.numPages));
       this.el.pageTotal.textContent = `/ ${this.numPages}`;
@@ -229,8 +233,20 @@ export class PdfChapterReader {
       this.observer = null;
     }
     this.renderTokens.clear();
+    if (this.loadingTask && typeof this.loadingTask.destroy === 'function') {
+      try {
+        Promise.resolve(this.loadingTask.destroy()).catch(() => {});
+      } catch {}
+    }
+    this.loadingTask = null;
     if (this.pdfDoc) {
-      this.pdfDoc.destroy().catch(() => {});
+      try {
+        if (typeof this.pdfDoc.destroy === 'function') {
+          Promise.resolve(this.pdfDoc.destroy()).catch(() => {});
+        } else if (typeof this.pdfDoc.cleanup === 'function') {
+          Promise.resolve(this.pdfDoc.cleanup()).catch(() => {});
+        }
+      } catch {}
       this.pdfDoc = null;
     }
   }

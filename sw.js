@@ -1,4 +1,4 @@
-const CACHE_NAME = 'apm-study-hub-v2';
+const CACHE_NAME = 'apm-study-hub-v3';
 
 const APP_SHELL_URLS = [
   './',
@@ -50,8 +50,11 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Network-first for HTML / JS / CSS so updates appear immediately when running locally; fallback to cache offline
-  const isCode = /\.(html|js|mjs|css)$/i.test(url.pathname) || url.pathname === '/';
+  // Network-first for HTML / JS / CSS so updates appear immediately; fallback to cache offline
+  const isCode =
+    req.mode === 'navigate' ||
+    /\.(html|js|mjs|css)$/i.test(url.pathname) ||
+    url.pathname.endsWith('/');
   if (isCode) {
     event.respondWith(
       fetch(req)

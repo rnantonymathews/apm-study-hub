@@ -505,6 +505,8 @@ button, input, select, textarea {
 }
 
 .pdf-toolbar {
+  position: relative;
+  z-index: 25;
   display: flex;
   flex-wrap: wrap;
   align-items: center;

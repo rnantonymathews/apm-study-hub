@@ -92,6 +92,10 @@ export class ApmAiEngine {
   }
 
   async checkServerStatus() {
+    if (typeof location !== 'undefined' && location.hostname.endsWith('github.io')) {
+      this.serverStatus = { serverOnline: false, hasServerGeminiKey: false, hasServerOpenAIKey: false };
+      return this.serverStatus;
+    }
     try {
       const resp = await fetch('./api/ai/status');
       if (resp.ok) {
