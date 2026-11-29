@@ -480,6 +480,13 @@ class ApmStudyHubApp {
           <button type="button" class="pill-btn" data-timer-min="25">25 min</button>
           <button type="button" class="pill-btn" data-timer-min="50">50 min</button>
         </div>
+        <div style="display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 14px;">
+          <input id="studyTimerCustomMin" type="number" min="0" max="180" inputmode="numeric" placeholder="Min" aria-label="Custom minutes" style="width:68px;padding:7px 9px;border-radius:10px;border:1px solid var(--border-strong);background:var(--surface-soft);color:var(--ink);font-family:var(--font-mono);font-weight:700;text-align:center;" />
+          <span style="font-size:0.82rem;font-weight:700;color:var(--ink-muted);">m</span>
+          <input id="studyTimerCustomSec" type="number" min="0" max="59" inputmode="numeric" placeholder="Sec" aria-label="Custom seconds" style="width:68px;padding:7px 9px;border-radius:10px;border:1px solid var(--border-strong);background:var(--surface-soft);color:var(--ink);font-family:var(--font-mono);font-weight:700;text-align:center;" />
+          <span style="font-size:0.82rem;font-weight:700;color:var(--ink-muted);">s</span>
+          <button type="button" id="studyTimerSetCustom" class="pill-btn">Set</button>
+        </div>
         <div style="display:flex;justify-content:center;gap:10px;margin-top:8px;">
           <button type="button" id="studyTimerStartPause" class="btn-primary">${this.studyTimerRunning ? 'Pause' : 'Start'}</button>
           <button type="button" id="studyTimerReset" class="pill-btn">Reset</button>
@@ -496,16 +503,41 @@ class ApmStudyHubApp {
       this._renderTimerButton();
     };
 
+    const setTimerDuration = (totalSeconds) => {
+      const clamped = Math.max(1, Math.min(180 * 60, Math.round(totalSeconds)));
+      clearInterval(this.studyTimerInterval);
+      this.studyTimerInterval = null;
+      this.studyTimerRunning = false;
+      this.studyTimerActive = false;
+      this.studyTimerEndAt = null;
+      this.studyTimerPreset = clamped;
+      this.studyTimerSeconds = clamped;
+      syncUi();
+    };
+
     document.querySelectorAll('[data-timer-min]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        clearInterval(this.studyTimerInterval);
-        this.studyTimerInterval = null;
-        this.studyTimerRunning = false;
-        this.studyTimerActive = false;
-        this.studyTimerEndAt = null;
-        this.studyTimerPreset = Number(btn.dataset.timerMin) * 60;
-        this.studyTimerSeconds = this.studyTimerPreset;
-        syncUi();
+        setTimerDuration(Number(btn.dataset.timerMin) * 60);
+      });
+    });
+
+    const minInput = document.getElementById('studyTimerCustomMin');
+    const secInput = document.getElementById('studyTimerCustomSec');
+    const applyCustomDuration = () => {
+      const mins = Math.max(0, Number(minInput?.value || 0));
+      const secs = Math.max(0, Number(secInput?.value || 0));
+      const total = Math.round(mins * 60 + secs);
+      if (!Number.isFinite(total) || total <= 0) return;
+      setTimerDuration(total);
+    };
+
+    document.getElementById('studyTimerSetCustom').addEventListener('click', applyCustomDuration);
+    [minInput, secInput].forEach((inp) => {
+      inp?.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          applyCustomDuration();
+        }
       });
     });
 

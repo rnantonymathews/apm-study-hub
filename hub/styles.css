@@ -316,6 +316,7 @@ body {
   .timer-btn-badge {
     font-size: 0.66rem;
   }
+
   .topbar-actions {
     gap: 5px;
   }
@@ -1523,8 +1524,7 @@ textarea {
   color: #0F172A;
   transform-origin: bottom right;
   filter:
-    drop-shadow(0 0 1.2px rgba(37, 99, 235, 0.34))
-    drop-shadow(0 10px 20px rgba(37, 99, 235, 0.16));
+    drop-shadow(0 0 1.2px rgba(37, 99, 235, 0.34)) drop-shadow(0 10px 20px rgba(37, 99, 235, 0.16));
   animation:
     cloudPopIn 0.36s cubic-bezier(0.22, 1, 0.36, 1) forwards,
     cloudBob 3.4s ease-in-out 0.36s infinite;
@@ -1534,8 +1534,7 @@ textarea {
   --cloud-bg: #1E293B;
   color: #F1F5F9;
   filter:
-    drop-shadow(0 0 1.2px rgba(96, 165, 250, 0.55))
-    drop-shadow(0 10px 22px rgba(0, 0, 0, 0.45));
+    drop-shadow(0 0 1.2px rgba(96, 165, 250, 0.55)) drop-shadow(0 10px 22px rgba(0, 0, 0, 0.45));
 }
 
 .robo-cloud-fluff {
@@ -1613,6 +1612,7 @@ textarea {
     opacity: 0;
     transform: translateY(10px) scale(0.76);
   }
+
   100% {
     opacity: 1;
     transform: translateY(0) scale(1);
@@ -1620,9 +1620,12 @@ textarea {
 }
 
 @keyframes cloudBob {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(-3px);
   }
@@ -1775,7 +1778,7 @@ textarea {
   }
   48% {
     opacity: 1;
-    transform: scaleX(0.18) skewY(-14deg) translateY(-4px);
+    transform: scaleX(0.34) skewY(-14deg) translateY(-4px);
   }
   72% {
     opacity: 1;
@@ -1798,7 +1801,7 @@ textarea {
   }
   48% {
     opacity: 1;
-    transform: scaleX(0.18) skewY(14deg) translateY(-4px);
+    transform: scaleX(0.34) skewY(14deg) translateY(-4px);
   }
   72% {
     opacity: 1;
@@ -1850,37 +1853,32 @@ textarea {
 
   0%,
   10% {
-    transform: translate3d(0, 0, 0) rotate(0deg);
+    transform: translate3d(-6px, 5px, 0) rotate(-2.5deg);
   }
 
-  15%,
-  23% {
-    transform: translate3d(-5px, 3.5px, 0) rotate(-2deg);
+  24%,
+  34% {
+    transform: translate3d(6px, 4.5px, 0) rotate(2deg);
   }
 
-  29%,
-  37% {
-    transform: translate3d(5px, 3.5px, 0) rotate(2deg);
+  42%,
+  52% {
+    transform: translate3d(-5px, 6px, 0) rotate(-2deg);
   }
 
-  43%,
-  51% {
-    transform: translate3d(-3px, 4px, 0) rotate(-1deg);
+  66%,
+  78% {
+    transform: translate3d(5.5px, 5.5px, 0) rotate(2deg);
   }
 
-  58%,
-  69% {
-    transform: translate3d(-8px, -2px, 0) rotate(-3deg);
+  86%,
+  92% {
+    transform: translate3d(0, 4.5px, 0) rotate(0deg);
   }
 
-  76%,
-  86% {
-    transform: translate3d(8px, -1.5px, 0) rotate(3deg);
-  }
-
-  92%,
+  96%,
   100% {
-    transform: translate3d(0, 0, 0) rotate(0deg);
+    transform: translate3d(-6px, 5px, 0) rotate(-2.5deg);
   }
 }
 
