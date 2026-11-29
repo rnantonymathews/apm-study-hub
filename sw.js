@@ -1,4 +1,4 @@
-const CACHE_NAME = 'apm-study-hub-v5';
+const CACHE_NAME = 'apm-study-hub-v6';
 
 const APP_SHELL_URLS = [
   './',
@@ -7,6 +7,7 @@ const APP_SHELL_URLS = [
   './hub/styles.css',
   './hub/app.js',
   './hub/ai.js',
+  './hub/notebook.js',
   './hub/pdf-reader.js',
   './hub/icons/icon.svg',
   './hub/icons/icon-192.png',

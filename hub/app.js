@@ -1,5 +1,6 @@
 import { PdfChapterReader } from './pdf-reader.js';
 import { ApmAiEngine } from './ai.js';
+import { BlankNotebookModal } from './notebook.js';
 
 const STORAGE = {
   readProgress: 'apm_read_progress_v1',
@@ -174,6 +175,7 @@ function loadJsonStorage(key, fallback) {
 class ApmStudyHubApp {
   constructor() {
     this.ai = new ApmAiEngine();
+    this.notebook = new BlankNotebookModal({ storageKey: 'apm_chapter_notebooks_v1' });
     this.chapters = [];
     this.formulasData = { formulas: [], quickVarianceSheet: [], costSheet: [] };
     this.flashcards = [];
@@ -609,44 +611,8 @@ class ApmStudyHubApp {
   _openReaderNotepad() {
     const ch = this.currentChapterObj;
     const key = ch ? `ch-${ch.chapter}` : (document.getElementById('pdfDocTitle').textContent || 'general');
-    const title = ch ? `Notepad — Ch ${ch.chapter}: ${ch.title}` : `Notepad — ${document.getElementById('pdfDocTitle').textContent}`;
-    const notesMap = loadJsonStorage(STORAGE.chapterNotes, {});
-    const currentText = notesMap[key] || '';
-
-    this._openModal(
-      title,
-      `
-      <p class="section-desc" style="margin:0 0 10px;">Your study notes for this chapter auto-save locally in your browser.</p>
-      <textarea id="readerNotepadArea" rows="12" class="quiz-textarea" placeholder="Write key definitions, formulas, exam traps, or page highlights here...">${escapeHtml(currentText)}</textarea>
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap;">
-        <span id="notepadSavedStatus" class="word-count">Saved locally</span>
-        <div style="display:flex;gap:8px;">
-          <button type="button" id="notepadClearBtn" class="pill-btn pill-btn-rose">Clear</button>
-          <button type="button" id="notepadCopyBtn" class="pill-btn pill-btn-accent">Copy Text</button>
-        </div>
-      </div>
-      `
-    );
-
-    const area = document.getElementById('readerNotepadArea');
-    const status = document.getElementById('notepadSavedStatus');
-    area.addEventListener('input', () => {
-      const latest = loadJsonStorage(STORAGE.chapterNotes, {});
-      latest[key] = area.value;
-      localStorage.setItem(STORAGE.chapterNotes, JSON.stringify(latest));
-      status.textContent = `Saved (${area.value.length} chars)`;
-    });
-    document.getElementById('notepadClearBtn').addEventListener('click', () => {
-      area.value = '';
-      area.dispatchEvent(new Event('input'));
-    });
-    document.getElementById('notepadCopyBtn').addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(area.value);
-        status.textContent = 'Copied to clipboard ✓';
-      } catch {}
-    });
-    setTimeout(() => area.focus(), 60);
+    const title = ch ? `Ch ${ch.chapter}: ${ch.title}` : (document.getElementById('pdfDocTitle').textContent || 'Notes');
+    this.notebook.open(key, title, (mTitle, mHtml) => this._openModal(mTitle, mHtml));
   }
 
   _showChapterFormulasModal(chNum, chTitle = '') {
