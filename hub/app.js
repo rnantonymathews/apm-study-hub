@@ -7,6 +7,8 @@ const STORAGE = {
   lastRead: 'apm_last_read_v1',
   cbeDrafts: 'apm_cbe_drafts_v1',
   chapterNotes: 'apm_chapter_notes_v1',
+  todoList: 'apm_todo_list_v1',
+  theme: 'apm_theme_v1',
 };
 
 const LONGBOOKS = [
@@ -221,6 +223,12 @@ class ApmStudyHubApp {
 
     this.deferredInstallPrompt = null;
 
+    // Topbar Study Timer state
+    this.studyTimerSeconds = 25 * 60;
+    this.studyTimerPreset = 25 * 60;
+    this.studyTimerRunning = false;
+    this.studyTimerInterval = null;
+
     this.reader = new PdfChapterReader(
       {
         prevBtn: document.getElementById('pdfPrevPage'),
@@ -257,8 +265,10 @@ class ApmStudyHubApp {
   }
 
   async init() {
+    this._applyTheme(localStorage.getItem(STORAGE.theme) || 'bright');
     this._registerPwa();
     this._bindChrome();
+    this._bindTopbarTools();
     this._bindReadEvents();
     this._bindExamsEvents();
     this._bindThinkEvents();
@@ -291,15 +301,191 @@ class ApmStudyHubApp {
     window.addEventListener('beforeinstallprompt', (e) => {
       e.preventDefault();
       this.deferredInstallPrompt = e;
-      document.getElementById('installBtn').classList.remove('hidden');
+      document.getElementById('installBtn').classList.add('active-ring');
     });
     document.getElementById('installBtn').addEventListener('click', async () => {
-      if (!this.deferredInstallPrompt) return;
-      this.deferredInstallPrompt.prompt();
-      await this.deferredInstallPrompt.userChoice;
-      this.deferredInstallPrompt = null;
-      document.getElementById('installBtn').classList.add('hidden');
+      if (this.deferredInstallPrompt) {
+        this.deferredInstallPrompt.prompt();
+        await this.deferredInstallPrompt.userChoice;
+        this.deferredInstallPrompt = null;
+        document.getElementById('installBtn').classList.remove('active-ring');
+        return;
+      }
+      this._openModal(
+        'Install StudyStation App',
+        `<p>Install <strong>StudyStation</strong> as a standalone app on your phone or laptop for offline access:</p>
+         <ul class="rubric-list">
+           <li><strong>Chrome / Edge (Desktop):</strong> Click the <em>Install</em> icon in the address bar or browser menu → <em>Install StudyStation</em>.</li>
+           <li><strong>Android Chrome:</strong> Open browser menu (⋮) → <em>Add to Home screen</em> / <em>Install app</em>.</li>
+           <li><strong>iPhone / iPad Safari:</strong> Tap <em>Share</em> → <em>Add to Home Screen</em>.</li>
+         </ul>`
+      );
     });
+  }
+
+  _bindTopbarTools() {
+    document.getElementById('themeToggleBtn').addEventListener('click', () => {
+      const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'bright';
+      const next = current === 'dark' ? 'bright' : 'dark';
+      this._applyTheme(next);
+      localStorage.setItem(STORAGE.theme, next);
+    });
+
+    document.getElementById('studyTimerBtn').addEventListener('click', () => this._openStudyTimerModal());
+    document.getElementById('todoListBtn').addEventListener('click', () => this._openTodoModal());
+  }
+
+  _applyTheme(mode) {
+    const isDark = mode === 'dark';
+    if (isDark) {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+    }
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', isDark ? '#0B1120' : '#F4F7FB');
+
+    const icon = document.getElementById('themeIconSvg');
+    if (icon) {
+      icon.innerHTML = isDark
+        ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>'
+        : '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>';
+    }
+  }
+
+  _formatStudyTime(sec) {
+    const m = String(Math.floor(sec / 60)).padStart(2, '0');
+    const s = String(sec % 60).padStart(2, '0');
+    return `${m}:${s}`;
+  }
+
+  _openStudyTimerModal() {
+    const renderTimerBody = () => `
+      <div style="text-align:center;padding:8px 0;">
+        <div id="studyTimerClock" style="font-family:var(--font-mono);font-size:2.6rem;font-weight:800;letter-spacing:0.04em;">${this._formatStudyTime(this.studyTimerSeconds)}</div>
+        <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:14px 0;">
+          <button type="button" class="pill-btn" data-timer-min="15">15 min</button>
+          <button type="button" class="pill-btn" data-timer-min="25">25 min</button>
+          <button type="button" class="pill-btn" data-timer-min="50">50 min</button>
+        </div>
+        <div style="display:flex;justify-content:center;gap:10px;margin-top:8px;">
+          <button type="button" id="studyTimerStartPause" class="btn-primary">${this.studyTimerRunning ? 'Pause' : 'Start'}</button>
+          <button type="button" id="studyTimerReset" class="pill-btn">Reset</button>
+        </div>
+      </div>
+    `;
+    this._openModal('Study Timer', renderTimerBody());
+
+    const syncUi = () => {
+      const clock = document.getElementById('studyTimerClock');
+      const sp = document.getElementById('studyTimerStartPause');
+      if (clock) clock.textContent = this._formatStudyTime(this.studyTimerSeconds);
+      if (sp) sp.textContent = this.studyTimerRunning ? 'Pause' : 'Start';
+      document.getElementById('studyTimerBtn').classList.toggle('active-ring', this.studyTimerRunning);
+    };
+
+    document.querySelectorAll('[data-timer-min]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        clearInterval(this.studyTimerInterval);
+        this.studyTimerRunning = false;
+        this.studyTimerPreset = Number(btn.dataset.timerMin) * 60;
+        this.studyTimerSeconds = this.studyTimerPreset;
+        syncUi();
+      });
+    });
+
+    document.getElementById('studyTimerStartPause').addEventListener('click', () => {
+      if (this.studyTimerRunning) {
+        clearInterval(this.studyTimerInterval);
+        this.studyTimerRunning = false;
+        syncUi();
+      } else {
+        this.studyTimerRunning = true;
+        syncUi();
+        this.studyTimerInterval = setInterval(() => {
+          if (this.studyTimerSeconds > 0) {
+            this.studyTimerSeconds--;
+            const clock = document.getElementById('studyTimerClock');
+            if (clock) clock.textContent = this._formatStudyTime(this.studyTimerSeconds);
+          } else {
+            clearInterval(this.studyTimerInterval);
+            this.studyTimerRunning = false;
+            syncUi();
+          }
+        }, 1000);
+      }
+    });
+
+    document.getElementById('studyTimerReset').addEventListener('click', () => {
+      clearInterval(this.studyTimerInterval);
+      this.studyTimerRunning = false;
+      this.studyTimerSeconds = this.studyTimerPreset;
+      syncUi();
+    });
+  }
+
+  _openTodoModal() {
+    const loadItems = () => loadJsonStorage(STORAGE.todoList, [
+      { id: 't1', text: 'Review Babi notes Ch 1–4', done: false },
+      { id: 't2', text: 'Practice 10 Rapid Questions', done: false },
+      { id: 't3', text: 'Attempt 1 full CBE Exam Kit case', done: false },
+    ]);
+
+    const renderList = () => {
+      const items = loadItems();
+      const rows = items.length
+        ? items
+            .map(
+              (item) => `
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 11px;border-radius:10px;background:var(--surface-soft);border:1px solid var(--border);">
+            <label style="display:flex;align-items:center;gap:9px;flex:1;cursor:pointer;${item.done ? 'text-decoration:line-through;opacity:0.6;' : ''}">
+              <input type="checkbox" data-todo-toggle="${item.id}" ${item.done ? 'checked' : ''} style="width:17px;height:17px;accent-color:var(--accent);" />
+              <span>${escapeHtml(item.text)}</span>
+            </label>
+            <button type="button" class="pill-btn-mini" data-todo-del="${item.id}" aria-label="Delete item">✕</button>
+          </div>`
+            )
+            .join('')
+        : `<p class="section-desc">No study tasks yet. Add one below!</p>`;
+
+      this._openModal(
+        'Study Checklist',
+        `
+        <form id="todoAddForm" style="display:flex;gap:8px;margin-bottom:12px;">
+          <input id="todoNewInput" type="text" class="field-input" style="flex:1;" placeholder="Add chapter, formula, or exam task..." required />
+          <button type="submit" class="btn-primary">Add</button>
+        </form>
+        <div style="display:flex;flex-direction:column;gap:8px;">${rows}</div>
+        `
+      );
+
+      document.getElementById('todoAddForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const val = document.getElementById('todoNewInput').value.trim();
+        if (!val) return;
+        const next = [...loadItems(), { id: `t-${Date.now()}`, text: val, done: false }];
+        localStorage.setItem(STORAGE.todoList, JSON.stringify(next));
+        renderList();
+      });
+
+      document.querySelectorAll('[data-todo-toggle]').forEach((cb) => {
+        cb.addEventListener('change', () => {
+          const next = loadItems().map((it) => (it.id === cb.dataset.todoToggle ? { ...it, done: cb.checked } : it));
+          localStorage.setItem(STORAGE.todoList, JSON.stringify(next));
+          renderList();
+        });
+      });
+
+      document.querySelectorAll('[data-todo-del]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const next = loadItems().filter((it) => it.id !== btn.dataset.todoDel);
+          localStorage.setItem(STORAGE.todoList, JSON.stringify(next));
+          renderList();
+        });
+      });
+    };
+
+    renderList();
   }
 
   async _loadData() {
@@ -2027,14 +2213,13 @@ class ApmStudyHubApp {
   }
 
   _updateAiBadge() {
-    const badge = document.getElementById('aiModeBadge');
     const dot = document.getElementById('aiStatusDot');
-    if (this.ai.hasLiveLlmConfigured()) {
-      badge.textContent = this.ai.settings.provider === 'gemini' ? 'Gemini AI' : 'OpenAI AI';
-      dot.classList.add('live');
-    } else {
-      badge.textContent = 'Grounded AI';
-      dot.classList.remove('live');
+    const btn = document.getElementById('settingsBtn');
+    const live = this.ai.hasLiveLlmConfigured();
+    if (dot) dot.classList.toggle('live', live);
+    if (btn) {
+      const label = live ? (this.ai.settings.provider === 'gemini' ? 'Gemini AI' : 'OpenAI AI') : 'Grounded AI';
+      btn.title = `Settings (${label})`;
     }
   }
 }

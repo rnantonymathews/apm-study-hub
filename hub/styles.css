@@ -31,6 +31,105 @@
   --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
+:root[data-theme="dark"] {
+  --bg: #0B1120;
+  --surface: #111827;
+  --surface-soft: #1E293B;
+  --ink: #F1F5F9;
+  --ink-muted: #CBD5E1;
+  --ink-subtle: #94A3B8;
+  --border: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.28);
+
+  --accent: #3B82F6;
+  --accent-deep: #60A5FA;
+  --accent-soft: rgba(59, 130, 246, 0.16);
+  --emerald: #10B981;
+  --emerald-soft: rgba(16, 185, 129, 0.16);
+  --amber: #F59E0B;
+  --amber-soft: rgba(245, 158, 11, 0.16);
+  --rose: #FB7185;
+  --rose-soft: rgba(251, 113, 133, 0.16);
+
+  --glass-bg: rgba(17, 24, 39, 0.78);
+  --glass-border: rgba(148, 163, 184, 0.22);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 18px 46px rgba(0, 0, 0, 0.56);
+}
+
+:root[data-theme="dark"] .topbar {
+  background: rgba(11, 17, 32, 0.84);
+}
+
+:root[data-theme="dark"] .formula-expr,
+:root[data-theme="dark"] .fc-node-sec,
+:root[data-theme="dark"] .fc-branch-card,
+:root[data-theme="dark"] .cbe-shell,
+:root[data-theme="dark"] .cbe-stage,
+:root[data-theme="dark"] .cbe-nav-rail,
+:root[data-theme="dark"] .cbe-toolsbar,
+:root[data-theme="dark"] .cbe-bottombar,
+:root[data-theme="dark"] .cbe-rail-item,
+:root[data-theme="dark"] .cbe-tool-btn,
+:root[data-theme="dark"] .cbe-wp-editor,
+:root[data-theme="dark"] .cbe-wp-toolbar,
+:root[data-theme="dark"] .ai-messages,
+:root[data-theme="dark"] .ai-drawer-header,
+:root[data-theme="dark"] .ai-chips,
+:root[data-theme="dark"] .think-subtabs,
+:root[data-theme="dark"] .exam-mode-switch {
+  background: var(--surface);
+  color: var(--ink);
+}
+
+:root[data-theme="dark"] .cbe-nav-rail,
+:root[data-theme="dark"] .cbe-toolsbar,
+:root[data-theme="dark"] .cbe-bottombar,
+:root[data-theme="dark"] .cbe-wp-toolbar,
+:root[data-theme="dark"] .ai-drawer-header,
+:root[data-theme="dark"] .ai-chips,
+:root[data-theme="dark"] .fc-node-sec,
+:root[data-theme="dark"] .formula-expr,
+:root[data-theme="dark"] .ai-msg.assistant {
+  background: var(--surface-soft);
+}
+
+:root[data-theme="dark"] .continue-card,
+:root[data-theme="dark"] .longbooks-block,
+:root[data-theme="dark"] .audio-player-card,
+:root[data-theme="dark"] .flashcard-back {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.16), rgba(16, 185, 129, 0.14));
+}
+
+:root[data-theme="dark"] .validation-box.pass,
+:root[data-theme="dark"] .ma-thinking,
+:root[data-theme="dark"] .explain-box.pos {
+  background: rgba(16, 185, 129, 0.14);
+}
+
+:root[data-theme="dark"] .validation-box.partial,
+:root[data-theme="dark"] .explain-box.pitfall {
+  background: rgba(245, 158, 11, 0.14);
+}
+
+:root[data-theme="dark"] .validation-box.fail,
+:root[data-theme="dark"] .explain-box.neg {
+  background: rgba(251, 113, 133, 0.14);
+}
+
+:root[data-theme="dark"] .audio-transcript {
+  background: rgba(15, 23, 42, 0.72);
+}
+
+:root[data-theme="dark"] .cbe-doc-content th {
+  background: var(--surface-soft);
+}
+
+:root[data-theme="dark"] .cbe-sheet-table th {
+  background: var(--surface-soft);
+}
+
 *, *::before, *::after {
   box-sizing: border-box;
 }
@@ -148,7 +247,57 @@ html, body {
 .topbar-actions {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
+}
+
+.circle-icon-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+  transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.circle-icon-btn:hover {
+  background: var(--surface-soft);
+  border-color: rgba(37, 99, 235, 0.35);
+}
+
+.circle-icon-btn:active {
+  transform: scale(0.94);
+}
+
+.circle-icon-btn.active-ring {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+.dot-corner {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 7px;
+  height: 7px;
+}
+
+@media (max-width: 390px) {
+  .circle-icon-btn {
+    width: 34px;
+    height: 34px;
+  }
+  .topbar-actions {
+    gap: 5px;
+  }
 }
 
 /* Buttons & Inputs */
