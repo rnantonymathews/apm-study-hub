@@ -32,7 +32,7 @@
         <button id="installBtn" class="circle-icon-btn" type="button" aria-label="Install App" title="Install App">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         </button>
-        <button id="settingsBtn" class="circle-icon-btn" type="button" aria-label="AI and App Settings" title="Settings (Gemini AI)">
+        <button id="settingsBtn" class="circle-icon-btn" type="button" aria-label="Stuby AI and App Settings" title="Settings (Stuby AI)">
           <span class="status-dot dot-corner" id="aiStatusDot"></span>
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l-.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
         </button>
@@ -416,7 +416,7 @@
           <span class="robo-cloud-puff puff-lg" aria-hidden="true"></span>
           <span class="robo-cloud-puff puff-sm" aria-hidden="true"></span>
         </div>
-        <button id="aiFabBtn" class="ai-fab" type="button" aria-label="Open APM Source AI Chat" title="Ask APM Source AI">
+        <button id="aiFabBtn" class="ai-fab" type="button" aria-label="Open Stuby Chat" title="Ask Stuby">
           <span class="robo-shell" aria-hidden="true">
             <span class="robo-face">
               <span class="robo-eye"></span>
@@ -446,20 +446,20 @@
     </div>
   </div>
 
-  <!-- AI Chat Drawer / Sheet -->
+  <!-- Stuby AI Chat Drawer / Sheet -->
   <div id="aiBackdrop" class="drawer-backdrop hidden"></div>
-  <aside id="aiDrawer" class="ai-drawer hidden" aria-label="APM Source AI Assistant">
+  <aside id="aiDrawer" class="ai-drawer hidden" aria-label="Stuby Assistant">
     <div class="ai-drawer-header">
       <div>
         <div class="ai-drawer-title">
-          <span class="ai-spark">✦</span> APM Source AI
+          <span class="ai-spark">✦</span> Stuby
         </div>
         <div class="ai-scope-note">Restricted strictly to Study Text, Babi Notes, Formula Sheet &amp; Exam Kit</div>
       </div>
       <div class="ai-header-btns">
         <button id="aiClearBtn" class="pill-btn-mini" type="button">Clear</button>
         <button id="aiOpenSettingsBtn" class="pill-btn-mini" type="button">API Key</button>
-        <button id="aiCloseBtn" class="icon-btn" type="button" aria-label="Close AI chat">✕</button>
+        <button id="aiCloseBtn" class="icon-btn" type="button" aria-label="Close Stuby chat">✕</button>
       </div>
     </div>
 
@@ -467,7 +467,7 @@
     <div id="aiStarterChips" class="ai-chips"></div>
 
     <form id="aiForm" class="ai-input-bar">
-      <textarea id="aiInput" rows="1" placeholder="Ask anything from your APM sources..." required></textarea>
+      <textarea id="aiInput" rows="1" placeholder="Ask Stuby anything from your APM sources..." required></textarea>
       <button id="aiSendBtn" class="ai-send-btn" type="submit" aria-label="Send message">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
       </button>
@@ -489,12 +489,12 @@
   <div id="settingsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
     <div class="modal-card">
       <div class="modal-head">
-        <h2 id="settingsTitle">AI &amp; Study Hub Settings</h2>
+        <h2 id="settingsTitle">Stuby &amp; StudyStation Settings</h2>
         <button id="settingsCloseBtn" class="icon-btn" type="button" aria-label="Close settings">✕</button>
       </div>
       <div class="modal-body">
         <p class="modal-note">
-          <strong>Strict Source Grounding:</strong> AI Chat, Rapid Validation, and CBE Exam Validation always ground against your authorized APM sources.
+          <strong>Strict Source Grounding:</strong> Stuby Chat, Rapid Validation, and CBE Exam Validation always ground against your authorized APM sources.
         </p>
 
         <label class="field-label">

@@ -2311,7 +2311,7 @@ class ApmStudyHubApp {
   _addWelcomeMessage() {
     this._appendAiBubble(
       'assistant',
-      'Ask anything about your ACCA APM Study Text (Chapters 1–16), Babi Notes, Master Formula Sheet, or Exam Kit Questions & Answers.\n\nQuestions outside those documents will be refused.'
+      'Hi, I\'m Stuby! Ask me anything about your ACCA APM Study Text (Chapters 1–16), Babi Notes, Master Formula Sheet, or Exam Kit Questions & Answers.\n\nQuestions outside those documents will be refused.'
     );
   }
 
@@ -2358,7 +2358,7 @@ class ApmStudyHubApp {
 
   async _sendAiMessage(query) {
     this._appendAiBubble('user', query);
-    const pending = this._appendAiBubble('assistant', 'Searching authorized APM sources...');
+    const pending = this._appendAiBubble('assistant', 'Stuby is searching your authorized APM sources...');
     const chapterHint = this.currentChapterObj ? this.currentChapterObj.chapter : null;
     try {
       const res = await this.ai.chat(query, { chapterHint });
