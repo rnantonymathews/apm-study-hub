@@ -5,7 +5,46 @@ const STORAGE = {
   readProgress: 'apm_read_progress_v1',
   fcMastered: 'apm_fc_mastered_v1',
   lastRead: 'apm_last_read_v1',
+  cbeDrafts: 'apm_cbe_drafts_v1',
 };
+
+const LONGBOOKS = [
+  {
+    id: 'lb-study-text',
+    title: 'Kaplan APM Study Text 2026–27 (Full Book)',
+    meta: '528 pages · Complete syllabus A–E',
+    url: './00_Source_Materials/APM Study Text 2026-27 ISDC.pdf',
+    tag: 'Full Study Text',
+  },
+  {
+    id: 'lb-exam-q',
+    title: 'Kaplan APM Exam Kit — Questions',
+    meta: '177 pages · Section A, B & Specimen Questions',
+    url: './00_Source_Materials/APM Exam Kit Questions.pdf',
+    tag: 'Exam Kit Qs',
+  },
+  {
+    id: 'lb-exam-a',
+    title: 'Kaplan APM Exam Kit — Answers',
+    meta: '307 pages · Official Answers, Tips & Marking Schemes',
+    url: './00_Source_Materials/APM Exam Kit Answers.pdf',
+    tag: 'Exam Kit Ans',
+  },
+  {
+    id: 'lb-pocket-risk',
+    title: 'Pocket Note: Managing Risk & Uncertainty',
+    meta: 'Focused revision booklet · Chapter 3',
+    url: './00_Source_Materials/Pocket note for Managing risk and uncertainty.pdf',
+    tag: 'Pocket Note',
+  },
+  {
+    id: 'lb-pocket-ch4',
+    title: 'Pocket Note: Chapter 4 (ESG Factors)',
+    meta: 'Detailed ESG & EMA companion notes',
+    url: './PocketNote_Chapter 4.pdf',
+    tag: 'Pocket Note',
+  },
+];
 
 function escapeHtml(str) {
   return String(str ?? '')
@@ -32,6 +71,94 @@ function formatSimpleMarkdown(text) {
     .replace(/`([^`]+)`/g, '<code>$1</code>');
 }
 
+// Rich markdown-to-HTML renderer supporting headings, bold, italics, lists, and GitHub markdown tables (for CBE exhibits & official answers)
+function renderMarkdownRich(md) {
+  if (!md) return '';
+  const lines = String(md).split(/\r?\n/);
+  const out = [];
+  let inTable = false;
+  let tableRows = [];
+  let inList = false;
+
+  const flushTable = () => {
+    if (!inTable || !tableRows.length) return;
+    const rows = tableRows.filter((r) => !/^\|[\s\-:|]+\|$/.test(r.trim()));
+    if (rows.length) {
+      let html = '<table>';
+      rows.forEach((row, idx) => {
+        const cells = row
+          .trim()
+          .replace(/^\|/, '')
+          .replace(/\|$/, '')
+          .split('|')
+          .map((c) => c.trim());
+        const tag = idx === 0 ? 'th' : 'td';
+        html += `<tr>${cells.map((c) => `<${tag}>${inlineMd(c)}</${tag}>`).join('')}</tr>`;
+      });
+      html += '</table>';
+      out.push(html);
+    }
+    inTable = false;
+    tableRows = [];
+  };
+
+  const flushList = () => {
+    if (inList) {
+      out.push('</ul>');
+      inList = false;
+    }
+  };
+
+  const inlineMd = (s) =>
+    escapeHtml(s)
+      .replace(/&lt;br\s*\/?&gt;/gi, '<br/>')
+      .replace(/&lt;sup&gt;(.+?)&lt;\/sup&gt;/gi, '<sup>$1</sup>')
+      .replace(/&lt;mark&gt;(.+?)&lt;\/mark&gt;/gi, '<mark>$1</mark>')
+      .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+      .replace(/_(.+?)_/g, '<em>$1</em>')
+      .replace(/`([^`]+)`/g, '<code>$1</code>');
+
+  for (const raw of lines) {
+    const t = raw.trim();
+    if (t.startsWith('|') && t.endsWith('|')) {
+      flushList();
+      inTable = true;
+      tableRows.push(t);
+      continue;
+    }
+    flushTable();
+
+    if (!t) {
+      flushList();
+      continue;
+    }
+
+    const hMatch = t.match(/^(#{1,6})\s+(.+)$/);
+    if (hMatch) {
+      flushList();
+      const lvl = Math.min(4, Math.max(2, hMatch[1].length));
+      out.push(`<h${lvl} style="margin:12px 0 6px;">${inlineMd(hMatch[2])}</h${lvl}>`);
+      continue;
+    }
+
+    if (t.startsWith('- ') || t.startsWith('* ')) {
+      if (!inList) {
+        out.push('<ul style="margin:6px 0;padding-left:20px;">');
+        inList = true;
+      }
+      out.push(`<li style="margin-bottom:4px;">${inlineMd(t.slice(2))}</li>`);
+      continue;
+    }
+
+    flushList();
+    out.push(`<p style="margin:7px 0;">${inlineMd(t)}</p>`);
+  }
+
+  flushTable();
+  flushList();
+  return out.join('\n');
+}
+
 function loadJsonStorage(key, fallback) {
   try {
     const raw = localStorage.getItem(key);
@@ -49,28 +176,48 @@ class ApmStudyHubApp {
     this.flashcards = [];
     this.discussions = [];
     this.questions = [];
+    this.cbeCases = [];
+    this.flowcharts = [];
 
     this.activeView = 'read';
+    this.activeExamMode = 'rapid'; // 'rapid' | 'cbe'
     this.activeThinkTab = 'flashcards';
+    this.eyesScope = 'all'; // 'all' | chapter number string
 
     // Read state
     this.readProgress = loadJsonStorage(STORAGE.readProgress, {});
     this.lastRead = loadJsonStorage(STORAGE.lastRead, null);
     this.currentChapterObj = null;
-    this.currentDocKind = 'study'; // 'study' | 'babi'
+    this.currentDocKind = 'babi'; // 'babi' | 'study' | 'longbook'
+    this.openedFromLongbooks = false;
 
-    // Write state
+    // Rapid Write state
     this.quizSession = [];
     this.quizAnswers = new Map();
     this.quizResults = new Map();
+
+    // CBE state
+    this.currentCbeCase = null;
+    this.cbeActiveTab = 'overview'; // 'overview' | 'ex-1'... | 'req' | 'word' | 'sheet'
+    this.cbeSplitMode = false;
+    this.cbeSplitLeftTab = 'ex-1';
+    this.cbeSplitRightTab = 'word';
+    this.cbeDrafts = loadJsonStorage(STORAGE.cbeDrafts, {});
+    this.cbeSecondsRemaining = 3 * 3600;
+    this.cbeTimerRunning = false;
+    this.cbeTimerInterval = null;
+    this.calcExpr = '';
 
     // Flashcard state
     this.fcMastered = new Set(loadJsonStorage(STORAGE.fcMastered, []));
     this.fcDeck = [];
     this.fcIndex = 0;
 
-    // AI chat state
-    this.chatHistory = [];
+    // Audiobook state
+    this.audioTracks = [];
+    this.audioTrackIdx = 0;
+    this.isSpeaking = false;
+
     this.deferredInstallPrompt = null;
 
     this.reader = new PdfChapterReader(
@@ -88,16 +235,19 @@ class ApmStudyHubApp {
       },
       {
         onPageChange: (page, total) => {
-          const modeLabel = this.currentDocKind === 'babi' ? 'Babi Notes' : 'Study Text';
+          const modeLabel =
+            this.currentDocKind === 'babi'
+              ? 'Babi Notes'
+              : this.currentDocKind === 'longbook'
+              ? 'Longbook'
+              : 'Kaplan Study Text';
           document.getElementById('pdfDocMeta').textContent = `${modeLabel} · Page ${page} of ${total}`;
         },
         onProgressSave: (page, total) => {
-          if (!this.currentChapterObj) return;
+          if (!this.currentChapterObj || this.currentDocKind === 'longbook') return;
           const ch = this.currentChapterObj.chapter;
-          if (this.currentDocKind === 'study') {
-            this.readProgress[ch] = { page, total, updatedAt: Date.now() };
-            localStorage.setItem(STORAGE.readProgress, JSON.stringify(this.readProgress));
-          }
+          this.readProgress[`${ch}-${this.currentDocKind}`] = { page, total, updatedAt: Date.now() };
+          localStorage.setItem(STORAGE.readProgress, JSON.stringify(this.readProgress));
           this.lastRead = { chapter: ch, page, total, kind: this.currentDocKind };
           localStorage.setItem(STORAGE.lastRead, JSON.stringify(this.lastRead));
         },
@@ -109,10 +259,11 @@ class ApmStudyHubApp {
     this._registerPwa();
     this._bindChrome();
     this._bindReadEvents();
-    this._bindWriteEvents();
+    this._bindExamsEvents();
     this._bindThinkEvents();
     this._bindAiEvents();
     this._bindSettingsEvents();
+    this._bindGenericModal();
 
     await this.ai.checkServerStatus();
     this._updateAiBadge();
@@ -120,10 +271,13 @@ class ApmStudyHubApp {
     await this._loadData();
     this._populateChapterFilters();
     this._renderChapters();
+    this._renderLongbooks();
     this._startNewQuizSession();
+    this._initCbeModule();
     this._initFlashcardDeck();
+    this._renderFlowcharts();
+    this._initAudiobooks();
     this._renderFormulas();
-    this._renderDiscussions();
     this._renderExplanations();
     this._renderStarterChips();
     this._addWelcomeMessage();
@@ -148,26 +302,27 @@ class ApmStudyHubApp {
   }
 
   async _loadData() {
-    const [chapters, formulasData, flashcards, discussions, questions] = await Promise.all([
+    const [chapters, formulasData, flashcards, discussions, questions, cbeCases, flowcharts] = await Promise.all([
       fetch('./hub/data/chapters.json').then((r) => r.json()),
       fetch('./hub/data/formulas.json').then((r) => r.json()),
       fetch('./hub/data/flashcards.json').then((r) => r.json()),
       fetch('./hub/data/discussions.json').then((r) => r.json()),
       fetch('./hub/data/questions.json').then((r) => r.json()),
+      fetch('./hub/data/cbe-cases.json').then((r) => r.json()),
+      fetch('./hub/data/flowcharts.json').then((r) => r.json()),
     ]);
     this.chapters = chapters;
     this.formulasData = formulasData;
     this.flashcards = flashcards;
     this.discussions = discussions;
     this.questions = questions;
+    this.cbeCases = cbeCases;
+    this.flowcharts = flowcharts;
   }
 
   _bindChrome() {
     document.querySelectorAll('.dock-item').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const view = btn.dataset.view;
-        this.switchView(view);
-      });
+      btn.addEventListener('click', () => this.switchView(btn.dataset.view));
     });
   }
 
@@ -182,12 +337,9 @@ class ApmStudyHubApp {
       sec.classList.toggle('active', sec.id === `view-${view}`);
     });
 
-    // Whenever opening Write fresh (no active unsubmitted draft or all already validated), deal 10 fresh random questions
-    if (view === 'write' && prevView !== 'write') {
+    if (view === 'write' && this.activeExamMode === 'rapid' && prevView !== 'write') {
       const hasDraft = this.quizAnswers.size > 0 && this.quizResults.size < this.quizAnswers.size;
-      if (!hasDraft) {
-        this._startNewQuizSession();
-      }
+      if (!hasDraft) this._startNewQuizSession();
     }
 
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -195,43 +347,54 @@ class ApmStudyHubApp {
 
   _populateChapterFilters() {
     const writeSel = document.getElementById('writeChapterFilter');
-    const fcSel = document.getElementById('fcChapterFilter');
-    const discSel = document.getElementById('discChapterFilter');
-    const formSel = document.getElementById('formulaChapterFilter');
-    const expSel = document.getElementById('explainChapterFilter');
+    const eyesSel = document.getElementById('eyesScopeFilter');
 
     for (const ch of this.chapters) {
       const label = `Ch ${ch.chapter}: ${ch.title}`;
-      for (const sel of [writeSel, fcSel, discSel]) {
+      for (const sel of [writeSel, eyesSel]) {
         const opt = document.createElement('option');
         opt.value = String(ch.chapter);
         opt.textContent = label;
         sel.appendChild(opt);
       }
     }
-
-    const formulaChapters = [...new Set(this.formulasData.formulas.map((f) => f.chapter))].sort((a, b) => a - b);
-    for (const chNum of formulaChapters) {
-      const chObj = this.chapters.find((c) => c.chapter === chNum);
-      const label = `Ch ${chNum}: ${chObj ? chObj.title : ''}`;
-      for (const sel of [formSel, expSel]) {
-        const opt = document.createElement('option');
-        opt.value = String(chNum);
-        opt.textContent = label;
-        sel.appendChild(opt);
-      }
-    }
   }
 
-  // ==================== READ MODULE ====================
+  _bindGenericModal() {
+    document.getElementById('genericModalClose').addEventListener('click', () => {
+      document.getElementById('genericModal').classList.add('hidden');
+    });
+    document.getElementById('genericModal').addEventListener('click', (e) => {
+      if (e.target.id === 'genericModal') {
+        document.getElementById('genericModal').classList.add('hidden');
+      }
+    });
+  }
+
+  _openModal(title, bodyHtml) {
+    document.getElementById('genericModalTitle').textContent = title;
+    document.getElementById('genericModalBody').innerHTML = bodyHtml;
+    document.getElementById('genericModal').classList.remove('hidden');
+  }
+
+  // ==================== 1. NOTES ICON MODULE ====================
   _bindReadEvents() {
     document.getElementById('chapterSearch').addEventListener('input', () => this._renderChapters());
+
+    document.getElementById('longbooksBackBtn').addEventListener('click', () => {
+      document.getElementById('read-longbooks-view').classList.add('hidden');
+      document.getElementById('read-chapters-view').classList.remove('hidden');
+    });
 
     document.getElementById('pdfBackBtn').addEventListener('click', () => {
       this.reader.destroy();
       this.currentChapterObj = null;
       document.getElementById('read-pdf-view').classList.add('hidden');
-      document.getElementById('read-chapters-view').classList.remove('hidden');
+      if (this.openedFromLongbooks) {
+        document.getElementById('read-longbooks-view').classList.remove('hidden');
+      } else {
+        document.getElementById('read-chapters-view').classList.remove('hidden');
+      }
       this._renderChapters();
       this._renderStarterChips();
     });
@@ -245,15 +408,36 @@ class ApmStudyHubApp {
       }
     });
 
+    document.getElementById('pdfChapterFormulasBtn').addEventListener('click', () => {
+      if (!this.currentChapterObj) return;
+      this._showChapterFormulasModal(this.currentChapterObj.chapter, this.currentChapterObj.title);
+    });
+
     document.querySelectorAll('#pdfDocSourceToggle button').forEach((btn) => {
       btn.addEventListener('click', () => {
         if (!this.currentChapterObj) return;
         const kind = btn.dataset.docKind;
         if (kind === this.currentDocKind) return;
-        this.currentDocKind = kind;
         this._openChapterPdf(this.currentChapterObj, 1, kind);
       });
     });
+  }
+
+  _showChapterFormulasModal(chNum, chTitle = '') {
+    const chFormulas = this.formulasData.formulas.filter((f) => f.chapter === chNum);
+    if (!chFormulas.length) return;
+    const html = chFormulas
+      .map(
+        (f) => `
+      <div class="formula-card">
+        <h3 class="formula-name">${escapeHtml(f.name)}</h3>
+        <div class="formula-expr">${escapeHtml(f.formula)}</div>
+        <div style="font-size:0.84rem;color:var(--ink-muted);"><strong>Measures:</strong> ${escapeHtml(f.measures)}</div>
+        <div style="font-size:0.82rem;color:var(--amber);"><strong>Exam Trap:</strong> ${escapeHtml(f.examPitfall)}</div>
+      </div>`
+      )
+      .join('');
+    this._openModal(`Chapter ${chNum} Formulas${chTitle ? ` — ${chTitle}` : ''}`, `<div style="display:flex;flex-direction:column;gap:12px;">${html}</div>`);
   }
 
   _renderChapters() {
@@ -264,16 +448,17 @@ class ApmStudyHubApp {
     if (this.lastRead && !query) {
       const ch = this.chapters.find((c) => c.chapter === this.lastRead.chapter);
       if (ch) {
+        const label = this.lastRead.kind === 'babi' ? 'Babi Notes' : 'Kaplan Study Text';
         contCard.classList.remove('hidden');
         contCard.innerHTML = `
           <div>
-            <div class="eyebrow">Continue Reading</div>
+            <div class="eyebrow">Continue Reading · ${label}</div>
             <strong>Chapter ${ch.chapter}: ${escapeHtml(ch.title)}</strong>
             <div class="chapter-objectives" style="padding:0;margin-top:2px;">Resume at page ${this.lastRead.page} of ${this.lastRead.total}</div>
           </div>
           <span class="pill-btn pill-btn-accent">Resume →</span>
         `;
-        contCard.onclick = () => this._openChapterPdf(ch, this.lastRead.page, this.lastRead.kind || 'study');
+        contCard.onclick = () => this._openChapterPdf(ch, this.lastRead.page, this.lastRead.kind || 'babi');
       }
     } else {
       contCard.classList.add('hidden');
@@ -285,20 +470,25 @@ class ApmStudyHubApp {
       return hay.includes(query);
     });
 
-    grid.innerHTML = filtered
+    const chaptersHtml = filtered
       .map((ch) => {
-        const prog = this.readProgress[ch.chapter];
-        const pct = prog ? Math.min(100, Math.round((prog.page / ch.pageCount) * 100)) : 0;
+        const chFormulasCount = this.formulasData.formulas.filter((f) => f.chapter === ch.chapter).length;
+        const prog = this.readProgress[`${ch.chapter}-babi`] || this.readProgress[`${ch.chapter}-study`];
+        const totalEst = ch.babiPdfUrl ? (prog?.total || ch.pageCount) : ch.pageCount;
+        const pct = prog ? Math.min(100, Math.round((prog.page / totalEst) * 100)) : 0;
         const objs = ch.objectives.slice(0, 2).map((o) => `<li>${escapeHtml(o)}</li>`).join('');
-        const babiBtn = ch.babiPdfUrl
-          ? `<button class="babi-chip" type="button" data-babi-ch="${ch.chapter}">Babi Notes</button>`
+        const babiBadge = ch.babiPdfUrl
+          ? `<span class="badge-pill badge-emerald">Babi First</span>`
+          : `<span class="badge-pill badge-slate">Kaplan Only</span>`;
+        const formulaChip = chFormulasCount
+          ? `<button class="babi-chip" type="button" data-ch-formulas="${ch.chapter}">${chFormulasCount} Formulas</button>`
           : '';
         return `
           <article class="chapter-block" data-open-ch="${ch.chapter}" tabindex="0" role="button" aria-label="Open Chapter ${ch.chapter}: ${escapeHtml(ch.title)}">
             <div>
               <div class="chapter-block-top">
                 <span class="chapter-num-badge">CH ${String(ch.chapter).padStart(2, '0')}</span>
-                <span class="syllabus-tag">${escapeHtml(ch.syllabusArea)}</span>
+                ${babiBadge}
               </div>
               <h2 class="chapter-title" style="margin-top:10px;">${escapeHtml(ch.title)}</h2>
               <ul class="chapter-objectives" style="margin-top:8px;">${objs}</ul>
@@ -310,10 +500,10 @@ class ApmStudyHubApp {
                   : ''
               }
               <div class="chapter-block-foot">
-                <span>${ch.pageCount} pages · Book pp. ${ch.bookPageStart}–${ch.bookPageEnd}</span>
+                <span>${ch.babiPdfUrl ? 'Babi + Kaplan' : 'Kaplan'} · ${ch.pageCount} pp</span>
                 <div style="display:flex;align-items:center;gap:6px;">
-                  ${babiBtn}
-                  <strong style="color:var(--accent-deep);">${prog ? `p.${prog.page}/${ch.pageCount}` : 'Open →'}</strong>
+                  ${formulaChip}
+                  <strong style="color:var(--accent-deep);">${prog ? `p.${prog.page}` : 'Open →'}</strong>
                 </div>
               </div>
             </div>
@@ -322,40 +512,121 @@ class ApmStudyHubApp {
       })
       .join('');
 
+    const longbooksCard =
+      !query || 'longbooks study text exam kit questions answers pocket note'.includes(query)
+        ? `
+          <article class="chapter-block longbooks-block" id="openLongbooksCard" tabindex="0" role="button" aria-label="Open Longbooks library">
+            <div>
+              <div class="chapter-block-top">
+                <span class="chapter-num-badge">LIBRARY</span>
+                <span class="badge-pill badge-emerald">Full PDFs</span>
+              </div>
+              <h2 class="chapter-title" style="margin-top:10px;">Longbooks</h2>
+              <p class="section-desc" style="font-size:0.83rem;">Full Kaplan Study Text (528 pp.), Exam Kit Questions &amp; Answers, and Pocket Notes.</p>
+            </div>
+            <div class="chapter-block-foot">
+              <span>${LONGBOOKS.length} full books</span>
+              <strong style="color:var(--accent-deep);">Open Library →</strong>
+            </div>
+          </article>
+        `
+        : '';
+
+    grid.innerHTML = chaptersHtml + longbooksCard;
+
     grid.querySelectorAll('[data-open-ch]').forEach((card) => {
       const chNum = Number(card.dataset.openCh);
       const chObj = this.chapters.find((c) => c.chapter === chNum);
+      const defaultKind = chObj?.babiPdfUrl ? 'babi' : 'study';
+      const openHandler = () => {
+        const savedPage = this.readProgress[`${chNum}-${defaultKind}`]?.page || 1;
+        this._openChapterPdf(chObj, savedPage, defaultKind);
+      };
       card.addEventListener('click', (e) => {
-        if (e.target.closest('[data-babi-ch]')) return;
-        const savedPage = this.readProgress[chNum]?.page || 1;
-        this._openChapterPdf(chObj, savedPage, 'study');
+        if (e.target.closest('[data-ch-formulas]')) return;
+        openHandler();
       });
       card.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
-          const savedPage = this.readProgress[chNum]?.page || 1;
-          this._openChapterPdf(chObj, savedPage, 'study');
+          openHandler();
         }
       });
     });
 
-    grid.querySelectorAll('[data-babi-ch]').forEach((btn) => {
+    grid.querySelectorAll('[data-ch-formulas]').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
-        const chNum = Number(btn.dataset.babiCh);
+        const chNum = Number(btn.dataset.chFormulas);
         const chObj = this.chapters.find((c) => c.chapter === chNum);
-        if (chObj?.babiPdfUrl) this._openChapterPdf(chObj, 1, 'babi');
+        this._showChapterFormulasModal(chNum, chObj?.title || '');
+      });
+    });
+
+    const lbCard = document.getElementById('openLongbooksCard');
+    if (lbCard) {
+      lbCard.addEventListener('click', () => {
+        document.getElementById('read-chapters-view').classList.add('hidden');
+        document.getElementById('read-longbooks-view').classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+  }
+
+  _renderLongbooks() {
+    const grid = document.getElementById('longbooksGrid');
+    grid.innerHTML = LONGBOOKS.map(
+      (lb) => `
+      <article class="chapter-block" data-longbook-id="${lb.id}" tabindex="0" role="button">
+        <div>
+          <div class="chapter-block-top">
+            <span class="chapter-num-badge">${escapeHtml(lb.tag)}</span>
+          </div>
+          <h2 class="chapter-title" style="margin-top:10px;">${escapeHtml(lb.title)}</h2>
+          <p class="section-desc" style="font-size:0.83rem;">${escapeHtml(lb.meta)}</p>
+        </div>
+        <div class="chapter-block-foot">
+          <span>Full PDF</span>
+          <strong style="color:var(--accent-deep);">Read →</strong>
+        </div>
+      </article>`
+    ).join('');
+
+    grid.querySelectorAll('[data-longbook-id]').forEach((card) => {
+      card.addEventListener('click', () => {
+        const lb = LONGBOOKS.find((x) => x.id === card.dataset.longbookId);
+        if (lb) this._openLongbookPdf(lb);
       });
     });
   }
 
-  _openChapterPdf(chapterObj, page = 1, kind = 'study') {
+  _openLongbookPdf(lb) {
+    this.currentChapterObj = null;
+    this.currentDocKind = 'longbook';
+    this.openedFromLongbooks = true;
+
+    document.getElementById('read-longbooks-view').classList.add('hidden');
+    document.getElementById('read-pdf-view').classList.remove('hidden');
+    document.getElementById('pdfBackLabel').textContent = 'Longbooks';
+    document.getElementById('pdfDocTitle').textContent = lb.title;
+    document.getElementById('pdfExternalLink').href = encodeURI(lb.url);
+    document.getElementById('pdfDocSourceToggle').classList.add('hidden');
+    document.getElementById('pdfChapterFormulasBtn').classList.add('hidden');
+
+    this.reader.load(lb.url, 1);
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+
+  _openChapterPdf(chapterObj, page = 1, kind = 'babi') {
     this.currentChapterObj = chapterObj;
+    this.openedFromLongbooks = false;
     this.currentDocKind = kind === 'babi' && chapterObj.babiPdfUrl ? 'babi' : 'study';
 
     const targetUrl = this.currentDocKind === 'babi' ? chapterObj.babiPdfUrl : chapterObj.pdfUrl;
     document.getElementById('read-chapters-view').classList.add('hidden');
+    document.getElementById('read-longbooks-view').classList.add('hidden');
     document.getElementById('read-pdf-view').classList.remove('hidden');
+    document.getElementById('pdfBackLabel').textContent = 'Chapters';
 
     document.getElementById('pdfDocTitle').textContent = `Ch ${chapterObj.chapter}: ${chapterObj.title}`;
     document.getElementById('pdfExternalLink').href = encodeURI(targetUrl);
@@ -370,13 +641,39 @@ class ApmStudyHubApp {
       toggleWrap.classList.add('hidden');
     }
 
+    const chFormulas = this.formulasData.formulas.filter((f) => f.chapter === chapterObj.chapter);
+    const fBtn = document.getElementById('pdfChapterFormulasBtn');
+    if (chFormulas.length) {
+      fBtn.classList.remove('hidden');
+      fBtn.querySelector('span').textContent = `Formulas (${chFormulas.length})`;
+    } else {
+      fBtn.classList.add('hidden');
+    }
+
     this._renderStarterChips();
     this.reader.load(targetUrl, page);
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
 
-  // ==================== WRITE MODULE ====================
-  _bindWriteEvents() {
+  // ==================== 2. BRAIN ICON MODULE (RAPID + CBE) ====================
+  _bindExamsEvents() {
+    document.querySelectorAll('[data-exam-mode]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        this.activeExamMode = btn.dataset.examMode;
+        document.querySelectorAll('[data-exam-mode]').forEach((b) => {
+          const active = b.dataset.examMode === this.activeExamMode;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-selected', String(active));
+        });
+        document.getElementById('exam-panel-rapid').classList.toggle('active', this.activeExamMode === 'rapid');
+        document.getElementById('exam-panel-cbe').classList.toggle('active', this.activeExamMode === 'cbe');
+        if (this.activeExamMode === 'cbe' && !this.cbeTimerRunning) {
+          this._startCbeTimer();
+        }
+      });
+    });
+
+    // Rapid bindings
     document.getElementById('newQuizBtn').addEventListener('click', () => this._startNewQuizSession());
     document.getElementById('writeChapterFilter').addEventListener('change', () => this._startNewQuizSession());
     document.getElementById('validateAllBtn').addEventListener('click', () => this._validateAllQuestions());
@@ -389,13 +686,11 @@ class ApmStudyHubApp {
       const ch = Number(filterVal);
       pool = this.questions.filter((q) => q.chapter === ch);
       if (pool.length < 10) {
-        // Fill remaining slots with closely related questions if a single chapter has fewer than 10 items
         const extras = shuffleArray(this.questions.filter((q) => q.chapter !== ch));
         pool = [...pool, ...extras.slice(0, 10 - pool.length)];
       }
     }
 
-    // Balanced random 10 across formats whenever full pool is used
     let picked = [];
     if (filterVal === 'all') {
       const byType = {
@@ -494,7 +789,6 @@ class ApmStudyHubApp {
       })
       .join('');
 
-    // Bind input tracking
     container.querySelectorAll('[data-qid]').forEach((el) => {
       const qid = el.dataset.qid;
       const qtype = el.dataset.qtype;
@@ -599,10 +893,495 @@ class ApmStudyHubApp {
     }
   }
 
-  // ==================== THINK MODULE ====================
+  // ==================== 2B. CBE EXAM WORKSPACE ====================
+  _initCbeModule() {
+    const sel = document.getElementById('cbeCaseSelect');
+    sel.innerHTML = this.cbeCases
+      .map((c) => `<option value="${c.id}">Q${c.number} · ${escapeHtml(c.title)} (${c.section} · ${c.totalMarks}m)</option>`)
+      .join('');
+
+    sel.addEventListener('change', () => {
+      const picked = this.cbeCases.find((c) => c.id === sel.value);
+      if (picked) this._loadCbeCase(picked);
+    });
+
+    document.getElementById('cbeRandomBtn').addEventListener('click', () => {
+      const picked = this.cbeCases[Math.floor(Math.random() * this.cbeCases.length)];
+      if (picked) {
+        sel.value = picked.id;
+        this._loadCbeCase(picked);
+      }
+    });
+
+    document.getElementById('cbeResetBtn').addEventListener('click', () => {
+      if (!this.currentCbeCase) return;
+      delete this.cbeDrafts[this.currentCbeCase.id];
+      localStorage.setItem(STORAGE.cbeDrafts, JSON.stringify(this.cbeDrafts));
+      this.cbeSecondsRemaining = 3 * 3600;
+      this._updateCbeTimerDisplay();
+      this._renderCbeWorkspace();
+    });
+
+    document.getElementById('cbeTimerBtn').addEventListener('click', () => {
+      if (this.cbeTimerRunning) {
+        clearInterval(this.cbeTimerInterval);
+        this.cbeTimerRunning = false;
+      } else {
+        this._startCbeTimer();
+      }
+    });
+
+    document.getElementById('cbeReqBtn').addEventListener('click', () => this._openCbeTab('req'));
+    document.getElementById('cbeWordBtn').addEventListener('click', () => this._openCbeTab('word'));
+    document.getElementById('cbeSheetBtn').addEventListener('click', () => this._openCbeTab('sheet'));
+
+    document.getElementById('cbeCloseAllBtn').addEventListener('click', () => {
+      this.cbeSplitMode = false;
+      document.getElementById('cbeSplitToggleBtn').textContent = 'Split View: Off';
+      this._openCbeTab('overview');
+    });
+
+    document.getElementById('cbeSplitToggleBtn').addEventListener('click', () => {
+      this.cbeSplitMode = !this.cbeSplitMode;
+      document.getElementById('cbeSplitToggleBtn').textContent = `Split View: ${this.cbeSplitMode ? 'On' : 'Off'}`;
+      this._renderCbeStage();
+    });
+
+    const openFormulaSheet = () => {
+      const itemsHtml = this.formulasData.formulas
+        .map(
+          (f) => `
+        <div style="padding:8px 10px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+          <strong>${escapeHtml(f.name)} <small style="color:var(--ink-subtle)">(Ch ${f.chapter})</small></strong>
+          <code style="font-family:var(--font-mono);color:var(--accent-deep);">${escapeHtml(f.formula)}</code>
+        </div>`
+        )
+        .join('');
+      this._openModal('ACCA APM Master Formulae Sheet', itemsHtml);
+    };
+
+    document.getElementById('cbeFormulaSheetBtn').addEventListener('click', openFormulaSheet);
+    document.getElementById('cbeBottomFormulaBtn').addEventListener('click', openFormulaSheet);
+
+    document.getElementById('cbeScratchBtn').addEventListener('click', () => {
+      const draft = this._getCbeDraft();
+      this._openModal(
+        'CBE Scratch Pad',
+        `<p class="section-desc" style="margin-bottom:10px;">Rough notes (saved locally, not submitted for marking):</p>
+         <textarea id="cbeScratchArea" rows="10" class="quiz-textarea" placeholder="Plan headings, CSF links, rough calculations...">${escapeHtml(draft.scratch || '')}</textarea>`
+      );
+      document.getElementById('cbeScratchArea').addEventListener('input', (e) => {
+        draft.scratch = e.target.value;
+        this._saveCbeDrafts();
+      });
+    });
+
+    document.getElementById('cbeCalcBtn').addEventListener('click', () => this._openCalculatorModal());
+
+    const checkOfficialAnswer = () => {
+      if (!this.currentCbeCase) return;
+      this._openModal(
+        `Official Answer — Q${this.currentCbeCase.number}: ${this.currentCbeCase.title}`,
+        `<div class="cbe-doc-content">${renderMarkdownRich(this.currentCbeCase.officialAnswerMd)}</div>`
+      );
+    };
+    document.getElementById('cbeCheckAnsBtn').addEventListener('click', checkOfficialAnswer);
+    document.getElementById('cbeBottomCheckBtn').addEventListener('click', checkOfficialAnswer);
+
+    const endAndValidate = () => this._endAndValidateCbeExam();
+    document.getElementById('cbeEndExamBtn').addEventListener('click', endAndValidate);
+    document.getElementById('cbeBottomEndBtn').addEventListener('click', endAndValidate);
+
+    if (this.cbeCases.length) {
+      this._loadCbeCase(this.cbeCases[0]);
+    }
+  }
+
+  _startCbeTimer() {
+    if (this.cbeTimerInterval) clearInterval(this.cbeTimerInterval);
+    this.cbeTimerRunning = true;
+    this.cbeTimerInterval = setInterval(() => {
+      if (this.cbeSecondsRemaining > 0) {
+        this.cbeSecondsRemaining--;
+        this._updateCbeTimerDisplay();
+      }
+    }, 1000);
+  }
+
+  _updateCbeTimerDisplay() {
+    const s = this.cbeSecondsRemaining;
+    const h = String(Math.floor(s / 3600)).padStart(2, '0');
+    const m = String(Math.floor((s % 3600) / 60)).padStart(2, '0');
+    const sec = String(s % 60).padStart(2, '0');
+    document.getElementById('cbeTimerText').textContent = `${h}:${m}:${sec}`;
+  }
+
+  _getCbeDraft() {
+    const id = this.currentCbeCase?.id || 'default';
+    if (!this.cbeDrafts[id]) {
+      this.cbeDrafts[id] = { word: '', sheet: {}, scratch: '' };
+    }
+    return this.cbeDrafts[id];
+  }
+
+  _saveCbeDrafts() {
+    localStorage.setItem(STORAGE.cbeDrafts, JSON.stringify(this.cbeDrafts));
+  }
+
+  _loadCbeCase(cbeCase) {
+    this.currentCbeCase = cbeCase;
+    this.cbeActiveTab = 'overview';
+    this.cbeSplitLeftTab = cbeCase.exhibits[0]?.id || 'req';
+    this.cbeSplitRightTab = 'word';
+
+    document.getElementById('cbeCaseTitleBar').textContent = `APM CBE Exam · Q${cbeCase.number} ${cbeCase.title}`;
+    document.getElementById('cbeReqLabel').textContent = `Requirements (${cbeCase.totalMarks} marks)`;
+    this._renderCbeWorkspace();
+  }
+
+  _openCbeTab(tabId) {
+    this.cbeActiveTab = tabId;
+    if (this.cbeSplitMode) {
+      if (tabId === 'word' || tabId === 'sheet') this.cbeSplitRightTab = tabId;
+      else if (tabId !== 'overview') this.cbeSplitLeftTab = tabId;
+    }
+    this._renderCbeWorkspace();
+  }
+
+  _renderCbeWorkspace() {
+    const c = this.currentCbeCase;
+    if (!c) return;
+
+    const exList = document.getElementById('cbeExhibitsList');
+    exList.innerHTML = c.exhibits
+      .map(
+        (ex) => `
+      <button type="button" class="cbe-rail-item ${this.cbeActiveTab === ex.id ? 'active' : ''}" data-cbe-ex="${ex.id}">
+        <span class="cbe-item-icon">▤</span>
+        <span>${escapeHtml(ex.title)}</span>
+      </button>`
+      )
+      .join('');
+
+    exList.querySelectorAll('[data-cbe-ex]').forEach((btn) => {
+      btn.addEventListener('click', () => this._openCbeTab(btn.dataset.cbeEx));
+    });
+
+    document.getElementById('cbeReqBtn').classList.toggle('active', this.cbeActiveTab === 'req');
+    document.getElementById('cbeWordBtn').classList.toggle('active', this.cbeActiveTab === 'word');
+    document.getElementById('cbeSheetBtn').classList.toggle('active', this.cbeActiveTab === 'sheet');
+
+    this._renderCbeStage();
+  }
+
+  _renderCbeStage() {
+    const stage = document.getElementById('cbeStage');
+    const p1 = document.getElementById('cbePrimaryPane');
+    const p2 = document.getElementById('cbeSecondaryPane');
+
+    if (this.cbeSplitMode) {
+      stage.classList.add('split');
+      p2.classList.remove('hidden');
+      this._renderCbePaneContent(p1, this.cbeSplitLeftTab);
+      this._renderCbePaneContent(p2, this.cbeSplitRightTab);
+    } else {
+      stage.classList.remove('split');
+      p2.classList.add('hidden');
+      this._renderCbePaneContent(p1, this.cbeActiveTab);
+    }
+  }
+
+  _renderCbePaneContent(paneEl, tabId) {
+    const c = this.currentCbeCase;
+    if (!c) return;
+
+    if (tabId === 'overview') {
+      const listHtml = c.exhibits
+        .map((ex, i) => `<li><strong>${escapeHtml(ex.title)}</strong></li>`)
+        .join('');
+      paneEl.innerHTML = `
+        <div class="cbe-doc-content">
+          <p>The following exhibits, available on the left-hand side of the screen, provide information relevant to the question:</p>
+          <ol style="padding-left:20px;">${listHtml}</ol>
+          <p>This information should be used to answer the question <strong>Requirements (${c.totalMarks} marks)</strong> within your chosen response option(s): <strong>Word Processor</strong> or <strong>Spreadsheet</strong>.</p>
+          <div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:8px;">
+            <button class="pill-btn pill-btn-accent" type="button" data-quick-open="ex-1">Open Exhibit 1</button>
+            <button class="pill-btn" type="button" data-quick-open="req">View Requirements</button>
+            <button class="pill-btn pill-btn-emerald" type="button" data-quick-open="word">Open Word Processor</button>
+          </div>
+        </div>
+      `;
+      paneEl.querySelectorAll('[data-quick-open]').forEach((b) => {
+        b.addEventListener('click', () => this._openCbeTab(b.dataset.quickOpen));
+      });
+      return;
+    }
+
+    if (tabId === 'req') {
+      paneEl.innerHTML = `
+        <div class="cbe-doc-header">
+          <strong>Requirements (${c.totalMarks} marks)</strong>
+          <button class="pill-btn-mini" type="button" id="cbeQuickWordBtn">Go to Word Processor →</button>
+        </div>
+        <div class="cbe-doc-content">${renderMarkdownRich(c.requirementsMd)}</div>
+      `;
+      paneEl.querySelector('#cbeQuickWordBtn')?.addEventListener('click', () => this._openCbeTab('word'));
+      return;
+    }
+
+    if (tabId === 'word') {
+      const draft = this._getCbeDraft();
+      const words = draft.word?.trim() ? draft.word.trim().split(/\s+/).length : 0;
+      paneEl.innerHTML = `
+        <div class="cbe-doc-header">
+          <strong>Word Processor — Response</strong>
+          <span class="word-count" id="cbeWordCount">${words} words</span>
+        </div>
+        <div class="cbe-wp-toolbar">
+          <button type="button" class="cbe-tool-btn" data-wp-insert="To: CEO\nFrom: A Management Accountant\nDate: 1 September 20X5\nSubject: ">Insert Report Header</button>
+          <button type="button" class="cbe-tool-btn" data-wp-insert="\n### Heading\n">Heading</button>
+          <button type="button" class="cbe-tool-btn" data-wp-insert="\n- ">• Bullet</button>
+        </div>
+        <textarea id="cbeWordEditor" class="cbe-wp-editor" placeholder="Write your short or full report answer here...">${escapeHtml(draft.word || '')}</textarea>
+      `;
+      const editor = paneEl.querySelector('#cbeWordEditor');
+      const wc = paneEl.querySelector('#cbeWordCount');
+      editor.addEventListener('input', () => {
+        draft.word = editor.value;
+        this._saveCbeDrafts();
+        const cnt = editor.value.trim() ? editor.value.trim().split(/\s+/).length : 0;
+        wc.textContent = `${cnt} words`;
+      });
+      paneEl.querySelectorAll('[data-wp-insert]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const snippet = btn.dataset.wpInsert;
+          const pos = editor.selectionStart || editor.value.length;
+          editor.value = editor.value.slice(0, pos) + snippet + editor.value.slice(pos);
+          editor.dispatchEvent(new Event('input'));
+          editor.focus();
+        });
+      });
+      return;
+    }
+
+    if (tabId === 'sheet') {
+      this._renderCbeSpreadsheet(paneEl);
+      return;
+    }
+
+    const ex = c.exhibits.find((e) => e.id === tabId);
+    if (ex) {
+      paneEl.innerHTML = `
+        <div class="cbe-doc-header">
+          <strong>Exhibit ${escapeHtml(ex.title)}</strong>
+        </div>
+        <div class="cbe-doc-content">${renderMarkdownRich(ex.contentMd)}</div>
+      `;
+    }
+  }
+
+  _evalSheetCell(raw, sheetMap, visited = new Set()) {
+    if (raw === undefined || raw === null) return '';
+    const str = String(raw).trim();
+    if (!str.startsWith('=')) return str;
+
+    let expr = str.slice(1).trim();
+    const getCellNum = (ref) => {
+      if (visited.has(ref)) return 0;
+      visited.add(ref);
+      const val = this._evalSheetCell(sheetMap[ref] ?? '', sheetMap, visited);
+      const n = parseFloat(val);
+      return Number.isFinite(n) ? n : 0;
+    };
+
+    const expandRange = (a, b) => {
+      const c1 = a.charCodeAt(0);
+      const r1 = parseInt(a.slice(1), 10);
+      const c2 = b.charCodeAt(0);
+      const r2 = parseInt(b.slice(1), 10);
+      const vals = [];
+      for (let r = Math.min(r1, r2); r <= Math.max(r1, r2); r++) {
+        for (let c = Math.min(c1, c2); c <= Math.max(c1, c2); c++) {
+          vals.push(getCellNum(`${String.fromCharCode(c)}${r}`));
+        }
+      }
+      return vals;
+    };
+
+    try {
+      expr = expr.replace(/SUM\(([A-F]\d+):([A-F]\d+)\)/gi, (_, a, b) => {
+        const vals = expandRange(a.toUpperCase(), b.toUpperCase());
+        return String(vals.reduce((s, x) => s + x, 0));
+      });
+      expr = expr.replace(/AVERAGE\(([A-F]\d+):([A-F]\d+)\)/gi, (_, a, b) => {
+        const vals = expandRange(a.toUpperCase(), b.toUpperCase());
+        return String(vals.length ? vals.reduce((s, x) => s + x, 0) / vals.length : 0);
+      });
+      expr = expr.replace(/NPV\(([^,]+),\s*([A-F]\d+):([A-F]\d+)\)/gi, (_, rateRaw, a, b) => {
+        const r = parseFloat(rateRaw);
+        const vals = expandRange(a.toUpperCase(), b.toUpperCase());
+        if (!Number.isFinite(r)) return '0';
+        const npv = vals.reduce((acc, cf, i) => acc + cf / Math.pow(1 + r, i + 1), 0);
+        return String(npv);
+      });
+      expr = expr.replace(/\b([A-F]\d+)\b/gi, (_, ref) => String(getCellNum(ref.toUpperCase())));
+      if (!/^[0-9+\-*/().\s]+$/.test(expr)) return '#ERR';
+      const result = Function(`"use strict"; return (${expr});`)();
+      return Number.isFinite(result) ? String(Number(result.toFixed(4))) : '#ERR';
+    } catch {
+      return '#ERR';
+    }
+  }
+
+  _renderCbeSpreadsheet(paneEl) {
+    const draft = this._getCbeDraft();
+    const cols = ['A', 'B', 'C', 'D', 'E', 'F'];
+    const rows = 14;
+    const sheet = draft.sheet || (draft.sheet = {});
+
+    let headerHtml = '<tr><th></th>' + cols.map((c) => `<th>${c}</th>`).join('') + '</tr>';
+    let bodyHtml = '';
+    for (let r = 1; r <= rows; r++) {
+      bodyHtml += `<tr><th>${r}</th>`;
+      for (const c of cols) {
+        const ref = `${c}${r}`;
+        const rawVal = sheet[ref] ?? '';
+        const disp = String(rawVal).startsWith('=') ? this._evalSheetCell(rawVal, sheet) : rawVal;
+        bodyHtml += `<td><input class="cbe-sheet-input" data-cell="${ref}" value="${escapeHtml(disp)}" title="Cell ${ref}: ${escapeHtml(rawVal)}" /></td>`;
+      }
+      bodyHtml += '</tr>';
+    }
+
+    paneEl.innerHTML = `
+      <div class="cbe-doc-header">
+        <strong>Spreadsheet — Calculations</strong>
+        <span style="font-size:0.75rem;color:var(--ink-subtle);">Supports =SUM(A1:A5), =AVERAGE(...), =NPV(0.1, B1:B4), + - * /</span>
+      </div>
+      <div class="cbe-sheet-wrap">
+        <table class="cbe-sheet-table"><thead>${headerHtml}</thead><tbody>${bodyHtml}</tbody></table>
+      </div>
+    `;
+
+    paneEl.querySelectorAll('.cbe-sheet-input').forEach((inp) => {
+      const ref = inp.dataset.cell;
+      inp.addEventListener('focus', () => {
+        inp.value = sheet[ref] ?? '';
+      });
+      inp.addEventListener('blur', () => {
+        sheet[ref] = inp.value;
+        this._saveCbeDrafts();
+        // Refresh evaluated values across grid
+        paneEl.querySelectorAll('.cbe-sheet-input').forEach((cellInp) => {
+          const r = cellInp.dataset.cell;
+          const raw = sheet[r] ?? '';
+          cellInp.value = String(raw).startsWith('=') ? this._evalSheetCell(raw, sheet) : raw;
+          cellInp.title = `Cell ${r}: ${raw}`;
+        });
+      });
+    });
+  }
+
+  _openCalculatorModal() {
+    this.calcExpr = '';
+    const keys = ['7', '8', '9', '/', '4', '5', '6', '*', '1', '2', '3', '-', '0', '.', '=', '+', 'C', '(', ')', '⌫'];
+    const html = `
+      <div class="calc-display" id="calcDisplay">0</div>
+      <div class="calc-grid">
+        ${keys
+          .map((k) => {
+            const cls = k === '=' ? 'calc-btn eq' : ['/', '*', '-', '+'].includes(k) ? 'calc-btn op' : 'calc-btn';
+            return `<button type="button" class="${cls}" data-calc-key="${k}">${k}</button>`;
+          })
+          .join('')}
+      </div>
+    `;
+    this._openModal('CBE Calculator', html);
+    const disp = document.getElementById('calcDisplay');
+    document.querySelectorAll('[data-calc-key]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const k = btn.dataset.calcKey;
+        if (k === 'C') {
+          this.calcExpr = '';
+          disp.textContent = '0';
+        } else if (k === '⌫') {
+          this.calcExpr = this.calcExpr.slice(0, -1);
+          disp.textContent = this.calcExpr || '0';
+        } else if (k === '=') {
+          try {
+            if (!/^[0-9+\-*/().\s]+$/.test(this.calcExpr)) throw new Error();
+            const val = Function(`"use strict"; return (${this.calcExpr});`)();
+            this.calcExpr = String(Number(val.toFixed(6)));
+            disp.textContent = this.calcExpr;
+          } catch {
+            disp.textContent = 'Error';
+            this.calcExpr = '';
+          }
+        } else {
+          this.calcExpr += k;
+          disp.textContent = this.calcExpr;
+        }
+      });
+    });
+  }
+
+  async _endAndValidateCbeExam() {
+    if (!this.currentCbeCase) return;
+    const draft = this._getCbeDraft();
+    const sheetSummary = Object.entries(draft.sheet || {})
+      .filter(([, v]) => String(v).trim())
+      .map(([k, v]) => `${k}: ${String(v).startsWith('=') ? this._evalSheetCell(v, draft.sheet) : v}`)
+      .join(' | ');
+
+    this._openModal('Evaluating Exam Response...', `<div class="pdf-loading"><div class="spinner"></div><span>AI Examiner reviewing your response against ${escapeHtml(this.currentCbeCase.title)}...</span></div>`);
+
+    const res = await this.ai.validateCbeExam(this.currentCbeCase, draft.word || '', sheetSummary);
+    const matchedHtml = res.matchedPoints?.length
+      ? `<ul class="rubric-list">${res.matchedPoints.map((p) => `<li>✓ ${escapeHtml(p)}</li>`).join('')}</ul>`
+      : '';
+    const missedHtml = res.missedPoints?.length
+      ? `<ul class="rubric-list">${res.missedPoints.map((p) => `<li>○ ${escapeHtml(p)}</li>`).join('')}</ul>`
+      : '';
+
+    this._openModal(
+      `Examiner Feedback — Q${this.currentCbeCase.number} ${this.currentCbeCase.title}`,
+      `
+      <div class="validation-box ${res.status}" style="margin-top:0;">
+        <div class="validation-head">
+          <span>${escapeHtml(res.verdict)}</span>
+          <span>${res.scorePct}%</span>
+        </div>
+        <p>${escapeHtml(res.feedback)}</p>
+        ${matchedHtml}
+        ${missedHtml}
+        ${res.professionalNote ? `<div class="explain-box pitfall" style="margin-top:10px;"><h4>Professional Skills Feedback</h4><div>${escapeHtml(res.professionalNote)}</div></div>` : ''}
+      </div>
+      <div style="margin-top:14px;display:flex;justify-content:flex-end;">
+        <button class="btn-primary" type="button" id="cbeOpenOfficialFromResult">View Full Official Exam Kit Answer →</button>
+      </div>
+      `
+    );
+
+    document.getElementById('cbeOpenOfficialFromResult')?.addEventListener('click', () => {
+      this._openModal(
+        `Official Answer — Q${this.currentCbeCase.number}: ${this.currentCbeCase.title}`,
+        `<div class="cbe-doc-content">${renderMarkdownRich(this.currentCbeCase.officialAnswerMd)}</div>`
+      );
+    });
+  }
+
+  // ==================== 3. EYES ICON MODULE ====================
   _bindThinkEvents() {
     document.querySelectorAll('[data-think-tab]').forEach((tab) => {
       tab.addEventListener('click', () => this.switchThinkTab(tab.dataset.thinkTab));
+    });
+
+    document.getElementById('eyesScopeFilter').addEventListener('change', (e) => {
+      this.eyesScope = e.target.value;
+      this._initFlashcardDeck();
+      this._renderFlowcharts();
+      this._renderAudioTrackList();
+      this._renderFormulas();
+      this._renderExplanations();
     });
 
     // Flashcards
@@ -626,7 +1405,6 @@ class ApmStudyHubApp {
       this.fcIndex = 0;
       this._renderFlashcard();
     });
-    document.getElementById('fcChapterFilter').addEventListener('change', () => this._initFlashcardDeck());
     document.getElementById('fcUnmasteredOnly').addEventListener('change', () => this._initFlashcardDeck());
 
     document.getElementById('fcKnowBtn').addEventListener('click', () => {
@@ -647,22 +1425,26 @@ class ApmStudyHubApp {
       this._moveFlashcard(1);
     });
 
-    // Formulas
+    // Audiobooks
+    document.getElementById('audioPlayBtn').addEventListener('click', () => this._toggleAudioPlay());
+    document.getElementById('audioStopBtn').addEventListener('click', () => this._stopAudio());
+    document.getElementById('audioPrevBtn').addEventListener('click', () => this._stepAudioTrack(-1));
+    document.getElementById('audioNextBtn').addEventListener('click', () => this._stepAudioTrack(1));
+    document.getElementById('audioSpeed').addEventListener('change', () => {
+      if (this.isSpeaking) {
+        this._stopAudio();
+        this._playCurrentAudioTrack();
+      }
+    });
+
+    // Formulas & Explanations
     document.getElementById('formulaSearch').addEventListener('input', () => this._renderFormulas());
-    document.getElementById('formulaChapterFilter').addEventListener('change', () => this._renderFormulas());
     document.getElementById('toggleVarianceSheetBtn').addEventListener('click', () => {
       const el = document.getElementById('quickVarianceCard');
       el.classList.toggle('hidden');
       if (!el.classList.contains('hidden')) this._renderQuickVarianceSheet();
     });
-
-    // Discussions
-    document.getElementById('discChapterFilter').addEventListener('change', () => this._renderDiscussions());
-    document.getElementById('randomDiscBtn').addEventListener('click', () => this._pickRandomDiscussion());
-
-    // Explanations
     document.getElementById('explainSearch').addEventListener('input', () => this._renderExplanations());
-    document.getElementById('explainChapterFilter').addEventListener('change', () => this._renderExplanations());
   }
 
   switchThinkTab(tabName) {
@@ -678,7 +1460,7 @@ class ApmStudyHubApp {
   }
 
   _initFlashcardDeck() {
-    const chVal = document.getElementById('fcChapterFilter').value;
+    const chVal = this.eyesScope;
     const unmasteredOnly = document.getElementById('fcUnmasteredOnly').checked;
     this.fcDeck = this.flashcards.filter((fc) => {
       if (chVal !== 'all' && fc.chapter !== Number(chVal)) return false;
@@ -707,8 +1489,8 @@ class ApmStudyHubApp {
     if (!this.fcDeck.length) {
       document.getElementById('fcChapterBadge').textContent = 'Complete';
       document.getElementById('fcIndexLabel').textContent = '0 / 0';
-      document.getElementById('fcTerm').textContent = 'All cards in this filter are mastered!';
-      document.getElementById('fcHint').textContent = 'Uncheck "Review Only" or pick another chapter.';
+      document.getElementById('fcTerm').textContent = 'No flashcards in this selection';
+      document.getElementById('fcHint').textContent = 'Switch scope to Whole APM or uncheck Review Only.';
       document.getElementById('fcDefinition').textContent = '';
       document.getElementById('fcSource').textContent = '';
       return;
@@ -724,9 +1506,166 @@ class ApmStudyHubApp {
     document.getElementById('fcSource').textContent = fc.source;
   }
 
+  _renderFlowcharts() {
+    const scope = this.eyesScope;
+    const list = this.flowcharts.filter((fc) => scope === 'all' || fc.chapter === Number(scope));
+    const container = document.getElementById('flowchartsContainer');
+
+    container.innerHTML = list
+      .map((fc) => {
+        const chObj = this.chapters.find((c) => c.chapter === fc.chapter);
+        const secHtml = fc.sections
+          .map(
+            (sec) => `
+          <div class="fc-node-sec">
+            <div class="fc-node-title">${escapeHtml(sec.title)}</div>
+            <div class="fc-branches">
+              ${sec.branches
+                .map(
+                  (br) => `
+                <div class="fc-branch-card">
+                  <div class="fc-branch-label">${escapeHtml(br.label)}</div>
+                  ${br.points?.length ? `<ul class="fc-branch-points">${br.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}</ul>` : ''}
+                </div>`
+                )
+                .join('')}
+            </div>
+          </div>`
+          )
+          .join('');
+
+        return `
+        <article class="flowchart-chapter-card">
+          <div class="chapter-block-top">
+            <span class="chapter-num-badge">CH ${String(fc.chapter).padStart(2, '0')} FLOWCHART</span>
+            <span class="syllabus-tag">${escapeHtml(chObj?.syllabusArea || '')}</span>
+          </div>
+          <h3 class="chapter-title" style="margin-top:8px;">${escapeHtml(chObj?.title || `Chapter ${fc.chapter}`)}</h3>
+          <div class="fc-tree">${secHtml}</div>
+        </article>`;
+      })
+      .join('');
+  }
+
+  _initAudiobooks() {
+    this.audioTracks = this.chapters.map((ch) => {
+      const defs = this.flashcards.filter((f) => f.chapter === ch.chapter);
+      const fcChart = this.flowcharts.find((f) => f.chapter === ch.chapter);
+      const parts = [
+        `Chapter ${ch.chapter}: ${ch.title}.`,
+        ch.objectives.length ? `Key objectives: ${ch.objectives.join('. ')}.` : '',
+      ];
+      if (fcChart?.sections?.length) {
+        parts.push(`Core structure: ${fcChart.sections.map((s) => s.title).join(', ')}.`);
+      }
+      for (const d of defs) {
+        parts.push(`${d.term}: ${d.definition}`);
+      }
+      return {
+        chapter: ch.chapter,
+        title: `Chapter ${ch.chapter}: ${ch.title}`,
+        script: parts.filter(Boolean).join('\n\n'),
+      };
+    });
+    this._renderAudioTrackList();
+  }
+
+  _renderAudioTrackList() {
+    const scope = this.eyesScope;
+    const filtered = this.audioTracks.filter((t) => scope === 'all' || t.chapter === Number(scope));
+    if (filtered.length && !filtered.some((t) => t.chapter === this.audioTracks[this.audioTrackIdx]?.chapter)) {
+      this.audioTrackIdx = this.audioTracks.findIndex((t) => t.chapter === filtered[0].chapter);
+    }
+
+    const cur = this.audioTracks[this.audioTrackIdx];
+    if (cur) {
+      document.getElementById('audioTrackTitle').textContent = cur.title;
+      document.getElementById('audioTranscriptBox').innerHTML = escapeHtml(cur.script).replace(/\n\n/g, '<br/><br/>');
+    }
+
+    const listEl = document.getElementById('audioTrackList');
+    listEl.innerHTML = filtered
+      .map(
+        (t) => `
+      <button type="button" class="audio-track-item ${cur?.chapter === t.chapter ? 'active' : ''}" data-audio-ch="${t.chapter}">
+        <div>
+          <strong>${escapeHtml(t.title)}</strong>
+          <div style="font-size:0.76rem;color:var(--ink-subtle);margin-top:2px;">${Math.max(1, Math.round(t.script.split(/\s+/).length / 135))} min narration</div>
+        </div>
+        <span class="badge-pill">${cur?.chapter === t.chapter && this.isSpeaking ? 'Playing' : 'Listen'}</span>
+      </button>`
+      )
+      .join('');
+
+    listEl.querySelectorAll('[data-audio-ch]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const ch = Number(btn.dataset.audioCh);
+        this.audioTrackIdx = this.audioTracks.findIndex((t) => t.chapter === ch);
+        this._stopAudio();
+        this._playCurrentAudioTrack();
+      });
+    });
+  }
+
+  _toggleAudioPlay() {
+    if (!('speechSynthesis' in window)) {
+      document.getElementById('audioTrackStatus').textContent = 'Speech synthesis is not supported by this browser.';
+      return;
+    }
+    if (this.isSpeaking) {
+      this._stopAudio();
+    } else {
+      this._playCurrentAudioTrack();
+    }
+  }
+
+  _playCurrentAudioTrack() {
+    if (!('speechSynthesis' in window)) return;
+    const track = this.audioTracks[this.audioTrackIdx];
+    if (!track) return;
+
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(track.script);
+    utter.rate = parseFloat(document.getElementById('audioSpeed').value || '1');
+    utter.onstart = () => {
+      this.isSpeaking = true;
+      document.getElementById('audioPlayBtn').textContent = '⏸ Stop';
+      document.getElementById('audioTrackStatus').textContent = `Narrating ${track.title} at ${utter.rate}× speed...`;
+      this._renderAudioTrackList();
+    };
+    utter.onend = () => {
+      this.isSpeaking = false;
+      document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
+      document.getElementById('audioTrackStatus').textContent = 'Finished chapter track.';
+      this._renderAudioTrackList();
+    };
+    utter.onerror = () => {
+      this.isSpeaking = false;
+      document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
+    };
+
+    window.speechSynthesis.speak(utter);
+  }
+
+  _stopAudio() {
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    this.isSpeaking = false;
+    document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
+    document.getElementById('audioTrackStatus').textContent = 'Paused / Ready to narrate.';
+    this._renderAudioTrackList();
+  }
+
+  _stepAudioTrack(delta) {
+    if (!this.audioTracks.length) return;
+    this.audioTrackIdx = (this.audioTrackIdx + delta + this.audioTracks.length) % this.audioTracks.length;
+    const wasPlaying = this.isSpeaking;
+    this._stopAudio();
+    if (wasPlaying) this._playCurrentAudioTrack();
+  }
+
   _renderFormulas() {
     const q = document.getElementById('formulaSearch').value.trim().toLowerCase();
-    const chFilter = document.getElementById('formulaChapterFilter').value;
+    const chFilter = this.eyesScope;
     const list = this.formulasData.formulas.filter((f) => {
       if (chFilter !== 'all' && f.chapter !== Number(chFilter)) return false;
       if (!q) return true;
@@ -734,6 +1673,11 @@ class ApmStudyHubApp {
     });
 
     const container = document.getElementById('formulasContainer');
+    if (!list.length) {
+      container.innerHTML = `<div class="quiz-card">No formulas mapped to this chapter filter. Switch scope to <strong>Whole APM</strong> to browse all 101 formulas.</div>`;
+      return;
+    }
+
     container.innerHTML = list
       .map(
         (f) => `
@@ -784,74 +1728,17 @@ class ApmStudyHubApp {
 
   jumpToExplanation(formulaId) {
     document.getElementById('explainSearch').value = '';
-    document.getElementById('explainChapterFilter').value = 'all';
     this._renderExplanations(formulaId);
     this.switchThinkTab('explanations');
     requestAnimationFrame(() => {
       const target = document.getElementById(`exp-${formulaId}`);
-      if (target) {
-        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-    });
-  }
-
-  _renderDiscussions(highlightId = null) {
-    const chVal = document.getElementById('discChapterFilter').value;
-    const list = this.discussions.filter((d) => chVal === 'all' || d.chapter === Number(chVal));
-    const container = document.getElementById('discussionsContainer');
-
-    container.innerHTML = list
-      .map((d) => {
-        const steps = d.maThinking.map((s) => `<li>${escapeHtml(s)}</li>`).join('');
-        const isOpen = highlightId === d.id;
-        return `
-        <article class="discussion-card ${isOpen ? 'highlighted' : ''}" id="disc-${d.id}">
-          <div class="quiz-tags">
-            <span class="badge-pill">Ch ${d.chapter}</span>
-            <span class="badge-pill badge-slate">${escapeHtml(d.topic)}</span>
-          </div>
-          <h3 class="chapter-title" style="margin-top:10px;">${escapeHtml(d.title)}</h3>
-          <div class="case-scenario">${escapeHtml(d.scenario)}</div>
-          <div class="case-prompt">${escapeHtml(d.promptQuestion)}</div>
-          <textarea rows="2" class="quiz-textarea" placeholder="Jot down your management accountant angle before revealing..."></textarea>
-          <div class="quiz-actions">
-            <span class="source-cite">${escapeHtml(d.source)}</span>
-            <button class="pill-btn pill-btn-emerald" type="button" data-toggle-disc="${d.id}">
-              ${isOpen ? 'Hide Thinking' : 'Reveal Management Accountant Thinking'}
-            </button>
-          </div>
-          <div class="ma-thinking ${isOpen ? '' : 'hidden'}" id="ma-${d.id}">
-            <strong>How a Management Accountant Thinks Through This:</strong>
-            <ol>${steps}</ol>
-            <div style="margin-top:8px;"><strong>Exam Takeaway:</strong> ${escapeHtml(d.keyTakeaway)}</div>
-          </div>
-        </article>`;
-      })
-      .join('');
-
-    container.querySelectorAll('[data-toggle-disc]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const id = btn.dataset.toggleDisc;
-        const box = document.getElementById(`ma-${id}`);
-        const hidden = box.classList.toggle('hidden');
-        btn.textContent = hidden ? 'Reveal Management Accountant Thinking' : 'Hide Thinking';
-      });
-    });
-  }
-
-  _pickRandomDiscussion() {
-    document.getElementById('discChapterFilter').value = 'all';
-    const picked = this.discussions[Math.floor(Math.random() * this.discussions.length)];
-    this._renderDiscussions(picked.id);
-    requestAnimationFrame(() => {
-      const el = document.getElementById(`disc-${picked.id}`);
-      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
     });
   }
 
   _renderExplanations(highlightId = null) {
     const q = document.getElementById('explainSearch').value.trim().toLowerCase();
-    const chFilter = document.getElementById('explainChapterFilter').value;
+    const chFilter = this.eyesScope;
     const list = this.formulasData.formulas.filter((f) => {
       if (chFilter !== 'all' && f.chapter !== Number(chFilter)) return false;
       if (!q) return true;
@@ -859,6 +1746,11 @@ class ApmStudyHubApp {
     });
 
     const container = document.getElementById('explanationsContainer');
+    if (!list.length) {
+      container.innerHTML = `<div class="quiz-card">No formula explanations for this chapter filter. Switch scope to <strong>Whole APM</strong>.</div>`;
+      return;
+    }
+
     container.innerHTML = list
       .map(
         (f) => `
@@ -986,7 +1878,7 @@ class ApmStudyHubApp {
         btn.className = 'cite-chip';
         btn.textContent = c.label;
         if (c.pdfUrl && c.chapter && (c.sourceType === 'study_text' || c.sourceType === 'babi')) {
-          btn.title = 'Jump to this page in Read viewer';
+          btn.title = 'Jump to this page in Notes reader';
           btn.addEventListener('click', () => {
             const chObj = this.chapters.find((x) => x.chapter === c.chapter);
             if (chObj) {
@@ -1048,11 +1940,14 @@ class ApmStudyHubApp {
       localStorage.removeItem(STORAGE.readProgress);
       localStorage.removeItem(STORAGE.fcMastered);
       localStorage.removeItem(STORAGE.lastRead);
+      localStorage.removeItem(STORAGE.cbeDrafts);
       this.readProgress = {};
       this.fcMastered = new Set();
       this.lastRead = null;
+      this.cbeDrafts = {};
       this._renderChapters();
       this._initFlashcardDeck();
+      this._renderCbeWorkspace();
       this._closeSettings();
     });
   }

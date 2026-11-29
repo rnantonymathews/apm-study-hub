@@ -1,4 +1,4 @@
-const CACHE_NAME = 'apm-study-hub-v1';
+const CACHE_NAME = 'apm-study-hub-v2';
 
 const APP_SHELL_URLS = [
   './',
@@ -19,6 +19,8 @@ const APP_SHELL_URLS = [
   './hub/data/flashcards.json',
   './hub/data/discussions.json',
   './hub/data/questions.json',
+  './hub/data/cbe-cases.json',
+  './hub/data/flowcharts.json',
 ];
 
 self.addEventListener('install', (event) => {

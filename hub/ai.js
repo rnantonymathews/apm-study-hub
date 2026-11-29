@@ -571,4 +571,105 @@ export class ApmAiEngine {
       source: question.source,
     };
   }
+
+  async validateCbeExam(cbeCase, wordText, spreadsheetText = '') {
+    const combined = `${wordText || ''}\n${spreadsheetText || ''}`.trim();
+    if (!combined) {
+      return {
+        status: 'fail',
+        scorePct: 0,
+        estimatedMarks: 0,
+        totalMarks: cbeCase.totalMarks || 50,
+        verdict: 'No Response Entered',
+        feedback: 'Write your answer in the Word Processor or Spreadsheet before ending the exam.',
+        matchedPoints: [],
+        missedPoints: ['Complete the exam requirements using the exhibits on the left.'],
+        professionalNote: 'Use a Report header (To/From/Date/Subject) and clear sub-headings for Professional Communication marks.',
+      };
+    }
+
+    if (this.hasLiveLlmConfigured()) {
+      try {
+        const systemPrompt =
+          'You are a Senior ACCA APM Examiner marking a CBE response strictly against the official Kaplan Exam Kit Answer & Marking Scheme. ' +
+          'Respond ONLY with valid JSON (no markdown fences): ' +
+          '{"status":"pass"|"partial"|"fail","scorePct":number(0-100),"estimatedMarks":number,"verdict":string,"feedback":string,"matchedPoints":string[],"missedPoints":string[],"professionalNote":string}';
+
+        const userPrompt =
+          `Case: ${cbeCase.title} (${cbeCase.totalMarks} marks)\n` +
+          `Requirements:\n${cbeCase.requirementsMd.slice(0, 1800)}\n\n` +
+          `Official Exam Kit Answer:\n${cbeCase.officialAnswerMd.slice(0, 5500)}\n\n` +
+          `Candidate Word Processor Answer:\n${(wordText || '').slice(0, 5000)}\n\n` +
+          `Candidate Spreadsheet Workings:\n${(spreadsheetText || '').slice(0, 1500)}`;
+
+        const raw = await this._callLlm('/api/ai/validate', systemPrompt, userPrompt);
+        const cleaned = raw.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
+        const parsed = JSON.parse(cleaned);
+        return {
+          status: parsed.status || (parsed.scorePct >= 50 ? 'pass' : parsed.scorePct >= 30 ? 'partial' : 'fail'),
+          scorePct: Math.max(0, Math.min(100, Number(parsed.scorePct) || 0)),
+          estimatedMarks: Number(parsed.estimatedMarks) || Math.round(((Number(parsed.scorePct) || 0) / 100) * (cbeCase.totalMarks || 50)),
+          totalMarks: cbeCase.totalMarks || 50,
+          verdict: parsed.verdict || `Examiner Estimate: ${parsed.scorePct || 0}%`,
+          feedback: parsed.feedback || '',
+          matchedPoints: Array.isArray(parsed.matchedPoints) ? parsed.matchedPoints : [],
+          missedPoints: Array.isArray(parsed.missedPoints) ? parsed.missedPoints : [],
+          professionalNote: parsed.professionalNote || '',
+        };
+      } catch (err) {
+        // Fall through to grounded rubric evaluation
+      }
+    }
+
+    // Grounded offline CBE rubric grader
+    const ansToks = new Set(tokenize(combined));
+    const officialHeadings = [];
+    for (const line of cbeCase.officialAnswerMd.split('\n')) {
+      const m = line.match(/^#{1,6}\s+\*\*(.+?)\*\*/);
+      if (m) {
+        const h = m[1].replace(/<[^>]+>/g, '').trim();
+        if (!/^(Report|Key answer tips|Tutorial note|ACCA marking scheme)/i.test(h) && h.length > 4 && h.length < 80) {
+          officialHeadings.push(h);
+        }
+      }
+    }
+    const targetTopics = officialHeadings.slice(0, 8);
+    const matchedPoints = [];
+    const missedPoints = [];
+    for (const topic of targetTopics) {
+      const tToks = tokenize(topic);
+      const hit = tToks.length > 0 && tToks.some((t) => ansToks.has(t));
+      if (hit) matchedPoints.push(`Addressed section: ${topic}`);
+      else missedPoints.push(`Check coverage of: ${topic}`);
+    }
+
+    const officialKeyTerms = [...new Set(tokenize(cbeCase.officialAnswerMd))].slice(0, 65);
+    let termHits = 0;
+    for (const t of officialKeyTerms) {
+      if (ansToks.has(t)) termHits++;
+    }
+    const conceptRatio = officialKeyTerms.length ? termHits / Math.min(30, officialKeyTerms.length) : 0;
+    const wordCount = combined.split(/\s+/).length;
+    const lengthFactor = Math.min(1, wordCount / (cbeCase.totalMarks >= 50 ? 280 : 140));
+    const hasReportFormat = /\b(to:|from:|subject:|report)\b/i.test(wordText || '');
+    const commBonus = hasReportFormat ? 8 : 0;
+
+    const scorePct = Math.min(96, Math.round(conceptRatio * 55 + lengthFactor * 37 + commBonus));
+    const estimatedMarks = Math.round((scorePct / 100) * (cbeCase.totalMarks || 50));
+    const status = scorePct >= 50 ? 'pass' : scorePct >= 30 ? 'partial' : 'fail';
+
+    return {
+      status,
+      scorePct,
+      estimatedMarks,
+      totalMarks: cbeCase.totalMarks || 50,
+      verdict: `Estimated ${estimatedMarks} / ${cbeCase.totalMarks || 50} marks (${scorePct}%)`,
+      feedback: `Evaluated ${wordCount} words${spreadsheetText ? ' + spreadsheet workings' : ''} against ${cbeCase.title} official marking areas.`,
+      matchedPoints,
+      missedPoints: missedPoints.slice(0, 5),
+      professionalNote: hasReportFormat
+        ? 'Good use of formal report formatting (To/From/Subject) for Communication marks.'
+        : 'Tip: Include a Report header (To / From / Date / Subject) and sub-headings to earn full Professional Communication marks.',
+    };
+  }
 }

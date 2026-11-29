@@ -39,7 +39,7 @@
         <button id="settingsBtn" class="pill-btn" type="button" aria-label="AI and App Settings">
           <span class="status-dot" id="aiStatusDot"></span>
           <span id="aiModeBadge">Grounded AI</span>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l-.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
         </button>
       </div>
     </div>
@@ -47,14 +47,14 @@
 
   <!-- Main Workspace -->
   <main class="main-shell" id="mainShell">
-    <!-- ==================== READ VIEW ==================== -->
+    <!-- ==================== 1. NOTES ICON VIEW (Chapters + Babi Default + Kaplan Toggle + Longbooks) ==================== -->
     <section id="view-read" class="view active" aria-labelledby="tab-read">
       <div id="read-chapters-view">
         <div class="section-hero">
           <div>
-            <p class="eyebrow">Kaplan Study Text 2026–27</p>
-            <h1 class="section-title">Read Chapters</h1>
-            <p class="section-desc">Tap any chapter block to open and read the full chapter PDF directly in-app.</p>
+            <p class="eyebrow">Babi Notes &amp; Kaplan Study Text</p>
+            <h1 class="section-title">Study Notes &amp; Longbooks</h1>
+            <p class="section-desc">Tap any chapter to open Babi's notes first, switch to Kaplan anytime, or open the Longbooks library.</p>
           </div>
           <div class="search-box">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
@@ -66,12 +66,25 @@
         <div id="chaptersGrid" class="chapters-grid" aria-live="polite"></div>
       </div>
 
+      <!-- Longbooks Subview -->
+      <div id="read-longbooks-view" class="hidden">
+        <div class="section-hero">
+          <div>
+            <button id="longbooksBackBtn" class="pill-btn" type="button" style="margin-bottom:10px;">← Back to Chapters</button>
+            <p class="eyebrow">Complete Source Library</p>
+            <h1 class="section-title">Longbooks &amp; Exam Kits</h1>
+            <p class="section-desc">Full Kaplan Study Text, Exam Kit Questions &amp; Answers, and Pocket Notes.</p>
+          </div>
+        </div>
+        <div id="longbooksGrid" class="chapters-grid"></div>
+      </div>
+
       <!-- In-App PDF Reader View -->
       <div id="read-pdf-view" class="pdf-reader-wrap hidden">
         <div class="pdf-toolbar">
           <button id="pdfBackBtn" class="pill-btn" type="button">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 18-6-6 6-6"/></svg>
-            <span>Chapters</span>
+            <span id="pdfBackLabel">Chapters</span>
           </button>
           <div class="pdf-title-wrap">
             <div id="pdfDocTitle" class="pdf-doc-title">Chapter</div>
@@ -79,9 +92,12 @@
           </div>
           <div class="pdf-toolbar-actions">
             <div id="pdfDocSourceToggle" class="segmented-mini hidden">
-              <button type="button" data-doc-kind="study" class="active">Study Text</button>
-              <button type="button" data-doc-kind="babi">Babi Notes</button>
+              <button type="button" data-doc-kind="babi" class="active">Babi Notes</button>
+              <button type="button" data-doc-kind="study">Kaplan Version</button>
             </div>
+            <button id="pdfChapterFormulasBtn" class="pill-btn pill-btn-emerald hidden" type="button">
+              <span>Formulas</span>
+            </button>
             <button id="pdfAskAiBtn" class="pill-btn pill-btn-accent" type="button" title="Ask AI about this chapter">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg>
               <span class="hide-xs">Ask AI</span>
@@ -122,15 +138,23 @@
       </div>
     </section>
 
-    <!-- ==================== WRITE VIEW ==================== -->
+    <!-- ==================== 2. BRAIN ICON VIEW (EXAMS: RAPID | CBE) ==================== -->
     <section id="view-write" class="view" aria-labelledby="tab-write">
       <div class="section-hero">
         <div>
-          <p class="eyebrow">AI-Validated Practice</p>
-          <h1 class="section-title">Write Q&amp;A Session</h1>
-          <p class="section-desc">10 fresh random questions per session across Multiple Choice, Multiple Select, Fill in the Blank, Definitions &amp; 1–2 Paragraph Scenarios.</p>
+          <p class="eyebrow">Practice &amp; Simulation</p>
+          <h1 class="section-title">Exams</h1>
+          <p class="section-desc">Switch between 10-question Rapid AI drills and the authentic ACCA CBE Exam Workspace.</p>
         </div>
-        <div class="write-top-controls">
+        <div class="exam-mode-switch" role="tablist" aria-label="Exam mode">
+          <button class="subtab active" role="tab" aria-selected="true" data-exam-mode="rapid" type="button">Rapid (10 Q&amp;A)</button>
+          <button class="subtab" role="tab" aria-selected="false" data-exam-mode="cbe" type="button">CBE Exam</button>
+        </div>
+      </div>
+
+      <!-- 2A. RAPID MODE -->
+      <div id="exam-panel-rapid" class="exam-panel active">
+        <div class="toolbar-row">
           <select id="writeChapterFilter" class="select-pill" aria-label="Filter quiz chapter">
             <option value="all">All Sources (Random Mix)</option>
           </select>
@@ -139,41 +163,130 @@
             <span>New 10 Questions</span>
           </button>
         </div>
+
+        <div class="write-summary-strip" id="writeSummaryStrip">
+          <div class="stat-pill"><span>Answered</span><strong id="writeAnsweredCount">0 / 10</strong></div>
+          <div class="stat-pill"><span>Validated</span><strong id="writeValidatedCount">0 / 10</strong></div>
+          <div class="stat-pill stat-pill-emerald"><span>Score</span><strong id="writeScorePct">—</strong></div>
+          <button id="validateAllBtn" class="pill-btn pill-btn-accent" type="button">Validate All Answers</button>
+        </div>
+
+        <div id="quizContainer" class="quiz-list"></div>
       </div>
 
-      <div class="write-summary-strip" id="writeSummaryStrip">
-        <div class="stat-pill"><span>Answered</span><strong id="writeAnsweredCount">0 / 10</strong></div>
-        <div class="stat-pill"><span>Validated</span><strong id="writeValidatedCount">0 / 10</strong></div>
-        <div class="stat-pill stat-pill-emerald"><span>Score</span><strong id="writeScorePct">—</strong></div>
-        <button id="validateAllBtn" class="pill-btn pill-btn-accent" type="button">Validate All Answers</button>
-      </div>
+      <!-- 2B. CBE EXAM MODE -->
+      <div id="exam-panel-cbe" class="exam-panel">
+        <div class="toolbar-row">
+          <select id="cbeCaseSelect" class="select-pill" style="flex:1 1 240px;" aria-label="Select Exam Kit case"></select>
+          <button id="cbeRandomBtn" class="pill-btn pill-btn-accent" type="button">Random Case</button>
+          <button id="cbeResetBtn" class="pill-btn" type="button">Reset Workspace</button>
+        </div>
 
-      <div id="quizContainer" class="quiz-list"></div>
+        <div class="cbe-shell">
+          <!-- Official ACCA CBE Top Bar -->
+          <div class="cbe-topbar">
+            <div class="cbe-topbar-left">
+              <span class="cbe-live-dot"></span>
+              <span id="cbeCaseTitleBar" class="cbe-exam-title">APM CBE Practice Exam</span>
+            </div>
+            <div class="cbe-topbar-right">
+              <button id="cbeTimerBtn" class="cbe-timer-pill" type="button" title="Advisory 3-hour timer (click to pause/resume)">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span id="cbeTimerText">03:00:00</span>
+              </button>
+              <button id="cbeCheckAnsBtn" class="cbe-top-btn" type="button">Check Answer</button>
+              <button id="cbeEndExamBtn" class="cbe-top-btn cbe-top-btn-danger" type="button">End Exam</button>
+            </div>
+          </div>
+
+          <!-- CBE Secondary Toolbar -->
+          <div class="cbe-toolsbar">
+            <div class="cbe-tools-left">
+              <button id="cbeScratchBtn" class="cbe-tool-btn" type="button">Scratch Pad</button>
+              <button id="cbeCalcBtn" class="cbe-tool-btn" type="button">Calculator</button>
+              <button id="cbeFormulaSheetBtn" class="cbe-tool-btn" type="button">Formulae Sheet</button>
+              <button id="cbeSplitToggleBtn" class="cbe-tool-btn hide-xs" type="button">Split View: Off</button>
+            </div>
+            <div class="cbe-tools-right">
+              <button id="cbeCloseAllBtn" class="cbe-tool-btn" type="button">✕ Close All</button>
+            </div>
+          </div>
+
+          <!-- Split CBE Workspace -->
+          <div class="cbe-workspace" id="cbeWorkspace">
+            <aside class="cbe-nav-rail">
+              <div class="cbe-rail-group">
+                <div class="cbe-rail-label">Exhibits</div>
+                <div id="cbeExhibitsList" class="cbe-rail-list"></div>
+              </div>
+              <div class="cbe-rail-group">
+                <div class="cbe-rail-label">Requirements</div>
+                <div class="cbe-rail-list">
+                  <button id="cbeReqBtn" class="cbe-rail-item" type="button">
+                    <span class="cbe-item-icon">◎</span>
+                    <span id="cbeReqLabel">Requirements (50 marks)</span>
+                  </button>
+                </div>
+              </div>
+              <div class="cbe-rail-group">
+                <div class="cbe-rail-label">Responses</div>
+                <div class="cbe-rail-list">
+                  <button id="cbeWordBtn" class="cbe-rail-item" type="button">
+                    <span class="cbe-item-icon">▤</span>
+                    <span>Word Processor</span>
+                  </button>
+                  <button id="cbeSheetBtn" class="cbe-rail-item" type="button">
+                    <span class="cbe-item-icon">⊞</span>
+                    <span>Spreadsheet</span>
+                  </button>
+                </div>
+              </div>
+            </aside>
+
+            <div class="cbe-stage" id="cbeStage">
+              <div id="cbePrimaryPane" class="cbe-pane"></div>
+              <div id="cbeSecondaryPane" class="cbe-pane hidden"></div>
+            </div>
+          </div>
+
+          <!-- CBE Bottom Bar -->
+          <div class="cbe-bottombar">
+            <button id="cbeBottomFormulaBtn" class="cbe-tool-btn" type="button">? Help / Formulae Sheet</button>
+            <div class="cbe-bottom-actions">
+              <button id="cbeBottomCheckBtn" class="pill-btn" type="button">Check Answer</button>
+              <button id="cbeBottomEndBtn" class="btn-primary" type="button">End Exam &amp; Validate with AI</button>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- ==================== THINK VIEW ==================== -->
+    <!-- ==================== 3. EYES ICON VIEW (Whole APM or Per Chapter) ==================== -->
     <section id="view-think" class="view" aria-labelledby="tab-think">
       <div class="section-hero">
         <div>
-          <p class="eyebrow">Conceptual Mastery</p>
-          <h1 class="section-title">Think &amp; Master</h1>
-          <p class="section-desc">Definitions, Master Formula Sheet, Management Accountant case discussions, and deep formula mechanics.</p>
+          <p class="eyebrow">Visual &amp; Conceptual Mastery</p>
+          <h1 class="section-title">Think &amp; Explore</h1>
+          <p class="section-desc">Flashcards, interactive chapter flowcharts, spoken audiobooks, Master Formula Sheet, and deep explanations.</p>
+        </div>
+        <div class="scope-select-wrap">
+          <select id="eyesScopeFilter" class="select-pill" aria-label="View whole APM or specific chapter">
+            <option value="all">Whole APM (All Chapters)</option>
+          </select>
         </div>
       </div>
 
-      <div class="think-subtabs" role="tablist" aria-label="Think sections">
+      <div class="think-subtabs think-subtabs-5" role="tablist" aria-label="Study modes">
         <button class="subtab active" role="tab" aria-selected="true" data-think-tab="flashcards" type="button">Flashcards</button>
+        <button class="subtab" role="tab" aria-selected="false" data-think-tab="flowcharts" type="button">Flowcharts</button>
+        <button class="subtab" role="tab" aria-selected="false" data-think-tab="audiobooks" type="button">Audiobooks</button>
         <button class="subtab" role="tab" aria-selected="false" data-think-tab="formulas" type="button">Formulas</button>
-        <button class="subtab" role="tab" aria-selected="false" data-think-tab="discussions" type="button">Discussions</button>
         <button class="subtab" role="tab" aria-selected="false" data-think-tab="explanations" type="button">Explanations</button>
       </div>
 
       <!-- 3A. FLASHCARDS -->
       <div id="think-flashcards" class="think-panel active">
         <div class="toolbar-row">
-          <select id="fcChapterFilter" class="select-pill" aria-label="Filter flashcards by chapter">
-            <option value="all">All Chapters (77 Definitions)</option>
-          </select>
           <label class="toggle-chip">
             <input type="checkbox" id="fcUnmasteredOnly" />
             <span>Review Only</span>
@@ -212,16 +325,43 @@
         </div>
       </div>
 
-      <!-- 3B. FORMULAS -->
+      <!-- 3B. FLOWCHARTS -->
+      <div id="think-flowcharts" class="think-panel">
+        <div id="flowchartsContainer" class="flowcharts-list"></div>
+      </div>
+
+      <!-- 3C. AUDIOBOOKS -->
+      <div id="think-audiobooks" class="think-panel">
+        <div class="audio-player-card">
+          <div class="audio-now-playing">
+            <div class="eyebrow">Speech Study Audiobook</div>
+            <h2 id="audioTrackTitle" class="chapter-title">Select a Chapter Track</h2>
+            <p id="audioTrackStatus" class="section-desc">Uses your device's built-in speech synthesis to narrate chapter concepts &amp; definitions.</p>
+          </div>
+          <div class="audio-controls-row">
+            <button id="audioPrevBtn" class="pill-btn" type="button">⏮ Prev</button>
+            <button id="audioPlayBtn" class="btn-primary" type="button">▶ Play Chapter</button>
+            <button id="audioStopBtn" class="pill-btn" type="button">⏹ Stop</button>
+            <button id="audioNextBtn" class="pill-btn" type="button">Next ⏭</button>
+            <select id="audioSpeed" class="select-pill" aria-label="Playback speed">
+              <option value="0.85">0.85×</option>
+              <option value="1" selected>1.0×</option>
+              <option value="1.25">1.25×</option>
+              <option value="1.5">1.5×</option>
+            </select>
+          </div>
+          <div id="audioTranscriptBox" class="audio-transcript"></div>
+        </div>
+        <div id="audioTrackList" class="audio-track-grid"></div>
+      </div>
+
+      <!-- 3D. FORMULAS -->
       <div id="think-formulas" class="think-panel">
         <div class="toolbar-row">
           <div class="search-box search-box-sm">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
             <input id="formulaSearch" type="search" placeholder="Search formulas (EVA, ROI, variance, margin)..." />
           </div>
-          <select id="formulaChapterFilter" class="select-pill" aria-label="Filter formulas by chapter">
-            <option value="all">All Formula Chapters</option>
-          </select>
           <button id="toggleVarianceSheetBtn" class="pill-btn" type="button">Variance Quick Sheet</button>
         </div>
 
@@ -229,50 +369,36 @@
         <div id="formulasContainer" class="formulas-grid"></div>
       </div>
 
-      <!-- 3C. DISCUSSIONS -->
-      <div id="think-discussions" class="think-panel">
-        <div class="toolbar-row">
-          <select id="discChapterFilter" class="select-pill" aria-label="Filter case discussions by chapter">
-            <option value="all">All Case Studies</option>
-          </select>
-          <button id="randomDiscBtn" class="btn-primary" type="button">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
-            <span>Random Case Study</span>
-          </button>
-        </div>
-        <div id="discussionsContainer" class="discussions-list"></div>
-      </div>
-
-      <!-- 3D. EXPLANATIONS -->
+      <!-- 3E. EXPLANATIONS -->
       <div id="think-explanations" class="think-panel">
         <div class="toolbar-row">
           <div class="search-box search-box-sm">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
             <input id="explainSearch" type="search" placeholder="Filter formula explanations..." />
           </div>
-          <select id="explainChapterFilter" class="select-pill" aria-label="Filter explanations by chapter">
-            <option value="all">All Chapters</option>
-          </select>
         </div>
         <div id="explanationsContainer" class="explanations-list"></div>
       </div>
     </section>
   </main>
 
-  <!-- Floating Glass Bottom Dock + Bottom-Right AI Button -->
+  <!-- Floating Glass Bottom Dock (Icons Only: Notes, Brain, Eyes) + Bottom-Right AI Button -->
   <div class="bottom-chrome">
     <div class="bottom-chrome-inner">
       <div class="dock-spacer" aria-hidden="true"></div>
 
       <nav class="glass-dock" aria-label="Primary Navigation">
-        <button id="tab-read" class="dock-item active" data-view="read" type="button" aria-label="Read" title="Read">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        <!-- Notes Icon -->
+        <button id="tab-read" class="dock-item active" data-view="read" type="button" aria-label="Notes and Chapters" title="Notes &amp; Chapters">
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><line x1="8" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="16" y2="15"/><line x1="8" y1="19" x2="12" y2="19"/></svg>
         </button>
-        <button id="tab-write" class="dock-item" data-view="write" type="button" aria-label="Write" title="Write">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        <!-- Brain Icon -->
+        <button id="tab-write" class="dock-item" data-view="write" type="button" aria-label="Exams (Rapid and CBE)" title="Exams (Rapid &amp; CBE)">
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-2.04Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-2.04Z"/></svg>
         </button>
-        <button id="tab-think" class="dock-item" data-view="think" type="button" aria-label="Think" title="Think">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+        <!-- Eyes Icon -->
+        <button id="tab-think" class="dock-item" data-view="think" type="button" aria-label="Visual Study (Flashcards, Flowcharts, Audio, Formulas)" title="Visual Study &amp; Formulas">
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
         </button>
       </nav>
 
@@ -303,7 +429,6 @@
     </div>
 
     <div id="aiMessages" class="ai-messages"></div>
-
     <div id="aiStarterChips" class="ai-chips"></div>
 
     <form id="aiForm" class="ai-input-bar">
@@ -314,6 +439,17 @@
     </form>
   </aside>
 
+  <!-- Chapter Formulas / CBE Info Modal -->
+  <div id="genericModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card modal-card-wide">
+      <div class="modal-head">
+        <h2 id="genericModalTitle">Details</h2>
+        <button id="genericModalClose" class="icon-btn" type="button" aria-label="Close modal">✕</button>
+      </div>
+      <div id="genericModalBody" class="modal-body modal-scroll"></div>
+    </div>
+  </div>
+
   <!-- Settings Modal -->
   <div id="settingsModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
     <div class="modal-card">
@@ -323,7 +459,7 @@
       </div>
       <div class="modal-body">
         <p class="modal-note">
-          <strong>Strict Source Grounding:</strong> Both AI Chat and Write Answer Validation always retrieve evidence strictly from your authorized APM sources (<code>ilovepdf_split-range</code>, <code>Babi</code>, <code>Study Text</code>, and <code>Exam Kit</code>).
+          <strong>Strict Source Grounding:</strong> AI Chat, Rapid Validation, and CBE Exam Validation always ground against your authorized APM sources.
         </p>
 
         <label class="field-label">

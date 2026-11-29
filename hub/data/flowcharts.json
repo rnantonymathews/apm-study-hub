@@ -1,0 +1,3415 @@
+[
+  {
+    "chapter": 1,
+    "sections": [
+      {
+        "title": "1. Introduction to APM",
+        "branches": [
+          {
+            "label": "Role of APM – Uses strategic management accounting techniques to plan, control and evaluate performance.",
+            "points": []
+          },
+          {
+            "label": "Common Knowledge – Builds on Performance Management (PM) and overlaps with Strategic Business Leader (SBL).",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. PERFORMANCE MANAGEMENT",
+        "branches": [
+          {
+            "label": "Definition – Activities designed to improve organisational performance and ensure goals are achieved.",
+            "points": []
+          },
+          {
+            "label": "Performance Management Process",
+            "points": []
+          },
+          {
+            "label": "Set objectives, goals and targets",
+            "points": []
+          },
+          {
+            "label": "Identify appropriate performance measures",
+            "points": []
+          },
+          {
+            "label": "Capture and report performance information",
+            "points": []
+          },
+          {
+            "label": "Evaluate actual performance against targets",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "3. PLANNING AND CONTROL",
+        "branches": [
+          {
+            "label": "3.1 Definitions",
+            "points": [
+              "Strategic Planning – Deciding where the organisation wants to be and how it will get there.",
+              "Control – Monitoring achievement of objectives and suggesting corrective action."
+            ]
+          },
+          {
+            "label": "3.2 Performance Hierarchy",
+            "points": [
+              "Mission – Overall purpose and direction",
+              "Strategic Objectives – Long-term organisational goals",
+              "Critical Success Factors (CSFs) – Areas where things must go right to achieve objectives.",
+              "Key Performance Indicators (KPIs) – Measures used to determine whether CSFs are achieved."
+            ]
+          },
+          {
+            "label": "3.3 Mission",
+            "points": [
+              "Meaning of Mission – Broad direction, purpose and underlying values of an organisation.",
+              "Characteristics of a Good Mission Statement",
+              "Memorable",
+              "Aligned with strategic, tactical and operational plans.",
+              "Mission Statements and Performance Management"
+            ]
+          },
+          {
+            "label": "3.4 Strategic, Tactical and Operational Planning and Control",
+            "points": [
+              "Strategic Level",
+              "Long-term (3–10 years)",
+              "Senior management",
+              "Whole organisation and external focus",
+              "Mainly planning-oriented"
+            ]
+          },
+          {
+            "label": "3.5 Potential Conflict Between Strategic Plans and Operational Decisions",
+            "points": [
+              "Short-term vs Long-term Focus – Managers may prioritise immediate results over strategic goals.",
+              "Performance-based Rewards – Short-term incentives may discourage long-term decisions.",
+              "Divisional Autonomy – Local managers may pursue opportunities that conflict with corporate strategy.",
+              "Resource Constraints – Rigid long-term plans may prevent responses to unexpected situations.",
+              "Lack of Flexibility – Strict strategy adherence may restrict creativity and quick decision-making."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. STRATEGIC OBJECTIVES AND CRITICAL SUCCESS FACTORS",
+        "branches": [
+          {
+            "label": "4.1 Strategic Objectives",
+            "points": [
+              "Meaning – Specific objectives derived from the mission to help achieve organisational goals.",
+              "SMART Objectives",
+              "Measurable",
+              "Achievable",
+              "Time-bound"
+            ]
+          },
+          {
+            "label": "4.2 Critical Success Factors (CSFs)",
+            "points": [
+              "Meaning – Vital areas where things must go right to achieve strategic objectives.",
+              "Core Competencies – Capabilities that help an organisation achieve CSFs and are difficult for competitors to imitate.",
+              "Classification of CSFs",
+              "Internal CSFs – Factors within management's control and influence.",
+              "External CSFs – Factors generally outside management's direct control."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. KEY PERFORMANCE INDICATORS (KPIs)",
+        "branches": [
+          {
+            "label": "5.1 Importance of Performance Measures",
+            "points": [
+              "Performance Measurement – Measures actual results against objectives to identify performance gaps.",
+              "Continuous Monitoring – Measurement must adapt to changes in the organisation and environment.",
+              "\"What Gets Measured, Gets Done\"",
+              "Measurement encourages achievement",
+              "Feedback and rewards influence behaviour"
+            ]
+          },
+          {
+            "label": "5.2 KPIs",
+            "points": [
+              "Meaning – Measures that indicate whether critical success factors are being achieved."
+            ]
+          },
+          {
+            "label": "5.3 Relationship Between KPIs and CSFs",
+            "points": [
+              "Strategic Objectives – What the organisation wants to achieve.",
+              "CSFs – What must go right to achieve them.",
+              "KPIs – How achievement is measured."
+            ]
+          },
+          {
+            "label": "5.4 Features of Good Performance Measures",
+            "points": [
+              "Specific – Clearly defined",
+              "Measurable – Can be quantified or assessed",
+              "Attainable – Realistically achievable",
+              "Relevant – Linked to organisational objectives",
+              "Time-bound – Has a defined measurement period"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. BENCHMARKING PERFORMANCE",
+        "branches": [
+          {
+            "label": "6.1 What is Benchmarking?",
+            "points": [
+              "Definition – Identifying best practices and comparing organisational performance to identify improvements."
+            ]
+          },
+          {
+            "label": "6.2 Types of Benchmarks",
+            "points": [
+              "Internal Benchmarking",
+              "Compares departments or divisions within the same organisation.",
+              "Advantages – Shares best practices and provides access to detailed operational data.",
+              "Disadvantages – May not identify world-class performance or external improvements.",
+              "Competitor Benchmarking"
+            ]
+          },
+          {
+            "label": "6.3 Benchmarking Evaluation",
+            "points": [
+              "Identifies performance gaps",
+              "Helps set challenging but achievable targets",
+              "Encourages continuous improvement",
+              "Reduces complacency",
+              "Helps assess strategic position"
+            ]
+          },
+          {
+            "label": "6.4 Benchmarking Process",
+            "points": [
+              "Identify what needs to be benchmarked",
+              "Identify suitable benchmarking partners",
+              "Collect relevant performance information",
+              "Compare performance and identify gaps",
+              "Analyse reasons for performance differences"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "sections": [
+      {
+        "title": "1. STRATEGIC PLANNING",
+        "branches": [
+          {
+            "label": "Meaning of Strategic Planning – Deciding where an organisation wants to be and how it will get there.",
+            "points": []
+          },
+          {
+            "label": "Strategic Planning Process – Three-stage rational model",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "1. Strategic Analysis",
+        "branches": [
+          {
+            "label": "Identify internal strengths and weaknesses",
+            "points": []
+          },
+          {
+            "label": "Identify external opportunities and threats",
+            "points": []
+          },
+          {
+            "label": "Assess strategic objectives and existing resources",
+            "points": []
+          },
+          {
+            "label": "Identify the planning gap",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. Strategic Choice",
+        "branches": [
+          {
+            "label": "Choose strategies to close the planning gap",
+            "points": []
+          },
+          {
+            "label": "Decide how to compete",
+            "points": []
+          },
+          {
+            "label": "Decide direction of growth",
+            "points": []
+          },
+          {
+            "label": "Decide method of growth",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "3. Strategic Implementation",
+        "branches": [
+          {
+            "label": "Formulate detailed plans and budgets",
+            "points": []
+          },
+          {
+            "label": "Set targets for performance",
+            "points": []
+          },
+          {
+            "label": "Establish KPIs",
+            "points": []
+          },
+          {
+            "label": "Monitor and control performance",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. STRATEGIC ANALYSIS",
+        "branches": [
+          {
+            "label": "2.1 Purpose of Strategic Analysis",
+            "points": [
+              "Assess the organisation's current position.",
+              "Internal Analysis – Identifies strengths and weaknesses.",
+              "External Analysis – Identifies opportunities and threats.",
+              "Corporate Appraisal – Combines internal and external analysis using SWOT."
+            ]
+          },
+          {
+            "label": "2.2 SWOT ANALYSIS",
+            "points": [
+              "Strengths (Internal) – Advantages and capabilities that help the organisation achieve its objectives.",
+              "Weaknesses (Internal) – Internal limitations that restrict organisational performance.",
+              "Opportunities (External) – External developments that the organisation can exploit for growth.",
+              "Threats (External) – External factors that may negatively affect organisational performance.",
+              "SWOT and Performance Management"
+            ]
+          },
+          {
+            "label": "2.3 PEST ANALYSIS",
+            "points": [
+              "Purpose – Examines the macro-environment and its influence on organisational performance.",
+              "Political Factors",
+              "Taxation policy",
+              "Government stability",
+              "Foreign trade regulations"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. STRATEGIC CHOICE",
+        "branches": [
+          {
+            "label": "3.1 Purpose of Strategic Choice",
+            "points": [
+              "Identify alternative strategic options.",
+              "Select strategies most likely to close the gap between current position and long-term objectives."
+            ]
+          },
+          {
+            "label": "3.2 GAP ANALYSIS",
+            "points": [
+              "Meaning of Planning Gap – Difference between forecast performance and long-term target performance.",
+              "Measurement of Planning Gap",
+              "Return on Capital Employed (ROCE)",
+              "Planning Gap Components",
+              "Efficiency Gap"
+            ]
+          },
+          {
+            "label": "3.3 PORTER'S GENERIC STRATEGIES",
+            "points": [
+              "Purpose – Identify the basis on which an organisation competes to achieve sustainable competitive advantage."
+            ]
+          },
+          {
+            "label": "A. COST LEADERSHIP",
+            "points": [
+              "Meaning – Become the lowest-cost producer in the industry.",
+              "Performance Benefits",
+              "Ability to earn the highest unit profits.",
+              "Lower costs create a barrier to entry and reduce competition.",
+              "Limitations"
+            ]
+          },
+          {
+            "label": "B. DIFFERENTIATION",
+            "points": [
+              "Meaning – Offer a unique product or service that competitors cannot easily match and charge a premium price.",
+              "Methods of Differentiation",
+              "Quality – Reliability, durability and performance.",
+              "Image and Branding – Create a distinct identity.",
+              "Design – Offer unique product designs."
+            ]
+          },
+          {
+            "label": "C. FOCUS",
+            "points": [
+              "Meaning – Concentrate on a specific market niche rather than targeting the entire market.",
+              "Types of Focus",
+              "Cost Focus – Compete through low costs within a specific market niche.",
+              "Differentiation Focus – Offer unique products or services within a specific niche.",
+              "Performance Benefits"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. STRATEGIC IMPLEMENTATION",
+        "branches": [
+          {
+            "label": "4.1 Purpose of Strategic Implementation",
+            "points": [
+              "Convert long-term strategy into detailed plans and targets for every organisational level.",
+              "Ensure divisions and functions contribute towards achieving the overall strategy.",
+              "Monitor progress through KPIs."
+            ]
+          },
+          {
+            "label": "4.2 Revisiting the Performance Hierarchy",
+            "points": [
+              "Establishes the overall purpose and direction.",
+              "Strategic Plans and Objectives",
+              "Identify CSFs.",
+              "Establish KPIs for CSFs.",
+              "Establish strategic plans to achieve CSFs."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "sections": [
+      {
+        "title": "1. COMMON KNOWLEDGE",
+        "branches": [
+          {
+            "label": "Risk and Uncertainty – Understanding unpredictable future outcomes.",
+            "points": []
+          },
+          {
+            "label": "Payoff Tables – Show possible outcomes for different courses of action.",
+            "points": []
+          },
+          {
+            "label": "Expected Values – Calculate weighted average outcomes using probabilities.",
+            "points": []
+          },
+          {
+            "label": "Maximax – Optimistic decision-making approach.",
+            "points": []
+          },
+          {
+            "label": "Maximin – Pessimistic decision-making approach.",
+            "points": []
+          },
+          {
+            "label": "Minimax Regret – Minimises the maximum opportunity loss.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. INTRODUCTION",
+        "branches": [
+          {
+            "label": "Risk in Strategic Planning – Future events may affect the achievement of organisational objectives.",
+            "points": []
+          },
+          {
+            "label": "Risk and Uncertainty in Decision-making – Must be considered when setting strategies and objectives.",
+            "points": []
+          },
+          {
+            "label": "Decision-making Techniques",
+            "points": []
+          },
+          {
+            "label": "Expected Values (EV)",
+            "points": []
+          },
+          {
+            "label": "Minimax Regret",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "3. RISK AND UNCERTAINTY",
+        "branches": [
+          {
+            "label": "3.1 Introduction",
+            "points": [
+              "Risk – Multiple possible outcomes exist and the probability of each outcome is known.",
+              "Uncertainty – Multiple possible outcomes exist but their probabilities are unknown.",
+              "Exogenous Variables – External factors outside management's control.",
+              "Government policy",
+              "Weather conditions"
+            ]
+          },
+          {
+            "label": "3.2 Measuring Variability",
+            "points": [
+              "Standard Deviation – Measures how far actual outcomes deviate from the mean.",
+              "Volatility – Greater variation in possible returns indicates greater risk.",
+              "Normal Distribution",
+              "Approximately 68% of observations fall within one standard deviation of the mean."
+            ]
+          },
+          {
+            "label": "3.3 Dealing with Risk / Uncertainty",
+            "points": [
+              "Scenario Planning",
+              "Examines several plausible future situations.",
+              "Helps management prepare for different possible future events.",
+              "Computer Simulations",
+              "Models the effect of multiple variables changing simultaneously."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. IMPACT ON DECISION-MAKING",
+        "branches": [
+          {
+            "label": "4.1 Expected Values (EV)",
+            "points": [
+              "Meaning – Average return expected when a decision is repeated many times.",
+              "EV = Σ(px)",
+              "p = Probability of an outcome",
+              "x = Value of the possible outcome",
+              "Calculation – Multiply each possible outcome by its probability and add the results."
+            ]
+          },
+          {
+            "label": "4.2 MAXIMAX",
+            "points": [
+              "Meaning – Selects the option with the highest possible payoff.",
+              "Decision Approach – Identify the maximum payoff for each alternative and choose the highest.",
+              "Attitude – Optimistic / Risk-seeking.",
+              "Advantage – Provides the opportunity to achieve the highest possible profit.",
+              "Limitation – May result in lower profits if the best possible outcome does not occur."
+            ]
+          },
+          {
+            "label": "4.3 MAXIMIN",
+            "points": [
+              "Meaning – Selects the option with the highest minimum payoff.",
+              "Decision Approach – Identify the minimum payoff for each alternative and choose the highest.",
+              "Attitude – Pessimistic / Risk-averse.",
+              "Advantage – Focuses on protecting against the worst possible outcome.",
+              "Limitation – May sacrifice opportunities to earn higher profits."
+            ]
+          },
+          {
+            "label": "4.4 MINIMAX REGRET",
+            "points": [
+              "Meaning – Selects the option that minimises the maximum possible regret.",
+              "Regret – Opportunity cost of not selecting the best alternative for a particular outcome.",
+              "Decision Approach",
+              "Prepare a regret table.",
+              "Calculate regret for each alternative."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. IMPACT OF RISK APPETITE OF STAKEHOLDERS",
+        "branches": [
+          {
+            "label": "Stakeholder Risk Appetite",
+            "points": []
+          },
+          {
+            "label": "Different stakeholders have different attitudes towards risk.",
+            "points": []
+          },
+          {
+            "label": "Organisational decisions should be aligned with stakeholder risk appetites.",
+            "points": []
+          },
+          {
+            "label": "5.1 SHAREHOLDERS",
+            "points": [
+              "Risk-seeking Shareholders",
+              "May accept greater risk to maximise returns.",
+              "Can spread risk through a portfolio of investments.",
+              "Maximax may be appropriate.",
+              "Risk-averse / Risk-neutral Shareholders"
+            ]
+          },
+          {
+            "label": "5.2 EMPLOYEES AND MANAGERS",
+            "points": [
+              "Expected to Act in Shareholders' Interests",
+              "Their personal interests may conflict with shareholders' objectives.",
+              "Risk-averse Employees / Managers",
+              "Fear failure affecting performance evaluations.",
+              "May fear losing their jobs if projects fail."
+            ]
+          },
+          {
+            "label": "5.3 FINANCIERS",
+            "points": [
+              "Venture Capitalists (VCs)",
+              "Invest in multiple businesses.",
+              "Accept that some investments may fail provided others generate large returns.",
+              "Maximax may be appropriate.",
+              "Monitor performance regularly against targets."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "sections": [
+      {
+        "title": "1. COMMON KNOWLEDGE",
+        "branches": [
+          {
+            "label": "Environmental Management Accounting (EMA) – Builds on EMA knowledge from Performance Management.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. INTRODUCTION",
+        "branches": [
+          {
+            "label": "Shareholder Wealth Maximisation – Primary objective of profit-seeking companies.",
+            "points": []
+          },
+          {
+            "label": "Stakeholder Consideration – Organisations must consider all stakeholders, not just shareholders.",
+            "points": []
+          },
+          {
+            "label": "Financial Performance – Traditional measures include ROCE and gross profit.",
+            "points": []
+          },
+          {
+            "label": "Non-financial Performance – Includes employee satisfaction, customer satisfaction and product quality.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "3. THE IMPACT OF STAKEHOLDERS",
+        "branches": [
+          {
+            "label": "3.1 Introduction",
+            "points": [
+              "Definition of Stakeholder – An individual or group with an interest in or expectation of the organisation."
+            ]
+          },
+          {
+            "label": "3.2 Stakeholder Mapping (Mendelow's Matrix)",
+            "points": [
+              "Power – Ability of stakeholders to influence decisions.",
+              "Interest – Level of concern stakeholders have about organisational activities.",
+              "Four Stakeholder Classifications",
+              "Key Players – High power, high interest; involve in planning and decision-making.",
+              "Keep Satisfied – High power, low interest; keep reassured to prevent opposition."
+            ]
+          },
+          {
+            "label": "3.3 Optimising Performance",
+            "points": [
+              "Step 1: Identify Stakeholders – Identify all stakeholders and their needs.",
+              "Step 2: Assess Power and Interest – Position stakeholders on Mendelow's matrix.",
+              "Step 3: Decide Management Approach – Determine how each stakeholder group should be managed.",
+              "Step 4: Establish Priorities – Prioritise important stakeholders, particularly key players.",
+              "Step 5: Manage Conflicting Demands"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. SUSTAINABILITY",
+        "branches": [
+          {
+            "label": "4.1 Sustainability",
+            "points": [
+              "Environmental Sustainability – Impact on natural resources, waste, emissions and the supply chain.",
+              "Social Sustainability – Impact on employees, families, customers, suppliers and local communities.",
+              "Economic Sustainability – Wider economic contribution through employment, innovation, taxes and wealth creation.",
+              "Three Ps (Triple Bottom Line)",
+              "Planet – Environmental performance."
+            ]
+          },
+          {
+            "label": "4.2 UN Sustainable Development Goals (SDGs)",
+            "points": [
+              "Introduction – UN launched 17 SDGs in 2015, aiming to achieve sustainable development by 2030.",
+              "17 Sustainable Development Goals"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "1. No Poverty",
+        "branches": []
+      },
+      {
+        "title": "2. Zero Hunger",
+        "branches": []
+      },
+      {
+        "title": "3. Good Health and Well-being",
+        "branches": []
+      },
+      {
+        "title": "4. Quality Education",
+        "branches": []
+      },
+      {
+        "title": "5. Gender Equality",
+        "branches": []
+      },
+      {
+        "title": "6. Clean Water and Sanitation",
+        "branches": []
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "sections": [
+      {
+        "title": "1. COMMON KNOWLEDGE",
+        "branches": [
+          {
+            "label": "Alternative Budgeting Models",
+            "points": []
+          },
+          {
+            "label": "Absorption Costing and Activity-Based Costing",
+            "points": []
+          },
+          {
+            "label": "Beyond Budgeting",
+            "points": []
+          },
+          {
+            "label": "Standard Costing and Variances",
+            "points": []
+          },
+          {
+            "label": "Forecasting",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. INTRODUCTION",
+        "branches": [
+          {
+            "label": "Budgeting as a Performance Management Tool",
+            "points": []
+          },
+          {
+            "label": "Setting targets and benchmarks",
+            "points": []
+          },
+          {
+            "label": "Variance analysis",
+            "points": []
+          },
+          {
+            "label": "Corrective action",
+            "points": []
+          },
+          {
+            "label": "Modern Business Environment",
+            "points": []
+          },
+          {
+            "label": "Increasing complexity and uncertainty",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "3. INTRODUCTION TO BUDGETING",
+        "branches": [
+          {
+            "label": "3.1 What is a Budget?",
+            "points": [
+              "Definition – A quantitative plan prepared for a specific period, normally one year and expressed in financial terms."
+            ]
+          },
+          {
+            "label": "3.2 Purpose of Budgeting",
+            "points": [
+              "Planning – Forces the organisation to look into the future and avoid uncoordinated planning.",
+              "Control – Compare actual results with budgets and take corrective action.",
+              "Communication – Formal communication between junior and senior employees.",
+              "Co-ordination – Coordinates all business functions towards a common corporate goal.",
+              "Evaluation – Responsibility accounting divides the organisation into budget centres."
+            ]
+          },
+          {
+            "label": "3.3 Setting Targets",
+            "points": [
+              "Purpose – Compare actual performance against targets and identify corrective action.",
+              "Rewards – Bonuses and incentives encourage employees to achieve targets.",
+              "Target Difficulty",
+              "Targets Too Easy – Employees may slow down after achieving targets.",
+              "– Unnecessary bonus payments may arise."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. APPROACHES TO BUDGETING",
+        "branches": [
+          {
+            "label": "4.1 Participation in Budgeting",
+            "points": []
+          },
+          {
+            "label": "A. Top-down Budgeting (Non-participative) – Senior management imposes the budget.",
+            "points": [
+              "– Budget holders do not participate.",
+              "Advantages",
+              "Senior management retains control.",
+              "Faster budgeting process.",
+              "Avoids poor decisions by inexperienced managers."
+            ]
+          },
+          {
+            "label": "B. Bottom-up Budgeting (Participative) – Budget holders participate in setting budgets.",
+            "points": [
+              "Advantages",
+              "Improved motivation and ownership.",
+              "Better understanding of divisional targets.",
+              "Frees senior management resources.",
+              "Better decision-making through local knowledge."
+            ]
+          },
+          {
+            "label": "4.2 Incremental Budgeting",
+            "points": [
+              "Definition – Starts with previous period's budget or actual results and adjusts for inflation and known changes.",
+              "Suitability",
+              "Stable businesses.",
+              "Costs not expected to change significantly.",
+              "Good cost control."
+            ]
+          },
+          {
+            "label": "4.3 Zero-Based Budgeting (ZBB)",
+            "points": [
+              "Definition – Every cost element must be justified as if the activity were being undertaken for the first time.",
+              "– Without approval, the budget allowance is zero.",
+              "Suitability",
+              "Fast-moving and dynamic businesses.",
+              "Discretionary expenditure."
+            ]
+          },
+          {
+            "label": "4.4 Rolling Budgets",
+            "points": [
+              "Definition – Continuously updated budget by adding another accounting period when the earliest period expires.",
+              "Example – When Q1 expires, actual Q1 is incorporated and a new Q1 is added to maintain a 12-month forward-looking budget.",
+              "Suitability",
+              "Dynamic business environments.",
+              "New businesses with uncertain forecasts."
+            ]
+          },
+          {
+            "label": "4.5 Activity-Based Budgeting (ABB)",
+            "points": [
+              "Definition – Uses activity costs determined through ABC to prepare budgets for each activity.",
+              "Identify activities and cost pools.",
+              "Identify cost drivers.",
+              "Forecast cost-driver volumes.",
+              "Calculate activity cost-driver rates."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. BUDGET EVALUATION AND CONTROL",
+        "branches": [
+          {
+            "label": "5.1 Fixed and Flexible Budgeting",
+            "points": [
+              "Fixed Budget – Prepared for a single level of activity.",
+              "Flexible Budget – Prepared for different activity levels.",
+              "– Adjusted to the actual level of activity for meaningful budgetary control.",
+              "Cost Behaviour",
+              "Fixed costs – Remain unchanged within the relevant activity range."
+            ]
+          },
+          {
+            "label": "5.2 Recap of Variance Analysis",
+            "points": [
+              "Step 1: Set Targets and Standards.",
+              "Step 2: Measure Actual Performance.",
+              "Step 3: Compare Actual Results with Flexed Standards.",
+              "Step 4: Investigate Significant Variances.",
+              "Step 5: Take Appropriate Corrective Action."
+            ]
+          },
+          {
+            "label": "5.3 Types of Budget Variances",
+            "points": []
+          },
+          {
+            "label": "A. Basic Variances",
+            "points": [
+              "Sales price variance.",
+              "Sales volume variance.",
+              "Material price variance.",
+              "Material usage variance.",
+              "Labour rate variance."
+            ]
+          },
+          {
+            "label": "B. Advanced Variances",
+            "points": [
+              "Material mix variance.",
+              "Material yield variance.",
+              "Sales mix variance.",
+              "Sales quantity variance.",
+              "Planning variances."
+            ]
+          },
+          {
+            "label": "5.4 Planning and Operational Variances",
+            "points": [
+              "Background – Original standards may be unrealistic.",
+              "– With hindsight, the budget may need revision.",
+              "Planning Variance – Difference between original standard and revised standard.",
+              "– Arises due to inaccurate original forecasts or standards.",
+              "Operational Variance – Difference between revised standard and actual performance."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. NON-BUDGETARY METHODS FOR ORGANISATIONAL CONTROL",
+        "branches": [
+          {
+            "label": "6.1 Limitations of Traditional Budgeting",
+            "points": [
+              "Costly and Time-consuming – Significant finance team resources are used in preparing and controlling budgets.",
+              "Short-term Focus – May sacrifice long-term value creation to achieve short-term targets.",
+              "Insufficient External Focus – Too much emphasis on internal activities.",
+              "Top-down Decision-making – Limited involvement of managers responsible for implementing budgets.",
+              "Unsuitable for Modern Organisations – Less effective in rapidly changing environments."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "1. Prevents rapid response.",
+        "branches": []
+      },
+      {
+        "title": "2. Too detailed and expensive.",
+        "branches": []
+      },
+      {
+        "title": "3. Becomes outdated quickly.",
+        "branches": []
+      },
+      {
+        "title": "4. Not aligned with competitive environment.",
+        "branches": []
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "sections": [
+      {
+        "title": "1. INTRODUCTION",
+        "branches": [
+          {
+            "label": "Information and information system requirements",
+            "points": []
+          },
+          {
+            "label": "Different business structures have different information needs.",
+            "points": []
+          },
+          {
+            "label": "Business integration",
+            "points": []
+          },
+          {
+            "label": "Linkages between:",
+            "points": []
+          },
+          {
+            "label": "Operations",
+            "points": []
+          },
+          {
+            "label": "Technology",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. ORGANISATIONAL FORMS",
+        "branches": [
+          {
+            "label": "2.1 FUNCTIONAL, DIVISIONAL AND NETWORK STRUCTURES",
+            "points": [
+              "Changes in structure, culture and strategy affect performance measurement."
+            ]
+          },
+          {
+            "label": "A. STRUCTURE",
+            "points": [
+              "Centralised / functional structure",
+              "Data collected at functional level",
+              "Analysed at senior management level",
+              "Feedback passed back to functions",
+              "Decentralised / task-centred structure"
+            ]
+          },
+          {
+            "label": "B. CULTURE",
+            "points": [
+              "Innovative / creative culture",
+              "More willing to adopt new techniques.",
+              "Restrictive / bureaucratic culture",
+              "Less open to new techniques."
+            ]
+          },
+          {
+            "label": "C. STRATEGY",
+            "points": [
+              "Performance measures must align with strategy.",
+              "TQM / quality focus → measure quality, prevention costs and speed of response."
+            ]
+          },
+          {
+            "label": "2.2 FUNCTIONAL STRUCTURE",
+            "points": [
+              "Employees performing similar tasks are grouped into departments.",
+              "Characteristics",
+              "Manager for each function",
+              "Narrow band of senior management",
+              "Centralised decision-making"
+            ]
+          },
+          {
+            "label": "2.3 DIVISIONAL STRUCTURE",
+            "points": [
+              "Organisation split into divisions / SBUs / subsidiaries.",
+              "Characteristics",
+              "Each division manages a product or geographical area",
+              "Divisional general managers",
+              "Responsibility for own resources"
+            ]
+          },
+          {
+            "label": "2.4 NETWORK (VIRTUAL) STRUCTURES",
+            "points": [
+              "Organisation outsources many functions and operates through a network of contracts.",
+              "Characteristics",
+              "Little or no physical premises",
+              "Employees work remotely",
+              "Virtual teams"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. COMPLEX BUSINESS STRUCTURES",
+        "branches": [
+          {
+            "label": "3.1 INTRODUCTION",
+            "points": [
+              "Examples:",
+              "Joint ventures",
+              "Strategic alliances",
+              "Franchising",
+              "Licensing"
+            ]
+          },
+          {
+            "label": "3.2 JOINT VENTURES (JV)",
+            "points": [
+              "Separate business entity whose shares are owned by two or more business entities.",
+              "Reasons for forming a JV",
+              "Develop new products",
+              "Expand into new markets",
+              "Share resources"
+            ]
+          },
+          {
+            "label": "A. PLANNING DIFFICULTIES",
+            "points": [
+              "Difficult to agree common goals",
+              "Different objectives",
+              "Different time scales",
+              "Different risk appetites",
+              "Disagreement over sharing resources, costs, profits and decision-making"
+            ]
+          },
+          {
+            "label": "B. PERFORMANCE MEASUREMENT DIFFICULTIES",
+            "points": [
+              "Difficult to agree common measures",
+              "Lack of integrated information systems",
+              "Partners may be unwilling to share information",
+              "Different opinions on how measures should be calculated."
+            ]
+          },
+          {
+            "label": "C. CONTROL DIFFICULTIES",
+            "points": [
+              "Difficult to compare actual with target",
+              "Difficult to attribute accountability",
+              "Accountability should be established at the outset."
+            ]
+          },
+          {
+            "label": "3.3 STRATEGIC ALLIANCES",
+            "points": [
+              "Similar to a JV, but NO separate business entity is formed.",
+              "Similarities with JV",
+              "Reasons for formation",
+              "Performance management challenges",
+              "Relative benefit over JV"
+            ]
+          },
+          {
+            "label": "3.4 COMPLEX SUPPLY CHAINS",
+            "points": [
+              "Network of organisations that provide and process raw materials into WIP and finished goods for distribution and sale.",
+              "PERFORMANCE MANAGEMENT",
+              "Uses knowledge and skills of different partners",
+              "Generates ideas and innovative products",
+              "Builds positive relationships"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. THE NEEDS OF MODERN SERVICE INDUSTRIES",
+        "branches": [
+          {
+            "label": "4.1 INTRODUCTION",
+            "points": [
+              "Examples:",
+              "Insurance",
+              "Management consultancy",
+              "Professional services",
+              "Differences from manufacturing create problems in measuring and controlling performance."
+            ]
+          },
+          {
+            "label": "4.2 CHARACTERISTICS OF SERVICES – SHIP",
+            "points": [
+              "S – Simultaneity",
+              "H – Heterogeneity",
+              "I – Intangibility",
+              "P – Perishability",
+              "These characteristics create challenges for performance measurement and management."
+            ]
+          },
+          {
+            "label": "4.3 MEASURING SERVICE QUALITY",
+            "points": [
+              "Service providers compete through less tangible benefits:",
+              "Soundness of advice",
+              "Attitude of staff",
+              "Ambience of premises",
+              "Speed of service"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. BUSINESS INTEGRATION",
+        "branches": [
+          {
+            "label": "5.1 WHAT IS BUSINESS INTEGRATION?",
+            "points": [
+              "Align all aspects of the business to use resources efficiently and achieve objectives effectively.",
+              "Focus on the WHOLE process",
+              "Initial order → final delivery → after-sales service",
+              "Hammer and Davenport",
+              "View processes as complete entities"
+            ]
+          },
+          {
+            "label": "5.2 PORTER'S VALUE CHAIN",
+            "points": [
+              "Analyses activities that create value and drive costs.",
+              "TWO TYPES OF ACTIVITIES"
+            ]
+          },
+          {
+            "label": "A. PRIMARY ACTIVITIES",
+            "points": [
+              "Inbound logistics",
+              "Receiving, storing and handling inputs",
+              "Operations",
+              "Transforming inputs into finished goods/services",
+              "Outbound logistics"
+            ]
+          },
+          {
+            "label": "B. SECONDARY / SUPPORT ACTIVITIES",
+            "points": [
+              "Firm infrastructure",
+              "How the firm is organised",
+              "Technology development",
+              "How the firm uses technology",
+              "Human resource management"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. BUSINESS PROCESS RE-ENGINEERING (BPR)",
+        "branches": [
+          {
+            "label": "6.1 WHAT IS BPR?",
+            "points": [
+              "Fundamental rethinking and radical redesign of business processes to achieve dramatic improvements in:",
+              "Primary aim often = improved customer satisfaction."
+            ]
+          },
+          {
+            "label": "6.2 INFLUENCE OF BPR ON THE ORGANISATION",
+            "points": [
+              "Cuts across traditional departmental boundaries",
+              "Moves from functional departments to process teams",
+              "Requires a change in organisational culture",
+              "Employees may need retraining",
+              "Requires communication and leadership"
+            ]
+          },
+          {
+            "label": "6.3 DOES BPR IMPROVE PERFORMANCE?",
+            "points": [
+              "ADVANTAGES",
+              "Encourages long-term strategic thinking",
+              "Focuses on customer needs",
+              "Gives workers greater autonomy",
+              "Improves flexibility and responsiveness"
+            ]
+          },
+          {
+            "label": "6.4 INFLUENCE OF BPR ON SYSTEMS DEVELOPMENT",
+            "points": [
+              "Shared database accessible to multidisciplinary teams",
+              "Real-time system updates",
+              "Financial performance data",
+              "Non-financial performance data",
+              "Budgetary and performance information for teams"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "sections": [
+      {
+        "title": "1. INTRODUCTION",
+        "branches": [
+          {
+            "label": "Information systems capture information required to monitor performance.",
+            "points": []
+          },
+          {
+            "label": "Managers need good information for:",
+            "points": []
+          },
+          {
+            "label": "Decision-making",
+            "points": []
+          },
+          {
+            "label": "Chapter focus:",
+            "points": []
+          },
+          {
+            "label": "Information systems",
+            "points": []
+          },
+          {
+            "label": "Technological developments",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. COMMON KNOWLEDGE",
+        "branches": [
+          {
+            "label": "Information and data",
+            "points": []
+          },
+          {
+            "label": "Data analytics",
+            "points": []
+          },
+          {
+            "label": "Management information systems (MIS)",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "3. INFORMATION SYSTEMS",
+        "branches": [
+          {
+            "label": "3.1 INTRODUCTION",
+            "points": [
+              "Information helps managers to:",
+              "Forecast future performance and set budgets",
+              "Monitor performance using performance measures",
+              "Benchmark organisational activities"
+            ]
+          },
+          {
+            "label": "3.2 CHARACTERISTICS OF GOOD INFORMATION",
+            "points": [
+              "A – Accurate",
+              "Figures add up; no errors or typos.",
+              "C – Complete",
+              "Includes all information required by users.",
+              "C – Cost < benefit"
+            ]
+          },
+          {
+            "label": "3.3 IMPORTANCE OF IS INTEGRATION",
+            "points": [
+              "Collaboration and co-ordination are essential.",
+              "Management accountants work with:",
+              "Operations",
+              "Senior management",
+              "Internal and external stakeholders"
+            ]
+          },
+          {
+            "label": "3.4 NETWORK TECHNOLOGY",
+            "points": [
+              "Two or more computer systems linked together.",
+              "LAN – Local Area Network",
+              "Connects computers within a local area.",
+              "WAN – Wide Area Network",
+              "Connects LANs across different locations."
+            ]
+          },
+          {
+            "label": "3.5 UNIFIED CORPORATE DATABASES",
+            "points": [
+              "Organisation-wide database allowing all users to access the same information.",
+              "ENTERPRISE RESOURCE PLANNING (ERP) SYSTEMS",
+              "Integrates data from different functions into one single system.",
+              "Areas integrated",
+              "Manufacturing"
+            ]
+          },
+          {
+            "label": "3.6 KNOWLEDGE MANAGEMENT SYSTEMS (KMS)",
+            "points": [
+              "Difference between data, information and knowledge",
+              "Data = raw, unprocessed facts",
+              "Information = processed, organised, meaningful data",
+              "Knowledge = application of cognitive processes to information so it becomes useful.",
+              "Types of knowledge"
+            ]
+          },
+          {
+            "label": "3.7 CUSTOMER RELATIONSHIP MANAGEMENT (CRM) SYSTEMS",
+            "points": [
+              "Collect and analyse customer information to improve customer relationships and performance.",
+              "Building blocks",
+              "Database of customer information",
+              "Tools to analyse the information",
+              "Identify gaps between current and desired performance"
+            ]
+          },
+          {
+            "label": "3.8 DESIGN AND DEVELOPMENT OF INFORMATION SYSTEMS",
+            "points": [
+              "Factors influencing design",
+              "Information must support objectives",
+              "Define areas of control and responsibilities",
+              "Information must reach relevant managers",
+              "Reliability and minimal downtime"
+            ]
+          },
+          {
+            "label": "3.9 IMPORTANCE OF CONTINUOUS CHANGE",
+            "points": [
+              "New technology",
+              "Increased competition",
+              "Business growth / change in structure",
+              "Consolidate systems",
+              "Integrate systems using ERP"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. DEVELOPMENTS IN TECHNOLOGY",
+        "branches": [
+          {
+            "label": "4.1 INTRODUCTION",
+            "points": [
+              "Cloud technology",
+              "Data warehouses",
+              "Process automation",
+              "Artificial intelligence",
+              "Machine learning"
+            ]
+          },
+          {
+            "label": "4.2 CLOUD TECHNOLOGY",
+            "points": [
+              "Delivery of on-demand computing resources over the internet.",
+              "Public cloud",
+              "Hosted by a third-party provider.",
+              "Private cloud",
+              "Private infrastructure, usually for one organisation."
+            ]
+          },
+          {
+            "label": "4.3 DATA WAREHOUSES",
+            "points": [
+              "Combines data from multiple internal and external sources into one comprehensive database.",
+              "Functions",
+              "Data extraction tool",
+              "Decision support system.",
+              "Advantages"
+            ]
+          },
+          {
+            "label": "4.4 RADIO FREQUENCY IDENTIFICATION (RFID)",
+            "points": [
+              "Uses radio receivers / tags to track items.",
+              "Applications",
+              "Tracking inventory",
+              "Tagging livestock",
+              "Tracking hospital staff."
+            ]
+          },
+          {
+            "label": "4.5 PROCESS AUTOMATION",
+            "points": [
+              "Technology-enabled automation of business processes previously performed by human workers.",
+              "Suitable tasks",
+              "Repetitive, low-skilled, low-value manual tasks.",
+              "Faster processing",
+              "Consistent quality"
+            ]
+          },
+          {
+            "label": "4.6 ARTIFICIAL INTELLIGENCE (AI)",
+            "points": [
+              "Computer systems that interpret data, learn and perform tasks associated with human intelligence.",
+              "Algorithm",
+              "Sequence of instructions to perform a computation or solve a problem.",
+              "AI capabilities",
+              "Voice recognition"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. BIG DATA",
+        "branches": [
+          {
+            "label": "5.1 WHAT IS BIG DATA?",
+            "points": [
+              "Extremely large collections of data analysed to reveal patterns, trends and associations.",
+              "Data too large for conventional storage and processing."
+            ]
+          },
+          {
+            "label": "5.2 CHARACTERISTICS OF BIG DATA – 5 Vs",
+            "points": [
+              "Huge quantity of data.",
+              "Speed at which data is generated and processed.",
+              "Different forms and sources of data.",
+              "Reliability and accuracy of data.",
+              "Ability to extract useful benefits from data."
+            ]
+          },
+          {
+            "label": "5.3 IMPACT OF BIG DATA ON PERFORMANCE MANAGEMENT",
+            "points": [
+              "Fresh insights and understanding",
+              "Performance improvement",
+              "Market segmentation and customisation",
+              "Better decision-making",
+              "Innovation"
+            ]
+          },
+          {
+            "label": "5.4 RISKS ASSOCIATED WITH BIG DATA",
+            "points": [
+              "Shortage of skilled employees",
+              "Data security and privacy risks",
+              "Legal and regulatory non-compliance",
+              "Measuring data that has no organisational value",
+              "Poor veracity leading to incorrect conclusions"
+            ]
+          },
+          {
+            "label": "5.5 BIG DATA AND THE MANAGEMENT ACCOUNTANT",
+            "points": [
+              "Broader skill set required",
+              "Technical accounting skills",
+              "Business skills",
+              "People skills",
+              "Leadership skills"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. DATA SCIENCE AND ANALYTICS",
+        "branches": [
+          {
+            "label": "6.1 DATA SCIENCE AND ANALYTICS",
+            "points": [
+              "Data analytics",
+              "Collecting, organising and analysing data to discover patterns and information for future decisions.",
+              "Data science",
+              "Broader, exploratory analysis to identify patterns without a specific initial objective.",
+              "Data visualisation"
+            ]
+          },
+          {
+            "label": "6.2 DATA ANALYTICS",
+            "points": [
+              "Types of data",
+              "Financial and non-financial",
+              "Internal and external",
+              "Structured and unstructured",
+              "Text, images, video and voice."
+            ]
+          },
+          {
+            "label": "6.3 DATA ANALYSIS METHODS",
+            "points": []
+          },
+          {
+            "label": "A. DESCRIPTIVE ANALYSIS",
+            "points": [
+              "Question: WHAT HAPPENED?",
+              "Uses current and historical data",
+              "Identifies trends and relationships",
+              "Uses averages, percentages and charts",
+              "Advantages"
+            ]
+          },
+          {
+            "label": "B. DIAGNOSTIC ANALYSIS",
+            "points": [
+              "Question: WHY DID IT HAPPEN?",
+              "Finds connections between data sets",
+              "Techniques",
+              "Data drilling",
+              "Data mining"
+            ]
+          },
+          {
+            "label": "C. PREDICTIVE ANALYSIS",
+            "points": [
+              "Question: WHAT WILL HAPPEN NEXT?",
+              "Uses historical and current data",
+              "Techniques",
+              "Linear regression",
+              "Time series"
+            ]
+          },
+          {
+            "label": "D. PRESCRIPTIVE ANALYSIS",
+            "points": [
+              "Question: WHAT ACTION SHOULD BE TAKEN?",
+              "Combines predictive analysis with AI and machine learning.",
+              "Determines the optimum outcome.",
+              "Applications",
+              "Capital rationing"
+            ]
+          },
+          {
+            "label": "6.4 ETHICAL ISSUES ASSOCIATED WITH INFORMATION",
+            "points": [
+              "WHY ETHICS MATTER",
+              "Investor confidence",
+              "Customer confidence",
+              "Brand reputation",
+              "Employee confidence"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "7. DATA RISKS AND CONTROLS",
+        "branches": [
+          {
+            "label": "7.1 RISKS TO SYSTEMS AND DATA",
+            "points": [
+              "Unauthorised access",
+              "Theft of passwords and user IDs",
+              "Access control interference",
+              "Theft of commercially useful information",
+              "Fraudulent alteration or deletion of data."
+            ]
+          },
+          {
+            "label": "7.2 DATA CONTROLS",
+            "points": [
+              "Personnel controls",
+              "Staff training",
+              "Supervision",
+              "Access logging.",
+              "Physical controls"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "sections": [
+      {
+        "title": "1. INTRODUCTION",
+        "branches": [
+          {
+            "label": "Performance reports are outputs of a Management Information System.",
+            "points": []
+          },
+          {
+            "label": "They provide information to managers to:",
+            "points": []
+          },
+          {
+            "label": "Control organisational activities.",
+            "points": []
+          },
+          {
+            "label": "Reports may be:",
+            "points": []
+          },
+          {
+            "label": "Overall performance reports (e.g. monthly management accounts)",
+            "points": []
+          },
+          {
+            "label": "Specific reports (e.g. inventory report for production manager).",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. REPORTS FOR PERFORMANCE MANAGEMENT",
+        "branches": [
+          {
+            "label": "2.1 INTRODUCTION",
+            "points": [
+              "Performance reports may be presented as:",
+              "Output reports",
+              "Performance dashboards.",
+              "Different organisations measure performance differently.",
+              "Profit-seeking organisation"
+            ]
+          },
+          {
+            "label": "2.2 DESIGNING A GOOD PERFORMANCE REPORT",
+            "points": [
+              "FOUR KEY CONSIDERATIONS"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "1. PURPOSE",
+        "branches": [
+          {
+            "label": "Why is the report being produced?",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. AUDIENCE",
+        "branches": [
+          {
+            "label": "Who will use the report?",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "3. INFORMATION",
+        "branches": [
+          {
+            "label": "What information does the user need?",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "4. LAYOUT",
+        "branches": [
+          {
+            "label": "How should the information be presented?",
+            "points": []
+          },
+          {
+            "label": "2.3 PURPOSE",
+            "points": [
+              "Report should reflect the organisation's:",
+              "Objectives.",
+              "Performance measures should show whether objectives are being achieved.",
+              "Avoid focusing only on profit.",
+              "Reports should be flexible to meet changing needs."
+            ]
+          },
+          {
+            "label": "2.4 AUDIENCE",
+            "points": [
+              "Possible users:",
+              "Board of directors",
+              "Government",
+              "Those charged with governance",
+              "Local community."
+            ]
+          },
+          {
+            "label": "2.5 INFORMATION",
+            "points": [
+              "Good performance report information must:",
+              "Match the purpose of the report.",
+              "Allow comparisons:",
+              "Over time",
+              "Against suitable benchmarks."
+            ]
+          },
+          {
+            "label": "2.6 LAYOUT",
+            "points": [
+              "Must suit the needs of the user.",
+              "Should help users quickly understand:",
+              "Important figures",
+              "Key trends",
+              "Reasons for performance."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. PRESENTATION TECHNIQUES",
+        "branches": [
+          {
+            "label": "3.1 DATA VISUALISATION",
+            "points": [
+              "Displays large volumes of complex data in a visually appealing and accessible way.",
+              "Makes data easier to understand and use.",
+              "Complements data analytics.",
+              "Allows end users to find and understand information without relying entirely on finance or IT experts.",
+              "Common use"
+            ]
+          },
+          {
+            "label": "3.2 DASHBOARDS",
+            "points": [
+              "Collection of key infographics displayed together.",
+              "Display KPIs in real time.",
+              "Highlight areas requiring improvement.",
+              "Compare actual performance with predetermined targets.",
+              "Allow managers to act quickly when performance is poor."
+            ]
+          },
+          {
+            "label": "3.3 BENEFITS OF DATA VISUALISATION",
+            "points": [
+              "Accessible",
+              "User-friendly and intuitive; easier to understand than complicated spreadsheets.",
+              "Real time",
+              "Provides up-to-date information and quicker responses.",
+              "Performance optimisation"
+            ]
+          },
+          {
+            "label": "3.4 EFFECTIVE VISUALISATION",
+            "points": [
+              "Must consider the same four factors:",
+              "Information needed"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. PROBLEMS DEALING WITH QUANTITATIVE DATA",
+        "branches": [
+          {
+            "label": "4.1 INTRODUCTION",
+            "points": [
+              "Quantitative data = information expressed numerically.",
+              "Often considered reliable because:",
+              "Generated by internal systems.",
+              "Based on measurable information.",
+              "May be monitored by external auditors."
+            ]
+          },
+          {
+            "label": "4.2 COMMON MISTAKES AND MISCONCEPTIONS",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "1. COLLECTION OF DATA AND FAILURE TO UNDERSTAND THE UNDERLYING SAMPLES",
+        "branches": [
+          {
+            "label": "Sample may not represent the whole population.",
+            "points": []
+          },
+          {
+            "label": "Sample size may be too small.",
+            "points": []
+          },
+          {
+            "label": "Self-selecting samples may be biased.",
+            "points": []
+          },
+          {
+            "label": "90% customer satisfaction based on only 10 customers out of 5,000.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. FAILING TO LOOK FOR UNDERLYING CAUSES",
+        "branches": [
+          {
+            "label": "A result may look impressive without context.",
+            "points": []
+          },
+          {
+            "label": "Website hits increase by 50%, but this may be because heavily discounted products were advertised.",
+            "points": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "sections": [
+      {
+        "title": "1. INTRODUCTION",
+        "branches": [
+          {
+            "label": "Relationship between HRM and performance measurement.",
+            "points": []
+          },
+          {
+            "label": "Impact of employee reward systems on:",
+            "points": []
+          },
+          {
+            "label": "Employee behaviour",
+            "points": []
+          },
+          {
+            "label": "Overall organisational performance.",
+            "points": []
+          },
+          {
+            "label": "Accountability issues arising from performance measurement.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. INTRODUCTION TO HUMAN RESOURCE MANAGEMENT (HRM)",
+        "branches": [
+          {
+            "label": "2.1 DEFINITION OF HRM",
+            "points": [
+              "Strategic and coherent approach to managing people.",
+              "Employees are the organisation's most valued assets.",
+              "Employees contribute individually and collectively towards achieving organisational objectives and sustainable competitive advantage.",
+              "SCOPE OF HRM",
+              "Recruitment"
+            ]
+          },
+          {
+            "label": "2.2 IMPORTANCE OF HUMAN RESOURCES",
+            "points": [
+              "Ensures the correct people are available to achieve strategic and operational objectives.",
+              "HRM AND BUSINESS STRATEGY",
+              "DIFFERENTIATION STRATEGY",
+              "Recruit highly skilled, high-quality employees.",
+              "Give employees freedom to be creative."
+            ]
+          },
+          {
+            "label": "2.3 HRM AND PERFORMANCE MANAGEMENT",
+            "points": [
+              "Performance management involves managing the performance of the organisation's human resources.",
+              "Human behaviour can cause improvements or declines in organisational performance.",
+              "PERFORMANCE MEASURES AND TARGETS",
+              "Select suitable measures.",
+              "Set targets relevant to employee responsibilities."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. MANAGEMENT STYLES – HOPWOOD",
+        "branches": [
+          {
+            "label": "Hopwood identified THREE management styles of appraisal.",
+            "points": []
+          },
+          {
+            "label": "3.1 BUDGET-CONSTRAINED STYLE",
+            "points": [
+              "Manager evaluated mainly on achieving budgets.",
+              "Short-term performance is emphasised.",
+              "Actual costs compared with budgeted costs.",
+              "ADVANTAGES",
+              "Helps ensure short-term targets are achieved."
+            ]
+          },
+          {
+            "label": "3.2 PROFIT-CONSCIOUS STYLE",
+            "points": [
+              "Manager evaluated on long-term profitability.",
+              "May use profit measures or longer-term measures such as NPV.",
+              "Managers have greater flexibility to go off-plan if justified by long-term benefits.",
+              "ADVANTAGES",
+              "Greater flexibility."
+            ]
+          },
+          {
+            "label": "3.3 NON-ACCOUNTING STYLE",
+            "points": [
+              "Budgetary information plays a relatively minor role.",
+              "Focuses on non-financial performance.",
+              "Measures factors driving long-term success.",
+              "EXAMPLES OF MEASURES",
+              "Customer satisfaction."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. PURPOSE OF REWARD SYSTEMS",
+        "branches": [
+          {
+            "label": "DEFINITION",
+            "points": []
+          },
+          {
+            "label": "Monetary, non-monetary and psychological payments provided to employees in exchange for their work.",
+            "points": []
+          },
+          {
+            "label": "4.1 PURPOSES",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "1. Achieve strategic objectives.",
+        "branches": [
+          {
+            "label": "Align employee objectives with organisational goals.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. Recruit and retain skilled employees.",
+        "branches": [
+          {
+            "label": "Attractive rewards help obtain and retain talent.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "3. Provide fair and consistent rewards.",
+        "branches": []
+      },
+      {
+        "title": "4. Motivate employees and maximise performance.",
+        "branches": []
+      },
+      {
+        "title": "5. Reward performance through promotion/progression.",
+        "branches": []
+      },
+      {
+        "title": "6. Control salary costs.",
+        "branches": []
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "sections": [
+      {
+        "title": "1. COMMON KNOWLEDGE",
+        "branches": [
+          {
+            "label": "Builds on financial performance measures studied in PM.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. INTRODUCTION",
+        "branches": [
+          {
+            "label": "Focuses on financial performance measures in the private sector.",
+            "points": []
+          },
+          {
+            "label": "Main areas:",
+            "points": []
+          },
+          {
+            "label": "Profitability",
+            "points": []
+          },
+          {
+            "label": "Liquidity",
+            "points": []
+          },
+          {
+            "label": "Gearing and risk.",
+            "points": []
+          },
+          {
+            "label": "Non-financial performance is covered in Chapter 13.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "3. OBJECTIVES OF PROFIT-SEEKING ORGANISATIONS",
+        "branches": [
+          {
+            "label": "3.1 MAXIMISING SHAREHOLDER WEALTH",
+            "points": [
+              "Primary financial objective:",
+              "Maximise shareholder wealth.",
+              "Shareholders are the legal owners of the company.",
+              "Shareholders are concerned with:",
+              "Current earnings"
+            ]
+          },
+          {
+            "label": "3.2 RELATIONSHIP BETWEEN PROFITS AND SHAREHOLDER VALUE",
+            "points": [
+              "Higher profits do not necessarily mean higher shareholder value because:",
+              "Research suggests poor correlation between shareholder return and short-term profitability.",
+              "Investors increasingly focus on long-term value.",
+              "Reported profits may not be comparable between companies."
+            ]
+          },
+          {
+            "label": "3.3 MEASURING LONG-TERM BUSINESS VALUE",
+            "points": [
+              "Consider both financial and non-financial performance.",
+              "VALUE-BASED MANAGEMENT (VBM)",
+              "Aligns strategic, operational and management processes.",
+              "Focuses decisions on activities that create shareholder wealth.",
+              "Covered in greater detail in Chapter 11."
+            ]
+          },
+          {
+            "label": "3.4 FINANCIAL PERFORMANCE MEASURES",
+            "points": [
+              "Financial performance of the organisation as a whole.",
+              "Liquidity.",
+              "IMPORTANT EXAM APPROACH",
+              "Do not calculate every ratio you remember.",
+              "Select measures relevant to the scenario."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. PROFITABILITY PERFORMANCE MEASURES",
+        "branches": [
+          {
+            "label": "4.1 GROSS PROFIT AND OPERATING PROFIT",
+            "points": [
+              "WHY ARE THESE MEASURES USED?",
+              "Information is readily available internally.",
+              "Required for statutory reporting.",
+              "Allows comparisons between companies.",
+              "Managers understand these measures."
+            ]
+          },
+          {
+            "label": "4.2 RETURN ON CAPITAL EMPLOYED (ROCE)",
+            "points": [
+              "Operating profit generated from every $1 of capital employed.",
+              "ROCE = (Operating profit / Capital employed) × 100",
+              "CAPITAL EMPLOYED",
+              "Total assets - Current liabilities",
+              "Total equity + Long-term debt."
+            ]
+          },
+          {
+            "label": "4.3 EARNINGS PER SHARE (EPS)",
+            "points": [
+              "Profit attributable to each ordinary share.",
+              "EPS = (Profit after tax - Preference dividends) / Weighted average ordinary shares in issue",
+              "CONTEXT NEEDED",
+              "Is EPS increasing or declining?",
+              "Is significant dilution likely?"
+            ]
+          },
+          {
+            "label": "4.4 TOTAL SHAREHOLDER RETURN (TSR)",
+            "points": [
+              "Total return to investors, considering:",
+              "Dividend income",
+              "Capital growth.",
+              "TSR = (Dividend per share + Change in share price) / Share price at start of period",
+              "Change in share price = Closing share price - Opening share price."
+            ]
+          },
+          {
+            "label": "4.5 EBITDA",
+            "points": [
+              "Earnings Before Interest, Tax, Depreciation and Amortisation (including write-offs such as goodwill).",
+              "ADVANTAGES",
+              "Proxy for cash flow generated from operating profit.",
+              "Excludes tax and interest, which are externally generated.",
+              "Excludes depreciation and amortisation, which are write-offs over several years."
+            ]
+          },
+          {
+            "label": "4.6 NET PRESENT VALUE (NPV)",
+            "points": [
+              "Increase or decrease in the organisation's value today from accepting a project.",
+              "NPV = PV of future cash flows - Initial investment",
+              "DECISION RULE",
+              "Positive NPV: Project is viable.",
+              "Negative NPV: Project should normally be rejected."
+            ]
+          },
+          {
+            "label": "4.7 OTHER PROFITABILITY MEASURES",
+            "points": [
+              "Return on equity = Profit after tax / Average shareholders' equity",
+              "Asset turnover = Sales / Capital employed",
+              "Dividend cover = Profit after tax / Total dividend",
+              "Dividend per share = Total dividend / Number of shares",
+              "Dividend yield = (Dividend per share / Current share price) × 100"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. LIQUIDITY AND RISK",
+        "branches": [
+          {
+            "label": "5.1 LIQUIDITY INDICATORS",
+            "points": [
+              "Ability to meet short-term liabilities using current assets that can be converted into cash.",
+              "IMPORTANT CONCEPT",
+              "Trade-off between liquidity and profitability.",
+              "A company may be profitable but run out of cash.",
+              "This can lead to overtrading."
+            ]
+          },
+          {
+            "label": "5.2 RISK INDICATORS",
+            "points": []
+          },
+          {
+            "label": "A. FINANCIAL GEARING",
+            "points": [
+              "Measures financial risk and ability to service long-term debt.",
+              "FORMULA 1 = (Long-term debt + Preference share capital) / Shareholder funds × 100",
+              "FORMULA 2 = (Long-term debt + Preference share capital) / (Long-term debt + Preference share capital + Shareholder funds) × 100",
+              "Also expressed as:",
+              "HIGH FINANCIAL GEARING"
+            ]
+          },
+          {
+            "label": "B. OPERATIONAL GEARING",
+            "points": [
+              "Measures business risk arising from fixed costs.",
+              "High operational gearing means high fixed-cost exposure.",
+              "A fall in sales may mean contribution is insufficient to cover fixed costs.",
+              "FORMULA = Contribution / PBIT",
+              "High contribution but low PBIT indicates fixed costs are consuming much of the contribution."
+            ]
+          },
+          {
+            "label": "C. INTEREST COVER",
+            "points": [
+              "Measures ability to pay interest from profits.",
+              "FORMULA = PBIT / Interest charges",
+              "LOW INTEREST COVER",
+              "Greater difficulty servicing debt if profits fall."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. ASSESSING OVERALL FINANCIAL PERFORMANCE AND POSITION",
+        "branches": [
+          {
+            "label": "Combine appropriate measures from:",
+            "points": []
+          },
+          {
+            "label": "Profitability",
+            "points": []
+          },
+          {
+            "label": "Liquidity",
+            "points": []
+          },
+          {
+            "label": "Gearing and risk.",
+            "points": []
+          },
+          {
+            "label": "6.1 ASSESSMENT AND MANAGEMENT ADVICE",
+            "points": [
+              "Do not simply calculate a long list of ratios.",
+              "Select ratios relevant to the organisation and scenario.",
+              "Compare results over time and against suitable benchmarks.",
+              "Explain what the results indicate.",
+              "Identify possible reasons for changes."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "sections": [
+      {
+        "title": "1. COMMON KNOWLEDGE",
+        "branches": [
+          {
+            "label": "Builds on divisional performance measurement studied in PM.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. INTRODUCTION TO DIVISIONAL PERFORMANCE MANAGEMENT",
+        "branches": [
+          {
+            "label": "Modern organisations divide businesses into semi-autonomous units.",
+            "points": []
+          },
+          {
+            "label": "These units may be called:",
+            "points": []
+          },
+          {
+            "label": "Divisions",
+            "points": []
+          },
+          {
+            "label": "Subsidiaries",
+            "points": []
+          },
+          {
+            "label": "Strategic Business Units (SBUs).",
+            "points": []
+          },
+          {
+            "label": "Authority and responsibility are devolved to these units.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "3. PROBLEMS ASSOCIATED WITH DIVISIONAL STRUCTURES",
+        "branches": []
+      },
+      {
+        "title": "1. CO-ORDINATION",
+        "branches": [
+          {
+            "label": "How can different divisions be co-ordinated to achieve the overall corporate objectives?",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. GOAL CONGRUENCE",
+        "branches": [
+          {
+            "label": "Divisional managers may focus on improving their own division.",
+            "points": []
+          },
+          {
+            "label": "Their decisions may conflict with the interests of the organisation as a whole.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "3. CONTROLLABILITY",
+        "branches": [
+          {
+            "label": "Managers should only be held accountable for factors they can control.",
+            "points": []
+          },
+          {
+            "label": "Divisional performance and divisional manager performance must be assessed separately.",
+            "points": []
+          },
+          {
+            "label": "It may be difficult to determine which factors are controllable.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "4. INTERDEPENDENCE OF DIVISIONS",
+        "branches": [
+          {
+            "label": "Performance of one division may depend on another.",
+            "points": []
+          },
+          {
+            "label": "Division A manufactures components.",
+            "points": []
+          },
+          {
+            "label": "Division B uses those components to manufacture finished products.",
+            "points": []
+          },
+          {
+            "label": "Problems in A can affect B through:",
+            "points": []
+          },
+          {
+            "label": "Productivity: staff shortages in A delay components.",
+            "points": []
+          },
+          {
+            "label": "Quality: poor components affect finished products.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "5. HEAD OFFICE COSTS",
+        "branches": [
+          {
+            "label": "Difficulty deciding whether and how central costs should be reapportioned to divisions.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "4. RESPONSIBILITY ACCOUNTING",
+        "branches": [
+          {
+            "label": "DEFINITION / PRINCIPLE",
+            "points": []
+          },
+          {
+            "label": "Managers should only be accountable for aspects of performance they can control.",
+            "points": []
+          },
+          {
+            "label": "IMPORTANT DISTINCTION",
+            "points": []
+          },
+          {
+            "label": "Divisional manager:",
+            "points": []
+          },
+          {
+            "label": "Assessed on controllable performance.",
+            "points": []
+          },
+          {
+            "label": "Division:",
+            "points": []
+          },
+          {
+            "label": "A. COST CENTRE",
+            "points": [
+              "Incurs costs but has no revenue stream.",
+              "Performance measures:",
+              "Cost ratios",
+              "Cost variances",
+              "Non-financial measures:"
+            ]
+          },
+          {
+            "label": "B. PROFIT CENTRE",
+            "points": [
+              "Has both costs and revenue.",
+              "Manager cannot make investment decisions.",
+              "Performance measures:",
+              "Profitability ratios",
+              "Cost/sales variances"
+            ]
+          },
+          {
+            "label": "C. INVESTMENT CENTRE",
+            "points": [
+              "Has costs and revenue.",
+              "Manager can make investment decisions.",
+              "Can invest in new assets or dispose of existing assets.",
+              "Performance measures:",
+              "All relevant profit-centre measures."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. RETURN ON INVESTMENT (ROI)",
+        "branches": [
+          {
+            "label": "5.1 WHAT IS ROI?",
+            "points": [
+              "Divisional equivalent of ROCE.",
+              "Shows operating profit generated for every $1 of capital employed.",
+              "ROI = (Operating profit / Capital employed) × 100",
+              "DECISION RULE",
+              "If ROI > cost of capital:"
+            ]
+          },
+          {
+            "label": "5.2 ADVANTAGES OF ROI",
+            "points": [
+              "Widely used and accepted.",
+              "Consistent with ROCE, used for overall business performance.",
+              "Relative measure.",
+              "Allows comparison between divisions or companies of different sizes.",
+              "Can be broken down into secondary ratios:"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "sections": [
+      {
+        "title": "1. Common Knowledge – Builds on knowledge of not-for-profit organisations from PM.",
+        "branches": []
+      },
+      {
+        "title": "2. Introduction to Not-for-Profit (NFP) Organisations",
+        "branches": [
+          {
+            "label": "Existence – NFP organisations exist in the private sector and the public sector.",
+            "points": []
+          },
+          {
+            "label": "Characteristics of NFP Organisations",
+            "points": []
+          },
+          {
+            "label": "Most do not have external shareholders.",
+            "points": []
+          },
+          {
+            "label": "Maximising profit to maximise shareholder wealth is not their primary objective.",
+            "points": []
+          },
+          {
+            "label": "Their primary objective is to maximise benefits to beneficiaries.",
+            "points": []
+          },
+          {
+            "label": "Their objectives commonly have a:",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "3. Problems Associated with Performance Management",
+        "branches": [
+          {
+            "label": "Four Main Problems",
+            "points": []
+          },
+          {
+            "label": "Non-quantifiable costs and benefits.",
+            "points": []
+          },
+          {
+            "label": "Assessing the use of funds.",
+            "points": []
+          },
+          {
+            "label": "Multiple and diverse objectives.",
+            "points": []
+          },
+          {
+            "label": "Impact of politics on performance measurement.",
+            "points": []
+          },
+          {
+            "label": "3.1 Non-quantifiable Costs and Benefits",
+            "points": [
+              "Meaning – Many costs and benefits cannot easily be measured in monetary terms.",
+              "Why Are They Difficult to Quantify?"
+            ]
+          },
+          {
+            "label": "A. No Readily Available Scale",
+            "points": [
+              "No standard scale exists to measure certain benefits.",
+              "Example – Benefits of free museum admission, such as improved education and cultural awareness."
+            ]
+          },
+          {
+            "label": "B. Non-quantifiable Costs",
+            "points": [
+              "Example – A hospital uses a cheaper cleaning firm. Possible consequences:",
+              "Increased infection risk.",
+              "Public loses confidence in cleanliness.",
+              "Medical staff become demotivated."
+            ]
+          },
+          {
+            "label": "C. Difficulty Trading Off Costs and Benefits",
+            "points": [
+              "Example – A hospital reallocates funds to reduce waiting lists.",
+              "Benefit – Reduced waiting time.",
+              "Cost – Other patients may receive poorer care."
+            ]
+          },
+          {
+            "label": "D. Timescale Problems",
+            "points": [
+              "Benefits may arise over a long period.",
+              "Future benefits can be difficult to estimate.",
+              "Example – Investment in school sports facilities may benefit pupils for decades."
+            ]
+          },
+          {
+            "label": "E. Negative Externalities",
+            "points": [
+              "Cost suffered by a third party due to an organisation's activities, without appropriate compensation.",
+              "Council permits new housing.",
+              "More residents use local roads.",
+              "Existing residents suffer congestion and pollution.",
+              "How to Overcome Non-quantifiable Costs and Benefits"
+            ]
+          },
+          {
+            "label": "A. Cost-Benefit Analysis (CBA)",
+            "points": [
+              "Attempts to quantify costs and benefits financially.",
+              "Identify affected stakeholders.",
+              "Identify costs and benefits for each stakeholder.",
+              "Estimate monetary values for these factors.",
+              "Compare overall costs against overall benefits."
+            ]
+          },
+          {
+            "label": "B. Value for Money (VFM) – Another method of assessing performance in NFP organisations.",
+            "points": []
+          },
+          {
+            "label": "3.2 Assessing the Use of Funds",
+            "points": [
+              "Particularly relevant to public sector organisations.",
+              "Funding often comes from government.",
+              "Organisations may receive a fixed budget.",
+              "They may be unable to generate additional revenue or obtain funding elsewhere.",
+              "Main Challenge – Determining whether funds are being put to the best possible use."
+            ]
+          },
+          {
+            "label": "3.3 Multiple and Diverse Objectives",
+            "points": [
+              "NFP organisations serve different stakeholder groups.",
+              "Each stakeholder may have different objectives.",
+              "These objectives may conflict.",
+              "Example: Hospital",
+              "Employees"
+            ]
+          },
+          {
+            "label": "A. Prioritising Objectives",
+            "points": [
+              "Identify the most important stakeholder needs.",
+              "Stakeholder mapping can help determine priorities."
+            ]
+          },
+          {
+            "label": "B. Making Compromises",
+            "points": [
+              "Consider the needs of all stakeholders.",
+              "Patient care is prioritised.",
+              "Staff may need to work shifts.",
+              "Generous holidays or rewards may compensate.",
+              "Measure achievement of the agreed objectives using the VFM framework."
+            ]
+          },
+          {
+            "label": "3.4 Impact of Politics on Performance Measurement",
+            "points": [
+              "Public sector organisations face significant public scrutiny and political interference.",
+              "Political Promise: Increased Funding",
+              "May reduce funding available to other organisations.",
+              "May favour political hotspots rather than areas with the greatest need.",
+              "Funding may not be used efficiently or effectively."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Measuring Public Sector Performance Using Value for Money",
+        "branches": [
+          {
+            "label": "4.1 Introduction",
+            "points": [
+              "VFM is used to assess performance in NFP organisations.",
+              "Non-financial performance indicators (NFPIs) are particularly important."
+            ]
+          },
+          {
+            "label": "4.2 Non-Financial Performance Indicators (NFPIs)",
+            "points": [
+              "Financial Measures Remain Important",
+              "Actual expenditure against budget.",
+              "Surplus/deficit of income over expenditure.",
+              "Why Are NFPIs Important?",
+              "NFP organisations do not primarily maximise shareholder wealth."
+            ]
+          },
+          {
+            "label": "4.3 Value for Money (VFM): The Three Es",
+            "points": []
+          },
+          {
+            "label": "A. Economy",
+            "points": [
+              "Are appropriate quantities and quality of inputs acquired at the lowest possible cost?",
+              "Focus – Cost and quality of resources acquired.",
+              "Example – School purchasing books and computers.",
+              "Possible Indicators",
+              "Cost of books."
+            ]
+          },
+          {
+            "label": "B. Efficiency",
+            "points": [
+              "How well are inputs converted into outputs?",
+              "Focus – Relationship between resources used and outputs produced.",
+              "Aim – Optimise the process and maximise output from each unit of resource.",
+              "Possible Indicators",
+              "Utilisation of IT resources and books."
+            ]
+          },
+          {
+            "label": "C. Effectiveness",
+            "points": [
+              "How well do outputs achieve the organisation's objectives?",
+              "Focus – Achievement of intended results.",
+              "Possible Indicators",
+              "Percentage of students achieving target grades.",
+              "Staff absence levels."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. Benchmarking (League Tables) and Targets",
+        "branches": [
+          {
+            "label": "5.1 Introduction to League Tables",
+            "points": [
+              "Benchmarking compares performance between organisations.",
+              "Results may be used to rank organisations.",
+              "Different performance metrics may be combined into an overall weighted average score.",
+              "Definition – A league table is a chart or list that compares organisations by ranking them according to ability or achievement."
+            ]
+          },
+          {
+            "label": "5.2 Advantages of Benchmarking / League Tables",
+            "points": [
+              "Stimulates competition.",
+              "Encourages adoption of best practice.",
+              "Can improve service quality.",
+              "Monitors providers and increases accountability.",
+              "Provides motivation to improve performance."
+            ]
+          },
+          {
+            "label": "5.3 Problems of Benchmarking / League Tables",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "3. Differences Between Organisations",
+        "branches": [
+          {
+            "label": "Location and operating circumstances may differ.",
+            "points": []
+          },
+          {
+            "label": "Managers may be judged on factors outside their control.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "5. Data Quality",
+        "branches": [
+          {
+            "label": "Weighted scores depend on reliable data.",
+            "points": []
+          },
+          {
+            "label": "Public sector data systems may not always provide this.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "6. Impact on Trust and Morale",
+        "branches": [
+          {
+            "label": "Poor results may damage public trust.",
+            "points": []
+          },
+          {
+            "label": "Employee morale may fall.",
+            "points": []
+          },
+          {
+            "label": "Users may move to alternative providers, creating a downward spiral.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "7. Measurement Instead of Improvement",
+        "branches": [
+          {
+            "label": "Providers may focus on measured indicators.",
+            "points": []
+          },
+          {
+            "label": "They may neglect actual service quality.",
+            "points": []
+          },
+          {
+            "label": "Some socially valuable outcomes cannot be measured.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "9. Cost and Time – Benchmarking can be expensive and time-consuming.",
+        "branches": [
+          {
+            "label": "5.4 Use of Targets in Public Sector Organisations",
+            "points": [
+              "Definition – A performance target is the level of performance an organisation aims to achieve for a particular activity.",
+              "Target Requirements",
+              "Should satisfy SMART criteria.",
+              "Can be based on benchmarking results.",
+              "Actual performance should be compared with targets."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "sections": [
+      {
+        "title": "1. Common Knowledge",
+        "branches": [
+          {
+            "label": "Non-financial performance indicators (NFPIs)",
+            "points": []
+          },
+          {
+            "label": "Balanced Scorecard",
+            "points": []
+          },
+          {
+            "label": "Building Block Model",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. Introduction",
+        "branches": [
+          {
+            "label": "Financial performance indicators (FPIs) – Measure financial results of actions already taken.",
+            "points": []
+          },
+          {
+            "label": "Non-financial performance indicators (NFPIs) – Measure factors that influence future performance.",
+            "points": []
+          },
+          {
+            "label": "To fully assess organisational performance – Use BOTH FPIs and NFPIs.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "3. Drawbacks of Sole Reliance on Financial Performance",
+        "branches": [
+          {
+            "label": "3.1 Short-termism",
+            "points": [
+              "Managers may focus on short-term financial targets.",
+              "Decisions may damage long-term profitability.",
+              "May create a lack of goal congruence.",
+              "Example – A manager assessed using ROI/ROCE may delay investment to improve short-term divisional results."
+            ]
+          },
+          {
+            "label": "3.2 Internal Focus",
+            "points": [
+              "Financial measures tend to focus internally.",
+              "They may ignore external factors such as:",
+              "Customer satisfaction.",
+              "Competitors' actions."
+            ]
+          },
+          {
+            "label": "3.3 Do Not Convey the Whole Picture",
+            "points": [
+              "FPIs do not fully explain the drivers of long-term success.",
+              "May ignore:",
+              "Customer satisfaction.",
+              "Ability to innovate.",
+              "Product/service quality."
+            ]
+          },
+          {
+            "label": "3.4 Backward Looking",
+            "points": [
+              "Traditional financial measures report past performance.",
+              "Dynamic business environments require attention to future performance and long-term shareholder value."
+            ]
+          },
+          {
+            "label": "3.5 Manipulation of Results",
+            "points": [
+              "Managers may manipulate financial results to achieve targets.",
+              "Example – Current-year costs incorrectly recorded in the following year's accounts to improve current results.",
+              "Important",
+              "NFPIs can also be manipulated.",
+              "They may be even more open to manipulation due to their subjective nature."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Solution: Use Financial and Non-Financial Indicators",
+        "branches": [
+          {
+            "label": "Financial Performance Indicators (FPIs)",
+            "points": []
+          },
+          {
+            "label": "Reveal the results of actions already taken.",
+            "points": []
+          },
+          {
+            "label": "Non-Financial Performance Indicators (NFPIs)",
+            "points": []
+          },
+          {
+            "label": "Reflect long-term viability and health.",
+            "points": []
+          },
+          {
+            "label": "Drive future financial performance.",
+            "points": []
+          },
+          {
+            "label": "Examples of NFPIs",
+            "points": []
+          },
+          {
+            "label": "A. Competitiveness",
+            "points": [
+              "Sales growth by product/service.",
+              "Proportion of new and repeat customers.",
+              "Relative market share and position."
+            ]
+          },
+          {
+            "label": "B. Activity",
+            "points": [
+              "Sales units.",
+              "Labour/machine hours.",
+              "Number of material requisitions serviced.",
+              "Number of accounts reconciled."
+            ]
+          },
+          {
+            "label": "C. Productivity",
+            "points": [
+              "Resources planned against resources consumed.",
+              "Resources available against resources used.",
+              "Production per person/hour/shift."
+            ]
+          },
+          {
+            "label": "D. Product and Service Quality",
+            "points": [
+              "Quality issues relating to supplies.",
+              "Rejections as a percentage of production or sales.",
+              "Net Promoter Score (NPS)."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "5. NFPIs and Business Performance",
+        "branches": [
+          {
+            "label": "5.1 Introduction",
+            "points": [
+              "Three important areas:",
+              "Human resource management.",
+              "Product and service quality.",
+              "Brand awareness and company profile."
+            ]
+          },
+          {
+            "label": "5.2 Management of Human Resources",
+            "points": [
+              "Employees are a strategic resource.",
+              "They may provide competitive advantage.",
+              "Financial Measures",
+              "Cost per employee hired.",
+              "Training and development costs."
+            ]
+          },
+          {
+            "label": "5.3 Product and Service Quality",
+            "points": [
+              "Poor quality may result in:",
+              "Customer dissatisfaction.",
+              "Loss of future sales.",
+              "Quality Measurement Areas"
+            ]
+          },
+          {
+            "label": "A. Quality of incoming supplies – Inspect samples of supplies received.",
+            "points": []
+          },
+          {
+            "label": "B. Quality of work completed – Inspect samples of completed output.",
+            "points": []
+          },
+          {
+            "label": "C. Customer satisfaction",
+            "points": [
+              "Customer surveys.",
+              "Repeat business levels.",
+              "Number and type of complaints.",
+              "Product/service availability.",
+              "Quality Definition – Ability of a product or service to meet the needs of the customer."
+            ]
+          },
+          {
+            "label": "5.4 Brand Awareness and Brand Loyalty",
+            "points": [
+              "Brand Awareness – How familiar consumers are with a brand.",
+              "Brand Loyalty – Encourages repeat purchases and continued use.",
+              "Brand Value / Company Profile Depends On",
+              "Ability to increase customer loyalty.",
+              "Ability to attract new customers."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "6. Difficulties in Using and Interpreting Qualitative Data",
+        "branches": [
+          {
+            "label": "Most NFPIs are qualitative in nature.",
+            "points": []
+          },
+          {
+            "label": "Qualitative data can be difficult to record and process.",
+            "points": []
+          },
+          {
+            "label": "Interpretation may be subjective.",
+            "points": []
+          },
+          {
+            "label": "Qualitative information should not be ignored.",
+            "points": []
+          },
+          {
+            "label": "Kaplan directs students back to Chapter 8, Section 5 for the detailed discussion of qualitative data.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "7. Models for Evaluating Financial and Non-Financial Performance",
+        "branches": [
+          {
+            "label": "Three Key Models",
+            "points": []
+          },
+          {
+            "label": "Balanced Scorecard.",
+            "points": []
+          },
+          {
+            "label": "Fitzgerald and Moon's Building Block Model.",
+            "points": []
+          },
+          {
+            "label": "Lynch and Cross' Performance Pyramid.",
+            "points": []
+          },
+          {
+            "label": "7.1 Balanced Scorecard (BSC)",
+            "points": [
+              "Strategic performance measurement and management framework.",
+              "Develops a multidimensional set of performance measures.",
+              "Combines:",
+              "Financial measures.",
+              "Non-financial measures."
+            ]
+          },
+          {
+            "label": "A. Financial Perspective",
+            "points": [
+              "Question – How do we look to our shareholders?",
+              "Focus – Financial results.",
+              "Goals / CSFs",
+              "Growth and development.",
+              "Survival."
+            ]
+          },
+          {
+            "label": "B. Customer Perspective",
+            "points": [
+              "Question – How do our customers see us?",
+              "Focus – Customer needs and satisfaction.",
+              "Goals / CSFs",
+              "Low cost.",
+              "High quality."
+            ]
+          },
+          {
+            "label": "C. Internal Business Process Perspective",
+            "points": [
+              "Question – What must we excel at?",
+              "Focus – Internal processes required to satisfy customers and shareholders.",
+              "Goals / CSFs",
+              "Operational excellence.",
+              "Employee satisfaction."
+            ]
+          },
+          {
+            "label": "D. Innovation and Learning Perspective",
+            "points": [
+              "Question – Can we continue to improve and create value?",
+              "Focus – Future capability and development.",
+              "Goals / CSFs",
+              "Innovation.",
+              "Internal learning."
+            ]
+          },
+          {
+            "label": "7.2 Fitzgerald and Moon's Building Block Model",
+            "points": [
+              "Developed for service organisations.",
+              "Performance measurement system based on three building blocks:",
+              "Dimensions.",
+              "Standards."
+            ]
+          },
+          {
+            "label": "A. Dimensions",
+            "points": [
+              "Six dimensions represent the CSFs of the business.",
+              "Downstream Results",
+              "Competitiveness.",
+              "Financial performance.",
+              "Upstream Determinants"
+            ]
+          },
+          {
+            "label": "B. Standards",
+            "points": [
+              "Targets set for the KPIs chosen.",
+              "Three Characteristics",
+              "Ownership – Managers involved in setting standards are more likely to accept and work towards them.",
+              "Achievability – Standards should be challenging but achievable.",
+              "Fairness – Managers should face equally challenging standards."
+            ]
+          },
+          {
+            "label": "C. Rewards",
+            "points": [
+              "Motivate employees to achieve standards.",
+              "Rewards may include:",
+              "Performance-related pay.",
+              "Promotion.",
+              "Effective Rewards Should Be"
+            ]
+          },
+          {
+            "label": "7.3 Lynch and Cross' Performance Pyramid",
+            "points": [
+              "Purpose and Structure",
+              "Combines financial and non-financial measures.",
+              "Links performance drivers to financial results.",
+              "Links different organisational levels.",
+              "Each level supports the level above it."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "sections": [
+      {
+        "title": "1. Introduction",
+        "branches": [
+          {
+            "label": "Definitions of Quality",
+            "points": []
+          },
+          {
+            "label": "Product/service is free from errors and meets design specifications.",
+            "points": []
+          },
+          {
+            "label": "Product/service is fit for use.",
+            "points": []
+          },
+          {
+            "label": "Product/service meets customer needs.",
+            "points": []
+          },
+          {
+            "label": "Importance of Quality",
+            "points": []
+          },
+          {
+            "label": "Differentiates products/services from competitors.",
+            "points": []
+          }
+        ]
+      },
+      {
+        "title": "2. Quality-Related Costs",
+        "branches": [
+          {
+            "label": "Monitoring quality costs is central to quality improvement.",
+            "points": []
+          },
+          {
+            "label": "Aim – Minimise total costs of quality.",
+            "points": []
+          },
+          {
+            "label": "Develop appropriate measures and targets.",
+            "points": []
+          },
+          {
+            "label": "Measures can form the basis of staff rewards.",
+            "points": []
+          },
+          {
+            "label": "Four Categories of Quality Cost",
+            "points": []
+          },
+          {
+            "label": "A. Prevention Costs",
+            "points": [
+              "Costs incurred to prevent errors occurring.",
+              "Designing products/services with quality built in.",
+              "Employee training.",
+              "Process engineering.",
+              "Quality planning."
+            ]
+          },
+          {
+            "label": "B. Appraisal Costs",
+            "points": [
+              "Costs incurred to inspect and detect defects.",
+              "Inspection of materials.",
+              "Product testing.",
+              "Quality checks."
+            ]
+          },
+          {
+            "label": "C. Internal Failure Costs",
+            "points": [
+              "Costs arising from defects identified BEFORE delivery to customers.",
+              "Scrapped materials.",
+              "Reworking defective products.",
+              "Re-inspection.",
+              "Production downtime."
+            ]
+          },
+          {
+            "label": "D. External Failure Costs",
+            "points": [
+              "Costs arising from defects identified AFTER delivery to customers.",
+              "Warranty claims.",
+              "Product recalls.",
+              "Customer support for defective products.",
+              "Transportation of repaired products."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Quality Practices",
+        "branches": [
+          {
+            "label": "3.1 Six Sigma",
+            "points": [
+              "Introduction",
+              "Pioneered by Motorola in the 1980s.",
+              "Quality management programme.",
+              "Usually applied to individual processes.",
+              "Aim – Reduce faults beyond an accepted tolerance level."
+            ]
+          },
+          {
+            "label": "3.2 Kaizen Costing",
+            "points": [
+              "What Is Kaizen?",
+              "Japanese philosophy of continuous improvement.",
+              "Achieved through small, incremental steps.",
+              "Different from Business Process Re-engineering (BPR), which involves radical, one-off changes.",
+              "Characteristics"
+            ]
+          },
+          {
+            "label": "3.3 Target Costing",
+            "points": [
+              "Definition – Setting a target cost by subtracting desired profit from a competitive market price.",
+              "Formula – Target cost = Competitive selling price − Desired profit.",
+              "Target Costing Process",
+              "Step 1: Establish competitive market selling price – Consider customer willingness to pay and competitors' prices.",
+              "Step 2: Deduct desired profit."
+            ]
+          },
+          {
+            "label": "3.4 Total Quality Management (TQM)",
+            "points": [
+              "Definition",
+              "Whole-organisation quality management philosophy.",
+              "Originated in Japan in the 1950s.",
+              "Aims for continuous improvement and prevention of errors.",
+              "Fundamental Features"
+            ]
+          },
+          {
+            "label": "A. Prevention of Errors",
+            "points": [
+              "Aim – Get things right first time.",
+              "Invest more in prevention costs.",
+              "Appraisal and failure costs should fall to a greater extent."
+            ]
+          },
+          {
+            "label": "B. Continual Improvement – Quality management is ongoing, not a one-off exercise.",
+            "points": []
+          },
+          {
+            "label": "C. Real Participation by All",
+            "points": [
+              "Employees – Identify and correct quality problems; teamwork is important.",
+              "Suppliers – Quality and reliability are essential.",
+              "Customers – Identify and meet customer needs.",
+              "D. Management Commitment – Managers must demonstrate commitment and encourage quality awareness throughout the business.",
+              "Performance Measures in a TQM Environment"
+            ]
+          },
+          {
+            "label": "3.5 Just-in-Time (JIT)",
+            "points": [
+              "Definition – Demand-pull ordering system aiming to reduce inventory levels to zero.",
+              "JIT Purchasing",
+              "Materials ordered only when customers place orders.",
+              "Materials go directly into production when received.",
+              "JIT Production"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "4. Lean Production",
+        "branches": [
+          {
+            "label": "4.1 What Is Lean Production?",
+            "points": [
+              "Management philosophy focused on eliminating waste and unnecessary activities.",
+              "Closely linked to Kaizen, JIT and TQM.",
+              "Seven Types of Waste"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "1. Over-production – Producing more than customers have ordered.",
+        "branches": []
+      },
+      {
+        "title": "2. Inventory – Holding or purchasing unnecessary inventory.",
+        "branches": []
+      },
+      {
+        "title": "3. Waiting – Production delays or idle time when no value is added.",
+        "branches": []
+      },
+      {
+        "title": "4. Defective Units – Products that must be scrapped or reworked.",
+        "branches": []
+      },
+      {
+        "title": "5. Motion – Unnecessary movements by people or equipment.",
+        "branches": []
+      },
+      {
+        "title": "6. Transportation – Unnecessary movement of materials or work-in-progress.",
+        "branches": []
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "sections": [
+      {
+        "title": "1. Section A & B Exam Mark Split",
+        "branches": [
+          {
+            "label": "80 Technical Marks",
+            "points": [
+              "Section A (40) + Two Section B questions (20 each)"
+            ]
+          },
+          {
+            "label": "20 Professional Skills Marks",
+            "points": [
+              "Section A (10) + Section B Q1 (5) + Section B Q2 (5)"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "2. The 4 APM Professional Skills",
+        "branches": [
+          {
+            "label": "Communication",
+            "points": [
+              "Report heading, clear structure, tailored tone for CEO/Board"
+            ]
+          },
+          {
+            "label": "Analysis & Evaluation",
+            "points": [
+              "Calculate accurately + weigh pros/cons in scenario context"
+            ]
+          },
+          {
+            "label": "Scepticism",
+            "points": [
+              "Challenge biased assumptions, optimistic forecasts, and missing data"
+            ]
+          },
+          {
+            "label": "Commercial Acumen",
+            "points": [
+              "Practical business reality, competitor shifts, cash & risk impact"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "sections": [
+      {
+        "title": "1. ACCA CBE Workspace Tools",
+        "branches": [
+          {
+            "label": "Word Processor",
+            "points": [
+              "Use headings, bullet points, clear narrative commentary"
+            ]
+          },
+          {
+            "label": "Spreadsheet",
+            "points": [
+              "Use formulas (=SUM, =NPV(r, CF1:CFn)+CF0), clear labels"
+            ]
+          },
+          {
+            "label": "Exhibits & Scratch Pad",
+            "points": [
+              "Highlight numbers, plan structure before writing"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
