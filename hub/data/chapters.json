@@ -17,7 +17,8 @@
       "assess how a mission and strategic aims are cascaded down the organisation via the formulation of goals and objectives",
       "explain how the content of a mission statement influences an organisation’s approach to its performance measurement and management",
       "apply critical success factor (CSF) analysis to develop key performance indicators (KPIs) to achieve the organisation’s goals and objectives"
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter01_Introduction_to_Performance_Management.pdf"
   },
   {
     "chapter": 2,
@@ -35,7 +36,8 @@
       "explain the role of performance measurement in checking progress towards the corporate objectives",
       "evaluate how models such as SWOT, PEST and Porter’s generic strategies may assist in the performance management process",
       "explain the performance 'planning gap' and evaluate alternative strategies to fill that gap."
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter02_Strategy_and_Performance.pdf"
   },
   {
     "chapter": 3,
@@ -50,7 +52,8 @@
     "pdfRangeLabel": "PDF pp. 82–97",
     "objectives": [
       "evaluate how risk and uncertainty play an important role in long-term strategic planning and decision-making, including the impact of the different risk appetites of stakeholders."
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter03_Managing_Risk_and_Uncertainty.pdf"
   },
   {
     "chapter": 4,
@@ -70,7 +73,8 @@
       "analyse costs within environmental cost categories (conventional, hidden, contingent, reputational), interpret the results and recommend appropriate action",
       "evaluate environmental management accounting techniques (lifecycle costing, input-output analysis and activity-based costing)",
       "assess decisions using lifecycle costing, input-output analysis and activity-based costing calculations, interpret the results and recommend appropriate action."
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter04_ESG_Factors.pdf"
   },
   {
     "chapter": 5,
@@ -89,7 +93,8 @@
       "calculate key variances including planning and operational, interpret the results and recommend appropriate action",
       "evaluate the increased use of non-traditional profit-based performance measures in controlling organisations (e.g. beyond budgeting)",
       "evaluate the use of activity-based management (ABM), including the application of activity-based costing (ABC), for improving performance."
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter05_Budgeting_and_Control.pdf"
   },
   {
     "chapter": 6,
@@ -109,7 +114,8 @@
       "assess the use of Business Process Re-engineering (BPR) on systems development and improvements in organisational performance",
       "evaluate how Porter’s Value Chain can be used to analyse performance across the whole value chain and to recommend value adding performance improvements",
       "assess the problems encountered in planning, controlling and measuring performance levels, e.g. productivity, profitability, quality and service levels, in complex business structures"
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter06_Business_Structure_and_PM.pdf"
   },
   {
     "chapter": 7,
@@ -129,7 +135,8 @@
       "assess the risks to systems and data and recommend methods and controls to protect the security of the technology and information of an organisation",
       "evaluate whether the management information systems are lean and the value of the information that they provide (e.g. using the 5 Ss)",
       "assess the development of big data and its impact on performance measurement and management, including the risks and challenges it presents"
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter07_Information_Systems_and_Technology.pdf"
   },
   {
     "chapter": 8,
@@ -148,7 +155,8 @@
       "advise on how the use and presentation of numerical data could be misinterpreted and provide a misleading impression of performance",
       "advise on how the use and presentation of a narrative commentary could be used to provide a misleading impression of performance",
       "prepare a useful narrative commentary for a performance report based on the data presented."
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter08_Performance_Reports.pdf"
   },
   {
     "chapter": 9,
@@ -168,7 +176,8 @@
       "assess the accountability issues that might arise from performance measurement systems",
       "assess the statement; 'What gets measured, gets done' in the context of performance management and apply it in the context of a performance management scenario",
       "advise how management style needs to be considered when designing an effective performance measurement system (such as Hopwood’s management styles)."
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter09_HR_Aspects_of_PM.pdf"
   },
   {
     "chapter": 10,
@@ -185,7 +194,8 @@
       "explain why the primary objective of financial performance should be concern for shareholders",
       "calculate and evaluate the appropriateness of different measures of performance, including: – Gross profit and operating profit – Return on Capital Employed (ROCE) – Earnings Per Share (EPS) and Total Shareholder Return (TSR) – Earnings Before Interest, Tax, Depreciation and Amortisation (EBITDA) – Net Present Value (NPV)",
       "explain why indicators of liquidity and gearing need to be considered in conjunction with profitability and apply the concepts of financial and operational gearing and advise what indicators an organisation should use."
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter10_Financial_Performance_Private_Sector.pdf"
   },
   {
     "chapter": 11,
@@ -203,7 +213,8 @@
       "evaluate performance measures relevant in a divisionalised organisation structure",
       "assess the need for separate measures in respect of managerial and divisional performance",
       "evaluate and apply value-based management (VBM) to performance management."
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter11_Divisional_Performance_and_Transfer_Pricing.pdf"
   },
   {
     "chapter": 12,
@@ -221,7 +232,8 @@
       "explain the difficulties in measuring outputs when performance is not judged in terms of money or an easily quantifiable objective",
       "assess the use of league tables in not-for-profit organisation and the resulting effects on performance",
       "apply and evaluate value for money (VFM) as a measure of performance in not-for-profit organisations, using the 3Es (economy, efficiency and effectiveness)."
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter12_Performance_Management_NFP.pdf"
   },
   {
     "chapter": 13,
@@ -241,7 +253,8 @@
       "assess the significance of brand awareness and brand loyalty and their potential impact on business performance",
       "apply and evaluate Kaplan and Norton’s Balanced Scorecard (BSC) as an approach to performance measurement and management",
       "apply and evaluate performance measurement in service businesses using Fitzgerald and Moon’s Building Block model"
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter13_Non_Financial_Performance_Indicators.pdf"
   },
   {
     "chapter": 14,
@@ -257,7 +270,8 @@
     "objectives": [
       "evaluate whether the management information systems are lean and the value of the information that they provide (e.g. using the 5 Ss)",
       "apply and evaluate the following techniques in optimising performance: – Kaizen costing – Target costing – Just-in-time – Six Sigma using tools such as DMAIC – Total Quality Management, and – Cost of quality."
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter14_Role_of_Quality_in_PM.pdf"
   },
   {
     "chapter": 15,
@@ -272,7 +286,8 @@
     "pdfRangeLabel": "PDF pp. 500–511",
     "objectives": [
       "Overview of ACCA Professional Skills (Section E): Communication, Analysis & Evaluation, Scepticism, and Commercial Acumen (20 marks across Sections A & B)."
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter15_Professional_Skills.pdf"
   },
   {
     "chapter": 16,
@@ -287,6 +302,7 @@
     "pdfRangeLabel": "PDF pp. 512–528",
     "objectives": [
       "Overview of ACCA Employability & Technology Skills: CBE workspace tools, spreadsheet functions, and practical software skills for APM."
-    ]
+    ],
+    "pocketPdfUrl": "./KapPok/Chapter16_Employability_and_Technology_Skills.pdf"
   }
 ]

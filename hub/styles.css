@@ -776,6 +776,8 @@ textarea {
 
 .segmented-mini {
   display: inline-flex;
+  flex-wrap: wrap;
+  max-width: 100%;
   padding: 3px;
   background: var(--bg);
   border: 1px solid var(--border);
@@ -790,7 +792,15 @@ textarea {
   font-size: 0.75rem;
   font-weight: 600;
   color: var(--ink-muted);
+  white-space: nowrap;
   cursor: pointer;
+}
+
+@media (max-width: 440px) {
+  .segmented-mini button {
+    padding: 4px 8px;
+    font-size: 0.7rem;
+  }
 }
 
 .segmented-mini button.active {
@@ -804,6 +814,7 @@ textarea {
   top: 58px;
   z-index: 20;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
@@ -829,6 +840,7 @@ textarea {
   gap: 5px;
   font-size: 0.8rem;
   font-weight: 600;
+  white-space: nowrap;
   color: var(--ink-muted);
 }
 

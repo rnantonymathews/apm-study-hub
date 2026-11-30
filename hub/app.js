@@ -305,7 +305,7 @@ class ApmStudyHubApp {
     this.readProgress = loadJsonStorage(STORAGE.readProgress, {});
     this.lastRead = loadJsonStorage(STORAGE.lastRead, null);
     this.currentChapterObj = null;
-    this.currentDocKind = 'babi'; // 'babi' | 'study' | 'longbook'
+    this.currentDocKind = 'babi'; // 'babi' | 'pocket' | 'study' | 'longbook'
     this.openedFromLongbooks = false;
 
     // Rapid Write state
@@ -386,9 +386,11 @@ class ApmStudyHubApp {
           const modeLabel =
             this.currentDocKind === 'babi'
               ? 'Babi Notes'
+              : this.currentDocKind === 'pocket'
+              ? 'Pocket notes'
               : this.currentDocKind === 'longbook'
               ? 'Longbook'
-              : 'Kaplan Study Text';
+              : 'Study Text';
           document.getElementById('pdfDocMeta').textContent = `${modeLabel} · Page ${page} of ${total}`;
           if (this.lastReaderPage !== null && page !== this.lastReaderPage) {
             this._triggerRoboPageTurn(page > this.lastReaderPage ? 'next' : 'prev');
@@ -979,7 +981,8 @@ class ApmStudyHubApp {
         if (!this.currentChapterObj) return;
         const kind = btn.dataset.docKind;
         if (kind === this.currentDocKind) return;
-        this._openChapterPdf(this.currentChapterObj, 1, kind);
+        const savedPage = this.readProgress[`${this.currentChapterObj.chapter}-${kind}`]?.page || 1;
+        this._openChapterPdf(this.currentChapterObj, savedPage, kind);
       });
     });
   }
@@ -1016,7 +1019,12 @@ class ApmStudyHubApp {
     if (this.lastRead && !query) {
       const ch = this.chapters.find((c) => c.chapter === this.lastRead.chapter);
       if (ch) {
-        const label = this.lastRead.kind === 'babi' ? 'Babi Notes' : 'Kaplan Study Text';
+        const label =
+          this.lastRead.kind === 'babi'
+            ? 'Babi Notes'
+            : this.lastRead.kind === 'pocket'
+            ? 'Pocket notes'
+            : 'Study Text';
         contCard.classList.remove('hidden');
         contCard.innerHTML = `
           <div>
@@ -1041,16 +1049,26 @@ class ApmStudyHubApp {
     const chaptersHtml = filtered
       .map((ch) => {
         const chFormulasCount = this.formulasData.formulas.filter((f) => f.chapter === ch.chapter).length;
-        const prog = this.readProgress[`${ch.chapter}-babi`] || this.readProgress[`${ch.chapter}-study`];
-        const totalEst = ch.babiPdfUrl ? (prog?.total || ch.pageCount) : ch.pageCount;
+        const prog =
+          this.readProgress[`${ch.chapter}-babi`] ||
+          this.readProgress[`${ch.chapter}-pocket`] ||
+          this.readProgress[`${ch.chapter}-study`];
+        const totalEst = prog?.total || ch.pageCount;
         const pct = prog ? Math.min(100, Math.round((prog.page / totalEst) * 100)) : 0;
         const objs = ch.objectives.slice(0, 2).map((o) => `<li>${escapeHtml(o)}</li>`).join('');
         const babiBadge = ch.babiPdfUrl
           ? `<span class="badge-pill badge-emerald">Babi First</span>`
-          : `<span class="badge-pill badge-slate">Kaplan Only</span>`;
+          : `<span class="badge-pill badge-slate">Pocket + Study</span>`;
         const formulaChip = chFormulasCount
           ? `<button class="babi-chip" type="button" data-ch-formulas="${ch.chapter}">${chFormulasCount} Formulas</button>`
           : '';
+        const sourceList = [
+          ch.babiPdfUrl ? 'Babi' : null,
+          ch.pocketPdfUrl ? 'Pocket' : null,
+          'Study Text',
+        ]
+          .filter(Boolean)
+          .join(' · ');
         return `
           <article class="chapter-block" data-open-ch="${ch.chapter}" tabindex="0" role="button" aria-label="Open Chapter ${ch.chapter}: ${escapeHtml(ch.title)}">
             <div>
@@ -1068,7 +1086,7 @@ class ApmStudyHubApp {
                   : ''
               }
               <div class="chapter-block-foot">
-                <span>${ch.babiPdfUrl ? 'Babi + Kaplan' : 'Kaplan'} · ${ch.pageCount} pp</span>
+                <span>${sourceList} · ${ch.pageCount} pp</span>
                 <div style="display:flex;align-items:center;gap:6px;">
                   ${formulaChip}
                   <strong style="color:var(--accent-deep);">${prog ? `p.${prog.page}` : 'Open →'}</strong>
@@ -1189,9 +1207,22 @@ class ApmStudyHubApp {
   _openChapterPdf(chapterObj, page = 1, kind = 'babi') {
     this.currentChapterObj = chapterObj;
     this.openedFromLongbooks = false;
-    this.currentDocKind = kind === 'babi' && chapterObj.babiPdfUrl ? 'babi' : 'study';
 
-    const targetUrl = this.currentDocKind === 'babi' ? chapterObj.babiPdfUrl : chapterObj.pdfUrl;
+    if (kind === 'babi' && chapterObj.babiPdfUrl) {
+      this.currentDocKind = 'babi';
+    } else if (kind === 'pocket' && chapterObj.pocketPdfUrl) {
+      this.currentDocKind = 'pocket';
+    } else {
+      this.currentDocKind = 'study';
+    }
+
+    const targetUrl =
+      this.currentDocKind === 'babi'
+        ? chapterObj.babiPdfUrl
+        : this.currentDocKind === 'pocket'
+        ? chapterObj.pocketPdfUrl
+        : chapterObj.pdfUrl;
+
     document.getElementById('read-chapters-view').classList.add('hidden');
     document.getElementById('read-longbooks-view').classList.add('hidden');
     document.getElementById('read-pdf-view').classList.remove('hidden');
@@ -1201,10 +1232,14 @@ class ApmStudyHubApp {
     document.getElementById('pdfExternalLink').href = encodeURI(targetUrl);
 
     const toggleWrap = document.getElementById('pdfDocSourceToggle');
-    if (chapterObj.babiPdfUrl) {
+    const availableCount = [chapterObj.babiPdfUrl, chapterObj.pocketPdfUrl, chapterObj.pdfUrl].filter(Boolean).length;
+    if (availableCount > 1) {
       toggleWrap.classList.remove('hidden');
       toggleWrap.querySelectorAll('button').forEach((b) => {
-        b.classList.toggle('active', b.dataset.docKind === this.currentDocKind);
+        const k = b.dataset.docKind;
+        const hasUrl = k === 'babi' ? Boolean(chapterObj.babiPdfUrl) : k === 'pocket' ? Boolean(chapterObj.pocketPdfUrl) : Boolean(chapterObj.pdfUrl);
+        b.classList.toggle('hidden', !hasUrl);
+        b.classList.toggle('active', k === this.currentDocKind);
       });
     } else {
       toggleWrap.classList.add('hidden');
