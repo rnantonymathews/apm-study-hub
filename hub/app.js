@@ -75,11 +75,116 @@ function shuffleArray(arr) {
   return copy;
 }
 
+function formatInlineRich(raw) {
+  const codeTokens = [];
+  let safe = escapeHtml(raw).replace(/`([^`\n]+)`/g, (_, code) => {
+    const idx = codeTokens.length;
+    codeTokens.push(`<code class="fmt-code">${code}</code>`);
+    return `\u0000CODE${idx}\u0000`;
+  });
+
+  safe = safe
+    .replace(/\*\*\*(?!\s)(.+?)(?<!\s)\*\*\*/g, '<strong><em>$1</em></strong>')
+    .replace(/\*\*(?!\s)(.+?)(?<!\s)\*\*/g, '<strong>$1</strong>')
+    .replace(/__(?!\s)(.+?)(?<!\s)__/g, '<u>$1</u>')
+    .replace(/~~(?!\s)(.+?)(?<!\s)~~/g, '<del>$1</del>')
+    .replace(/(^|[^\w*])\*(?!\s)([^*\n]+?)(?<!\s)\*(?!\*)/g, '$1<em>$2</em>')
+    .replace(/(^|[^\w_])_(?!\s)([^_\n]+?)(?<!\s)_(?![\w_])/g, '$1<em>$2</em>');
+
+  return safe.replace(/\u0000CODE(\d+)\u0000/g, (_, idx) => codeTokens[Number(idx)] || '');
+}
+
 function formatSimpleMarkdown(text) {
-  const safe = escapeHtml(text);
-  return safe
-    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
-    .replace(/`([^`]+)`/g, '<code>$1</code>');
+  if (!text) return '';
+  const lines = String(text).split(/\r?\n/);
+  const out = [];
+  let listType = null; // 'ul' | 'ol'
+  let paraBuf = [];
+
+  const flushPara = () => {
+    if (!paraBuf.length) return;
+    out.push(`<p>${paraBuf.map((l) => formatInlineRich(l)).join('<br/>')}</p>`);
+    paraBuf = [];
+  };
+
+  const flushList = () => {
+    if (!listType) return;
+    out.push(listType === 'ol' ? '</ol>' : '</ul>');
+    listType = null;
+  };
+
+  for (const line of lines) {
+    const t = line.trim();
+    if (!t) {
+      flushPara();
+      flushList();
+      continue;
+    }
+    if (/^(-{3,}|\*{3,}|_{3,})$/.test(t)) {
+      flushPara();
+      flushList();
+      out.push('<hr class="fmt-hr" />');
+      continue;
+    }
+    if (/^###\s+/.test(t)) {
+      flushPara();
+      flushList();
+      out.push(`<h4 class="fmt-h3">${formatInlineRich(t.replace(/^###\s+/, ''))}</h4>`);
+      continue;
+    }
+    if (/^##\s+/.test(t)) {
+      flushPara();
+      flushList();
+      out.push(`<h3 class="fmt-h2">${formatInlineRich(t.replace(/^##\s+/, ''))}</h3>`);
+      continue;
+    }
+    if (/^#\s+/.test(t)) {
+      flushPara();
+      flushList();
+      out.push(`<h2 class="fmt-h1">${formatInlineRich(t.replace(/^#\s+/, ''))}</h2>`);
+      continue;
+    }
+    if (/^>\s+/.test(t)) {
+      flushPara();
+      flushList();
+      out.push(`<blockquote class="fmt-quote">${formatInlineRich(t.replace(/^>\s+/, ''))}</blockquote>`);
+      continue;
+    }
+    const ulMatch = /^(?:[-*•])\s+(.+)$/.exec(t);
+    if (ulMatch) {
+      flushPara();
+      if (listType !== 'ul') {
+        flushList();
+        out.push('<ul class="fmt-list">');
+        listType = 'ul';
+      }
+      out.push(`<li>${formatInlineRich(ulMatch[1])}</li>`);
+      continue;
+    }
+    const olMatch = /^\d+[.)]\s+(.+)$/.exec(t);
+    if (olMatch) {
+      flushPara();
+      if (listType !== 'ol') {
+        flushList();
+        out.push('<ol class="fmt-olist">');
+        listType = 'ol';
+      }
+      out.push(`<li>${formatInlineRich(olMatch[1])}</li>`);
+      continue;
+    }
+
+    flushList();
+    paraBuf.push(line);
+  }
+
+  flushPara();
+  flushList();
+  return out.join('');
+}
+
+function hasRichDraftTokens(text) {
+  if (!text) return false;
+  return /(\*\*[^*\n]+\*\*|__(?!\s)[^_\n]+__|~~[^~\n]+~~|`[^`\n]+`|(^|[^\w*])\*(?!\s)[^*\n]+\*|(^|[^\w_])_(?!\s)[^_\n]+_|^\s*(?:[-*•]|\d+[.)]|#{1,3}|>)\s+|^\s*---+\s*$)/m.test(text);
 }
 
 // Rich markdown-to-HTML renderer supporting headings, bold, italics, lists, and GitHub markdown tables (for CBE exhibits & official answers)
@@ -225,14 +330,23 @@ class ApmStudyHubApp {
     this.fcDeck = [];
     this.fcIndex = 0;
 
-    // Audiobook state (Gemini TTS + device fallback)
+    // Audiobook state (Gemini TTS + device fallback synced player)
     this.audioTracks = [];
     this.audioTrackIdx = 0;
+    this.audioOpenInPlayer = false;
     this.isSpeaking = false;
-    this.audioMode = 'idle'; // 'idle' | 'loading' | 'gemini-playing' | 'gemini-paused' | 'speech'
+    this.audioMode = 'idle'; // 'idle' | 'loading' | 'gemini-playing' | 'gemini-paused' | 'speech' | 'speech-paused'
     this.audioRequestToken = 0;
+    this.audioSeekDragging = false;
+    this.audioActiveCueIdx = -1;
+    this.audioSpeechState = null;
+    this.audioSpeechTickInterval = null;
     this.geminiAudioCache = new Map();
     this.geminiAudioEl = typeof Audio !== 'undefined' ? new Audio() : null;
+    if (this.geminiAudioEl) {
+      this.geminiAudioEl.addEventListener('timeupdate', () => this._syncGeminiLyricsProgress());
+      this.geminiAudioEl.addEventListener('loadedmetadata', () => this._syncGeminiLyricsProgress());
+    }
 
     this.deferredInstallPrompt = null;
 
@@ -1881,11 +1995,32 @@ class ApmStudyHubApp {
       this._moveFlashcard(1);
     });
 
-    // Audiobooks
+    // Audiobooks (Chapter Blocks -> Synced Lyrics Player)
+    document.getElementById('audioBackBtn').addEventListener('click', () => this._closeAudioPlayer());
+    document.getElementById('audioContinueCard').addEventListener('click', () => this._openAudioPlayer(this.audioTrackIdx, false));
+    document.getElementById('audioContinueCard').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        this._openAudioPlayer(this.audioTrackIdx, false);
+      }
+    });
     document.getElementById('audioPlayBtn').addEventListener('click', () => this._toggleAudioPlay());
     document.getElementById('audioStopBtn').addEventListener('click', () => this._stopAudio());
     document.getElementById('audioPrevBtn').addEventListener('click', () => this._stepAudioTrack(-1));
     document.getElementById('audioNextBtn').addEventListener('click', () => this._stepAudioTrack(1));
+    document.getElementById('audioRewBtn').addEventListener('click', () => this._seekAudioRelative(-10));
+    document.getElementById('audioFwdBtn').addEventListener('click', () => this._seekAudioRelative(10));
+
+    const seekBar = document.getElementById('audioSeekBar');
+    seekBar.addEventListener('input', () => {
+      this.audioSeekDragging = true;
+      this._previewSeekFraction(Number(seekBar.value) / 1000);
+    });
+    seekBar.addEventListener('change', () => {
+      this.audioSeekDragging = false;
+      this._seekAudioToFraction(Number(seekBar.value) / 1000);
+    });
+
     document.getElementById('audioVoice').addEventListener('change', () => {
       if (this.audioMode !== 'idle') {
         this._stopAudio();
@@ -1899,11 +2034,11 @@ class ApmStudyHubApp {
         if (this.audioMode === 'gemini-playing') {
           const track = this.audioTracks[this.audioTrackIdx];
           const voice = document.getElementById('audioVoice')?.value || 'Kore';
-          document.getElementById('audioTrackStatus').textContent = `Gemini TTS (${voice}) · ${track?.title || ''} at ${rate}× speed...`;
+          document.getElementById('audioTrackStatus').textContent = `Gemini TTS (${voice}) · ${track?.title || ''} at ${rate}× speed`;
         }
       } else if (this.audioMode === 'speech') {
-        this._stopAudio();
-        this._playCurrentAudioTrack();
+        const resumeCue = Math.max(0, this.audioActiveCueIdx);
+        this._playSpeechFallback(this.audioTracks[this.audioTrackIdx], '', resumeCue);
       }
     });
 
@@ -1919,6 +2054,9 @@ class ApmStudyHubApp {
 
   switchThinkTab(tabName) {
     this.activeThinkTab = tabName;
+    if (tabName !== 'audiobooks' && this.audioOpenInPlayer) {
+      this._closeAudioPlayer();
+    }
     document.querySelectorAll('[data-think-tab]').forEach((b) => {
       const active = b.dataset.thinkTab === tabName;
       b.classList.toggle('active', active);
@@ -2017,24 +2155,71 @@ class ApmStudyHubApp {
       .join('');
   }
 
+  _formatMmSs(seconds) {
+    const s = Math.max(0, Math.floor(seconds || 0));
+    const m = Math.floor(s / 60);
+    const rem = String(s % 60).padStart(2, '0');
+    return `${m}:${rem}`;
+  }
+
+  _buildAudioCues(ch, defs, fcChart) {
+    const rawCues = [
+      {
+        md: `# **Chapter ${ch.chapter}: ${ch.title}**`,
+        speechText: `Chapter ${ch.chapter}: ${ch.title}.`,
+      },
+    ];
+    if (ch.objectives?.length) {
+      ch.objectives.forEach((obj, idx) => {
+        rawCues.push({
+          md: `- **Objective ${idx + 1}:** ${obj}`,
+          speechText: `${idx === 0 ? 'Key objectives: ' : ''}${obj}.`,
+        });
+      });
+    }
+    if (fcChart?.sections?.length) {
+      const titles = fcChart.sections.map((s) => s.title).join(', ');
+      rawCues.push({
+        md: `_Core Map:_ ${titles}`,
+        speechText: `Core structure: ${titles}.`,
+      });
+    }
+    for (const d of defs) {
+      rawCues.push({
+        md: `- **${d.term}** — ${d.definition}`,
+        speechText: `${d.term}: ${d.definition}`,
+      });
+    }
+
+    const totalWeight = rawCues.reduce((sum, c) => sum + Math.max(12, c.speechText.length), 0) || 1;
+    let acc = 0;
+    const cues = rawCues.map((c) => {
+      const w = Math.max(12, c.speechText.length);
+      const startFraction = acc / totalWeight;
+      acc += w;
+      const endFraction = acc / totalWeight;
+      return { ...c, startFraction, endFraction };
+    });
+
+    const script = cues.map((c) => c.speechText).join('\n\n');
+    const words = script.split(/\s+/).filter(Boolean).length;
+    const estDuration = Math.max(25, Math.round(words / 2.35));
+    return { cues, script, estDuration };
+  }
+
   _initAudiobooks() {
     this.audioTracks = this.chapters.map((ch) => {
       const defs = this.flashcards.filter((f) => f.chapter === ch.chapter);
       const fcChart = this.flowcharts.find((f) => f.chapter === ch.chapter);
-      const parts = [
-        `Chapter ${ch.chapter}: ${ch.title}.`,
-        ch.objectives.length ? `Key objectives: ${ch.objectives.join('. ')}.` : '',
-      ];
-      if (fcChart?.sections?.length) {
-        parts.push(`Core structure: ${fcChart.sections.map((s) => s.title).join(', ')}.`);
-      }
-      for (const d of defs) {
-        parts.push(`${d.term}: ${d.definition}`);
-      }
+      const built = this._buildAudioCues(ch, defs, fcChart);
       return {
         chapter: ch.chapter,
+        syllabusArea: ch.syllabusArea || '',
+        conceptCount: defs.length,
         title: `Chapter ${ch.chapter}: ${ch.title}`,
-        script: parts.filter(Boolean).join('\n\n'),
+        cues: built.cues,
+        script: built.script,
+        estDuration: built.estDuration,
       };
     });
     this._renderAudioTrackList();
@@ -2048,33 +2233,226 @@ class ApmStudyHubApp {
     }
 
     const cur = this.audioTracks[this.audioTrackIdx];
-    if (cur) {
-      document.getElementById('audioTrackTitle').textContent = cur.title;
-      document.getElementById('audioTranscriptBox').innerHTML = escapeHtml(cur.script).replace(/\n\n/g, '<br/><br/>');
+    const contCard = document.getElementById('audioContinueCard');
+    if (contCard) {
+      const showBanner = Boolean(cur && (this.audioMode !== 'idle' || this.audioActiveCueIdx >= 0));
+      contCard.classList.toggle('hidden', !showBanner);
+      if (showBanner) {
+        document.getElementById('audioContinueTitle').textContent = cur.title;
+        document.getElementById('audioContinueMeta').textContent = this.isSpeaking ? 'Playing' : 'Paused';
+      }
     }
 
     const listEl = document.getElementById('audioTrackList');
     listEl.innerHTML = filtered
-      .map(
-        (t) => `
-      <button type="button" class="audio-track-item ${cur?.chapter === t.chapter ? 'active' : ''}" data-audio-ch="${t.chapter}">
+      .map((t) => {
+        const isCurrent = cur?.chapter === t.chapter;
+        const mins = Math.max(1, Math.round(t.estDuration / 60));
+        return `
+      <article class="chapter-block ${isCurrent && this.isSpeaking ? 'active' : ''}" data-audio-ch="${t.chapter}" tabindex="0" role="button">
         <div>
-          <strong>${escapeHtml(t.title)}</strong>
-          <div style="font-size:0.76rem;color:var(--ink-subtle);margin-top:2px;">${Math.max(1, Math.round(t.script.split(/\s+/).length / 135))} min narration</div>
+          <div class="chapter-block-top">
+            <span class="chapter-num-badge">CH ${String(t.chapter).padStart(2, '0')} AUDIO</span>
+            <span class="syllabus-tag">${escapeHtml(t.syllabusArea)}</span>
+          </div>
+          <h2 class="chapter-title" style="margin-top:10px;">${escapeHtml(t.title.replace(/^Chapter \d+:\s*/, ''))}</h2>
+          <p class="section-desc" style="font-size:0.82rem;">${t.conceptCount} synced concepts · ~${mins} min narration</p>
         </div>
-        <span class="badge-pill">${cur?.chapter === t.chapter && this.isSpeaking ? 'Playing' : 'Listen'}</span>
-      </button>`
-      )
+        <div class="chapter-block-foot">
+          <span>${isCurrent && this.isSpeaking ? '🔊 Playing now' : 'Gemini TTS + Lyrics'}</span>
+          <strong style="color:var(--accent-deep);">Listen →</strong>
+        </div>
+      </article>`;
+      })
       .join('');
 
-    listEl.querySelectorAll('[data-audio-ch]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const ch = Number(btn.dataset.audioCh);
-        this.audioTrackIdx = this.audioTracks.findIndex((t) => t.chapter === ch);
-        this._stopAudio();
-        this._playCurrentAudioTrack();
+    listEl.querySelectorAll('[data-audio-ch]').forEach((card) => {
+      const openTrack = () => {
+        const ch = Number(card.dataset.audioCh);
+        const idx = this.audioTracks.findIndex((t) => t.chapter === ch);
+        if (idx >= 0) this._openAudioPlayer(idx, true);
+      };
+      card.addEventListener('click', openTrack);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openTrack();
+        }
       });
     });
+
+    if (this.audioOpenInPlayer && cur) {
+      document.getElementById('audioTrackTitle').textContent = cur.title;
+    }
+  }
+
+  _openAudioPlayer(trackIdx, autoPlay = true) {
+    if (trackIdx < 0 || trackIdx >= this.audioTracks.length) return;
+    const changedTrack = trackIdx !== this.audioTrackIdx;
+    this.audioTrackIdx = trackIdx;
+    this.audioOpenInPlayer = true;
+
+    document.getElementById('audio-chapters-view').classList.add('hidden');
+    document.getElementById('audio-player-view').classList.remove('hidden');
+    document.getElementById('view-think').classList.add('ap-immersive');
+
+    const track = this.audioTracks[this.audioTrackIdx];
+    document.getElementById('audioTrackTitle').textContent = track.title;
+    this._renderAudioLyrics(track);
+
+    if (changedTrack) {
+      this._stopAudio();
+    } else {
+      this._renderSeekDisplay(0, track.estDuration);
+    }
+
+    if (autoPlay && (changedTrack || this.audioMode === 'idle')) {
+      this._playCurrentAudioTrack();
+    } else if (this.audioActiveCueIdx >= 0) {
+      this._setActiveLyricIdx(this.audioActiveCueIdx, true);
+    }
+    this._renderAudioTrackList();
+  }
+
+  _closeAudioPlayer() {
+    this.audioOpenInPlayer = false;
+    document.getElementById('view-think').classList.remove('ap-immersive');
+    document.getElementById('audio-player-view').classList.add('hidden');
+    document.getElementById('audio-chapters-view').classList.remove('hidden');
+    this._renderAudioTrackList();
+  }
+
+  _renderAudioLyrics(track) {
+    const box = document.getElementById('audioLyricsBox');
+    if (!box || !track) return;
+    box.innerHTML = track.cues
+      .map((cue, idx) => `<div class="audio-lyric-line is-future" data-cue-idx="${idx}">${formatSimpleMarkdown(cue.md)}</div>`)
+      .join('');
+
+    this.audioActiveCueIdx = -1;
+    box.querySelectorAll('.audio-lyric-line').forEach((el) => {
+      el.addEventListener('click', () => {
+        const idx = Number(el.dataset.cueIdx);
+        if (track.cues[idx]) this._jumpToAudioCue(idx);
+      });
+    });
+  }
+
+  _jumpToAudioCue(cueIdx) {
+    const track = this.audioTracks[this.audioTrackIdx];
+    const cue = track?.cues?.[cueIdx];
+    if (!cue) return;
+
+    this._setActiveLyricIdx(cueIdx, true);
+    if (this.geminiAudioEl && (this.audioMode === 'gemini-playing' || this.audioMode === 'gemini-paused')) {
+      const dur = Number.isFinite(this.geminiAudioEl.duration) && this.geminiAudioEl.duration > 0 ? this.geminiAudioEl.duration : track.estDuration;
+      this.geminiAudioEl.currentTime = cue.startFraction * dur;
+      this._syncGeminiLyricsProgress();
+    } else if (this.audioMode === 'speech' || this.audioMode === 'speech-paused') {
+      this._playSpeechFallback(track, '', cueIdx);
+    } else {
+      this._playCurrentAudioTrack(cueIdx);
+    }
+  }
+
+  _setActiveLyricIdx(idx, scroll = true) {
+    if (idx === this.audioActiveCueIdx) return;
+    this.audioActiveCueIdx = idx;
+    const box = document.getElementById('audioLyricsBox');
+    if (!box) return;
+    const items = box.querySelectorAll('.audio-lyric-line');
+    items.forEach((el, i) => {
+      el.classList.toggle('is-active', i === idx);
+      el.classList.toggle('is-past', idx >= 0 && i < idx);
+      el.classList.toggle('is-future', idx < 0 || i > idx);
+    });
+    if (scroll && idx >= 0 && items[idx]) {
+      items[idx].scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
+  _cueIndexForFraction(track, frac) {
+    if (!track?.cues?.length) return -1;
+    const f = Math.max(0, Math.min(0.9999, frac));
+    for (let i = 0; i < track.cues.length; i++) {
+      if (f <= track.cues[i].endFraction) return i;
+    }
+    return track.cues.length - 1;
+  }
+
+  _renderSeekDisplay(currentSec, totalSec) {
+    const curEl = document.getElementById('audioTimeCurrent');
+    const totEl = document.getElementById('audioTimeTotal');
+    const bar = document.getElementById('audioSeekBar');
+    const safeTot = Math.max(1, totalSec || 1);
+    const safeCur = Math.max(0, Math.min(safeTot, currentSec || 0));
+    if (curEl) curEl.textContent = this._formatMmSs(safeCur);
+    if (totEl) totEl.textContent = this._formatMmSs(safeTot);
+    if (bar && !this.audioSeekDragging) {
+      bar.value = String(Math.round((safeCur / safeTot) * 1000));
+    }
+  }
+
+  _syncGeminiLyricsProgress() {
+    if (!this.geminiAudioEl || (this.audioMode !== 'gemini-playing' && this.audioMode !== 'gemini-paused')) return;
+    const track = this.audioTracks[this.audioTrackIdx];
+    if (!track) return;
+    const dur = Number.isFinite(this.geminiAudioEl.duration) && this.geminiAudioEl.duration > 0 ? this.geminiAudioEl.duration : track.estDuration;
+    const cur = this.geminiAudioEl.currentTime || 0;
+    this._renderSeekDisplay(cur, dur);
+    this._setActiveLyricIdx(this._cueIndexForFraction(track, cur / Math.max(1, dur)), true);
+  }
+
+  _previewSeekFraction(frac) {
+    const track = this.audioTracks[this.audioTrackIdx];
+    if (!track) return;
+    const dur =
+      this.geminiAudioEl && Number.isFinite(this.geminiAudioEl.duration) && this.geminiAudioEl.duration > 0 && (this.audioMode === 'gemini-playing' || this.audioMode === 'gemini-paused')
+        ? this.geminiAudioEl.duration
+        : track.estDuration;
+    const curEl = document.getElementById('audioTimeCurrent');
+    if (curEl) curEl.textContent = this._formatMmSs(frac * dur);
+    this._setActiveLyricIdx(this._cueIndexForFraction(track, frac), false);
+  }
+
+  _seekAudioToFraction(frac) {
+    const track = this.audioTracks[this.audioTrackIdx];
+    if (!track) return;
+    const f = Math.max(0, Math.min(0.995, frac));
+    const idx = this._cueIndexForFraction(track, f);
+
+    if (this.geminiAudioEl && (this.audioMode === 'gemini-playing' || this.audioMode === 'gemini-paused')) {
+      const dur = Number.isFinite(this.geminiAudioEl.duration) && this.geminiAudioEl.duration > 0 ? this.geminiAudioEl.duration : track.estDuration;
+      this.geminiAudioEl.currentTime = f * dur;
+      this._syncGeminiLyricsProgress();
+      return;
+    }
+    if (this.audioMode === 'speech') {
+      this._playSpeechFallback(track, '', Math.max(0, idx));
+      return;
+    }
+    if (this.audioMode === 'speech-paused') {
+      this._setActiveLyricIdx(idx, true);
+      this._renderSeekDisplay(f * track.estDuration, track.estDuration);
+      return;
+    }
+    this._playCurrentAudioTrack(Math.max(0, idx));
+  }
+
+  _seekAudioRelative(deltaSec) {
+    const track = this.audioTracks[this.audioTrackIdx];
+    if (!track) return;
+
+    if (this.geminiAudioEl && (this.audioMode === 'gemini-playing' || this.audioMode === 'gemini-paused')) {
+      const dur = Number.isFinite(this.geminiAudioEl.duration) && this.geminiAudioEl.duration > 0 ? this.geminiAudioEl.duration : track.estDuration;
+      this.geminiAudioEl.currentTime = Math.max(0, Math.min(dur - 0.5, (this.geminiAudioEl.currentTime || 0) + deltaSec));
+      this._syncGeminiLyricsProgress();
+      return;
+    }
+    const bar = document.getElementById('audioSeekBar');
+    const curFrac = bar ? Number(bar.value) / 1000 : 0;
+    const nextFrac = Math.max(0, Math.min(0.98, curFrac + deltaSec / Math.max(10, track.estDuration)));
+    this._seekAudioToFraction(nextFrac);
   }
 
   _base64AudioToObjectUrl(base64, mimeType = 'audio/L16;codec=pcm;rate=24000') {
@@ -2117,7 +2495,6 @@ class ApmStudyHubApp {
   _primeAudioElement() {
     if (!this.geminiAudioEl) return;
     try {
-      // Unlock playback during user click before async Gemini TTS fetch completes
       this.geminiAudioEl.src = 'data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQIAAAAAAA==';
       this.geminiAudioEl.play().catch(() => {});
     } catch {
@@ -2126,6 +2503,10 @@ class ApmStudyHubApp {
   }
 
   _toggleAudioPlay() {
+    const playBtn = document.getElementById('audioPlayBtn');
+    const statusEl = document.getElementById('audioTrackStatus');
+    const track = this.audioTracks[this.audioTrackIdx];
+
     if (this.audioMode === 'loading') {
       this._stopAudio();
       return;
@@ -2134,8 +2515,8 @@ class ApmStudyHubApp {
       this.geminiAudioEl.pause();
       this.audioMode = 'gemini-paused';
       this.isSpeaking = false;
-      document.getElementById('audioPlayBtn').textContent = '▶ Resume';
-      document.getElementById('audioTrackStatus').textContent = 'Paused Gemini TTS narration.';
+      playBtn.textContent = '▶';
+      statusEl.textContent = 'Paused Gemini TTS narration.';
       this._renderAudioTrackList();
       return;
     }
@@ -2143,22 +2524,34 @@ class ApmStudyHubApp {
       this.geminiAudioEl.play().catch(() => {});
       this.audioMode = 'gemini-playing';
       this.isSpeaking = true;
-      const track = this.audioTracks[this.audioTrackIdx];
       const voice = document.getElementById('audioVoice')?.value || 'Kore';
       const rate = parseFloat(document.getElementById('audioSpeed').value || '1');
-      document.getElementById('audioPlayBtn').textContent = '⏸ Pause';
-      document.getElementById('audioTrackStatus').textContent = `Gemini TTS (${voice}) · ${track?.title || ''} at ${rate}× speed...`;
+      playBtn.textContent = '⏸';
+      statusEl.textContent = `Gemini TTS (${voice}) · ${track?.title || ''} at ${rate}× speed`;
       this._renderAudioTrackList();
       return;
     }
-    if (this.audioMode === 'speech' || this.isSpeaking) {
-      this._stopAudio();
-    } else {
-      this._playCurrentAudioTrack();
+    if (this.audioMode === 'speech') {
+      if (this.audioSpeechTickInterval) {
+        clearInterval(this.audioSpeechTickInterval);
+        this.audioSpeechTickInterval = null;
+      }
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      this.audioMode = 'speech-paused';
+      this.isSpeaking = false;
+      playBtn.textContent = '▶';
+      statusEl.textContent = 'Paused device narration.';
+      this._renderAudioTrackList();
+      return;
     }
+    if (this.audioMode === 'speech-paused') {
+      this._playSpeechFallback(track, '', Math.max(0, this.audioActiveCueIdx));
+      return;
+    }
+    this._playCurrentAudioTrack(0);
   }
 
-  async _playCurrentAudioTrack() {
+  async _playCurrentAudioTrack(startCueIdx = 0) {
     const track = this.audioTracks[this.audioTrackIdx];
     if (!track) return;
 
@@ -2166,11 +2559,17 @@ class ApmStudyHubApp {
     const voice = document.getElementById('audioVoice')?.value || 'Kore';
     const rate = parseFloat(document.getElementById('audioSpeed').value || '1');
     const cacheKey = `${track.chapter}-${voice}`;
+    const playBtn = document.getElementById('audioPlayBtn');
+    const statusEl = document.getElementById('audioTrackStatus');
 
+    if (this.audioSpeechTickInterval) {
+      clearInterval(this.audioSpeechTickInterval);
+      this.audioSpeechTickInterval = null;
+    }
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
 
     if (!this.ai.hasGeminiTtsConfigured() || !this.geminiAudioEl) {
-      this._playSpeechFallback(track, 'Device speech voice (add Gemini API key in Settings ⚙️ for Gemini TTS).');
+      this._playSpeechFallback(track, 'Device speech voice (configure Gemini API key in Settings ⚙️ for Gemini TTS).', startCueIdx);
       return;
     }
 
@@ -2180,8 +2579,8 @@ class ApmStudyHubApp {
         this._primeAudioElement();
         this.audioMode = 'loading';
         this.isSpeaking = true;
-        document.getElementById('audioPlayBtn').textContent = '⏳ Generating...';
-        document.getElementById('audioTrackStatus').textContent = `Generating Gemini TTS (${voice}) audio for ${track.title}...`;
+        playBtn.textContent = '⏳';
+        statusEl.textContent = `Generating Gemini TTS (${voice}) audio for ${track.title}...`;
         this._renderAudioTrackList();
 
         const res = await this.ai.synthesizeSpeech(track.script, {
@@ -2200,15 +2599,30 @@ class ApmStudyHubApp {
       el.onended = null;
       el.onerror = null;
       el.src = audioUrl;
-      el.currentTime = 0;
       el.playbackRate = rate;
+
+      const cueStartFrac = track.cues[startCueIdx]?.startFraction || 0;
+      const setStartSeek = () => {
+        if (cueStartFrac > 0 && Number.isFinite(el.duration) && el.duration > 0) {
+          el.currentTime = cueStartFrac * el.duration;
+        } else {
+          el.currentTime = 0;
+        }
+        this._syncGeminiLyricsProgress();
+      };
+      if (el.readyState >= 1) {
+        setStartSeek();
+      } else {
+        el.addEventListener('loadedmetadata', setStartSeek, { once: true });
+      }
 
       el.onended = () => {
         if (token !== this.audioRequestToken) return;
         this.audioMode = 'idle';
         this.isSpeaking = false;
-        document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
-        document.getElementById('audioTrackStatus').textContent = `Finished ${track.title} (Gemini TTS · ${voice}).`;
+        playBtn.textContent = '▶';
+        statusEl.textContent = `Finished ${track.title} (Gemini TTS · ${voice}).`;
+        this._setActiveLyricIdx(track.cues.length - 1, false);
         this._renderAudioTrackList();
       };
 
@@ -2216,8 +2630,8 @@ class ApmStudyHubApp {
         if (token !== this.audioRequestToken) return;
         this.audioMode = 'idle';
         this.isSpeaking = false;
-        document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
-        document.getElementById('audioTrackStatus').textContent = 'Audio playback error.';
+        playBtn.textContent = '▶';
+        statusEl.textContent = 'Audio playback error.';
         this._renderAudioTrackList();
       };
 
@@ -2225,45 +2639,107 @@ class ApmStudyHubApp {
       if (token !== this.audioRequestToken) return;
       this.audioMode = 'gemini-playing';
       this.isSpeaking = true;
-      document.getElementById('audioPlayBtn').textContent = '⏸ Pause';
-      document.getElementById('audioTrackStatus').textContent = `Gemini TTS (${voice}) · ${track.title} at ${rate}× speed...`;
+      playBtn.textContent = '⏸';
+      statusEl.textContent = `Gemini TTS (${voice}) · ${track.title} at ${rate}× speed`;
+      this._setActiveLyricIdx(startCueIdx, true);
       this._renderAudioTrackList();
     } catch (err) {
       if (token !== this.audioRequestToken) return;
       this.audioMode = 'idle';
       this.isSpeaking = false;
-      this._playSpeechFallback(track, `Gemini TTS fallback (${err.message}) — using device speech.`);
+      this._playSpeechFallback(track, `Gemini TTS fallback (${err.message}) — using device speech.`, startCueIdx);
     }
   }
 
-  _playSpeechFallback(track, statusPrefix = '') {
-    if (!('speechSynthesis' in window)) {
-      document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
-      document.getElementById('audioTrackStatus').textContent = statusPrefix || 'Speech synthesis is not supported by this browser.';
+  _playSpeechFallback(track, statusPrefix = '', startCueIdx = 0) {
+    const playBtn = document.getElementById('audioPlayBtn');
+    const statusEl = document.getElementById('audioTrackStatus');
+    if (!track || !('speechSynthesis' in window)) {
+      playBtn.textContent = '▶';
+      statusEl.textContent = statusPrefix || 'Speech synthesis is not supported by this browser.';
       return;
     }
 
+    if (this.audioSpeechTickInterval) {
+      clearInterval(this.audioSpeechTickInterval);
+      this.audioSpeechTickInterval = null;
+    }
     window.speechSynthesis.cancel();
-    const utter = new SpeechSynthesisUtterance(track.script);
-    utter.rate = parseFloat(document.getElementById('audioSpeed').value || '1');
+
+    const safeStart = Math.max(0, Math.min(startCueIdx, track.cues.length - 1));
+    const sliceCues = track.cues.slice(safeStart);
+    let offset = 0;
+    const ranges = [];
+    const speakText = sliceCues
+      .map((cue, idx) => {
+        const s = cue.speechText;
+        ranges.push({ cueIdx: safeStart + idx, start: offset, end: offset + s.length });
+        offset += s.length + 2;
+        return s;
+      })
+      .join('\n\n');
+
+    const token = ++this.audioRequestToken;
+    const rate = parseFloat(document.getElementById('audioSpeed').value || '1');
+    const utter = new SpeechSynthesisUtterance(speakText);
+    utter.rate = rate;
+
+    const baseFrac = track.cues[safeStart]?.startFraction || 0;
+    const remainSec = Math.max(4, (track.estDuration * (1 - baseFrac)) / rate);
+    const startMs = Date.now();
+    let sawBoundary = false;
+
     utter.onstart = () => {
+      if (token !== this.audioRequestToken) return;
       this.audioMode = 'speech';
       this.isSpeaking = true;
-      document.getElementById('audioPlayBtn').textContent = '⏸ Stop';
-      document.getElementById('audioTrackStatus').textContent = statusPrefix || `Narrating ${track.title} at ${utter.rate}× speed...`;
+      playBtn.textContent = '⏸';
+      statusEl.textContent = statusPrefix || `Narrating ${track.title} at ${rate}× speed...`;
+      this._setActiveLyricIdx(safeStart, true);
+      this._renderSeekDisplay(baseFrac * track.estDuration, track.estDuration);
       this._renderAudioTrackList();
+
+      this.audioSpeechTickInterval = setInterval(() => {
+        if (token !== this.audioRequestToken || this.audioMode !== 'speech') return;
+        const elapsed = (Date.now() - startMs) / 1000;
+        const estFrac = Math.min(0.99, baseFrac + (elapsed / remainSec) * (1 - baseFrac));
+        const cueIdx = sawBoundary ? Math.max(safeStart, this.audioActiveCueIdx) : this._cueIndexForFraction(track, estFrac);
+        this._setActiveLyricIdx(cueIdx, true);
+        this._renderSeekDisplay(estFrac * track.estDuration, track.estDuration);
+      }, 280);
     };
+
+    utter.onboundary = (e) => {
+      if (token !== this.audioRequestToken || typeof e.charIndex !== 'number') return;
+      sawBoundary = true;
+      const found = ranges.find((r) => e.charIndex >= r.start && e.charIndex <= r.end + 2);
+      if (found) this._setActiveLyricIdx(found.cueIdx, true);
+    };
+
     utter.onend = () => {
+      if (token !== this.audioRequestToken) return;
+      if (this.audioSpeechTickInterval) {
+        clearInterval(this.audioSpeechTickInterval);
+        this.audioSpeechTickInterval = null;
+      }
       this.audioMode = 'idle';
       this.isSpeaking = false;
-      document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
-      document.getElementById('audioTrackStatus').textContent = 'Finished chapter track.';
+      playBtn.textContent = '▶';
+      statusEl.textContent = 'Finished chapter track.';
+      this._setActiveLyricIdx(track.cues.length - 1, false);
+      this._renderSeekDisplay(track.estDuration, track.estDuration);
       this._renderAudioTrackList();
     };
+
     utter.onerror = () => {
+      if (token !== this.audioRequestToken) return;
+      if (this.audioSpeechTickInterval) {
+        clearInterval(this.audioSpeechTickInterval);
+        this.audioSpeechTickInterval = null;
+      }
       this.audioMode = 'idle';
       this.isSpeaking = false;
-      document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
+      playBtn.textContent = '▶';
       this._renderAudioTrackList();
     };
 
@@ -2272,6 +2748,10 @@ class ApmStudyHubApp {
 
   _stopAudio() {
     this.audioRequestToken++;
+    if (this.audioSpeechTickInterval) {
+      clearInterval(this.audioSpeechTickInterval);
+      this.audioSpeechTickInterval = null;
+    }
     if (this.geminiAudioEl) {
       this.geminiAudioEl.onended = null;
       this.geminiAudioEl.onerror = null;
@@ -2285,17 +2765,22 @@ class ApmStudyHubApp {
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
     this.audioMode = 'idle';
     this.isSpeaking = false;
-    document.getElementById('audioPlayBtn').textContent = '▶ Play Chapter';
-    document.getElementById('audioTrackStatus').textContent = 'Stopped / Ready to narrate.';
+    this.audioActiveCueIdx = -1;
+    const playBtn = document.getElementById('audioPlayBtn');
+    const statusEl = document.getElementById('audioTrackStatus');
+    if (playBtn) playBtn.textContent = '▶';
+    if (statusEl) statusEl.textContent = 'Stopped / Ready to play.';
+    const cur = this.audioTracks[this.audioTrackIdx];
+    this._setActiveLyricIdx(-1, false);
+    this._renderSeekDisplay(0, cur?.estDuration || 0);
     this._renderAudioTrackList();
   }
 
   _stepAudioTrack(delta) {
     if (!this.audioTracks.length) return;
-    this.audioTrackIdx = (this.audioTrackIdx + delta + this.audioTracks.length) % this.audioTracks.length;
+    const nextIdx = (this.audioTrackIdx + delta + this.audioTracks.length) % this.audioTracks.length;
     const wasActive = this.audioMode !== 'idle' || this.isSpeaking;
-    this._stopAudio();
-    if (wasActive) this._playCurrentAudioTrack();
+    this._openAudioPlayer(nextIdx, wasActive);
   }
 
   _renderFormulas() {
@@ -2444,8 +2929,75 @@ class ApmStudyHubApp {
 
     const form = document.getElementById('aiForm');
     const input = document.getElementById('aiInput');
+    const preview = document.getElementById('aiDraftPreview');
+
+    const syncDraftPreview = () => {
+      if (!input) return;
+      input.style.height = 'auto';
+      input.style.height = `${Math.min(120, Math.max(42, input.scrollHeight))}px`;
+      if (!preview) return;
+      const val = input.value;
+      if (val.trim() && hasRichDraftTokens(val)) {
+        preview.innerHTML = formatSimpleMarkdown(val);
+        preview.classList.remove('hidden');
+      } else {
+        preview.innerHTML = '';
+        preview.classList.add('hidden');
+      }
+    };
+
+    input.addEventListener('input', syncDraftPreview);
+
+    document.querySelectorAll('[data-ai-fmt]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.dataset.aiFmt;
+        const start = input.selectionStart ?? input.value.length;
+        const end = input.selectionEnd ?? start;
+        const sel = input.value.slice(start, end);
+        const wrappers = {
+          bold: ['**', '**'],
+          italic: ['*', '*'],
+          under: ['__', '__'],
+          strike: ['~~', '~~'],
+          code: ['`', '`'],
+        };
+        if (mode === 'bullet') {
+          const lineStart = input.value.lastIndexOf('\n', Math.max(0, start - 1)) + 1;
+          const prefix = input.value.slice(lineStart, start).startsWith('- ') ? '' : '- ';
+          input.setRangeText(prefix, lineStart, lineStart, 'end');
+          if (!prefix) {
+            input.setSelectionRange(start, end);
+          }
+        } else if (wrappers[mode]) {
+          const [open, close] = wrappers[mode];
+          const inner = sel || mode;
+          input.setRangeText(`${open}${inner}${close}`, start, end, 'select');
+          if (!sel) {
+            input.setSelectionRange(start + open.length, start + open.length + inner.length);
+          } else {
+            input.setSelectionRange(start + open.length, start + open.length + sel.length);
+          }
+        }
+        input.focus();
+        syncDraftPreview();
+      });
+    });
 
     input.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && e.shiftKey) {
+        const pos = input.selectionStart ?? input.value.length;
+        const lineStart = input.value.lastIndexOf('\n', Math.max(0, pos - 1)) + 1;
+        const curLine = input.value.slice(lineStart, pos);
+        const listMatch = /^(\s*(?:[-*•]|\d+[.)])\s+)/.exec(curLine);
+        if (listMatch) {
+          e.preventDefault();
+          const numMatch = /^(\s*)(\d+)([.)]\s+)/.exec(listMatch[1]);
+          const nextPrefix = numMatch ? `\n${numMatch[1]}${Number(numMatch[2]) + 1}${numMatch[3]}` : `\n${listMatch[1]}`;
+          input.setRangeText(nextPrefix, pos, pos, 'end');
+          syncDraftPreview();
+          return;
+        }
+      }
       if (e.key === 'Enter' && !e.shiftKey) {
         e.preventDefault();
         form.requestSubmit();
@@ -2457,6 +3009,7 @@ class ApmStudyHubApp {
       const q = input.value.trim();
       if (!q) return;
       input.value = '';
+      syncDraftPreview();
       await this._sendAiMessage(q);
     });
   }

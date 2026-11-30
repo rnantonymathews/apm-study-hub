@@ -335,36 +335,64 @@
         <div id="flowchartsContainer" class="flowcharts-list"></div>
       </div>
 
-      <!-- 3C. AUDIOBOOKS -->
+      <!-- 3C. AUDIOBOOKS (Chapter Blocks -> Synced Lyrics Audio Player) -->
       <div id="think-audiobooks" class="think-panel">
-        <div class="audio-player-card">
-          <div class="audio-now-playing">
-            <div class="eyebrow">Gemini TTS Audiobook · gemini-2.5-flash-preview-tts</div>
-            <h2 id="audioTrackTitle" class="chapter-title">Select a Chapter Track</h2>
-            <p id="audioTrackStatus" class="section-desc">Narrates chapters with Gemini natural neural voice (falls back to device voice offline or without key).</p>
+        <div id="audio-chapters-view">
+          <div id="audioContinueCard" class="continue-card hidden" role="button" tabindex="0">
+            <div>
+              <span class="eyebrow">Now Playing</span>
+              <strong id="audioContinueTitle">Chapter 1</strong>
+              <span id="audioContinueMeta" class="badge-pill badge-slate">Paused</span>
+            </div>
+            <span class="pill-btn pill-btn-accent">Open Player →</span>
           </div>
-          <div class="audio-controls-row">
-            <button id="audioPrevBtn" class="pill-btn" type="button">⏮ Prev</button>
-            <button id="audioPlayBtn" class="btn-primary" type="button">▶ Play Chapter</button>
-            <button id="audioStopBtn" class="pill-btn" type="button">⏹ Stop</button>
-            <button id="audioNextBtn" class="pill-btn" type="button">Next ⏭</button>
-            <select id="audioVoice" class="select-pill" aria-label="Gemini TTS Voice">
-              <option value="Kore" selected>Voice: Kore</option>
-              <option value="Puck">Voice: Puck</option>
-              <option value="Aoede">Voice: Aoede</option>
-              <option value="Charon">Voice: Charon</option>
-              <option value="Fenrir">Voice: Fenrir</option>
-            </select>
-            <select id="audioSpeed" class="select-pill" aria-label="Playback speed">
-              <option value="0.85">0.85×</option>
-              <option value="1" selected>1.0×</option>
-              <option value="1.25">1.25×</option>
-              <option value="1.5">1.5×</option>
-            </select>
-          </div>
-          <div id="audioTranscriptBox" class="audio-transcript"></div>
+          <div id="audioTrackList" class="chapters-grid"></div>
         </div>
-        <div id="audioTrackList" class="audio-track-grid"></div>
+
+        <div id="audio-player-view" class="ap-shell hidden">
+          <div class="ap-topbar">
+            <button id="audioBackBtn" class="pill-btn" type="button">← Chapters</button>
+            <div class="ap-selects">
+              <select id="audioVoice" class="select-pill" aria-label="Gemini TTS Voice" title="Gemini TTS Voice">
+                <option value="Kore" selected>🎙 Kore</option>
+                <option value="Puck">🎙 Puck</option>
+                <option value="Aoede">🎙 Aoede</option>
+                <option value="Charon">🎙 Charon</option>
+                <option value="Fenrir">🎙 Fenrir</option>
+              </select>
+              <select id="audioSpeed" class="select-pill" aria-label="Playback speed">
+                <option value="0.85">0.85×</option>
+                <option value="1" selected>1.0×</option>
+                <option value="1.25">1.25×</option>
+                <option value="1.5">1.5×</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="ap-header-meta">
+            <div class="eyebrow">Gemini TTS Audiobook · gemini-2.5-flash-preview-tts</div>
+            <h2 id="audioTrackTitle" class="ap-title">Select a Chapter Track</h2>
+            <p id="audioTrackStatus" class="ap-status">Tap Play to listen with Gemini natural neural voice and live synced study lyrics.</p>
+          </div>
+
+          <div id="audioLyricsBox" class="ap-lyrics-stage" aria-live="polite"></div>
+
+          <div class="ap-controls">
+            <div class="ap-seek-row">
+              <span id="audioTimeCurrent" class="ap-time">0:00</span>
+              <input id="audioSeekBar" class="ap-seek-range" type="range" min="0" max="1000" value="0" aria-label="Seek audio position" />
+              <span id="audioTimeTotal" class="ap-time">0:00</span>
+            </div>
+            <div class="ap-transport">
+              <button id="audioPrevBtn" class="ap-btn-sm" type="button" aria-label="Previous chapter" title="Previous chapter">⏮</button>
+              <button id="audioRewBtn" class="ap-btn-md" type="button" aria-label="Backward 10 seconds" title="Back 10s">↺ 10s</button>
+              <button id="audioPlayBtn" class="ap-btn-play" type="button" aria-label="Play or pause">▶</button>
+              <button id="audioFwdBtn" class="ap-btn-md" type="button" aria-label="Forward 10 seconds" title="Forward 10s">10s ↻</button>
+              <button id="audioNextBtn" class="ap-btn-sm" type="button" aria-label="Next chapter" title="Next chapter">⏭</button>
+              <button id="audioStopBtn" class="ap-btn-sm" type="button" aria-label="Stop audio" title="Stop">⏹</button>
+            </div>
+          </div>
+        </div>
       </div>
 
       <!-- 3D. FORMULAS -->
@@ -473,12 +501,24 @@
     <div id="aiMessages" class="ai-messages"></div>
     <div id="aiStarterChips" class="ai-chips"></div>
 
-    <form id="aiForm" class="ai-input-bar">
-      <textarea id="aiInput" rows="1" placeholder="Ask Stuby anything from your APM sources..." required></textarea>
-      <button id="aiSendBtn" class="ai-send-btn" type="submit" aria-label="Send message">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-      </button>
-    </form>
+    <div class="ai-compose-wrap">
+      <div class="ai-format-bar" role="toolbar" aria-label="Text formatting">
+        <button type="button" class="ai-fmt-btn" data-ai-fmt="bold" title="Bold (**text**)"><strong>B</strong></button>
+        <button type="button" class="ai-fmt-btn" data-ai-fmt="italic" title="Italic (*text* or _text_)"><em>I</em></button>
+        <button type="button" class="ai-fmt-btn" data-ai-fmt="under" title="Underline (__text__)"><u>U</u></button>
+        <button type="button" class="ai-fmt-btn" data-ai-fmt="strike" title="Strikethrough (~~text~~)"><s>S</s></button>
+        <button type="button" class="ai-fmt-btn" data-ai-fmt="bullet" title="Bullet list (- item)">• List</button>
+        <button type="button" class="ai-fmt-btn" data-ai-fmt="code" title="Code (`code`)">&lt;/&gt;</button>
+        <span class="ai-fmt-hint">Supports **bold**, *italic*, _em_, - bullets, # heading</span>
+      </div>
+      <div id="aiDraftPreview" class="ai-draft-preview hidden" aria-label="Formatted preview"></div>
+      <form id="aiForm" class="ai-input-bar">
+        <textarea id="aiInput" rows="1" placeholder="Ask Stuby about your APM notes..." required></textarea>
+        <button id="aiSendBtn" class="ai-send-btn" type="submit" aria-label="Send message">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+      </form>
+    </div>
   </aside>
 
   <!-- Chapter Formulas / CBE Info Modal -->
