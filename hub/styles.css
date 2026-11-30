@@ -1834,34 +1834,6 @@ textarea {
 @keyframes roboPageFlipNext {
   0% {
     opacity: 0;
-    transform: scaleX(1) translateY(0);
-  }
-
-  18% {
-    opacity: 1;
-    transform: scaleX(0.95) translateY(-1px);
-  }
-
-  48% {
-    opacity: 1;
-    transform: scaleX(0.34) skewY(-14deg) translateY(-4px);
-  }
-
-  72% {
-    opacity: 1;
-    transform: scaleX(-0.92) translateY(-0.5px);
-  }
-
-  92%,
-  100% {
-    opacity: 0;
-    transform: scaleX(-1);
-  }
-}
-
-@keyframes roboPageFlipPrev {
-  0% {
-    opacity: 0;
     transform: scaleX(-1) translateY(0);
   }
 
@@ -1887,7 +1859,58 @@ textarea {
   }
 }
 
+@keyframes roboPageFlipPrev {
+  0% {
+    opacity: 0;
+    transform: scaleX(1) translateY(0);
+  }
+
+  18% {
+    opacity: 1;
+    transform: scaleX(0.95) translateY(-1px);
+  }
+
+  48% {
+    opacity: 1;
+    transform: scaleX(-0.34) skewY(-14deg) translateY(-4px);
+  }
+
+  72% {
+    opacity: 1;
+    transform: scaleX(-0.92) translateY(-0.5px);
+  }
+
+  92%,
+  100% {
+    opacity: 0;
+    transform: scaleX(-1);
+  }
+}
+
 @keyframes roboRightPawTurnNext {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  22% {
+    transform: translate(-29px, -6px) rotate(14deg);
+  }
+
+  50% {
+    transform: translate(-16px, -12px) rotate(24deg);
+  }
+
+  74% {
+    transform: translate(-4px, -6px) rotate(-8deg);
+  }
+
+  92%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+}
+
+@keyframes roboRightPawTurnPrev {
   0% {
     transform: translate(0, 0) rotate(0deg);
   }
@@ -1902,29 +1925,6 @@ textarea {
 
   72% {
     transform: translate(-31px, -5px) rotate(-14deg);
-  }
-
-  92%,
-  100% {
-    transform: translate(0, 0) rotate(0deg);
-  }
-}
-
-@keyframes roboRightPawTurnPrev {
-  0% {
-    transform: translate(0, 0) rotate(0deg);
-  }
-
-  22% {
-    transform: translate(-29px, -6px) rotate(14deg);
-  }
-
-  50% {
-    transform: translate(-18px, -12px) rotate(24deg);
-  }
-
-  74% {
-    transform: translate(-4px, -6px) rotate(-8deg);
   }
 
   92%,
