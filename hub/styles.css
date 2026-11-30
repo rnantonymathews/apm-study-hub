@@ -1782,13 +1782,27 @@ textarea {
   z-index: 3;
   pointer-events: none;
   filter: drop-shadow(0 3px 6px rgba(15, 23, 42, 0.28));
+  animation: roboBookBreath 3.6s ease-in-out infinite;
 }
 
 .robo-book-svg {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   overflow: visible;
-  animation: roboBookBreath 3.6s ease-in-out infinite;
+}
+
+.robo-book-inside {
+  z-index: 2;
+}
+
+.robo-book-cover {
+  z-index: 4;
+}
+
+.robo-paw-left-wrap {
+  z-index: 6;
 }
 
 .robo-flip-page {
@@ -1804,30 +1818,32 @@ textarea {
 }
 
 .ai-fab.turning-next .robo-flip-page {
-  animation: roboPageFlipNext 0.68s cubic-bezier(0.35, 0.05, 0.25, 1);
+  animation: roboPageFlipNext 0.72s cubic-bezier(0.35, 0.05, 0.25, 1);
 }
 
 .ai-fab.turning-prev .robo-flip-page {
-  animation: roboPageFlipPrev 0.68s cubic-bezier(0.35, 0.05, 0.25, 1);
+  animation: roboPageFlipPrev 0.72s cubic-bezier(0.35, 0.05, 0.25, 1);
 }
 
-.ai-fab.turning-next .robo-paw-left {
-  animation: roboLeftPawTurnNext 0.68s cubic-bezier(0.35, 0.05, 0.25, 1);
+.ai-fab.turning-next .robo-paw-left-wrap,
+.ai-fab.turning-prev .robo-paw-left-wrap {
+  animation: roboLeftPawZOrder 0.72s steps(1, end) forwards;
 }
 
+.ai-fab.turning-next .robo-paw-left,
 .ai-fab.turning-prev .robo-paw-left {
-  animation: roboLeftPawTurnPrev 0.68s cubic-bezier(0.35, 0.05, 0.25, 1);
+  animation: roboLeftPawInsideBook 0.72s cubic-bezier(0.35, 0.05, 0.25, 1);
 }
 
 @keyframes roboBookBreath {
 
   0%,
   100% {
-    transform: translateY(0);
+    transform: translate(-50%, 0);
   }
 
   50% {
-    transform: translateY(-0.8px);
+    transform: translate(-50%, -0.8px);
   }
 }
 
@@ -1887,47 +1903,37 @@ textarea {
   }
 }
 
-@keyframes roboLeftPawTurnNext {
-  0% {
-    transform: translate(0, 0) rotate(0deg);
+@keyframes roboLeftPawZOrder {
+  0%, 100% {
+    z-index: 6;
   }
 
-  20% {
-    transform: translate(5px, -8px) rotate(18deg);
+  18% {
+    z-index: 1;
   }
 
-  48% {
-    transform: translate(21px, -12px) rotate(32deg);
-  }
-
-  72% {
-    transform: translate(31px, -5px) rotate(14deg);
-  }
-
-  92%,
-  100% {
-    transform: translate(0, 0) rotate(0deg);
+  82% {
+    z-index: 6;
   }
 }
 
-@keyframes roboLeftPawTurnPrev {
+@keyframes roboLeftPawInsideBook {
   0% {
     transform: translate(0, 0) rotate(0deg);
   }
 
-  22% {
-    transform: translate(29px, -6px) rotate(-14deg);
+  14% {
+    transform: translate(-3.5px, -2px) rotate(-14deg);
   }
 
-  50% {
-    transform: translate(16px, -12px) rotate(-24deg);
+  26%, 74% {
+    transform: translate(12px, 0.5px) rotate(12deg);
   }
 
-  74% {
-    transform: translate(4px, -6px) rotate(8deg);
+  88% {
+    transform: translate(-3.5px, -2px) rotate(-14deg);
   }
 
-  92%,
   100% {
     transform: translate(0, 0) rotate(0deg);
   }
@@ -2018,8 +2024,9 @@ textarea {
   .robo-face,
   .robo-eye,
   .robo-cloud-bubble,
-  .robo-book-svg,
+  .robo-book-wrap,
   .robo-flip-page,
+  .robo-paw-left-wrap,
   .robo-paw-left {
     animation: none !important;
   }

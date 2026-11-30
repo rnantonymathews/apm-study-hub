@@ -780,7 +780,7 @@ class ApmStudyHubApp {
     this.roboPageTurnTimer = setTimeout(() => {
       fab.classList.remove('turning-next', 'turning-prev');
       this.roboPageTurnTimer = null;
-    }, 700);
+    }, 740);
   }
 
   _dismissRoboBubble() {
