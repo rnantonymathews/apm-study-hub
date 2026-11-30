@@ -1811,12 +1811,12 @@ textarea {
   animation: roboPageFlipPrev 0.68s cubic-bezier(0.35, 0.05, 0.25, 1);
 }
 
-.ai-fab.turning-next .robo-paw-right {
-  animation: roboRightPawTurnNext 0.68s cubic-bezier(0.35, 0.05, 0.25, 1);
+.ai-fab.turning-next .robo-paw-left {
+  animation: roboLeftPawTurnNext 0.68s cubic-bezier(0.35, 0.05, 0.25, 1);
 }
 
-.ai-fab.turning-prev .robo-paw-right {
-  animation: roboRightPawTurnPrev 0.68s cubic-bezier(0.35, 0.05, 0.25, 1);
+.ai-fab.turning-prev .robo-paw-left {
+  animation: roboLeftPawTurnPrev 0.68s cubic-bezier(0.35, 0.05, 0.25, 1);
 }
 
 @keyframes roboBookBreath {
@@ -1887,21 +1887,21 @@ textarea {
   }
 }
 
-@keyframes roboRightPawTurnNext {
+@keyframes roboLeftPawTurnNext {
   0% {
     transform: translate(0, 0) rotate(0deg);
   }
 
-  22% {
-    transform: translate(-29px, -6px) rotate(14deg);
+  20% {
+    transform: translate(5px, -8px) rotate(18deg);
   }
 
-  50% {
-    transform: translate(-16px, -12px) rotate(24deg);
+  48% {
+    transform: translate(21px, -12px) rotate(32deg);
   }
 
-  74% {
-    transform: translate(-4px, -6px) rotate(-8deg);
+  72% {
+    transform: translate(31px, -5px) rotate(14deg);
   }
 
   92%,
@@ -1910,21 +1910,21 @@ textarea {
   }
 }
 
-@keyframes roboRightPawTurnPrev {
+@keyframes roboLeftPawTurnPrev {
   0% {
     transform: translate(0, 0) rotate(0deg);
   }
 
-  20% {
-    transform: translate(-5px, -8px) rotate(-18deg);
+  22% {
+    transform: translate(29px, -6px) rotate(-14deg);
   }
 
-  48% {
-    transform: translate(-21px, -12px) rotate(-32deg);
+  50% {
+    transform: translate(16px, -12px) rotate(-24deg);
   }
 
-  72% {
-    transform: translate(-31px, -5px) rotate(-14deg);
+  74% {
+    transform: translate(4px, -6px) rotate(8deg);
   }
 
   92%,
@@ -2020,7 +2020,7 @@ textarea {
   .robo-cloud-bubble,
   .robo-book-svg,
   .robo-flip-page,
-  .robo-paw-right {
+  .robo-paw-left {
     animation: none !important;
   }
 }
