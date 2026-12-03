@@ -1788,151 +1788,174 @@
     "turns": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your top APM revision podcast, let us smash Chapter 11 on divisional performance appraisal and transfer pricing. Denitta, why do firms even decentralize if it causes so many coordination headaches?"
+        "text": "Denitta, in divisional structures, why do managers constantly clash with head office over performance appraisal? It feels like we are constantly balancing autonomy with central control across our strategic business units while dealing with head office cost re-apportionment issues."
       },
       {
         "speaker": "Denitta",
-        "text": "Because splitting a business into semi-autonomous divisions gives local managers devolved authority, Dan. But it triggers classic APM issues like sub-optimal decisions, interdependence, and head office cost reapportionment disputes."
+        "text": "Because of decentralisation, Dan! We split firms into semi-autonomous business units, creating massive friction over coordination, goal congruence, controllable costs, inter-divisional interdependence, and head office cost reapportionment! Managers want total freedom to run their divisions, but head office must ensure that overall corporate objectives are met without descending into dysfunctional, sub-optimal local behaviour. Effective governance requires careful structural alignment so that local decisions do not harm the wider group."
       },
       {
         "speaker": "Dan",
-        "text": "Right, responsibility accounting says managers should only be judged on what they actually control. So, what is the difference between cost, profit, and investment centres?"
+        "text": "So we must match the manager's evaluation strictly to their responsibility centre type, right? It would be totally unfair to judge a standard cost centre manager on sales revenue generation or capital investment returns when they have no pricing authority."
       },
       {
         "speaker": "Denitta",
-        "text": "Cost centres track expenses and efficiency, profit centres add revenues and profitability ratios, and investment centres also give managers authority over capital investment, measured using ROI, RI, or EVA."
+        "text": "Spot on! Cost centres track cost ratios and variances alongside productivity measures. Profit centres add revenues and customer satisfaction metrics. Only investment centres give managers capex authority, demanding advanced financial metrics like ROI, RI, and EVA! Responsibility accounting ensures managers are only held accountable for what they can actually control. If managers are evaluated on uncontrollable items, motivation plummets and dysfunctional behaviors quickly emerge across the organisation."
       },
       {
         "speaker": "Dan",
-        "text": "Ah, ROI, the divisional ROCE. Calculate controllable operating profit divided by controllable capital employed, multiply by one hundred. But it causes dysfunctional behaviour like rejecting projects that lower divisional ROI even if they boost group wealth, or holding onto clapped-out old assets."
+        "text": "ROI is just ROCE for divisions, isn't it? Why do examiners love bashing it in section B and C case studies? It seems straightforward to calculate controllable operating profit over capital employed, but it clearly distorts long-term investment decisions."
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly, which is why we use Residual Income. RI is controllable operating profit minus imputed interest, which is capital employed times the cost of capital. Accept positive RI projects. It highlights financing costs, but absolute figures make comparing divisions of different sizes tricky."
+        "text": "Because of the ageing asset trap and sub-optimal decision making! As net book value drops over time through standard depreciation, ROI artificially inflates. Managers hoard old kit and reject wealth-creating projects that have a lower return than the division's current average, just to protect their bonus percentage! This creates severe goal incongruence and discourages vital long-term capital investment. Examiners frequently test how this percentage metric forces managers to turn down positive net present value opportunities."
       },
       {
         "speaker": "Dan",
-        "text": "Enter Economic Value Added, or EVA, the ultimate shareholder wealth metric. EVA equals NOPAT minus adjusted capital employed multiplied by WACC. It capitalizes long-term investments like R and D and training, stopping managers from cutting them to chase short-term bonuses."
+        "text": "Does Residual Income fix ROI's rejection flaw by using absolute dollar surplus instead of a strict percentage? I can see how subtracting an imputed interest charge changes project acceptance dynamics and encourages better capital budgeting choices."
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on, Dan, though it needs heavy adjustments like adding back non-cash expenses and deducting economic depreciation. EVA anchors Value-Based Management, aligning strategy, culture, and targets to maximize discounted cash flow value through cascading value drivers."
+        "text": "Yes! RI deducts an imputed interest charge based on controllable capital employed and the cost of capital from operating profit. If RI is positive, the project adds value, perfectly aligning with net present value logic. But remember, it is an absolute figure, so do not compare unequal divisions directly! Different divisions can also apply distinct cost of capitals based on their specific risk profiles. This absolute surplus approach successfully overcomes the dysfunctional hurdles inherent in percentage-based ROI evaluations."
       },
       {
         "speaker": "Dan",
-        "text": "Now let us talk transfer pricing, the price charged when divisions trade internally. A good transfer price must encourage goal congruence, maintain divisional autonomy, and consider spare capacity."
+        "text": "EVA sounds like RI on steroids. What makes this economic value added metric so special in APM exams? The balance sheet and income statement adjustments look intensely complex to handle when preparing NOPAT and adjusted capital employed."
       },
       {
         "speaker": "Denitta",
-        "text": "Under perfect competition, transfer at market price minus minor delivery savings. If there is surplus capacity, the minimum price for the selling division is marginal cost, and the maximum for the buying division is external price or net marginal revenue."
+        "text": "It eliminates accounting distortions completely! We capitalize R&D and employee training, add back non-cash provisions, swap accounting depreciation for economic depreciation, and charge a full market-weighted WACC on opening adjusted capital. These adjustments prevent managers from taking a short-term view by penalizing wealth destruction and encouraging long-term value creation that mirrors true shareholder wealth. Although calculation is complex, it directly connects internal divisional performance to genuine economic profit and shareholder value."
       },
       {
         "speaker": "Dan",
-        "text": "But under production constraints, the selling division adds lost contribution. Sellers want total cost plus profit markup, while buyers just want marginal cost to avoid paying for seller inefficiencies. Standard cost must be used for planning."
+        "text": "How does Value-Based Management tie all these performance metrics into corporate strategy? Is VBM just another management fad or a robust framework for maximizing long-term shareholder value through aligned operational value drivers and staff targets?"
       },
       {
         "speaker": "Denitta",
-        "text": "To fix these disputes, use a two-part tariff with marginal cost plus a fixed lump sum, or dual pricing, though dual pricing needs messy end-of-period ledger adjustments."
+        "text": "VBM aligns culture, processes, and strategy around shareholder wealth! It sets a single master metric like EVA, MVA, or SVA, identifies key operational value drivers, cascades targets down to staff, and ties bonuses directly to value creation. Implementation requires significant cultural shifts, board leadership, and a forward-looking operational plan that translates shareholder goals into daily employee activities. By linking high-level strategy down to routine tasks, VBM ensures the entire workforce pulls together to build sustained economic value."
       },
       {
         "speaker": "Dan",
-        "text": "And watch out for international transfer pricing traps like differing tax rates, remittance controls, protectionist tariffs, and exchange rate fluctuations that force arm length pricing rules."
+        "text": "Transfer pricing always scrambles my brain under exam pressure. What is the golden rule for minimum and maximum prices when divisions trade intermediate products internally instead of externally under different capacity conditions?"
       },
       {
         "speaker": "Denitta",
-        "text": "Master responsibility accounting, calculate your EVA adjustments accurately, and always test transfer prices against capacity constraints to secure those APM exam passes."
+        "text": "Keep it simple! Seller's minimum is marginal cost plus lost contribution if capacity is constrained. Buyer's maximum is the lower of external market price or net marginal revenue. Resolve internal pricing disputes and eliminate dysfunctional sub-optimal trading using two-part tariffs or dual pricing methods, while always considering global tax minimization and divisional autonomy. Examiners expect you to navigate capacity constraints seamlessly and recommend pricing mechanisms that protect both divisional morale and overall group profit."
+      },
+      {
+        "speaker": "Dan",
+        "text": "We have smashed responsibility centres, ROI, RI, EVA, VBM, and transfer pricing across this chapter. Any final exam wisdom for tackling these complex divisional performance questions and securing those professional marks?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Examiners test whether you can calculate complex EVA adjustments, critique dysfunctional ROI behavior, and solve transfer pricing bottlenecks under capacity constraints. Structure your numerical and discursive answers clearly, focus heavily on goal congruence, understand international tax implications, and you will ace your APM exam with absolute confidence! Always link your strategic evaluations back to shareholder wealth maximisation and clear operational value drivers for top-tier professional marks."
       }
     ],
     "cues": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your top APM revision podcast, let us smash Chapter 11 on divisional performance appraisal and transfer pricing. Denitta, why do firms even decentralize if it causes so many coordination headaches?",
+        "text": "Denitta, in divisional structures, why do managers constantly clash with head office over performance appraisal? It feels like we are constantly balancing autonomy with central control across our strategic business units while dealing with head office cost re-apportionment issues.",
         "startFraction": 0.0,
-        "endFraction": 0.06704
+        "endFraction": 0.03681
       },
       {
         "speaker": "Denitta",
-        "text": "Because splitting a business into semi-autonomous divisions gives local managers devolved authority, Dan. But it triggers classic APM issues like sub-optimal decisions, interdependence, and head office cost reapportionment disputes.",
-        "startFraction": 0.06704,
-        "endFraction": 0.13736
+        "text": "Because of decentralisation, Dan! We split firms into semi-autonomous business units, creating massive friction over coordination, goal congruence, controllable costs, inter-divisional interdependence, and head office cost reapportionment! Managers want total freedom to run their divisions, but head office must ensure that overall corporate objectives are met without descending into dysfunctional, sub-optimal local behaviour. Effective governance requires careful structural alignment so that local decisions do not harm the wider group.",
+        "startFraction": 0.03681,
+        "endFraction": 0.12712
       },
       {
         "speaker": "Dan",
-        "text": "Right, responsibility accounting says managers should only be judged on what they actually control. So, what is the difference between cost, profit, and investment centres?",
-        "startFraction": 0.13736,
-        "endFraction": 0.1902
+        "text": "So we must match the manager's evaluation strictly to their responsibility centre type, right? It would be totally unfair to judge a standard cost centre manager on sales revenue generation or capital investment returns when they have no pricing authority.",
+        "startFraction": 0.12712,
+        "endFraction": 0.1775
       },
       {
         "speaker": "Denitta",
-        "text": "Cost centres track expenses and efficiency, profit centres add revenues and profitability ratios, and investment centres also give managers authority over capital investment, measured using ROI, RI, or EVA.",
-        "startFraction": 0.1902,
-        "endFraction": 0.26469
+        "text": "Spot on! Cost centres track cost ratios and variances alongside productivity measures. Profit centres add revenues and customer satisfaction metrics. Only investment centres give managers capex authority, demanding advanced financial metrics like ROI, RI, and EVA! Responsibility accounting ensures managers are only held accountable for what they can actually control. If managers are evaluated on uncontrollable items, motivation plummets and dysfunctional behaviors quickly emerge across the organisation.",
+        "startFraction": 0.1775,
+        "endFraction": 0.2548
       },
       {
         "speaker": "Dan",
-        "text": "Ah, ROI, the divisional ROCE. Calculate controllable operating profit divided by controllable capital employed, multiply by one hundred. But it causes dysfunctional behaviour like rejecting projects that lower divisional ROI even if they boost group wealth, or holding onto clapped-out old assets.",
-        "startFraction": 0.26469,
-        "endFraction": 0.36161
+        "text": "ROI is just ROCE for divisions, isn't it? Why do examiners love bashing it in section B and C case studies? It seems straightforward to calculate controllable operating profit over capital employed, but it clearly distorts long-term investment decisions.",
+        "startFraction": 0.25565,
+        "endFraction": 0.29657
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly, which is why we use Residual Income. RI is controllable operating profit minus imputed interest, which is capital employed times the cost of capital. Accept positive RI projects. It highlights financing costs, but absolute figures make comparing divisions of different sizes tricky.",
-        "startFraction": 0.36161,
-        "endFraction": 0.45463
+        "text": "Because of the ageing asset trap and sub-optimal decision making! As net book value drops over time through standard depreciation, ROI artificially inflates. Managers hoard old kit and reject wealth-creating projects that have a lower return than the division's current average, just to protect their bonus percentage! This creates severe goal incongruence and discourages vital long-term capital investment. Examiners frequently test how this percentage metric forces managers to turn down positive net present value opportunities.",
+        "startFraction": 0.29657,
+        "endFraction": 0.38246
       },
       {
         "speaker": "Dan",
-        "text": "Enter Economic Value Added, or EVA, the ultimate shareholder wealth metric. EVA equals NOPAT minus adjusted capital employed multiplied by WACC. It capitalizes long-term investments like R and D and training, stopping managers from cutting them to chase short-term bonuses.",
-        "startFraction": 0.45463,
-        "endFraction": 0.54838
+        "text": "Does Residual Income fix ROI's rejection flaw by using absolute dollar surplus instead of a strict percentage? I can see how subtracting an imputed interest charge changes project acceptance dynamics and encourages better capital budgeting choices.",
+        "startFraction": 0.38246,
+        "endFraction": 0.42101
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on, Dan, though it needs heavy adjustments like adding back non-cash expenses and deducting economic depreciation. EVA anchors Value-Based Management, aligning strategy, culture, and targets to maximize discounted cash flow value through cascading value drivers.",
-        "startFraction": 0.54838,
-        "endFraction": 0.63417
+        "text": "Yes! RI deducts an imputed interest charge based on controllable capital employed and the cost of capital from operating profit. If RI is positive, the project adds value, perfectly aligning with net present value logic. But remember, it is an absolute figure, so do not compare unequal divisions directly! Different divisions can also apply distinct cost of capitals based on their specific risk profiles. This absolute surplus approach successfully overcomes the dysfunctional hurdles inherent in percentage-based ROI evaluations.",
+        "startFraction": 0.42101,
+        "endFraction": 0.50211
       },
       {
         "speaker": "Dan",
-        "text": "Now let us talk transfer pricing, the price charged when divisions trade internally. A good transfer price must encourage goal congruence, maintain divisional autonomy, and consider spare capacity.",
-        "startFraction": 0.63417,
-        "endFraction": 0.69371
+        "text": "EVA sounds like RI on steroids. What makes this economic value added metric so special in APM exams? The balance sheet and income statement adjustments look intensely complex to handle when preparing NOPAT and adjusted capital employed.",
+        "startFraction": 0.50297,
+        "endFraction": 0.54388
       },
       {
         "speaker": "Denitta",
-        "text": "Under perfect competition, transfer at market price minus minor delivery savings. If there is surplus capacity, the minimum price for the selling division is marginal cost, and the maximum for the buying division is external price or net marginal revenue.",
-        "startFraction": 0.69371,
-        "endFraction": 0.76984
+        "text": "It eliminates accounting distortions completely! We capitalize R&D and employee training, add back non-cash provisions, swap accounting depreciation for economic depreciation, and charge a full market-weighted WACC on opening adjusted capital. These adjustments prevent managers from taking a short-term view by penalizing wealth destruction and encouraging long-term value creation that mirrors true shareholder wealth. Although calculation is complex, it directly connects internal divisional performance to genuine economic profit and shareholder value.",
+        "startFraction": 0.54388,
+        "endFraction": 0.62994
       },
       {
         "speaker": "Dan",
-        "text": "But under production constraints, the selling division adds lost contribution. Sellers want total cost plus profit markup, while buyers just want marginal cost to avoid paying for seller inefficiencies. Standard cost must be used for planning.",
-        "startFraction": 0.76984,
-        "endFraction": 0.84279
+        "text": "How does Value-Based Management tie all these performance metrics into corporate strategy? Is VBM just another management fad or a robust framework for maximizing long-term shareholder value through aligned operational value drivers and staff targets?",
+        "startFraction": 0.62994,
+        "endFraction": 0.66914
       },
       {
         "speaker": "Denitta",
-        "text": "To fix these disputes, use a two-part tariff with marginal cost plus a fixed lump sum, or dual pricing, though dual pricing needs messy end-of-period ledger adjustments.",
-        "startFraction": 0.84279,
-        "endFraction": 0.89131
+        "text": "VBM aligns culture, processes, and strategy around shareholder wealth! It sets a single master metric like EVA, MVA, or SVA, identifies key operational value drivers, cascades targets down to staff, and ties bonuses directly to value creation. Implementation requires significant cultural shifts, board leadership, and a forward-looking operational plan that translates shareholder goals into daily employee activities. By linking high-level strategy down to routine tasks, VBM ensures the entire workforce pulls together to build sustained economic value.",
+        "startFraction": 0.66914,
+        "endFraction": 0.75666
       },
       {
         "speaker": "Dan",
-        "text": "And watch out for international transfer pricing traps like differing tax rates, remittance controls, protectionist tariffs, and exchange rate fluctuations that force arm length pricing rules.",
-        "startFraction": 0.89131,
-        "endFraction": 0.94742
+        "text": "Transfer pricing always scrambles my brain under exam pressure. What is the golden rule for minimum and maximum prices when divisions trade intermediate products internally instead of externally under different capacity conditions?",
+        "startFraction": 0.75751,
+        "endFraction": 0.79291
       },
       {
         "speaker": "Denitta",
-        "text": "Master responsibility accounting, calculate your EVA adjustments accurately, and always test transfer prices against capacity constraints to secure those APM exam passes.",
-        "startFraction": 0.94742,
+        "text": "Keep it simple! Seller's minimum is marginal cost plus lost contribution if capacity is constrained. Buyer's maximum is the lower of external market price or net marginal revenue. Resolve internal pricing disputes and eliminate dysfunctional sub-optimal trading using two-part tariffs or dual pricing methods, while always considering global tax minimization and divisional autonomy. Examiners expect you to navigate capacity constraints seamlessly and recommend pricing mechanisms that protect both divisional morale and overall group profit.",
+        "startFraction": 0.79291,
+        "endFraction": 0.87994
+      },
+      {
+        "speaker": "Dan",
+        "text": "We have smashed responsibility centres, ROI, RI, EVA, VBM, and transfer pricing across this chapter. Any final exam wisdom for tackling these complex divisional performance questions and securing those professional marks?",
+        "startFraction": 0.87994,
+        "endFraction": 0.92007
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Examiners test whether you can calculate complex EVA adjustments, critique dysfunctional ROI behavior, and solve transfer pricing bottlenecks under capacity constraints. Structure your numerical and discursive answers clearly, focus heavily on goal congruence, understand international tax implications, and you will ace your APM exam with absolute confidence! Always link your strategic evaluations back to shareholder wealth maximisation and clear operational value drivers for top-tier professional marks.",
+        "startFraction": 0.92007,
         "endFraction": 1.0
       }
     ],
-    "podcastWords": 456,
+    "podcastWords": 866,
     "audioUrl": "./hub/audio/chapters/ch11.mp3",
-    "durationSec": 189,
-    "audioSizeBytes": 1516076
+    "durationSec": 411,
+    "audioSizeBytes": 4115564,
+    "videoUrl": "./hub/video/chapters/ch11.mp4",
+    "videoSizeBytes": 18124226,
+    "ttsEngine": "gemini-3.8-flash-lite-tts"
   },
   {
     "chapter": 12,
