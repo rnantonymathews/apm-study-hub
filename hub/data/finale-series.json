@@ -1142,7 +1142,33 @@
         "Modern Services SHIP Characteristics (Simultaneity, Heterogeneity, Intangibility, Perishability)",
         "Business Process Re-engineering (BPR), Outsourcing & Offshoring Risks"
       ],
-      "formulasRefs": [],
+      "formulasRefs": [
+        "Flexible budget",
+        "High-low variable cost per unit",
+        "High-low fixed cost",
+        "Regression equation",
+        "Regression slope (b)",
+        "Regression intercept (a)",
+        "Learning curve",
+        "Total time",
+        "Sales price variance",
+        "Sales volume profit variance",
+        "Material price variance",
+        "Material usage variance",
+        "Labour rate variance",
+        "Labour efficiency variance",
+        "Labour idle time variance",
+        "Variable overhead expenditure variance",
+        "Variable overhead efficiency variance",
+        "Fixed overhead expenditure variance",
+        "Fixed overhead volume variance",
+        "Material mix variance",
+        "Material yield variance",
+        "Sales mix variance",
+        "Sales quantity variance",
+        "Planning variance",
+        "Operational variance"
+      ],
       "questionTypes": [
         "Evaluate migrating from Incremental to ZBB, ABB, Rolling Budgets or Beyond Budgeting in a changing market",
         "Calculate/interpret Planning vs Operational & Mix/Yield variances and Learning Curve impacts in scenario narrative",
@@ -1152,13 +1178,520 @@
         "cbe-q50",
         "cbe-q2"
       ],
-      "audioUrl": "",
-      "audioSizeBytes": 0,
-      "durationSec": 600,
-      "wordCount": 0,
-      "ttsEngine": "",
-      "acts": [],
-      "cues": []
+      "audioUrl": "./hub/audio/finale/ep03.mp3",
+      "audioSizeBytes": 7828172,
+      "durationSec": 652,
+      "wordCount": 1419,
+      "ttsEngine": "gemini-3.8-flash-tts",
+      "acts": [
+        {
+          "act": 1,
+          "actLabel": "Act 1: The Cold Open",
+          "setName": "Study HQ",
+          "layout": "cold_open",
+          "sfxCue": "pop",
+          "spec": {
+            "setting": "Study HQ at 2 AM with empty coffee cups",
+            "hookHeadline": "The Incremental Budget Trap",
+            "subLine": "Dan tries a lazy +5% rule and triggers the Beyond Budgeting Tribunal!",
+            "starring": [
+              "Dan's Coffee Mug",
+              "Denitta's Red Siren",
+              "Incremental Budgeting",
+              "The SHIP Problem"
+            ]
+          },
+          "startSec": 0.0,
+          "endSec": 79.94
+        },
+        {
+          "act": 2,
+          "actLabel": "Act 2: Title Card & Chapter Summaries",
+          "setName": "The Whiteboard Hub",
+          "layout": "title_card",
+          "sfxCue": "title_sting",
+          "spec": {
+            "bannerTitle": "Budgets, Matrix Rebels & The SHIP Problem"
+          },
+          "startSec": 79.94,
+          "endSec": 165.872
+        },
+        {
+          "act": 3,
+          "actLabel": "Act 3: Core Models Atlas",
+          "setName": "The Whiteboard Hub",
+          "layout": "models_atlas",
+          "sfxCue": "swoosh",
+          "spec": {
+            "bannerTitle": "Core Flagship Models Atlas",
+            "cards": [
+              {
+                "title": "Incremental vs ZBB",
+                "detail": "ZBB builds budgets from zero via decision units, packages, and cost-benefit ranking.",
+                "trap": "Ignoring implementation costs of ZBB.",
+                "theme": "blue"
+              },
+              {
+                "title": "ABB & ABM",
+                "detail": "Traces resource demands to activities and cost drivers. Split into Strategic and Operational ABM.",
+                "trap": "Confusing ABC cost pools with operational budgets.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Beyond Budgeting",
+                "detail": "12 principles: 6 adaptive processes and 6 decentralised leadership rules replacing annual fixed targets.",
+                "trap": "Treating it as just 'no budget' rather than a cultural governance shift.",
+                "theme": "indigo"
+              },
+              {
+                "title": "Organisational Forms",
+                "detail": "Functional, Divisional, Matrix, Network, and Virtual structures impacting performance data flows.",
+                "trap": "Assuming matrix structures eliminate head office friction.",
+                "theme": "amber"
+              }
+            ]
+          },
+          "startSec": 165.872,
+          "endSec": 251.433
+        },
+        {
+          "act": 4,
+          "actLabel": "Act 4: Niche Models Micro Spotlight",
+          "setName": "Study HQ",
+          "layout": "micro_spotlight",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "Niche Models Micro Spotlight",
+            "cards": [
+              {
+                "title": "Rolling Budgets",
+                "detail": "Continuously updated by adding a period as the earliest expires.",
+                "trap": "Managerial fatigue from constant re-budgeting.",
+                "theme": "rose"
+              },
+              {
+                "title": "Complex Structures",
+                "detail": "Joint Ventures, Strategic Alliances, Franchises, and complex Supply Chains.",
+                "trap": "Assuming JVs have aligned governance without SLAs.",
+                "theme": "amber"
+              },
+              {
+                "title": "McKinsey 7S",
+                "detail": "Hard elements (Strategy, Structure, Systems) and soft elements (Shared Values, Staff, Style, Skills).",
+                "trap": "Ignoring alignment between soft culture and structural changes.",
+                "theme": "blue"
+              },
+              {
+                "title": "Modern Services SHIP",
+                "detail": "Simultaneity, Heterogeneity, Intangibility, Perishability.",
+                "trap": "Applying standard manufacturing metrics to service quality.",
+                "theme": "emerald"
+              }
+            ]
+          },
+          "startSec": 251.433,
+          "endSec": 336.709
+        },
+        {
+          "act": 5,
+          "actLabel": "Act 5: Formula Lab & Math Traps",
+          "setName": "The Whiteboard Hub",
+          "layout": "formula_lab",
+          "sfxCue": "ding",
+          "spec": {
+            "bannerTitle": "Formula Lab & Variance Traps",
+            "formulas": [
+              {
+                "name": "High-Low Cost Estimation",
+                "equation": "b = (Cost_high - Cost_low) / (Activity_high - Activity_low)",
+                "takeaway": "Always use activity extremes, not cost extremes!",
+                "theme": "blue"
+              },
+              {
+                "name": "Learning Curve Time",
+                "equation": "y = ax^b where b = log(r)/log(2)",
+                "takeaway": "y is cumulative average time per unit, not incremental time.",
+                "theme": "emerald"
+              },
+              {
+                "name": "Mix & Yield Variances",
+                "equation": "Mix = Std Price x (Rev Std Qty - Act Qty); Yield = Std Cost x (Act Yield - Std Yield)",
+                "takeaway": "Mix + Yield = Total Usage Variance.",
+                "theme": "indigo"
+              },
+              {
+                "name": "Planning vs Operational",
+                "equation": "Planning = Rev Std - Orig Std; Operational = Act - Rev Std",
+                "takeaway": "Isolates uncontrollable macro shocks from manager performance.",
+                "theme": "amber"
+              }
+            ]
+          },
+          "startSec": 337.059,
+          "endSec": 421.219
+        },
+        {
+          "act": 6,
+          "actLabel": "Act 6: Head-to-Head Compare & Split",
+          "setName": "Study HQ",
+          "layout": "compare_split",
+          "sfxCue": "rimshot",
+          "spec": {
+            "bannerTitle": "Traditional Budgeting vs Beyond Budgeting",
+            "leftTitle": "Traditional Fixed Budgets",
+            "leftItems": [
+              "Annual fixed targets and fixed bonuses",
+              "Command and control hierarchy",
+              "Encourages gaming and budgetary slack",
+              "Slow response to dynamic markets"
+            ],
+            "rightTitle": "Beyond Budgeting 12 Principles",
+            "rightItems": [
+              "Rolling forecasts and relative benchmarks",
+              "Decentralised empowered teams",
+              "Focus on continuous value creation",
+              "Agile adaptation to market turbulence"
+            ]
+          },
+          "startSec": 421.219,
+          "endSec": 501.545
+        },
+        {
+          "act": 7,
+          "actLabel": "Act 7: Exam Question Clinic",
+          "setName": "The Whiteboard Hub",
+          "layout": "exam_sketch",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "Exam Question Clinic & CBE Blueprints",
+            "scenario": "Section A & B scenarios testing budget migration, complex JV performance, and variance root-cause analysis.",
+            "archetypes": [
+              {
+                "verb": "Evaluate",
+                "blueprint": "Assess pros/cons of migrating from incremental to ZBB or Beyond Budgeting in dynamic markets."
+              },
+              {
+                "verb": "Calculate",
+                "blueprint": "Compute learning curve times, planning/operational variances, and mix/yield breakdowns."
+              },
+              {
+                "verb": "Assess",
+                "blueprint": "Examine performance measurement hurdles in complex JVs and service SHIP characteristics."
+              }
+            ]
+          },
+          "startSec": 501.545,
+          "endSec": 577.474
+        },
+        {
+          "act": 8,
+          "actLabel": "Act 8: Cliffhanger Tag & Golden Rules",
+          "setName": "Study HQ",
+          "layout": "cliffhanger_tag",
+          "sfxCue": "celebrate",
+          "spec": {
+            "bannerTitle": "Top 3 Golden Exam Rules & Cliffhanger",
+            "cliffhanger": "Dan masters budgeting and matrix structures, but what happens when Transfer Pricing and Transfer Mispricing rear their ugly heads in Episode 4?",
+            "rules": [
+              "Rule 1: Always link budgeting methods (ZBB, ABB, Beyond Budgeting) to market turbulence and cost discretionary nature.",
+              "Rule 2: Split variances into Planning and Operational to ensure fair managerial appraisal and responsibility accounting.",
+              "Rule 3: Never apply manufacturing metrics to SHIP service industries—focus on simultaneity, intangibility, and quality."
+            ]
+          },
+          "startSec": 577.474,
+          "endSec": 652.264
+        }
+      ],
+      "cues": [
+        {
+          "turn": 1,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "pop",
+          "text": "Look at my brilliant masterstroke for Chapter Five and Six! I just took last year's departmental spend, slapped a cheerful five percent inflation increase on top, and called it a professional ACCA budget! Why bother with Zero-Based budgeting or Activity-Based shenanigans when incremental laziness has kept corporations running for decades? It is fast, cheap, and I can go back to sleep before my cold brew wears off!",
+          "startSec": 0.0,
+          "endSec": 29.545,
+          "startFraction": 0.0,
+          "endFraction": 0.0453
+        },
+        {
+          "turn": 2,
+          "act": 1,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "trap_buzzer",
+          "text": "Not on my watch, Dan! That five percent lazy increment just triggered the ACCA Trap Siren! Incremental budgeting carries forward last year's historical inefficiencies, rewards padding, and ignores changing market dynamics. In APM Section A, examiners love carving up candidates who rely on historical inertia instead of Zero-Based Budgeting, Activity-Based Budgeting, or adaptive Beyond Budgeting principles. Wake up before the exam board carves you up!",
+          "startSec": 29.545,
+          "endSec": 57.335,
+          "startFraction": 0.0453,
+          "endFraction": 0.0879
+        },
+        {
+          "turn": 3,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "My ears are ringing! Okay, I surrender the spreadsheet! But Chapter Five and Six cover a mountain of frameworks: ZBB decision packages, learning curves, planning versus operational variances, McKinsey Seven S, BPR, and service industry SHIP characteristics! Where do we even start unpacking this massive ACCA syllabus monster before the morning exam bell rings?",
+          "startSec": 57.335,
+          "endSec": 79.94,
+          "startFraction": 0.0879,
+          "endFraction": 0.12256
+        },
+        {
+          "turn": 4,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "ding",
+          "text": "Welcome to Chapter Five on Budgeting and Control, and Chapter Six on Business Structure and Performance Management! These comprehensive chapters examine how modern organisations plan, control costs, adapt to turbulent market conditions, and measure performance across complex corporate structures, joint ventures, and modern service businesses. We must master how operational structures dictate our choice of advanced budgeting techniques and performance metrics under high market uncertainty.",
+          "startSec": 79.94,
+          "endSec": 108.517,
+          "startFraction": 0.12256,
+          "endFraction": 0.16637
+        },
+        {
+          "turn": 5,
+          "act": 2,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "So Chapter Five deals with internal financial control, advanced variances, and escaping rigid annual budgets, while Chapter Six handles the messy reality of matrix organizations, supply chains, strategic alliances, and intangible service characteristics. Together, they form the bedrock of ACCA APM Section A and B performance management scenarios, testing whether our financial controls actively support our overarching corporate strategy and stakeholder expectations.",
+          "startSec": 108.867,
+          "endSec": 136.717,
+          "startFraction": 0.16691,
+          "endFraction": 0.20961
+        },
+        {
+          "turn": 6,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Spot on, Dan. Chapter Five transitions us from static historical control to dynamic tools like rolling budgets, Activity-Based Budgeting, and Zero-Based Budgeting. Chapter Six ensures we understand how structural shifts-like moving from functional centralization to decentralised divisions or virtual networks-fundamentally alter information flows, accountability, and the applicability of frameworks like Porter's Value Chain and McKinsey's Seven S model.",
+          "startSec": 136.717,
+          "endSec": 165.872,
+          "startFraction": 0.20961,
+          "endFraction": 0.2543
+        },
+        {
+          "turn": 7,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Let us break down these flagship models right now! Zero-Based Budgeting forces managers to justify every single dollar as if the activity is brand new, using decision units, decision packages, and cost-benefit ranking to eliminate deep corporate slack. Activity-Based Budgeting links resource consumption directly to cost drivers, feeding straight into strategic ABM for customer profitability and operational ABM for identifying process waste reduction.",
+          "startSec": 165.872,
+          "endSec": 196.112,
+          "startFraction": 0.2543,
+          "endFraction": 0.30067
+        },
+        {
+          "turn": 8,
+          "act": 3,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "ding",
+          "text": "And remember Beyond Budgeting! Pioneered by Hope and Fraser, its twelve vital principles split into six adaptive management processes like rolling forecasts and relative targets, and six decentralised leadership principles empowering front-line operational teams. Examiners love testing whether an organisation burdened by rapid market turbulence should ditch annual fixed budgets entirely for this highly agile framework instead of persisting.",
+          "startSec": 196.112,
+          "endSec": 223.428,
+          "startFraction": 0.30067,
+          "endFraction": 0.34254
+        },
+        {
+          "turn": 9,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Plus, Chapter Six structures dictate everything in practice! Functional firms centralise power but breed destructive inter-departmental silos. Divisional firms grant autonomy but spark transfer-pricing wars and head office cost-allocation headaches. Network and virtual organisations rely heavily on outsourcing and shared contracts, demanding sophisticated IT infrastructure to track partner performance without losing competitive advantage or proprietary technology to rival firms.",
+          "startSec": 223.778,
+          "endSec": 251.433,
+          "startFraction": 0.34308,
+          "endFraction": 0.38548
+        },
+        {
+          "turn": 10,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "trap_buzzer",
+          "text": "Do not ignore the niche models on exam day! Rolling budgets keep forecasts fresh by continuously adding quarters, but managers often suffer severe fatigue from endless re-budgeting cycles. Complex structures like Joint Ventures and Strategic Alliances create massive planning and control friction because partners struggle to align strategic goals, IT systems, and performance metrics across complex legal boundaries and differing geographic jurisdictions.",
+          "startSec": 251.433,
+          "endSec": 281.793,
+          "startFraction": 0.38548,
+          "endFraction": 0.43203
+        },
+        {
+          "turn": 11,
+          "act": 4,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "And we have McKinsey's Seven S framework! Hard elements like Strategy, Structure, and Systems must align perfectly with soft elements like Shared Values, Staff, Style, and Skills. If you restructure a company without shifting its cultural mindset, the change collapses completely. Plus, outsourcing and offshoring introduce severe operational risks regarding quality loss, delivery delays, and intellectual property leakage.",
+          "startSec": 281.793,
+          "endSec": 309.668,
+          "startFraction": 0.43203,
+          "endFraction": 0.47476
+        },
+        {
+          "turn": 12,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Finally, master the SHIP acronym for service industries: Simultaneity, Heterogeneity, Intangibility, and Perishability. Because services are consumed as they are produced and vary with every customer interaction, traditional manufacturing variance analysis and stock metrics fail entirely. You must measure service quality dimensions, customer wait times, and capacity utilization instead to evaluate true operational success across service sectors.",
+          "startSec": 309.668,
+          "endSec": 336.709,
+          "startFraction": 0.47476,
+          "endFraction": 0.51622
+        },
+        {
+          "turn": 13,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "ding",
+          "text": "The Formula Lab is burning my brain today! For High-Low equations, you must select the highest and lowest activity levels, not the highest and lowest costs. For learning curves, y equals a x to the power of b, where b is log r over log two. Remember that y is cumulative average time per unit, so finding incremental unit time requires subtracting total time of n minus one from total time of n!",
+          "startSec": 337.059,
+          "endSec": 370.169,
+          "startFraction": 0.51676,
+          "endFraction": 0.56752
+        },
+        {
+          "turn": 14,
+          "act": 5,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Brilliant calculation breakdown, Dan. Now add standard cost variances: Material mix and yield variances always sum precisely to the total material usage variance. A favourable mix resulting from substituting cheaper materials often causes an adverse yield variance due to excessive scrap generation. Always evaluate these interconnected variances together in your report to avoid drawing false operational conclusions about factory efficiency.",
+          "startSec": 370.169,
+          "endSec": 395.449,
+          "startFraction": 0.56752,
+          "endFraction": 0.60628
+        },
+        {
+          "turn": 15,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "And for planning and operational variances, planning compares revised standard against original standard to strip out external macro shocks like unexpected raw material inflation beyond management control. Operational compares actual performance against the revised standard, giving a fair and accurate evaluation of whether the operational manager actually controlled day-to-day manufacturing efficiency within their controllable cost center!",
+          "startSec": 395.449,
+          "endSec": 421.219,
+          "startFraction": 0.60628,
+          "endFraction": 0.64578
+        },
+        {
+          "turn": 16,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "rimshot",
+          "text": "Let us settle the ultimate APM debate: Traditional Fixed Budgets versus Beyond Budgeting. Traditional budgets lock managers into rigid annual targets, sparking frantic end-of-year spending sprees to protect next year's allocation and heavy budgetary slack. In sharp contrast, Beyond Budgeting discards fixed annual targets entirely, replacing them with rolling forecasts, relative performance contracts, and dynamic frontline decision-making autonomy.",
+          "startSec": 421.219,
+          "endSec": 446.61,
+          "startFraction": 0.64578,
+          "endFraction": 0.68471
+        },
+        {
+          "turn": 17,
+          "act": 6,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "Examiners love asking whether a volatile retail or technology firm should ditch traditional budgeting methods. If the market shifts weekly, traditional budgets are obsolete before the ink dries on the page! But moving to Beyond Budgeting requires massive cultural trust. If senior leadership refuses to let go of command-and-control, the entire transition crashes and burns in practice across the whole enterprise.",
+          "startSec": 446.96,
+          "endSec": 473.23,
+          "startFraction": 0.68525,
+          "endFraction": 0.72552
+        },
+        {
+          "turn": 18,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "Precisely! Another classic debate is Functional versus Divisional structures. Functional structures trap vital information at the top and create silo friction, while divisional structures foster entrepreneurial agility but complicate inter-divisional transfer pricing and head office cost apportionments. Always tie your structural recommendation directly back to the firm's strategic goals and competitive market environment for maximum professional marks.",
+          "startSec": 473.23,
+          "endSec": 501.545,
+          "startFraction": 0.72552,
+          "endFraction": 0.76893
+        },
+        {
+          "turn": 19,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "trap_buzzer",
+          "text": "It is the Exam Question Clinic! I am looking at a Section A fifty-mark case study where a cleaning services firm like Ruard Cleaning or Belivat wants to overhaul its budgeting system and measure performance across complex joint ventures. What are the exact examiner blueprints for handling these demanding command verbs successfully under strict time pressure in the exam hall?",
+          "startSec": 501.545,
+          "endSec": 530.405,
+          "startFraction": 0.76893,
+          "endFraction": 0.81318
+        },
+        {
+          "turn": 20,
+          "act": 7,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "When the verb is Evaluate, structure your answer around strategic fit, implementation costs, behavioural resistance, and information system requirements. Never just list textbook pros and cons. Apply them directly to the scenario exhibit data-mention whether discretionary spend or rapid market changes justify adopting ZBB or Beyond Budgeting for maximum professional marks awarded by markers.",
+          "startSec": 530.405,
+          "endSec": 553.664,
+          "startFraction": 0.81318,
+          "endFraction": 0.84884
+        },
+        {
+          "turn": 21,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "And when calculating variances or learning curves, show every formula step clearly. If the variance is favourable due to raw material substitution, immediately check if yield dropped or customer complaints spiked. In professional APM exams, cold numbers without commercial, behavioral, and operational context earn zero professional marks from the grading team!",
+          "startSec": 554.014,
+          "endSec": 577.474,
+          "startFraction": 0.84938,
+          "endFraction": 0.88534
+        },
+        {
+          "turn": 22,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "celebrate",
+          "text": "We have successfully conquered Chapter Five and Six! Let us lock in our Top Three Golden Exam Rules. Rule One: Always match your budgeting technique to environmental volatility-incremental for stability, ZBB for discretionary cost control, Beyond Budgeting for turbulent agility. Rule Two: Always separate planning shocks from operational execution in variance analysis. Rule Three: Respect service SHIP characteristics!",
+          "startSec": 577.474,
+          "endSec": 603.454,
+          "startFraction": 0.88534,
+          "endFraction": 0.92517
+        },
+        {
+          "turn": 23,
+          "act": 8,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "My coffee mug is completely empty, my sticky notes cover the entire office wall, and I can actually calculate learning curves without weeping! ZBB decision packages, McKinsey Seven S, and Beyond Budgeting are locked in my brain permanently. Bring on the professional exam board and their hardest case studies without any fear whatsoever!",
+          "startSec": 603.454,
+          "endSec": 630.149,
+          "startFraction": 0.92517,
+          "endFraction": 0.9661
+        },
+        {
+          "turn": 24,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Don't celebrate just yet, Dan. Rest up for five minutes because Episode Four is waiting: Transfer Pricing, Divisional Performance Measures, ROI, Residual Income, and Economic Value Added! If you think divisional squabbles over budgets were bad, wait until divisions start fighting bitterly over transfer prices in the next session!",
+          "startSec": 630.149,
+          "endSec": 652.264,
+          "startFraction": 0.9661,
+          "endFraction": 1.0
+        }
+      ]
     },
     {
       "ep": 4,
