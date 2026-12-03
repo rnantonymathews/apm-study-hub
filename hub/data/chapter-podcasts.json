@@ -898,161 +898,174 @@
     "turns": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your APM podcast! Today we are tackling Chapter 6 on business structure and performance management. Denitta, let us kick off with organisational forms. What is the big deal between functional and divisional structures?"
+        "text": "Denitta, how does shifting from a functional hierarchy to a divisional structure totally change our performance management setup and information requirements? Does centralisation always hurt growth, or can it help standardisation across departments?"
       },
       {
         "speaker": "Denitta",
-        "text": "Functional is centralised, great for standardisation and lower costs, but watch out for empire building and slow decisions. Divisional is decentralised, giving managers autonomy, but it makes control harder. And don't forget responsibility accounting, where managers are only held accountable for costs, profits, or investments they can actually control!"
+        "text": "Great question Dan! In functional setups, data flows right up for centralised control, risking silo conflicts and empire building. Divisional decentralisation pushes decisions down, demanding responsibility accounting where managers answer only for controllable costs. However, determining accountability becomes difficult due to inter-dependence, and reapportioning head office costs is always a massive APM exam headache. Standardisation suffers too if divisions lack clear communication channels, making growth complex."
       },
       {
         "speaker": "Dan",
-        "text": "Right, autonomy is key there. But what about modern virtual or network organisations?"
+        "text": "Virtual networks sound super flexible with zero physical premises, but how do we actually control external partners who might also work for our direct competitors and threaten our critical market share?"
       },
       {
         "speaker": "Denitta",
-        "text": "They use shared goals and contractual agreements, offering massive flexibility. But planning and monitoring can be a nightmare without a sophisticated IS. That is why service level agreements, or SLAs, are so vital to keep everyone aligned!"
+        "text": "That is the ultimate APM exam trap Dan! You must deploy Service Level Agreements, or SLAs. SLAs legally lock down shared goals, minimum quality standards, strict confidentiality clauses, and financial penalties if external partners fail to deliver. Without a sophisticated information system to gather performance data across compatible networks, monitoring your workforce and avoiding information leakage becomes nearly impossible. Infrastructure costs drop, but planning complexity skyrockets across all participating entities."
       },
       {
         "speaker": "Dan",
-        "text": "Speaking of complex structures, what about joint ventures and strategic alliances?"
+        "text": "When companies form joint ventures or complex supply chains, planning and performance measurement get messy fast. What is the examiner looking for in these complex structures and strategic alliances?"
       },
       {
         "speaker": "Denitta",
-        "text": "A joint venture creates a brand-new separate business entity to share risks and costs. A strategic alliance skips the separate entity for extra flexibility, but both suffer from planning, control, and performance measurement nightmares because partners might clash over goals or withhold information."
+        "text": "Examiners love testing structural friction! JVs create separate legal entities with conflicting risk appetites and incompatible IT systems. Strategic alliances offer more flexibility without legal incorporation, while complex supply chains require aligning multi-firm motivations. Partners must agree on common goals, establish transparent accountability, and harness joint skills to drive competitive advantage without losing strategic focus. Measuring performance is brutal when partners withhold proprietary data or disagree on metrics."
       },
       {
         "speaker": "Dan",
-        "text": "And supply chains add even more complexity, right?"
+        "text": "Service industries like consulting and insurance are so different from manufacturing. How do we measure performance when output is completely intangible and heterogeneous across different client branches?"
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. You have to align multiple partners, though complex supply chains can drive huge competitive advantage if managed well. But let us shift gears to services. Why are they so tricky to measure?"
+        "text": "You use the classic SHIP acronym Dan! Simultaneity means production happens live with the customer. Heterogeneity means service quality varies wildly. Intangibility means no transfer of ownership, and perishability means empty seats or unworked hours vanish forever! These unique characteristics require specific critical success factors and tailored performance measures rather than standard manufacturing metrics. Examiners penalise candidates who apply factory cost control directly to professional service operations."
       },
       {
         "speaker": "Dan",
-        "text": "Ah, SHIP! Simultaneity, heterogeneity, intangibility, perishability, and no transfer of ownership. They make standardising performance measures really tough!"
+        "text": "Porter's value chain splits activities into primary and support blocks. Why is this integration framework so crucial for strategic performance analysis in APM exam case studies?"
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on. Now, how do we fix poor integration across all these structures? We use frameworks like Porter's value chain, looking at primary and support activities, and extending out to the value system of suppliers and customers."
+        "text": "Because it stops departments from operating in blind silos! Support activities like technology development and human resource management directly underpin primary operations, revealing hidden linkages and cost drivers across the entire value system. Furthermore, extending this analysis to include suppliers and customers helps identify operational strengths and weaknesses during strategic reviews. Ignoring support overheads leads to distorted profitability analysis and flawed strategic recommendations that examiners will penalise."
       },
       {
         "speaker": "Dan",
-        "text": "Plus McKinsey's seven S model! Three hard elements being strategy, structure, and systems, and four soft ones like shared values, style, staff, and skills. All seven must stay aligned during change."
+        "text": "McKinsey's 7S model has hard and soft elements. How do we use this framework to keep performance on track during a massive business restructure and culture shift?"
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. And if tweaking isn't enough, we bring in the heavy artillery, Business Process Re-engineering, or BPR. That is the fundamental rethinking and radical redesign of business processes for dramatic performance improvements."
+        "text": "All seven internal elements must stay perfectly aligned! While strategy, structure, and systems are the easy hard elements to tweak, soft elements like staff skills, management style, and shared values determine whether your change program actually succeeds or fails. You must continuously assess these interconnections to maintain operational harmony during transition periods. Neglecting cultural soft elements during a restructure invariably triggers massive staff resistance and high employee turnover."
       },
       {
         "speaker": "Dan",
-        "text": "But BPR has risks, doesn't it? Like high costs for new IT, demoralising staff cuts, or just automating a bad process instead of actually redesigning it."
+        "text": "BPR is a huge favorite in APM exams. Is it really just about automating old manual tasks with fancy new enterprise software to save labour costs?"
       },
       {
         "speaker": "Denitta",
-        "text": "Precisely. Examiners love testing whether you can recommend a true process view rather than just a superficial fix."
+        "text": "Absolutely not Dan! Hammer and Davenport define BPR as the fundamental rethinking and radical redesign of business processes to achieve dramatic performance leaps. If you just automate a broken process, you merely automate inefficiency! True BPR requires massive investment in IT systems, employee retraining, and a cultural shift to process teams. Watch out for exam scenarios where aggressive cost-cutting demoralises staff and destroys morale during restructuring."
       },
       {
         "speaker": "Dan",
-        "text": "That is Chapter 6 wrapped up! Here is your final takeaway. To ace APM questions on structures, value chains, and BPR, always link your performance measures directly to strategic goals and process integration, rather than just isolated departments."
+        "text": "That covers organisational structures, service characteristics, value chains, and BPR! What is our golden rule to lock in those final APM exam marks?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Always remember that structure follows strategy and culture! Whether you evaluate a complex joint venture, design service KPIs, or apply business process re-engineering, robust integration and seamless process alignment are the true keys to unlocking sustainable long-term performance optimisation across the entire business. Always tailor your discussion directly to the case study organisation's unique strategic context to score maximum evaluation marks."
       }
     ],
     "cues": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your APM podcast! Today we are tackling Chapter 6 on business structure and performance management. Denitta, let us kick off with organisational forms. What is the big deal between functional and divisional structures?",
+        "text": "Denitta, how does shifting from a functional hierarchy to a divisional structure totally change our performance management setup and information requirements? Does centralisation always hurt growth, or can it help standardisation across departments?",
         "startFraction": 0.0,
-        "endFraction": 0.07992
+        "endFraction": 0.037
       },
       {
         "speaker": "Denitta",
-        "text": "Functional is centralised, great for standardisation and lower costs, but watch out for empire building and slow decisions. Divisional is decentralised, giving managers autonomy, but it makes control harder. And don't forget responsibility accounting, where managers are only held accountable for costs, profits, or investments they can actually control!",
-        "startFraction": 0.07992,
-        "endFraction": 0.19655
+        "text": "Great question Dan! In functional setups, data flows right up for centralised control, risking silo conflicts and empire building. Divisional decentralisation pushes decisions down, demanding responsibility accounting where managers answer only for controllable costs. However, determining accountability becomes difficult due to inter-dependence, and reapportioning head office costs is always a massive APM exam headache. Standardisation suffers too if divisions lack clear communication channels, making growth complex.",
+        "startFraction": 0.037,
+        "endFraction": 0.13272
       },
       {
         "speaker": "Dan",
-        "text": "Right, autonomy is key there. But what about modern virtual or network organisations?",
-        "startFraction": 0.19655,
-        "endFraction": 0.22869
+        "text": "Virtual networks sound super flexible with zero physical premises, but how do we actually control external partners who might also work for our direct competitors and threaten our critical market share?",
+        "startFraction": 0.13272,
+        "endFraction": 0.16152
       },
       {
         "speaker": "Denitta",
-        "text": "They use shared goals and contractual agreements, offering massive flexibility. But planning and monitoring can be a nightmare without a sophisticated IS. That is why service level agreements, or SLAs, are so vital to keep everyone aligned!",
-        "startFraction": 0.22869,
-        "endFraction": 0.30942
+        "text": "That is the ultimate APM exam trap Dan! You must deploy Service Level Agreements, or SLAs. SLAs legally lock down shared goals, minimum quality standards, strict confidentiality clauses, and financial penalties if external partners fail to deliver. Without a sophisticated information system to gather performance data across compatible networks, monitoring your workforce and avoiding information leakage becomes nearly impossible. Infrastructure costs drop, but planning complexity skyrockets across all participating entities.",
+        "startFraction": 0.16152,
+        "endFraction": 0.26261
       },
       {
         "speaker": "Dan",
-        "text": "Speaking of complex structures, what about joint ventures and strategic alliances?",
-        "startFraction": 0.30942,
-        "endFraction": 0.33795
+        "text": "When companies form joint ventures or complex supply chains, planning and performance measurement get messy fast. What is the examiner looking for in these complex structures and strategic alliances?",
+        "startFraction": 0.26354,
+        "endFraction": 0.29456
       },
       {
         "speaker": "Denitta",
-        "text": "A joint venture creates a brand-new separate business entity to share risks and costs. A strategic alliance skips the separate entity for extra flexibility, but both suffer from planning, control, and performance measurement nightmares because partners might clash over goals or withhold information.",
-        "startFraction": 0.33795,
-        "endFraction": 0.43411
+        "text": "Examiners love testing structural friction! JVs create separate legal entities with conflicting risk appetites and incompatible IT systems. Strategic alliances offer more flexibility without legal incorporation, while complex supply chains require aligning multi-firm motivations. Partners must agree on common goals, establish transparent accountability, and harness joint skills to drive competitive advantage without losing strategic focus. Measuring performance is brutal when partners withhold proprietary data or disagree on metrics.",
+        "startFraction": 0.29456,
+        "endFraction": 0.39483
       },
       {
         "speaker": "Dan",
-        "text": "And supply chains add even more complexity, right?",
-        "startFraction": 0.43411,
-        "endFraction": 0.4532
+        "text": "Service industries like consulting and insurance are so different from manufacturing. How do we measure performance when output is completely intangible and heterogeneous across different client branches?",
+        "startFraction": 0.39483,
+        "endFraction": 0.42721
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. You have to align multiple partners, though complex supply chains can drive huge competitive advantage if managed well. But let us shift gears to services. Why are they so tricky to measure?",
-        "startFraction": 0.4532,
-        "endFraction": 0.52082
+        "text": "You use the classic SHIP acronym Dan! Simultaneity means production happens live with the customer. Heterogeneity means service quality varies wildly. Intangibility means no transfer of ownership, and perishability means empty seats or unworked hours vanish forever! These unique characteristics require specific critical success factors and tailored performance measures rather than standard manufacturing metrics. Examiners penalise candidates who apply factory cost control directly to professional service operations.",
+        "startFraction": 0.42721,
+        "endFraction": 0.53087
       },
       {
         "speaker": "Dan",
-        "text": "Ah, SHIP! Simultaneity, heterogeneity, intangibility, perishability, and no transfer of ownership. They make standardising performance measures really tough!",
-        "startFraction": 0.52082,
-        "endFraction": 0.58178
+        "text": "Porter's value chain splits activities into primary and support blocks. Why is this integration framework so crucial for strategic performance analysis in APM exam case studies?",
+        "startFraction": 0.53179,
+        "endFraction": 0.56231
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on. Now, how do we fix poor integration across all these structures? We use frameworks like Porter's value chain, looking at primary and support activities, and extending out to the value system of suppliers and customers.",
-        "startFraction": 0.58178,
-        "endFraction": 0.65706
+        "text": "Because it stops departments from operating in blind silos! Support activities like technology development and human resource management directly underpin primary operations, revealing hidden linkages and cost drivers across the entire value system. Furthermore, extending this analysis to include suppliers and customers helps identify operational strengths and weaknesses during strategic reviews. Ignoring support overheads leads to distorted profitability analysis and flawed strategic recommendations that examiners will penalise.",
+        "startFraction": 0.56231,
+        "endFraction": 0.6569
       },
       {
         "speaker": "Dan",
-        "text": "Plus McKinsey's seven S model! Three hard elements being strategy, structure, and systems, and four soft ones like shared values, style, staff, and skills. All seven must stay aligned during change.",
-        "startFraction": 0.65706,
-        "endFraction": 0.73373
+        "text": "McKinsey's 7S model has hard and soft elements. How do we use this framework to keep performance on track during a massive business restructure and culture shift?",
+        "startFraction": 0.6569,
+        "endFraction": 0.68454
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. And if tweaking isn't enough, we bring in the heavy artillery, Business Process Re-engineering, or BPR. That is the fundamental rethinking and radical redesign of business processes for dramatic performance improvements.",
-        "startFraction": 0.73373,
-        "endFraction": 0.81209
+        "text": "All seven internal elements must stay perfectly aligned! While strategy, structure, and systems are the easy hard elements to tweak, soft elements like staff skills, management style, and shared values determine whether your change program actually succeeds or fails. You must continuously assess these interconnections to maintain operational harmony during transition periods. Neglecting cultural soft elements during a restructure invariably triggers massive staff resistance and high employee turnover.",
+        "startFraction": 0.68454,
+        "endFraction": 0.77939
       },
       {
         "speaker": "Dan",
-        "text": "But BPR has risks, doesn't it? Like high costs for new IT, demoralising staff cuts, or just automating a bad process instead of actually redesigning it.",
-        "startFraction": 0.81209,
-        "endFraction": 0.87026
+        "text": "BPR is a huge favorite in APM exams. Is it really just about automating old manual tasks with fancy new enterprise software to save labour costs?",
+        "startFraction": 0.78032,
+        "endFraction": 0.80603
       },
       {
         "speaker": "Denitta",
-        "text": "Precisely. Examiners love testing whether you can recommend a true process view rather than just a superficial fix.",
-        "startFraction": 0.87026,
-        "endFraction": 0.91063
+        "text": "Absolutely not Dan! Hammer and Davenport define BPR as the fundamental rethinking and radical redesign of business processes to achieve dramatic performance leaps. If you just automate a broken process, you merely automate inefficiency! True BPR requires massive investment in IT systems, employee retraining, and a cultural shift to process teams. Watch out for exam scenarios where aggressive cost-cutting demoralises staff and destroys morale during restructuring.",
+        "startFraction": 0.80603,
+        "endFraction": 0.89001
       },
       {
         "speaker": "Dan",
-        "text": "That is Chapter 6 wrapped up! Here is your final takeaway. To ace APM questions on structures, value chains, and BPR, always link your performance measures directly to strategic goals and process integration, rather than just isolated departments.",
-        "startFraction": 0.91063,
+        "text": "That covers organisational structures, service characteristics, value chains, and BPR! What is our golden rule to lock in those final APM exam marks?",
+        "startFraction": 0.89001,
+        "endFraction": 0.9283
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Always remember that structure follows strategy and culture! Whether you evaluate a complex joint venture, design service KPIs, or apply business process re-engineering, robust integration and seamless process alignment are the true keys to unlocking sustainable long-term performance optimisation across the entire business. Always tailor your discussion directly to the case study organisation's unique strategic context to score maximum evaluation marks.",
+        "startFraction": 0.9283,
         "endFraction": 1.0
       }
     ],
-    "podcastWords": 430,
+    "podcastWords": 755,
     "audioUrl": "./hub/audio/chapters/ch06.mp3",
-    "durationSec": 172,
-    "audioSizeBytes": 1380140
+    "durationSec": 377,
+    "audioSizeBytes": 3774764,
+    "videoUrl": "./hub/video/chapters/ch06.mp4",
+    "videoSizeBytes": 17506027,
+    "ttsEngine": "gemini-3.8-flash-lite-tts"
   },
   {
     "chapter": 7,
