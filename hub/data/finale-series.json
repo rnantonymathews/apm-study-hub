@@ -1713,7 +1713,14 @@
         "Emerging Tech: RFID / IoT Sensors, AI / Machine Learning & Robotic Process Automation (RPA)",
         "Data Governance, GDPR, Cybersecurity Controls & Algorithmic Ethical Bias"
       ],
-      "formulasRefs": [],
+      "formulasRefs": [
+        "Correlation coefficient (r)",
+        "Coefficient of determination (r²)",
+        "Regression equation",
+        "Expected value",
+        "Standard deviation",
+        "Net Promoter Score (NPS)"
+      ],
       "questionTypes": [
         "Evaluate upgrading legacy siloed MIS/spreadsheets to Cloud ERP / EIS (strategic, cost & control trade-offs)",
         "Apply Big Data 5 Vs & Predictive/Prescriptive Analytics to a scenario (Curra / Barscobe style)",
@@ -1724,13 +1731,520 @@
         "cbe-q59",
         "cbe-q6"
       ],
-      "audioUrl": "",
-      "audioSizeBytes": 0,
-      "durationSec": 600,
-      "wordCount": 0,
-      "ttsEngine": "",
-      "acts": [],
-      "cues": []
+      "audioUrl": "./hub/audio/finale/ep04.mp3",
+      "audioSizeBytes": 7432748,
+      "durationSec": 619,
+      "wordCount": 1421,
+      "ttsEngine": "gemini-3.8-flash-tts",
+      "acts": [
+        {
+          "act": 1,
+          "actLabel": "Act 1",
+          "setName": "Study HQ - Cold Open",
+          "layout": "cold_open",
+          "sfxCue": "pop",
+          "spec": {
+            "setting": "Study HQ Server Room",
+            "hookHeadline": "Attack of the 5 Vs & Data Silos",
+            "subLine": "When legacy CSV spreadsheets wage war on your APM exam!",
+            "starring": [
+              "Dan",
+              "Denitta",
+              "Legacy CSVs",
+              "Server Smoke"
+            ]
+          },
+          "startSec": 0.0,
+          "endSec": 82.6
+        },
+        {
+          "act": 2,
+          "actLabel": "Act 2",
+          "setName": "Title Card & Big Picture",
+          "layout": "title_card",
+          "sfxCue": "title_sting",
+          "spec": {
+            "bannerTitle": "CHAPTER 7: INFORMATION SYSTEMS & TECHNOLOGY DEVELOPMENTS"
+          },
+          "startSec": 82.6,
+          "endSec": 164.18
+        },
+        {
+          "act": 3,
+          "actLabel": "Act 3",
+          "setName": "Models Atlas",
+          "layout": "models_atlas",
+          "sfxCue": "swoosh",
+          "spec": {
+            "bannerTitle": "FLAGSHIP IS MODELS & ARCHITECTURES",
+            "cards": [
+              {
+                "title": "Information Systems Pyramid",
+                "detail": "TPS records daily ops; MIS generates reports; EIS gives execs drill-downs; ERP integrates all functions.",
+                "trap": "Confusing tactical MIS with strategic EIS summaries.",
+                "theme": "blue"
+              },
+              {
+                "title": "Siloed vs Unified DB",
+                "detail": "Silos cause duplication & isolation. Unified corporate DB & ERP link manufacturing, HR, finance & sales.",
+                "trap": "Ignoring cultural resistance to sharing data.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Cloud Computing & SaaS",
+                "detail": "Internet-based elastic storage converting Capex into Opex, improving remote access.",
+                "trap": "Forgetting vendor lock-in & data sovereignty risks.",
+                "theme": "amber"
+              },
+              {
+                "title": "Big Data 5 Vs",
+                "detail": "Volume, Velocity, Variety, Veracity, and Value defining modern unstructured datasets.",
+                "trap": "Treating Big Data volume as useful without cleaning veracity.",
+                "theme": "indigo"
+              }
+            ]
+          },
+          "startSec": 164.18,
+          "endSec": 248.9
+        },
+        {
+          "act": 4,
+          "actLabel": "Act 4",
+          "setName": "Micro Spotlight - Niche Models",
+          "layout": "micro_spotlight",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "NICHE FRAMEWORKS & EMERGING TECH SPOTLIGHT",
+            "cards": [
+              {
+                "title": "Data Analytics Levels",
+                "detail": "Four tiers: Descriptive (what happened), Diagnostic (why), Predictive (what will happen), Prescriptive (what to do).",
+                "trap": "Stopping at descriptive past reporting.",
+                "theme": "blue"
+              },
+              {
+                "title": "RFID & IoT Sensors",
+                "detail": "Radio frequency identification and internet-connected sensors tracking inventory and assets in real time.",
+                "trap": "Assuming hardware solves poor inventory control processes.",
+                "theme": "emerald"
+              },
+              {
+                "title": "AI, ML & RPA",
+                "detail": "Robotic Process Automation for routine tasks; Machine Learning for automated pattern recognition.",
+                "trap": "Failing to spot algorithmic bias in ML training data.",
+                "theme": "amber"
+              },
+              {
+                "title": "Lean MIS & 5 Ss",
+                "detail": "Structure, Systemise, Sanitise, Standardise, Self-discipline applied to eliminate waste in reporting.",
+                "trap": "Producing reports nobody reads.",
+                "theme": "indigo"
+              }
+            ]
+          },
+          "startSec": 248.9,
+          "endSec": 330.008
+        },
+        {
+          "act": 5,
+          "actLabel": "Act 5",
+          "setName": "Formula Lab",
+          "layout": "formula_lab",
+          "sfxCue": "ding",
+          "spec": {
+            "bannerTitle": "APM DATA SCIENCE & STATISTICS WHITEBOARD",
+            "formulas": [
+              {
+                "name": "Correlation (r) & Determination (r²)",
+                "equation": "r ∈ [-1, +1] | r² × 100 = % variance explained",
+                "takeaway": "High correlation does NOT prove causation! Always state unmodeled residual variance (1 - r²).",
+                "theme": "blue"
+              },
+              {
+                "name": "Linear Regression",
+                "equation": "y = a + bx",
+                "takeaway": "Predicts dependent y from driver x using all data points. Beware extrapolation beyond range!",
+                "theme": "emerald"
+              },
+              {
+                "name": "Expected Value & SD",
+                "equation": "EV = Σ(p × x) | SD = √Variance",
+                "takeaway": "Quantify uncertainty. Link volatility directly to stakeholder risk appetite.",
+                "theme": "indigo"
+              },
+              {
+                "name": "Net Promoter Score (NPS)",
+                "equation": "% Promoters (9-10) minus % Detractors (0-6)",
+                "takeaway": "Passives (7-8) count in the denominator! Vital leading non-financial indicator.",
+                "theme": "amber"
+              }
+            ]
+          },
+          "startSec": 330.358,
+          "endSec": 406.358
+        },
+        {
+          "act": 6,
+          "actLabel": "Act 6",
+          "setName": "Compare Split & Examiner Traps",
+          "layout": "compare_split",
+          "sfxCue": "rimshot",
+          "spec": {
+            "bannerTitle": "LEGACY MIS VS CLOUD ERP & EXAMINER MYTHS",
+            "leftTitle": "Legacy Siloed MIS & Spreadsheets",
+            "leftItems": [
+              "Fragmented departmental data silos",
+              "High manual reconciliation effort",
+              "Prone to human formula errors",
+              "Delayed batch reporting"
+            ],
+            "rightTitle": "Cloud ERP & Unified Databases",
+            "rightItems": [
+              "Real-time enterprise integration",
+              "Automated cross-functional workflows",
+              "Single source of truth for users",
+              "Embedded advanced data analytics"
+            ]
+          },
+          "startSec": 406.358,
+          "endSec": 489.447
+        },
+        {
+          "act": 7,
+          "actLabel": "Act 7",
+          "setName": "Exam Question Clinic",
+          "layout": "exam_sketch",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "EXAM CLINIC: SECTION A & B BLUEPRINTS",
+            "scenario": "Barscobe & Curra CBE Case Studies: Evaluating cloud technology upgrades, big data predictive analytics, and AI ethics.",
+            "archetypes": [
+              {
+                "verb": "Evaluate",
+                "blueprint": "Weigh strategic, cost, and control trade-offs of upgrading legacy siloed MIS to Cloud ERP/EIS."
+              },
+              {
+                "verb": "Apply",
+                "blueprint": "Use Big Data 5 Vs and Predictive/Prescriptive analytics to solve operational bottlenecks."
+              },
+              {
+                "verb": "Critique",
+                "blueprint": "Assess ethical, privacy, algorithmic bias, and data-quality controls over customer analytics."
+              }
+            ]
+          },
+          "startSec": 489.447,
+          "endSec": 558.445
+        },
+        {
+          "act": 8,
+          "actLabel": "Act 8",
+          "setName": "Cliffhanger & Golden Rules",
+          "layout": "cliffhanger_tag",
+          "sfxCue": "celebrate",
+          "spec": {
+            "bannerTitle": "TOP 3 GOLDEN EXAM RULES & CLIFFHANGER",
+            "cliffhanger": "Dan logs into the newly integrated cloud ERP, only for the screen to flash: 'ACCESS DENIED: BIAS DETECTED IN ALGORITHM 7.' What is lurking in the corporate database?",
+            "rules": [
+              "Always link IT upgrades (ERP/Cloud) to strategic operational benefits and cost-benefit trade-offs.",
+              "Never trust correlation blindly—always discuss r-squared, residual noise, and spurious causation.",
+              "Explicitly address data governance, security controls, and ethical AI bias in data analytics."
+            ]
+          },
+          "startSec": 558.445,
+          "endSec": 619.305
+        }
+      ],
+      "cues": [
+        {
+          "turn": 1,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "pop",
+          "text": "Denitta, emergency! I have forty-seven conflicting CSV files from three different legacy departmental databases, my coffee mug just melted onto the keyboard, and the Study HQ Wi-Fi is literally smoking! Why are marketing, finance, and production using separate spreadsheets that completely contradict each other? Is this what failing Section A looks like when you ignore system integration, data hygiene, and essential corporate governance frameworks?",
+          "startSec": 0.0,
+          "endSec": 28.96,
+          "startFraction": 0.0,
+          "endFraction": 0.04676
+        },
+        {
+          "turn": 2,
+          "act": 1,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Put down the charred mug, Dan. You are drowning in classic departmental data silos-the exact nightmare ACCA APM examiners test in complex strategic case studies like Barscobe and Curra. When departments hoard data in isolated systems without integration, you get duplicated records, zero cross-functional collaboration, and strategic paralysis. That is why modern enterprises must migrate to unified corporate databases and cloud ERP systems immediately.",
+          "startSec": 28.96,
+          "endSec": 53.795,
+          "startFraction": 0.04676,
+          "endFraction": 0.08686
+        },
+        {
+          "turn": 3,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "A cloud ERP? Sounds expensive and terrifying. But if it stops me from manually reconciling forty-seven CSV files at three in the morning while inhaling toxic smoke, I am listening! Walk me through how these information systems actually structure transactional data before my brain short-circuits alongside this overloaded router right now, because my exam marks depend heavily on this exact technical topic.",
+          "startSec": 53.795,
+          "endSec": 82.6,
+          "startFraction": 0.08686,
+          "endFraction": 0.13338
+        },
+        {
+          "turn": 4,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "title_sting",
+          "text": "Welcome to Chapter 7. Here is the big picture for your APM exam. Organisations rely on high-quality management information to plan, direct, and control daily operations effectively. Good information must satisfy the ACCA's ACCURATE mnemonic: Accurate, Complete, Cost-effective, Understandable, Relevant, Adaptable, Timely, and Easy to use. We will master information pyramids, big data 5 Vs, cloud tech, and AI ethics thoroughly today.",
+          "startSec": 82.6,
+          "endSec": 109.08,
+          "startFraction": 0.13338,
+          "endFraction": 0.17613
+        },
+        {
+          "turn": 5,
+          "act": 2,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "ACCURATE-got it! But Denitta, do I really need to memorize every single transaction system and database acronym? The syllabus looks like a confusing alphabet soup of TPS, MIS, EIS, ERP, CRM, OLAP, and BI. My short-term memory is already full of sticky notes and formulas from past study sessions, and I simply cannot fit another acronym inside my stressed, overworked brain right now!",
+          "startSec": 109.43,
+          "endSec": 135.665,
+          "startFraction": 0.1767,
+          "endFraction": 0.21906
+        },
+        {
+          "turn": 6,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "You certainly do, Dan, because Section A and B exam questions regularly test whether you can advise management on upgrading legacy systems. Examiners expect you to know how transactional data flows up into executive dashboards seamlessly. Let us examine the flagship information systems pyramid right now before you lose your remaining brain cells entirely, focusing specifically on operational, tactical, and strategic management levels.",
+          "startSec": 135.665,
+          "endSec": 164.18,
+          "startFraction": 0.21906,
+          "endFraction": 0.26511
+        },
+        {
+          "turn": 7,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "swoosh",
+          "text": "Okay, the pyramid makes complete sense! TPS handles the grunt work like till receipts, MIS builds monthly budget variance reports, EIS lets senior bosses drill down into regional sales with a click, and ERP ties manufacturing, HR, and finance into one glorious single database. No more forty-seven rogue CSV files causing panic attacks, and no more conflicting departmental numbers appearing during critical board meetings across our multinational business branches!",
+          "startSec": 164.18,
+          "endSec": 193.27,
+          "startFraction": 0.26511,
+          "endFraction": 0.31208
+        },
+        {
+          "turn": 8,
+          "act": 3,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Precisely, Dan. But do not forget essential cloud computing concepts. Shifting enterprise infrastructure to SaaS gives firms immense elasticity and turns heavy capital expenditure into predictable operational expenditure. However, APM examiners love asking about downside risks: vendor lock-in, unexpected cloud downtime, and cross-border data sovereignty compliance under strict GDPR regulations, which can destroy an unprepared multinational firm overnight if ignored completely by the board.",
+          "startSec": 193.27,
+          "endSec": 221.595,
+          "startFraction": 0.31208,
+          "endFraction": 0.35782
+        },
+        {
+          "turn": 9,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "Vendor lock-in is brutal-if our chosen cloud provider hikes subscription prices by fifty percent mid-contract, we are stuck paying ransom! But wait, what about Big Data? Everyone talks about petabytes of data, but how does a management accountant stop it from becoming expensive digital noise while handling volume, velocity, variety, veracity, and business value effectively without wasting valuable company resources every quarter?",
+          "startSec": 221.945,
+          "endSec": 248.9,
+          "startFraction": 0.35838,
+          "endFraction": 0.40191
+        },
+        {
+          "turn": 10,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "trap_buzzer",
+          "text": "Trap buzzer! ACCA candidates always lose professional marks by ignoring niche frameworks. Master the four distinct levels of data analytics: Descriptive tells you what happened, Diagnostic explains why it occurred, Predictive forecasts future trends, and Prescriptive recommends optimal actions. Pair this with RFID tracking, RPA for automated invoice matching, and AI machine learning algorithms to secure those vital professional marks in your section A case study.",
+          "startSec": 248.9,
+          "endSec": 275.69,
+          "startFraction": 0.40191,
+          "endFraction": 0.44516
+        },
+        {
+          "turn": 11,
+          "act": 4,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "And what about Lean MIS? I read chapter seven's 5 Ss: Structure your data, Systemise for ease of use, Sanitise by deleting obsolete garbage, Standardise output reports, and Self-discipline to sustain it! It is essential housekeeping for databases and reporting structures, ensuring busy managers are not drowning in useless charts and metrics every single Monday morning when trying to make critical operational choices.",
+          "startSec": 275.69,
+          "endSec": 305.55,
+          "startFraction": 0.44516,
+          "endFraction": 0.49338
+        },
+        {
+          "turn": 12,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Spot on, Dan! Sanitising is crucial because organizations produce countless reports that managers never read, creating massive information overload. Apply lean thinking directly to management information: ensure every single report adds more strategic value than it costs to compile and review, preventing administrative bloat and sharpening managerial focus on critical performance drivers while reducing unnecessary corporate overhead.",
+          "startSec": 305.55,
+          "endSec": 330.008,
+          "startFraction": 0.49338,
+          "endFraction": 0.53287
+        },
+        {
+          "turn": 13,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "ding",
+          "text": "To the whiteboard! Chapter 7 merges modern technology with quantitative forecasting models. You must master correlation coefficient r, coefficient of determination r-squared, linear regression formula y equals a plus bx, expected values, standard deviation, and Net Promoter Score. These tools let management accountants evaluate predictive big data models rigorously and defend their financial recommendations against skeptical board members during high-stakes strategic meetings.",
+          "startSec": 330.358,
+          "endSec": 357.918,
+          "startFraction": 0.53344,
+          "endFraction": 0.57794
+        },
+        {
+          "turn": 14,
+          "act": 5,
+          "speaker": "Denitta",
+          "pose": "panic",
+          "sfx": "",
+          "text": "My calculator is smoking again! Let me check the classic exam trap: if r equals zero point nine four, I want to declare total victory and budget based on that sales driver. But correlation does not mean causation, right? Ice cream sales might strongly correlate with shark attacks simply because of hot summer weather and high beach attendance during peak holiday seasons!",
+          "startSec": 357.918,
+          "endSec": 383.638,
+          "startFraction": 0.57794,
+          "endFraction": 0.61947
+        },
+        {
+          "turn": 15,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Brilliant example, Dan! You have successfully avoided the spurious correlation trap. Furthermore, check r-squared values carefully. If r-squared is zero point six zero, sixty percent of the variance is explained, but forty percent remains unexplained due to omitted variables. Always discuss that residual risk in your exam answers to demonstrate senior commercial acumen to the external markers.",
+          "startSec": 383.638,
+          "endSec": 406.358,
+          "startFraction": 0.61947,
+          "endFraction": 0.65616
+        },
+        {
+          "turn": 16,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "rimshot",
+          "text": "Let us settle a fierce debate right now. Candidates often argue that maintaining legacy spreadsheets is cheaper than investing in expensive cloud ERP. Examiners will demolish that myth instantly! While initial ERP migration is costly, legacy silos cause severe operational inefficiencies, data duplication, and fatal decision errors that cost millions over time across the enterprise if left unaddressed by modern management teams.",
+          "startSec": 406.358,
+          "endSec": 437.762,
+          "startFraction": 0.65616,
+          "endFraction": 0.70687
+        },
+        {
+          "turn": 17,
+          "act": 6,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Plus, basic spreadsheets have zero audit trails! Anyone can overwrite a crucial formula cell without telling finance. In an exam scenario like Curra or Barscobe, recommending a unified database solves the core coordination failure instantly and secures corporate governance standards required by institutional investors, external auditors, and rigorous regulatory bodies overseeing public company compliance standards.",
+          "startSec": 438.112,
+          "endSec": 462.427,
+          "startFraction": 0.70743,
+          "endFraction": 0.74669
+        },
+        {
+          "turn": 18,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Spot on. But remember the dark side: data governance, GDPR compliance, cybersecurity controls, and algorithmic ethical bias. If your AI credit-scoring model discriminates against certain demographics based on biased historical training data, your firm faces catastrophic reputational damage and massive regulatory fines under modern data protection laws worldwide that can cripple enterprise valuation permanently.",
+          "startSec": 462.427,
+          "endSec": 489.447,
+          "startFraction": 0.74669,
+          "endFraction": 0.79032
+        },
+        {
+          "turn": 19,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "trap_buzzer",
+          "text": "I am looking at past CBE exhibits from Barscobe and Curra cases. The requirement asks me to evaluate whether upgrading to cloud analytics and automated AI justifies the capital outlay while addressing ethical risks. How do I structure this answer without rambling or missing crucial professional marks needed to pass this advanced performance management paper?",
+          "startSec": 489.447,
+          "endSec": 512.347,
+          "startFraction": 0.79032,
+          "endFraction": 0.8273
+        },
+        {
+          "turn": 20,
+          "act": 7,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Use the official exam blueprints! First, evaluate strategic benefits like real-time visibility versus cloud transition costs and vendor lock-in. Second, apply the 5 Vs-show how volume and velocity require automated predictive models. Third, critique data governance and algorithmic bias. Structure your answer using clear professional headings and commercial justifications tailored directly to the case study.",
+          "startSec": 512.347,
+          "endSec": 536.985,
+          "startFraction": 0.8273,
+          "endFraction": 0.86708
+        },
+        {
+          "turn": 21,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "Headings, professional tone, balancing financial costs against strategic agility, and flagging ethical bias! I can actually write a first-class APM answer on this technical topic now. What is our golden rule summary before episode five begins to test our technical knowledge further today in our intensive revision schedule?",
+          "startSec": 537.335,
+          "endSec": 558.445,
+          "startFraction": 0.86765,
+          "endFraction": 0.90174
+        },
+        {
+          "turn": 22,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "celebrate",
+          "text": "Here are your Top 3 Golden Rules for Chapter 7: First, always link IT investments like ERP and cloud to strategic performance improvements and cost-benefit trade-offs. Second, never trust high correlation blindly-discuss r-squared and spurious causation. Third, always evaluate data governance, security controls, and ethical AI bias in every single digital scenario presented in the exam room.",
+          "startSec": 558.445,
+          "endSec": 579.785,
+          "startFraction": 0.90174,
+          "endFraction": 0.93619
+        },
+        {
+          "turn": 23,
+          "act": 8,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "My CSV nightmare is officially conquered, my statistics white belt is secured, and I am ready to crush any tech and data analytics question the ACCA examiner throws at me in this exam without hesitation or fear of failing the quantitative sections of the paper!",
+          "startSec": 579.785,
+          "endSec": 598.51,
+          "startFraction": 0.93619,
+          "endFraction": 0.96643
+        },
+        {
+          "turn": 24,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Don't get cocky just yet, Dan. Look at your monitor-your shiny new cloud ERP just flashed a security warning about algorithmic bias. Let's tackle Episode 5 before that rogue AI takes over Study HQ entirely and locks us out of our vital revision materials right before the exam date arrives!",
+          "startSec": 598.51,
+          "endSec": 619.305,
+          "startFraction": 0.96643,
+          "endFraction": 1.0
+        }
+      ]
     },
     {
       "ep": 5,
