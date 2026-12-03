@@ -1116,8 +1116,9 @@ class ApmStudyHubApp {
         const formulaChip = chFormulasCount
           ? `<button class="babi-chip" type="button" data-ch-formulas="${ch.chapter}">${chFormulasCount} Formulas</button>`
           : '';
+        const podMins = chPod ? Math.max(1, Math.round((chPod.durationSec || 180) / 60)) : 3;
         const podChip = chPod
-          ? `<button class="babi-chip" type="button" data-ch-podcast="${ch.chapter}">${chPod.videoUrl ? '🎬 3m Video' : '🎙 3m Pod'}</button>`
+          ? `<button class="babi-chip" type="button" data-ch-podcast="${ch.chapter}">${chPod.videoUrl ? `🎬 ${podMins}m Video` : `🎙 ${podMins}m Pod`}</button>`
           : '';
         const sourceList = [
           ch.babiPdfUrl ? 'Babi' : null,

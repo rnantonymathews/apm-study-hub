@@ -8,141 +8,174 @@
     "turns": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your APM pocket notes revision podcast with Dan and Denitta. Today we are kicking off Part A with Chapter 1, Introduction to Performance Management. Denitta, let us set the strategic scene."
+        "text": "Hey Denitta, how does Advanced Performance Management fit into the big picture? Is it just regular budgeting all over again, or does it involve higher-level strategic analysis across the whole business? Tell me how management accountants add value here."
       },
       {
         "speaker": "Denitta",
-        "text": "Absolutely Dan. Management accountants do not just crunch numbers, they manage strategy. Think of the performance hierarchy flowing from a broad mission statement down through strategic planning, tactical planning, and operational planning."
+        "text": "Not at all, Dan! APM uses strategic management accounting techniques to plan, control, and evaluate organizational performance. It builds heavily on your earlier Performance Management studies and overlaps directly with Strategic Business Leader. The core process involves setting clear strategic objectives, capturing vital performance information, evaluating actual results against targets, taking decisive corrective action, and rewarding staff when strategic goals are successfully met during turbulent market conditions."
       },
       {
         "speaker": "Dan",
-        "text": "And remember the classic clash, strategic planning is long term, top down, external, and qualitative, focusing heavily on planning. Operational planning is short term, internal, detailed, quantitative, and focuses tightly on control."
+        "text": "So planning is deciding where we want to be, and control is monitoring progress. How do we structure this hierarchy so everything links together logically for exam marking? Can you walk me through the cascading levels step by step?"
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on. And that mission statement cascades into SMART strategic objectives. From there, we hit Critical Success Factors, or CSFs, which are the vital areas where things must go right."
+        "text": "Spot on, Dan! Planning sets objectives, while control monitors achievement and drives corrective action. The performance hierarchy cascades neatly from top to bottom. We start with the broad mission statement, break it down into specific strategic objectives, identify critical success factors where things must go right, and finally establish key performance indicators to measure whether those CSFs are actually achieved in practice. This alignment guarantees exam marks."
       },
       {
         "speaker": "Dan",
-        "text": "Right, and how do we know if those CSFs are actually working?"
+        "text": "Senior managers look long term externally, while operational managers look short term internally. Does this fundamental difference cause severe friction and operational conflicts? How can businesses reconcile long-term strategy with short-term operational pressures?"
       },
       {
         "speaker": "Denitta",
-        "text": "We use Key Performance Indicators, or KPIs, complete with targeted metrics. CSFs can be monitoring or building, internal or external. And remember, what gets measured gets done. If you do not measure results against objectives, you cannot take corrective action."
+        "text": "Massive friction, Dan! Strategic planning is top-down and long-term, whereas operational control is short-term and task-specific. Potential conflicts arise from short-termism, performance-based rewards discouraging long-term capital investments, divisional autonomy, and rigid resource constraints. Local operational managers might chase quick monthly bonuses while completely ignoring the long-term corporate strategy set by the board, leading to severe strategic drift."
       },
       {
         "speaker": "Dan",
-        "text": "Which brings us straight to benchmarking. What is the core aim there, Denitta?"
+        "text": "Examiners love asking about mission statements in section A questions. What makes a good mission statement beyond just looking pretty on an office wall? How does it influence overall performance measurement?"
       },
       {
         "speaker": "Denitta",
-        "text": "Benchmarking evaluates our current position against best practice to spot improvement areas. The seven step process is simple. Determine areas and set objectives, identify KPIs, select partners, measure partner performance using those KPIs, measure your own performance to find the gap, decide on actions to close it, and finally implement and monitor."
+        "text": "A brilliant mission statement must be succinct, memorable, enduring, and fully aligned with strategic, tactical, and operational plans! It inspires overarching objectives, assesses whether proposed corporate plans are suitable, provides a robust framework for managerial decisions, helps resolve conflicting stakeholder interests, and clearly communicates the core culture and values of the entire organization to external markets while driving daily operational focus."
       },
       {
         "speaker": "Dan",
-        "text": "And we have got different types of benchmarking to master for the exam. Internal benchmarking compares divisions, sharing best practice easily, though it lacks an external focus and innovation."
+        "text": "So CSFs are vital areas where things must go right. How do we classify them for exam scenarios, and where do these critical factors actually come from in competitive industries?"
       },
       {
         "speaker": "Denitta",
-        "text": "Competitor benchmarking uses direct industry rivals to find competitive advantages, but good luck getting them to share data freely. That is why process or functional benchmarking looks at similar processes in non competing organisations, making information sharing much easier."
+        "text": "Examiners expect you to classify CSFs into four neat operational buckets! We have internal factors within our control and external market factors outside our control. Plus, we split them by purpose into monitoring CSFs that track current performance and building CSFs that focus on future improvements, organizational change, and building unbeatable core competencies derived directly from industry structure and environmental factors."
       },
       {
         "speaker": "Dan",
-        "text": "Let us not forget the evaluation traps. Advantages include spotting performance gaps and fighting complacency. But disadvantages? It is not forward looking, finding true best practice is tough, it takes time and cost, and management can lack commitment."
+        "text": "What gets measured gets done! But wait Denitta, can measuring the wrong thing actually ruin company performance and distort managerial behavior completely? Give me an example of this dysfunction."
       },
       {
         "speaker": "Denitta",
-        "text": "Watch out for exam traps too. Students often confuse tactical planning with operational control, or fail to link KPIs directly back to CSFs and the mission statement. Always trace your performance hierarchy logically."
+        "text": "Spot on, Dan! That is a massive exam trap. While measurement encourages achievement and feedback guides behavior, employees will game the system if targets are unfair. You risk myopic short-termism, neglecting unmeasured long-term quality, and creating unhealthy internal rivalry. Good KPIs must always be specific, measurable, attainable, relevant, and time-bound to prevent dysfunctional operational decisions and long-term value destruction."
       },
       {
         "speaker": "Dan",
-        "text": "Brilliant summary as always. Join us next time for Chapter 2 as we dive deeper into strategic performance measures."
+        "text": "Let us talk benchmarking. We can benchmark internally across departments, against direct competitors, or use process benchmarking across completely different industries! How do we select the right partner?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly, Dan! Internal benchmarking shares best practice across divisions but lacks external focus. Competitor benchmarking spots market advantages, though rivals hate sharing data. Process benchmarking looks at similar activities in non-competing firms for radical innovation. Always follow the eight-step exam process: determine objectives, pick KPIs, select partners, measure performance gaps, and implement corrective actions systematically."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Benchmarking sounds amazing for reducing complacency, but is it costly, time-consuming, and difficult to manage in practice? What are the key limitations we need to mention in our answers?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It certainly can be, Dan! While it highlights performance gaps, drives continuous improvement, and sets challenging targets, finding true best practice is difficult. Accounting policies differ, data can be outdated, and staff commitment might lag. Master your performance hierarchy, align your KPIs to your CSFs, understand the benchmarking lifecycle, and you will easily ace Chapter One in your APM exam!"
       }
     ],
     "cues": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your APM pocket notes revision podcast with Dan and Denitta. Today we are kicking off Part A with Chapter 1, Introduction to Performance Management. Denitta, let us set the strategic scene.",
+        "text": "Hey Denitta, how does Advanced Performance Management fit into the big picture? Is it just regular budgeting all over again, or does it involve higher-level strategic analysis across the whole business? Tell me how management accountants add value here.",
         "startFraction": 0.0,
-        "endFraction": 0.07735
+        "endFraction": 0.04178
       },
       {
         "speaker": "Denitta",
-        "text": "Absolutely Dan. Management accountants do not just crunch numbers, they manage strategy. Think of the performance hierarchy flowing from a broad mission statement down through strategic planning, tactical planning, and operational planning.",
-        "startFraction": 0.07735,
-        "endFraction": 0.16067
+        "text": "Not at all, Dan! APM uses strategic management accounting techniques to plan, control, and evaluate organizational performance. It builds heavily on your earlier Performance Management studies and overlaps directly with Strategic Business Leader. The core process involves setting clear strategic objectives, capturing vital performance information, evaluating actual results against targets, taking decisive corrective action, and rewarding staff when strategic goals are successfully met during turbulent market conditions.",
+        "startFraction": 0.04178,
+        "endFraction": 0.1415
       },
       {
         "speaker": "Dan",
-        "text": "And remember the classic clash, strategic planning is long term, top down, external, and qualitative, focusing heavily on planning. Operational planning is short term, internal, detailed, quantitative, and focuses tightly on control.",
-        "startFraction": 0.16067,
-        "endFraction": 0.25814
+        "text": "So planning is deciding where we want to be, and control is monitoring progress. How do we structure this hierarchy so everything links together logically for exam marking? Can you walk me through the cascading levels step by step?",
+        "startFraction": 0.1415,
+        "endFraction": 0.18097
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on. And that mission statement cascades into SMART strategic objectives. From there, we hit Critical Success Factors, or CSFs, which are the vital areas where things must go right.",
-        "startFraction": 0.25814,
-        "endFraction": 0.32851
+        "text": "Spot on, Dan! Planning sets objectives, while control monitors achievement and drives corrective action. The performance hierarchy cascades neatly from top to bottom. We start with the broad mission statement, break it down into specific strategic objectives, identify critical success factors where things must go right, and finally establish key performance indicators to measure whether those CSFs are actually achieved in practice. This alignment guarantees exam marks.",
+        "startFraction": 0.18097,
+        "endFraction": 0.27223
       },
       {
         "speaker": "Dan",
-        "text": "Right, and how do we know if those CSFs are actually working?",
-        "startFraction": 0.32851,
-        "endFraction": 0.3518
+        "text": "Senior managers look long term externally, while operational managers look short term internally. Does this fundamental difference cause severe friction and operational conflicts? How can businesses reconcile long-term strategy with short-term operational pressures?",
+        "startFraction": 0.27326,
+        "endFraction": 0.31872
       },
       {
         "speaker": "Denitta",
-        "text": "We use Key Performance Indicators, or KPIs, complete with targeted metrics. CSFs can be monitoring or building, internal or external. And remember, what gets measured gets done. If you do not measure results against objectives, you cannot take corrective action.",
-        "startFraction": 0.3518,
-        "endFraction": 0.44838
+        "text": "Massive friction, Dan! Strategic planning is top-down and long-term, whereas operational control is short-term and task-specific. Potential conflicts arise from short-termism, performance-based rewards discouraging long-term capital investments, divisional autonomy, and rigid resource constraints. Local operational managers might chase quick monthly bonuses while completely ignoring the long-term corporate strategy set by the board, leading to severe strategic drift.",
+        "startFraction": 0.31872,
+        "endFraction": 0.40996
       },
       {
         "speaker": "Dan",
-        "text": "Which brings us straight to benchmarking. What is the core aim there, Denitta?",
-        "startFraction": 0.44838,
-        "endFraction": 0.47547
+        "text": "Examiners love asking about mission statements in section A questions. What makes a good mission statement beyond just looking pretty on an office wall? How does it influence overall performance measurement?",
+        "startFraction": 0.40996,
+        "endFraction": 0.44219
       },
       {
         "speaker": "Denitta",
-        "text": "Benchmarking evaluates our current position against best practice to spot improvement areas. The seven step process is simple. Determine areas and set objectives, identify KPIs, select partners, measure partner performance using those KPIs, measure your own performance to find the gap, decide on actions to close it, and finally implement and monitor.",
-        "startFraction": 0.47547,
-        "endFraction": 0.61102
+        "text": "A brilliant mission statement must be succinct, memorable, enduring, and fully aligned with strategic, tactical, and operational plans! It inspires overarching objectives, assesses whether proposed corporate plans are suitable, provides a robust framework for managerial decisions, helps resolve conflicting stakeholder interests, and clearly communicates the core culture and values of the entire organization to external markets while driving daily operational focus.",
+        "startFraction": 0.44219,
+        "endFraction": 0.5286
       },
       {
         "speaker": "Dan",
-        "text": "And we have got different types of benchmarking to master for the exam. Internal benchmarking compares divisions, sharing best practice easily, though it lacks an external focus and innovation.",
-        "startFraction": 0.61102,
-        "endFraction": 0.67803
+        "text": "So CSFs are vital areas where things must go right. How do we classify them for exam scenarios, and where do these critical factors actually come from in competitive industries?",
+        "startFraction": 0.52964,
+        "endFraction": 0.56097
       },
       {
         "speaker": "Denitta",
-        "text": "Competitor benchmarking uses direct industry rivals to find competitive advantages, but good luck getting them to share data freely. That is why process or functional benchmarking looks at similar processes in non competing organisations, making information sharing much easier.",
-        "startFraction": 0.67803,
-        "endFraction": 0.77657
+        "text": "Examiners expect you to classify CSFs into four neat operational buckets! We have internal factors within our control and external market factors outside our control. Plus, we split them by purpose into monitoring CSFs that track current performance and building CSFs that focus on future improvements, organizational change, and building unbeatable core competencies derived directly from industry structure and environmental factors.",
+        "startFraction": 0.56097,
+        "endFraction": 0.64782
       },
       {
         "speaker": "Dan",
-        "text": "Let us not forget the evaluation traps. Advantages include spotting performance gaps and fighting complacency. But disadvantages? It is not forward looking, finding true best practice is tough, it takes time and cost, and management can lack commitment.",
-        "startFraction": 0.77657,
-        "endFraction": 0.87036
+        "text": "What gets measured gets done! But wait Denitta, can measuring the wrong thing actually ruin company performance and distort managerial behavior completely? Give me an example of this dysfunction.",
+        "startFraction": 0.64782,
+        "endFraction": 0.68305
       },
       {
         "speaker": "Denitta",
-        "text": "Watch out for exam traps too. Students often confuse tactical planning with operational control, or fail to link KPIs directly back to CSFs and the mission statement. Always trace your performance hierarchy logically.",
-        "startFraction": 0.87036,
-        "endFraction": 0.95552
+        "text": "Spot on, Dan! That is a massive exam trap. While measurement encourages achievement and feedback guides behavior, employees will game the system if targets are unfair. You risk myopic short-termism, neglecting unmeasured long-term quality, and creating unhealthy internal rivalry. Good KPIs must always be specific, measurable, attainable, relevant, and time-bound to prevent dysfunctional operational decisions and long-term value destruction.",
+        "startFraction": 0.68305,
+        "endFraction": 0.7735
       },
       {
         "speaker": "Dan",
-        "text": "Brilliant summary as always. Join us next time for Chapter 2 as we dive deeper into strategic performance measures.",
-        "startFraction": 0.95552,
+        "text": "Let us talk benchmarking. We can benchmark internally across departments, against direct competitors, or use process benchmarking across completely different industries! How do we select the right partner?",
+        "startFraction": 0.77453,
+        "endFraction": 0.81404
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly, Dan! Internal benchmarking shares best practice across divisions but lacks external focus. Competitor benchmarking spots market advantages, though rivals hate sharing data. Process benchmarking looks at similar activities in non-competing firms for radical innovation. Always follow the eight-step exam process: determine objectives, pick KPIs, select partners, measure performance gaps, and implement corrective actions systematically.",
+        "startFraction": 0.81404,
+        "endFraction": 0.88339
+      },
+      {
+        "speaker": "Dan",
+        "text": "Benchmarking sounds amazing for reducing complacency, but is it costly, time-consuming, and difficult to manage in practice? What are the key limitations we need to mention in our answers?",
+        "startFraction": 0.88339,
+        "endFraction": 0.93021
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It certainly can be, Dan! While it highlights performance gaps, drives continuous improvement, and sets challenging targets, finding true best practice is difficult. Accounting policies differ, data can be outdated, and staff commitment might lag. Master your performance hierarchy, align your KPIs to your CSFs, understand the benchmarking lifecycle, and you will easily ace Chapter One in your APM exam!",
+        "startFraction": 0.93021,
         "endFraction": 1.0
       }
     ],
-    "podcastWords": 403,
+    "podcastWords": 745,
     "audioUrl": "./hub/audio/chapters/ch01.mp3",
-    "durationSec": 158,
-    "audioSizeBytes": 1261292
+    "durationSec": 340,
+    "audioSizeBytes": 3398444,
+    "videoUrl": "./hub/video/chapters/ch01.mp4",
+    "videoSizeBytes": 15780866,
+    "ttsEngine": "gemini-3.8-flash-tts"
   },
   {
     "chapter": 2,
