@@ -3396,7 +3396,16 @@
         "Transfer Pricing Bounds (Min TP = Marginal Cost + Opportunity Cost; Max TP = External Market - Avoidable Selling Costs)",
         "Transfer Pricing Mechanisms (Market, Full/Marginal Cost, Negotiated, Dual-Rate, Two-Part Tariff & Multinational Tax/Tariff Arbitrage)"
       ],
-      "formulasRefs": [],
+      "formulasRefs": [
+        "ROI",
+        "Residual income (RI)",
+        "EVA",
+        "NOPAT",
+        "WACC",
+        "Post-tax cost of debt",
+        "NPV",
+        "MVA"
+      ],
       "questionTypes": [
         "Compute EVA® cleanly from management accounts with full adjustment justifications & critique existing bonus links",
         "Compare Divisional vs Managerial performance (Controllable vs Traceable profit) & ROI vs RI rejection conflicts",
@@ -3406,13 +3415,520 @@
         "cbe-q7",
         "cbe-q50"
       ],
-      "audioUrl": "",
-      "audioSizeBytes": 0,
-      "durationSec": 600,
-      "wordCount": 0,
-      "ttsEngine": "",
-      "acts": [],
-      "cues": []
+      "audioUrl": "./hub/audio/finale/ep07.mp3",
+      "audioSizeBytes": 6328844,
+      "durationSec": 527,
+      "wordCount": 1230,
+      "ttsEngine": "gemini-3.8-flash-lite-tts",
+      "acts": [
+        {
+          "act": 1,
+          "actLabel": "Act 1: The Divisional Tollbooth Crisis",
+          "setName": "Study HQ",
+          "layout": "cold_open",
+          "sfxCue": "pop",
+          "spec": {
+            "setting": "Study HQ at midnight with empty coffee mugs and sticky notes everywhere",
+            "hookHeadline": "Division A builds a cardboard tollbooth refusing internal transfers!",
+            "subLine": "APM Chapter 11 Divisional Performance Appraisal & Transfer Pricing War",
+            "starring": [
+              "Dan",
+              "Denitta",
+              "Cardboard Tollbooth",
+              "Trap Siren"
+            ]
+          },
+          "startSec": 0.0,
+          "endSec": 76.125
+        },
+        {
+          "act": 2,
+          "actLabel": "Act 2: Chapter 11 Big Picture",
+          "setName": "Whiteboard Central",
+          "layout": "title_card",
+          "sfxCue": "title_sting",
+          "spec": {
+            "bannerTitle": "CHAPTER 11: DIVISIONAL PERFORMANCE APPRAISAL & TRANSFER PRICING"
+          },
+          "startSec": 76.125,
+          "endSec": 143.845
+        },
+        {
+          "act": 3,
+          "actLabel": "Act 3: The Core Models Atlas",
+          "setName": "Model War Room",
+          "layout": "models_atlas",
+          "sfxCue": "swoosh",
+          "spec": {
+            "bannerTitle": "CORE FLAGSHIP MODELS & APPRAISAL FRAMEWORKS",
+            "cards": [
+              {
+                "title": "Responsibility Centres",
+                "detail": "Cost, Revenue, Profit & Investment centres with devolved authority.",
+                "trap": "Holding managers accountable for uncontrollable costs!",
+                "theme": "blue"
+              },
+              {
+                "title": "ROI vs RI",
+                "detail": "ROI percentage vs Residual Income absolute dollar surplus.",
+                "trap": "ROI causes rejection of positive NPV projects earning above WACC.",
+                "theme": "emerald"
+              },
+              {
+                "title": "EVA (Economic Value Added)",
+                "detail": "NOPAT minus adjusted capital employed times WACC.",
+                "trap": "Forgetting to adjust opening capital employed and cash taxes.",
+                "theme": "amber"
+              },
+              {
+                "title": "Transfer Pricing Bounds",
+                "detail": "Min TP = Marginal cost + Opportunity cost. Max = Net market price.",
+                "trap": "Ignoring spare capacity versus full capacity constraints.",
+                "theme": "indigo"
+              }
+            ]
+          },
+          "startSec": 143.845,
+          "endSec": 219.442
+        },
+        {
+          "act": 4,
+          "actLabel": "Act 4: Micro Spotlight on Niche Frameworks",
+          "setName": "Detail Lab",
+          "layout": "micro_spotlight",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "DON'T FORGET THE LITTLE MODELS & ADJUSTMENTS!",
+            "cards": [
+              {
+                "title": "Controllable vs Traceable Profit",
+                "detail": "Three-tier profit hierarchy from controllable operating profit to divisional profit.",
+                "trap": "Using head office profit for manager performance bonuses!",
+                "theme": "rose"
+              },
+              {
+                "title": "Dual-Rate Transfer Pricing",
+                "detail": "Seller credits high internal price; buyer debits marginal cost.",
+                "trap": "Masks divisional true efficiency by creating artificial head office budget deficits.",
+                "theme": "blue"
+              },
+              {
+                "title": "Two-Part Tariff Transfer Pricing",
+                "detail": "Fixed lump-sum transfer fee plus marginal cost per unit transferred.",
+                "trap": "Fails if divisional volume fluctuates wildly during seasonal demand peaks.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Multinational Tax Arbitrage",
+                "detail": "Manipulating transfer prices across international borders to minimize global tax.",
+                "trap": "Triggering aggressive transfer pricing audits from local tax authorities.",
+                "theme": "amber"
+              }
+            ]
+          },
+          "startSec": 219.442,
+          "endSec": 283.981
+        },
+        {
+          "act": 5,
+          "actLabel": "Act 5: Formula Lab & Math Traps",
+          "setName": "Whiteboard Lab",
+          "layout": "formula_lab",
+          "sfxCue": "ding",
+          "spec": {
+            "bannerTitle": "FORMULAS, RATIOS & CALCULATION TRAPS",
+            "formulas": [
+              {
+                "name": "ROI & Residual Income",
+                "equation": "ROI = (Op Profit / Capital Employed) × 100 | RI = Op Profit − (Cap Emp × CoC)",
+                "takeaway": "ROI causes goal-congruence rejection; RI measures absolute dollar surplus.",
+                "theme": "blue"
+              },
+              {
+                "name": "EVA & NOPAT",
+                "equation": "EVA = NOPAT − (Adjusted Capital × WACC) | NOPAT = Adj Op Profit − Cash Taxes",
+                "takeaway": "Must capitalise R&D and replace accounting depreciation with economic depreciation.",
+                "theme": "emerald"
+              },
+              {
+                "name": "WACC & Post-Tax Cost of Debt",
+                "equation": "WACC = (E/V × Ke) + (D/V × Kd(1-T)) | Kd(1-T) = Pre-tax Kd × (1-T)",
+                "takeaway": "Always use market value weights and post-tax debt cost in exam calculations.",
+                "theme": "indigo"
+              },
+              {
+                "name": "MVA (Market Value Added)",
+                "equation": "MVA = Total Market Value of Firm (Equity + Debt) − Total Capital Invested",
+                "takeaway": "Represents the present value of all expected future EVAs created by management.",
+                "theme": "amber"
+              }
+            ]
+          },
+          "startSec": 284.331,
+          "endSec": 343.046
+        },
+        {
+          "act": 6,
+          "actLabel": "Act 6: Head-to-Head Debate & Examiner Myths",
+          "setName": "Debate Stage",
+          "layout": "compare_split",
+          "sfxCue": "rimshot",
+          "spec": {
+            "bannerTitle": "HEAD-TO-HEAD DEBATE: SHORT-TERM ROI VS LONG-TERM EVA",
+            "leftTitle": "MYTH: ROI IS FINE FOR BONUSES",
+            "leftItems": [
+              "Encourages slashing R&D",
+              "Favours ageing assets",
+              "Rejects profitable NPV projects",
+              "Ignores capital cost structure"
+            ],
+            "rightTitle": "REALITY: EVA & VALUE-BASED MANAGEMENT",
+            "rightItems": [
+              "Capitalises strategic investments",
+              "Aligns with shareholder wealth",
+              "Charges full economic WACC",
+              "Drives genuine cash value"
+            ]
+          },
+          "startSec": 343.046,
+          "endSec": 408.107
+        },
+        {
+          "act": 7,
+          "actLabel": "Act 7: Exam Question Clinic",
+          "setName": "Exam Desk",
+          "layout": "exam_sketch",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "THE EXAM QUESTION CLINIC: SECTION A & B BLUEPRINTS",
+            "scenario": "CBE Scenarios like Arkaig Manufacturing & Ruard Cleaning require multi-part EVA calculations and transfer pricing negotiation.",
+            "archetypes": [
+              {
+                "verb": "Compute",
+                "blueprint": "Build clean EVA table from accounts with explicit itemized adjustment notes."
+              },
+              {
+                "verb": "Evaluate",
+                "blueprint": "Critique bonus schemes linking executive pay to short-term ROI vs EVA."
+              },
+              {
+                "verb": "Recommend",
+                "blueprint": "Resolve transfer pricing disputes using spare capacity & tax arbitrage logic."
+              }
+            ]
+          },
+          "startSec": 408.107,
+          "endSec": 474.28
+        },
+        {
+          "act": 8,
+          "actLabel": "Act 8: Golden Rules & Cliffhanger Tag",
+          "setName": "Final Stage",
+          "layout": "cliffhanger_tag",
+          "sfxCue": "celebrate",
+          "spec": {
+            "bannerTitle": "TOP 3 GOLDEN EXAM RULES & NEXT EPISODE PREVIEW",
+            "cliffhanger": "Division A's cardboard tollbooth gets audited by Head Office just as the fire alarm rings for Transfer Pricing Chapter 12!",
+            "rules": [
+              "1. Always use opening capital employed and WACC for EVA calculations.",
+              "2. Distinguish manager controllable profit from traceable divisional profit.",
+              "3. Set transfer prices using marginal cost plus opportunity cost bounds."
+            ]
+          },
+          "startSec": 474.28,
+          "endSec": 527.318
+        }
+      ],
+      "cues": [
+        {
+          "turn": 1,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "pop",
+          "text": "Look at Study HQ right now! Division A just erected a massive cardboard tollbooth right across the hallway! They are refusing to hand over my coffee mug unless Division B pays external luxury market prices plus a handling surcharge! How is anyone supposed to pass APM when internal business units are running full-blown extortion rackets against each other?",
+          "startSec": 0.0,
+          "endSec": 24.66,
+          "startFraction": 0.0,
+          "endFraction": 0.04677
+        },
+        {
+          "turn": 2,
+          "act": 1,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Put down the lukewarm coffee mug, Dan, and step away from the corrugated cardboard structure. What you are witnessing is a textbook divisional civil war over transfer pricing, responsibility accounting, and goal congruence. When decentralized units act like warring fiefdoms instead of co-ordinated parts of one corporate entity, shareholder wealth gets shredded faster than bad exam scripts on judgement day!",
+          "startSec": 24.66,
+          "endSec": 51.235,
+          "startFraction": 0.04677,
+          "endFraction": 0.09716
+        },
+        {
+          "turn": 3,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Well, their rogue tollbooth is definitely shredding my sanity! But seriously, why split a company into semi-autonomous units at all if they are just going to fight over transfer prices, head office cost allocations, and whether ROI makes managers reject profitable projects? Save me, Denitta, before Section A crushes my dreams forever!",
+          "startSec": 51.235,
+          "endSec": 76.125,
+          "startFraction": 0.09716,
+          "endFraction": 0.14436
+        },
+        {
+          "turn": 4,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Welcome to Chapter 11, the absolute heavyweight champion of ACCA APM Section A and B exams! We are exploring divisional performance appraisal across Responsibility Accounting Centres, contrasting Controllable versus Traceable profit, battling ROI short-termism with Residual Income and full Economic Value Added adjustments, and mastering multinational transfer pricing bounds.",
+          "startSec": 76.125,
+          "endSec": 96.23,
+          "startFraction": 0.14436,
+          "endFraction": 0.18249
+        },
+        {
+          "turn": 5,
+          "act": 2,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "So decentralization gives managers devolved authority over costs, revenues, or investments, but introduces massive structural friction! We have to coordinate units, eliminate sub-optimal decision-making, ensure goal congruence between managers and shareholders, and draw clear boundaries for uncontrollable head office cost apportionments. Without these governance pillars, entire organizations collapse into internal chaos!",
+          "startSec": 96.58,
+          "endSec": 121.92,
+          "startFraction": 0.18316,
+          "endFraction": 0.23121
+        },
+        {
+          "turn": 6,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "Precisely! Examiners love testing whether you can separate manager performance from divisional performance using responsibility accounting. A manager is assessed strictly on controllable operating profit, whereas the division itself is evaluated on traceable profit. Let us dive straight into the flagship models and dismantle every examiner trap waiting for you tomorrow!",
+          "startSec": 121.92,
+          "endSec": 143.845,
+          "startFraction": 0.23121,
+          "endFraction": 0.27279
+        },
+        {
+          "turn": 7,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "swoosh",
+          "text": "Alright, let us break down these core models. We start with Responsibility Accounting Centres: Cost centres track expenses and variances; profit centres add revenues; investment centres give managers capital budget authority. But if you hold a manager accountable for apportioned head office costs they cannot influence, they will mutiny in the exam hall!",
+          "startSec": 143.845,
+          "endSec": 167.005,
+          "startFraction": 0.27279,
+          "endFraction": 0.31671
+        },
+        {
+          "turn": 8,
+          "act": 3,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Spot on, Dan! Next is the eternal clash between ROI, Residual Income, and full EVA. ROI is simple and relative, but it causes severe short-termism and asset-age distortion because net book value shrinks over time. Residual Income uses an imputed interest charge, solving goal congruence for dollar surplus, while EVA eliminates accounting distortions completely!",
+          "startSec": 167.005,
+          "endSec": 193.692,
+          "startFraction": 0.31671,
+          "endFraction": 0.36732
+        },
+        {
+          "turn": 9,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "And then we have transfer pricing! If Division A has spare capacity, the minimum transfer price is just marginal cost. But if capacity is full, they demand the external market price minus avoidable selling costs because supplying internally forces them to lose an external sale. It is pure economic logic in action across every manufacturing sector!",
+          "startSec": 194.042,
+          "endSec": 219.442,
+          "startFraction": 0.36798,
+          "endFraction": 0.41615
+        },
+        {
+          "turn": 10,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "trap_buzzer",
+          "text": "Trap buzzer! Do not let the examiners catch you sleeping on the micro frameworks! Let us review the three-tier profit hierarchy: Revenue minus variable costs and controllable fixed costs gives Controllable Operating Profit for the manager. Deduct head-office-agreed marketing to get Traceable Operating Profit, then deduct apportioned head office costs for Divisional Operating Profit!",
+          "startSec": 219.442,
+          "endSec": 238.787,
+          "startFraction": 0.41615,
+          "endFraction": 0.45284
+        },
+        {
+          "turn": 11,
+          "act": 4,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "And what about dual-rate and two-part tariff transfer pricing? Examiners love tossing those into Section B! Dual-rate credits the selling division at full market price to keep them happy, while debiting the buying division at marginal cost so they still buy internally. But it creates a phantom budget deficit at corporate headquarters!",
+          "startSec": 238.787,
+          "endSec": 260.892,
+          "startFraction": 0.45284,
+          "endFraction": 0.49476
+        },
+        {
+          "turn": 12,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Exactly! Two-part tariffs solve capacity disputes by charging a fixed lump-sum access fee plus marginal cost per unit transferred, aligning buying and selling divisions perfectly. Plus, watch out for multinational transfer pricing arbitrage where firms shift profits from high-tax to low-tax jurisdictions, provided customs and tax authorities do not slap them with severe penalties.",
+          "startSec": 260.892,
+          "endSec": 283.981,
+          "startFraction": 0.49476,
+          "endFraction": 0.53855
+        },
+        {
+          "turn": 13,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "ding",
+          "text": "Welcome to the Formula Lab! My brain is buzzing with numbers! We have ROI, Residual Income, EVA, NOPAT, WACC, Post-Tax Cost of Debt, NPV, and MVA. If the examiner asks for EVA, I know I must start with NOPAT and deduct adjusted capital employed multiplied by WACC!",
+          "startSec": 284.331,
+          "endSec": 303.746,
+          "startFraction": 0.53921,
+          "endFraction": 0.57603
+        },
+        {
+          "turn": 14,
+          "act": 5,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "And what are the golden exam rules for EVA adjustments, Dan? Rule one: always use opening capital employed, not closing! Rule two: add back non-cash provisions, goodwill amortisation, accounting depreciation, and value-building R&D, advertising, and staff training. Rule three: deduct economic depreciation and cash taxes paid, including the lost tax relief on interest!",
+          "startSec": 303.746,
+          "endSec": 324.261,
+          "startFraction": 0.57603,
+          "endFraction": 0.61493
+        },
+        {
+          "turn": 15,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Got it! NOPAT adjustments strip out accounting distortions so managers are not penalized for investing in long-term brand equity and R&D. And for WACC, always use market values for debt and equity weightings, and multiply pre-tax cost of debt by one minus the corporate tax rate!",
+          "startSec": 324.261,
+          "endSec": 343.046,
+          "startFraction": 0.61493,
+          "endFraction": 0.65056
+        },
+        {
+          "turn": 16,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "rimshot",
+          "text": "Time for our head-to-head debate! Candidate myth number one: ROI is a fantastic measure for calculating executive bonuses because it is simple and universally understood. Demolish that myth right now, Dan, and show the examiners you understand true performance management theory!",
+          "startSec": 343.046,
+          "endSec": 359.397,
+          "startFraction": 0.65056,
+          "endFraction": 0.68157
+        },
+        {
+          "turn": 17,
+          "act": 6,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "Absolute rubbish! If a division has an ROI of 25 percent and company WACC is 10 percent, the manager will reject an incoming project yielding 18 percent because it dilutes their average ROI! Even though that project adds massive positive net present value and creates real shareholder wealth, ROI incentives force managers to act against the company's best interests!",
+          "startSec": 359.747,
+          "endSec": 385.937,
+          "startFraction": 0.68223,
+          "endFraction": 0.7319
+        },
+        {
+          "turn": 18,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "Brilliant demolition! That is why Residual Income and EVA are vastly superior. RI uses an absolute dollar hurdle, so any project earning above the cost of capital increases the manager's surplus. EVA takes it further by adjusting capital and profit for economic reality, ensuring executive bonuses reward genuine long-term value creation!",
+          "startSec": 385.937,
+          "endSec": 408.107,
+          "startFraction": 0.7319,
+          "endFraction": 0.77394
+        },
+        {
+          "turn": 19,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "trap_buzzer",
+          "text": "Let us open the Exam Question Clinic! I am staring at CBE exhibits for Arkaig Manufacturing and Ruard Cleaning. The requirement reads: Calculate EVA for the division, explain the necessary NOPAT and capital adjustments, and evaluate whether the proposed bonus scheme resolves the goal congruence conflict.",
+          "startSec": 408.107,
+          "endSec": 429.222,
+          "startFraction": 0.77394,
+          "endFraction": 0.81398
+        },
+        {
+          "turn": 20,
+          "act": 7,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "When you see compute and evaluate in Section A, structure your answer like a seasoned consultant! First, present a pristine tabular layout starting with operating profit, adding back R&D, training, and accounting depreciation, then deducting economic depreciation and cash taxes. Second, calculate opening adjusted capital employed, multiply by WACC, and subtract it from NOPAT.",
+          "startSec": 429.222,
+          "endSec": 453.61,
+          "startFraction": 0.81398,
+          "endFraction": 0.86023
+        },
+        {
+          "turn": 21,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "And for transfer pricing questions in Section B, I must check whether the supplying division has spare capacity or full capacity. If spare capacity exists, transfer at marginal cost. If capacity is full, set the transfer price at external market price minus avoidable selling costs. Add multinational tax rate differences if cross-border tariffs apply!",
+          "startSec": 453.96,
+          "endSec": 474.28,
+          "startFraction": 0.8609,
+          "endFraction": 0.89943
+        },
+        {
+          "turn": 22,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "celebrate",
+          "text": "We have conquered Chapter 11! Let us lock in our top three golden exam rules: One, always use opening capital employed and WACC for EVA calculations. Two, strictly distinguish manager controllable profit from traceable divisional profit. Three, set transfer pricing bounds using marginal cost plus opportunity cost!",
+          "startSec": 474.28,
+          "endSec": 493.98,
+          "startFraction": 0.89943,
+          "endFraction": 0.93679
+        },
+        {
+          "turn": 23,
+          "act": 8,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "My coffee mug is empty, my sticky notes cover the walls, and the cardboard tollbooth is finally dismantled! I am ready to crush divisional performance appraisal and transfer pricing questions on the APM exam tomorrow without breaking a sweat or losing my mind!",
+          "startSec": 493.98,
+          "endSec": 510.77,
+          "startFraction": 0.93679,
+          "endFraction": 0.96863
+        },
+        {
+          "turn": 24,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Hold that celebration thought, Dan! Listen to that alarm! Head Office just launched a surprise audit on Division A's international transfer pricing, and Chapter 12 is waiting around the corner. Get your pencils sharpened because Episode 8 is starting right now in the next room!",
+          "startSec": 510.77,
+          "endSec": 527.318,
+          "startFraction": 0.96863,
+          "endFraction": 1.0
+        }
+      ]
     },
     {
       "ep": 8,
