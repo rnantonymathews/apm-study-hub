@@ -186,171 +186,174 @@
     "turns": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to APM revision with Dan and Denitta. Today we are tackling Chapter 2, Strategy and Performance, focusing on strategic management and value creation. Denitta, let us kick off with the strategic planning framework. What is the core process here?"
+        "text": "Welcome back to APM! Why do we even bother with strategic planning models in exam scenarios? It feels like academic theory rather than practical board-level management sometimes. How does this structural approach actually help us score professional marks under strict exam time pressure?"
       },
       {
         "speaker": "Denitta",
-        "text": "It is split into three neat stages, Dan. First, strategic analysis using external checks like PEST and Porter's Five Forces, internal checks for strengths and weaknesses, stakeholder mapping for power and interest, and gap analysis. Second, strategic choice, where we pick competitive strategies, growth directions, and organic growth versus acquisitions or joint ventures. Third, strategic implementation, which means budgets, KPI targets, and monitoring."
+        "text": "Strategic planning decides where an organization wants to be and how to get there. We use a three-stage rational model: strategic analysis, strategic choice, and implementation. Without this framework, performance management lacks direction! In the exam, you must demonstrate how strategic analysis feeds directly into choosing the right growth path and establishing operational budgets, ensuring all corporate actions align seamlessly with overarching long-term objectives."
       },
       {
         "speaker": "Dan",
-        "text": "Got it. Now, the Kaplan pocket notes love SWOT analysis. How does it tie into performance management?"
+        "text": "So SWOT isn't just a basic business studies recap? How does it tie into actual exam performance marks? Students often lose easy points by just listing random bullet points without explaining how management can actively leverage those internal capabilities."
       },
       {
         "speaker": "Denitta",
-        "text": "SWOT does more than list facts. It helps us match strengths with opportunities, convert threats into opportunities, and turn weaknesses into strengths. Critically, it links straight to setting Critical Success Factors and KPIs."
+        "text": "Examiners test if you can translate SWOT findings into critical success factors and KPIs. You must match internal strengths with market opportunities, convert weaknesses, and identify information needs to measure real strategic progress. For instance, if an internal strength is advanced manufacturing technology, your performance management system must track machine utilization rates and defect percentages to prove that capability is actively driving competitive advantage."
       },
       {
         "speaker": "Dan",
-        "text": "And what about external tools like PEST and Porter's Five Forces?"
+        "text": "PEST analysis looks super broad. How do we make macro-factors examinable in APM case studies? It is easy to write generic statements about political stability, but how do we connect macroeconomic trends to concrete internal performance indicators?"
       },
       {
         "speaker": "Denitta",
-        "text": "PEST covers political, economic, social, and technological factors to spot macro risks and opportunities. Porter's Five Forces assesses industry attractiveness through rivalry, buyer and supplier power, substitutes, and new entrants. In APM, you must measure and monitor these forces using targeted performance indicators."
+        "text": "You must link PEST directly to risk management and KPI revision! For instance, environmental factors require tracking enforcement actions, ISO 14001 compliance rates, and independent green benchmarking ratings to stay competitive. When examining economic factors like inflation or interest rates, you need to explain how these variables alter cost structures, requiring management to revise target profit margins and operational efficiency metrics accordingly."
       },
       {
         "speaker": "Dan",
-        "text": "Let us talk portfolio management. The Boston Consulting Group matrix. How do we manage Stars, Cash Cows, Problem Children, and Dogs?"
+        "text": "Porter's Five Forces assesses industry attractiveness. Do we just draw the diagram in the exam? I always worry about wasting valuable writing time sketching out arrows and boxes instead of providing deep, analytical narrative commentary."
       },
       {
         "speaker": "Denitta",
-        "text": "Stars need heavy reinvestment to sustain market share and track customer perception. Cash Cows generate cash with minimal investment, but watch out for erosion toward Dog status. Problem Children need investment or divestment based on promotional effectiveness and contribution. Dogs require monitoring contribution to decide whether to exit quickly or divest slowly."
+        "text": "Never just draw it! You must evaluate how pressures determine sector attractiveness and propose specific indicators to monitor supplier bargaining power, buyer concentration, and substitute threats dynamically. If supplier power is high due to a consolidated market, your performance evaluation systems should track supplier lead times, raw material cost variances, and alternative sourcing percentages to mitigate operational supply chain disruptions effectively."
       },
       {
         "speaker": "Dan",
-        "text": "Are there any APM exam traps with the BCG matrix?"
+        "text": "Ah, the classic BCG matrix! How does portfolio management help us set divisional targets? Is it just about categorizing products, or are there deeper financial implications regarding cash allocation and reinvestment strategies?"
       },
       {
         "speaker": "Denitta",
-        "text": "Absolutely, Dan. Remember its limitations. It is simplistic, it assesses the portfolio as a whole rather than individual parts, defining high and low is subjective, and it was designed for portfolio analysis, not direct performance management."
+        "text": "It ensures a balanced portfolio! Cash cows require net cash flow metrics, while Stars need return on investment tracking. Watch out: examiners love testing whether your performance metrics align with each category's specific strategy. For problem children or question marks, you must monitor promotional spend effectiveness closely to decide whether aggressive investment or rapid divestment is required to optimize overall corporate cash flow."
       },
       {
         "speaker": "Dan",
-        "text": "What about the planning gap and Ansoff's matrix?"
+        "text": "The planning gap looks daunting with all those earnings curves! How do we break it down? Students often get confused between the efficiency gap and the expansion gap when analyzing corporate financial forecasts in section B questions."
       },
       {
         "speaker": "Denitta",
-        "text": "The planning gap is the difference between your target and your initial forecast. Ansoff's matrix helps close it. We use market penetration for the efficiency gap, product and market development for the expansion gap, and diversification for the diversification gap."
+        "text": "It's the difference between target performance and forecast performance. We close the efficiency gap via business process re-engineering, and the expansion or diversification gaps using Ansoff's matrix vectors! The efficiency gap represents internal slack and operational waste, which can be eliminated through rigorous value chain analysis. Meanwhile, the expansion gap requires entering new product lines or geographic markets to accelerate revenue growth."
       },
       {
         "speaker": "Dan",
-        "text": "And finally, Porter's generic strategies. How do they shape performance management?"
+        "text": "What's the absolute biggest exam trap with Porter's generic strategies in APM section B? I hear tutors constantly warning candidates about getting stuck in the middle, but what does that actually look like in a messy case study?"
       },
       {
         "speaker": "Denitta",
-        "text": "Companies compete on cost leadership, differentiation, cost focus, or differentiation focus. Your performance measures must align tightly with your chosen competitive base."
+        "text": "Getting stuck in the middle! Companies must choose decisively between cost leadership and differentiation. Cost leaders need mass production and tech, while differentiators need strong branding, quality, and premium pricing. If a company attempts to offer low prices while simultaneously investing heavily in bespoke luxury features without achieving scale, operating margins collapse, leading straight to financial distress and severe criticism from the marker."
       },
       {
         "speaker": "Dan",
-        "text": "Brilliant summary. Let us hit our golden rule. What is our fast exam takeaway, Denitta?"
+        "text": "We've covered analysis, choice, and implementation. What's our golden rule for finishing APM strategy questions? How do we synthesize all these strategic models into a coherent, high-scoring final recommendation for the board of directors?"
       },
       {
         "speaker": "Denitta",
-        "text": "Always link strategic models directly to your performance measures, KPIs, and CSFs, because the examiner wants to see how strategy translates into day-to-day operational control."
+        "text": "Always tie your performance hierarchy together! Mission feeds strategic plans, tactical objectives, and operational KPIs. Align your metrics with the corporate strategy, monitor variances, and you'll easily ace strategy questions! Ensure that every strategic choice is supported by actionable budgetary controls and balanced scorecard metrics, proving to the examiner that you understand both the formulation and the execution phases of strategic performance management."
       }
     ],
     "cues": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to APM revision with Dan and Denitta. Today we are tackling Chapter 2, Strategy and Performance, focusing on strategic management and value creation. Denitta, let us kick off with the strategic planning framework. What is the core process here?",
+        "text": "Welcome back to APM! Why do we even bother with strategic planning models in exam scenarios? It feels like academic theory rather than practical board-level management sometimes. How does this structural approach actually help us score professional marks under strict exam time pressure?",
         "startFraction": 0.0,
-        "endFraction": 0.08394
+        "endFraction": 0.04708
       },
       {
         "speaker": "Denitta",
-        "text": "It is split into three neat stages, Dan. First, strategic analysis using external checks like PEST and Porter's Five Forces, internal checks for strengths and weaknesses, stakeholder mapping for power and interest, and gap analysis. Second, strategic choice, where we pick competitive strategies, growth directions, and organic growth versus acquisitions or joint ventures. Third, strategic implementation, which means budgets, KPI targets, and monitoring.",
-        "startFraction": 0.08394,
-        "endFraction": 0.23309
+        "text": "Strategic planning decides where an organization wants to be and how to get there. We use a three-stage rational model: strategic analysis, strategic choice, and implementation. Without this framework, performance management lacks direction! In the exam, you must demonstrate how strategic analysis feeds directly into choosing the right growth path and establishing operational budgets, ensuring all corporate actions align seamlessly with overarching long-term objectives.",
+        "startFraction": 0.04708,
+        "endFraction": 0.12603
       },
       {
         "speaker": "Dan",
-        "text": "Got it. Now, the Kaplan pocket notes love SWOT analysis. How does it tie into performance management?",
-        "startFraction": 0.23309,
-        "endFraction": 0.26685
+        "text": "So SWOT isn't just a basic business studies recap? How does it tie into actual exam performance marks? Students often lose easy points by just listing random bullet points without explaining how management can actively leverage those internal capabilities.",
+        "startFraction": 0.12603,
+        "endFraction": 0.16666
       },
       {
         "speaker": "Denitta",
-        "text": "SWOT does more than list facts. It helps us match strengths with opportunities, convert threats into opportunities, and turn weaknesses into strengths. Critically, it links straight to setting Critical Success Factors and KPIs.",
-        "startFraction": 0.26685,
-        "endFraction": 0.33552
+        "text": "Examiners test if you can translate SWOT findings into critical success factors and KPIs. You must match internal strengths with market opportunities, convert weaknesses, and identify information needs to measure real strategic progress. For instance, if an internal strength is advanced manufacturing technology, your performance management system must track machine utilization rates and defect percentages to prove that capability is actively driving competitive advantage.",
+        "startFraction": 0.16666,
+        "endFraction": 0.25088
       },
       {
         "speaker": "Dan",
-        "text": "And what about external tools like PEST and Porter's Five Forces?",
-        "startFraction": 0.33552,
-        "endFraction": 0.35599
+        "text": "PEST analysis looks super broad. How do we make macro-factors examinable in APM case studies? It is easy to write generic statements about political stability, but how do we connect macroeconomic trends to concrete internal performance indicators?",
+        "startFraction": 0.25187,
+        "endFraction": 0.30605
       },
       {
         "speaker": "Denitta",
-        "text": "PEST covers political, economic, social, and technological factors to spot macro risks and opportunities. Porter's Five Forces assesses industry attractiveness through rivalry, buyer and supplier power, substitutes, and new entrants. In APM, you must measure and monitor these forces using targeted performance indicators.",
-        "startFraction": 0.35599,
-        "endFraction": 0.46339
+        "text": "You must link PEST directly to risk management and KPI revision! For instance, environmental factors require tracking enforcement actions, ISO 14001 compliance rates, and independent green benchmarking ratings to stay competitive. When examining economic factors like inflation or interest rates, you need to explain how these variables alter cost structures, requiring management to revise target profit margins and operational efficiency metrics accordingly.",
+        "startFraction": 0.30605,
+        "endFraction": 0.37634
       },
       {
         "speaker": "Dan",
-        "text": "Let us talk portfolio management. The Boston Consulting Group matrix. How do we manage Stars, Cash Cows, Problem Children, and Dogs?",
-        "startFraction": 0.46339,
-        "endFraction": 0.51133
+        "text": "Porter's Five Forces assesses industry attractiveness. Do we just draw the diagram in the exam? I always worry about wasting valuable writing time sketching out arrows and boxes instead of providing deep, analytical narrative commentary.",
+        "startFraction": 0.37634,
+        "endFraction": 0.41263
       },
       {
         "speaker": "Denitta",
-        "text": "Stars need heavy reinvestment to sustain market share and track customer perception. Cash Cows generate cash with minimal investment, but watch out for erosion toward Dog status. Problem Children need investment or divestment based on promotional effectiveness and contribution. Dogs require monitoring contribution to decide whether to exit quickly or divest slowly.",
-        "startFraction": 0.51133,
-        "endFraction": 0.6265
+        "text": "Never just draw it! You must evaluate how pressures determine sector attractiveness and propose specific indicators to monitor supplier bargaining power, buyer concentration, and substitute threats dynamically. If supplier power is high due to a consolidated market, your performance evaluation systems should track supplier lead times, raw material cost variances, and alternative sourcing percentages to mitigate operational supply chain disruptions effectively.",
+        "startFraction": 0.41263,
+        "endFraction": 0.49706
       },
       {
         "speaker": "Dan",
-        "text": "Are there any APM exam traps with the BCG matrix?",
-        "startFraction": 0.6265,
-        "endFraction": 0.64648
+        "text": "Ah, the classic BCG matrix! How does portfolio management help us set divisional targets? Is it just about categorizing products, or are there deeper financial implications regarding cash allocation and reinvestment strategies?",
+        "startFraction": 0.49805,
+        "endFraction": 0.54173
       },
       {
         "speaker": "Denitta",
-        "text": "Absolutely, Dan. Remember its limitations. It is simplistic, it assesses the portfolio as a whole rather than individual parts, defining high and low is subjective, and it was designed for portfolio analysis, not direct performance management.",
-        "startFraction": 0.64648,
-        "endFraction": 0.72724
+        "text": "It ensures a balanced portfolio! Cash cows require net cash flow metrics, while Stars need return on investment tracking. Watch out: examiners love testing whether your performance metrics align with each category's specific strategy. For problem children or question marks, you must monitor promotional spend effectiveness closely to decide whether aggressive investment or rapid divestment is required to optimize overall corporate cash flow.",
+        "startFraction": 0.54173,
+        "endFraction": 0.62173
       },
       {
         "speaker": "Dan",
-        "text": "What about the planning gap and Ansoff's matrix?",
-        "startFraction": 0.72724,
-        "endFraction": 0.74311
+        "text": "The planning gap looks daunting with all those earnings curves! How do we break it down? Students often get confused between the efficiency gap and the expansion gap when analyzing corporate financial forecasts in section B questions.",
+        "startFraction": 0.62173,
+        "endFraction": 0.65975
       },
       {
         "speaker": "Denitta",
-        "text": "The planning gap is the difference between your target and your initial forecast. Ansoff's matrix helps close it. We use market penetration for the efficiency gap, product and market development for the expansion gap, and diversification for the diversification gap.",
-        "startFraction": 0.74311,
-        "endFraction": 0.82808
+        "text": "It's the difference between target performance and forecast performance. We close the efficiency gap via business process re-engineering, and the expansion or diversification gaps using Ansoff's matrix vectors! The efficiency gap represents internal slack and operational waste, which can be eliminated through rigorous value chain analysis. Meanwhile, the expansion gap requires entering new product lines or geographic markets to accelerate revenue growth.",
+        "startFraction": 0.65975,
+        "endFraction": 0.75019
       },
       {
         "speaker": "Dan",
-        "text": "And finally, Porter's generic strategies. How do they shape performance management?",
-        "startFraction": 0.82808,
-        "endFraction": 0.85473
+        "text": "What's the absolute biggest exam trap with Porter's generic strategies in APM section B? I hear tutors constantly warning candidates about getting stuck in the middle, but what does that actually look like in a messy case study?",
+        "startFraction": 0.75118,
+        "endFraction": 0.79043
       },
       {
         "speaker": "Denitta",
-        "text": "Companies compete on cost leadership, differentiation, cost focus, or differentiation focus. Your performance measures must align tightly with your chosen competitive base.",
-        "startFraction": 0.85473,
-        "endFraction": 0.9124
+        "text": "Getting stuck in the middle! Companies must choose decisively between cost leadership and differentiation. Cost leaders need mass production and tech, while differentiators need strong branding, quality, and premium pricing. If a company attempts to offer low prices while simultaneously investing heavily in bespoke luxury features without achieving scale, operating margins collapse, leading straight to financial distress and severe criticism from the marker.",
+        "startFraction": 0.79043,
+        "endFraction": 0.87267
       },
       {
         "speaker": "Dan",
-        "text": "Brilliant summary. Let us hit our golden rule. What is our fast exam takeaway, Denitta?",
-        "startFraction": 0.9124,
-        "endFraction": 0.94288
+        "text": "We've covered analysis, choice, and implementation. What's our golden rule for finishing APM strategy questions? How do we synthesize all these strategic models into a coherent, high-scoring final recommendation for the board of directors?",
+        "startFraction": 0.87267,
+        "endFraction": 0.91304
       },
       {
         "speaker": "Denitta",
-        "text": "Always link strategic models directly to your performance measures, KPIs, and CSFs, because the examiner wants to see how strategy translates into day-to-day operational control.",
-        "startFraction": 0.94288,
+        "text": "Always tie your performance hierarchy together! Mission feeds strategic plans, tactical objectives, and operational KPIs. Align your metrics with the corporate strategy, monitor variances, and you'll easily ace strategy questions! Ensure that every strategic choice is supported by actionable budgetary controls and balanced scorecard metrics, proving to the examiner that you understand both the formulation and the execution phases of strategic performance management.",
+        "startFraction": 0.91304,
         "endFraction": 1.0
       }
     ],
-    "podcastWords": 448,
+    "podcastWords": 797,
     "audioUrl": "./hub/audio/chapters/ch02.mp3",
-    "durationSec": 183,
-    "audioSizeBytes": 1462700
+    "durationSec": 352,
+    "audioSizeBytes": 3523244,
+    "videoUrl": "./hub/video/chapters/ch02.mp4",
+    "videoSizeBytes": 16016593,
+    "ttsEngine": "gemini-3.8-flash-tts"
   },
   {
     "chapter": 3,
