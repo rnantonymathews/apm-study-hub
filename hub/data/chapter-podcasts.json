@@ -1076,191 +1076,174 @@
     "turns": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your favorite APM revision podcast. Let's dive straight into Chapter 7 on information systems and technology developments. Denitta, why does good management information matter so much for managers planning and controlling operations?"
+        "text": "Denitta, managers always talk about needing good info for planning and control. But what actually makes information good in an APM exam scenario, especially when balancing internal operational reports with external market data?"
       },
       {
         "speaker": "Denitta",
-        "text": "Because managers need quality information to plan, direct, and control! Remember the acronym ACCURATE: Accurate, Complete, Cost-effective, Understandable, Relevant, Accessible, Timely, and Easy to use. And it must balance internal and external sources across financial and non-financial metrics."
+        "text": "Spot on Dan! We use the ACCURATE mnemonic. It stands for Accurate, Complete, Cost-effective, Understandable, Relevant, Adaptable, Timely, and Easy to use. If a report is a thousand pages of noise, it fails the relevant test and causes costly information overload. Examiners love it when you critique whether internal data sources are reliable and whether external market intelligence is integrated without exceeding collection costs. Good information must outweigh its production costs to be genuinely useful for decision-making."
       },
       {
         "speaker": "Dan",
-        "text": "Got it. And what about Management Information Systems, or MIS? How do they help decision-making?"
+        "text": "So MIS converts raw data into decision tools for different levels. How do senior execs differ from operational managers using these systems, and how does the lean approach prevent information bloat in corporate reporting?"
       },
       {
         "speaker": "Denitta",
-        "text": "An MIS converts data into useful information. We have Executive Information Systems for senior managers with drill-down detail, Decision Support Systems to test scenarios, Transaction Processing Systems for daily ops, and Expert Systems holding specialist knowledge for non-experts."
+        "text": "Executive Information Systems give senior leaders high-level summaries with drill-down capability, while Transaction Processing Systems handle daily operational logs and expert systems hold specialist advisory knowledge. To keep any MIS lean, apply the 5 Ss: Structure, Systemise, Sanitise, Standardise, and Sustain to eliminate waste! This ensures reports go only to authorised users, removing obsolete duplicates and streamlining performance workflows across the entire organisation. Eliminating unnecessary reporting steps guarantees optimal efficiency."
       },
       {
         "speaker": "Dan",
-        "text": "We also talked about lean MIS approaches using the 5 Ss framework. Refresh us on that!"
+        "text": "I see exam scenarios tearing apart companies where finance and sales use completely separate databases. Why are data silos such a disaster for corporate performance management and inter-departmental collaboration?"
       },
       {
         "speaker": "Denitta",
-        "text": "Structure your IS for quick access, Systemise to improve efficiency and eliminate duplication, Sanitise by removing obsolete data and reports, Standardise output reports consistently, and practice Self-discipline for continuous improvement."
+        "text": "Data silos create invisible barriers! When sales data doesn't talk to inventory, you get duplication, conflicting numbers, and slow coordination. Different parts of the business prioritize narrow local objectives instead of global goals. We bust silos through cloud tech, data warehouses, unified corporate databases, and changing company culture to encourage sharing, ensuring smooth cross-functional alignment and timely decision-making. Resolving these bottlenecks prevents expensive operational friction."
       },
       {
         "speaker": "Dan",
-        "text": "That sounds super tidy. But what happens when companies grow and data gets trapped in separate departments?"
+        "text": "ERP systems tie everything together from manufacturing to HR. How does this massive database shift the actual job of the management accountant, and what strategic benefits do these integrated corporate networks deliver?"
       },
       {
         "speaker": "Denitta",
-        "text": "Data silos! They cause duplicated, costly information and block collaboration. Organisations solve this by adopting cloud technology, enterprise networks, and changing their internal culture to encourage open information sharing."
+        "text": "With an ERP, routine data gathering vanishes because managers pull reports directly from a single shared database. Management accountants stop wasting hours assembling spreadsheets and start analyzing insights, partnering with operations, and designing strategic solutions across the business! Senior managers gain instant access to resource plans, eliminating data duplication and extending connectivity seamlessly to external suppliers and customers. This centralization drastically reduces administrative burdens."
       },
       {
         "speaker": "Dan",
-        "text": "Speaking of tech developments, what are the big ones we need to know for the APM exam?"
+        "text": "We hear buzzwords like CRM, KMS, AI, and Cloud everywhere in APM. Can you break down what examiners actually test about them, including Radio Frequency Identification devices and process automation?"
       },
       {
         "speaker": "Denitta",
-        "text": "We have Enterprise Resource Planning Systems, or ERPS, which unify corporate databases into a single system. Plus data warehouses, customer relationship management systems, radio frequency identification for real-time asset tracking, knowledge management systems, process automation, and artificial intelligence."
+        "text": "CRMs capture customer data to bridge service gaps and target retention. Knowledge Management Systems store both explicit documents and tacit human expertise. AI and process automation handle repetitive low-value tasks with speed, while Cloud computing offers scalable pay-as-you-go remote infrastructure. Meanwhile, RFID tags provide real-time asset tracking, though companies must manage strict security threats and operational dependencies. Evaluating these tools requires balancing productivity gains against integration risks."
       },
       {
         "speaker": "Dan",
-        "text": "And how do ERPS change the role of the management accountant?"
+        "text": "Big Data involves the 5Vs like Volume, Velocity, and Veracity. But how do companies actually turn messy big data into strategic decisions without getting bogged down in useless relationships and poor data quality?"
       },
       {
         "speaker": "Denitta",
-        "text": "Less routine assembly of data and more high-value analysis! Accountants partner with business managers and data scientists, working as data managers, data champions, and finance business partners."
+        "text": "We climb the analytics pyramid! We start descriptive with past reports, move to diagnostic to find why things happened, use predictive forecasting for future trends, and reach prescriptive analysis where AI and algorithms tell us exactly what action to take! However, poor veracity and high hardware costs remain major risks that managers must evaluate. Maintaining data integrity ensures analytics generate reliable insights rather than costly errors."
       },
       {
         "speaker": "Dan",
-        "text": "Now let's tackle big data and the 5 Vs. What are they?"
+        "text": "The syllabus lists tools like regression, decision trees, and sentiment analysis. How do these fit into quantitative versus qualitative data exam questions, and how do tools like data visualisation improve managerial understanding?"
       },
       {
         "speaker": "Denitta",
-        "text": "Volume, Variety, Velocity, Veracity, and Value! We extract insights using data analytics and visualisation. The analysis methods move from descriptive looking backward, to diagnostic, predictive, and prescriptive looking forward using tools like linear regression, decision trees, and simulation."
+        "text": "Linear regression, expected values, and standard deviation handle quantitative forecasting and risk. Decision trees map multi-stage choices, while time series models capture trends and seasonal variations. For unstructured data, we use sentiment, text, image, and voice analytics. Data visualisation then transforms these complex analytical outputs into accessible, visually appealing dashboards for busy decision-makers. Clear visual formats reduce cognitive overload for executive users."
       },
       {
         "speaker": "Dan",
-        "text": "We also use sentiment, text, image, and voice analytics. But what are the main ethical traps here?"
+        "text": "This chapter covers a massive tech landscape. What is our golden rule when an APM case study asks us to evaluate a new IT investment, weighing up financial costs against operational performance improvements?"
       },
       {
         "speaker": "Denitta",
-        "text": "Big risks include data security, poor veracity, and black box algorithms that do not explain their workings. Companies should adopt Corporate Digital Responsibility, comply with GDPR, and use explainable AI with full audit trails to maintain public trust."
-      },
-      {
-        "speaker": "Dan",
-        "text": "That is a lot of tech packed into three minutes. What is our golden rule exam takeaway?"
-      },
-      {
-        "speaker": "Denitta",
-        "text": "Always evaluate how technology choices strategically enhance performance measurement while actively mitigating data silos, security risks, and algorithmic bias."
+        "text": "Never recommend tech just for the sake of shiny gadgets! Always link technology back to strategic performance improvement, verify data security and veracity, and address ethical risks like algorithmic bias and data privacy breaches. Consider implementation costs, system integration challenges, and change management requirements. Hit those points and you'll ace Chapter 7 with confidence! Sound justification guarantees top marks in complex scenarios."
       }
     ],
     "cues": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your favorite APM revision podcast. Let's dive straight into Chapter 7 on information systems and technology developments. Denitta, why does good management information matter so much for managers planning and controlling operations?",
+        "text": "Denitta, managers always talk about needing good info for planning and control. But what actually makes information good in an APM exam scenario, especially when balancing internal operational reports with external market data?",
         "startFraction": 0.0,
-        "endFraction": 0.07284
+        "endFraction": 0.03724
       },
       {
         "speaker": "Denitta",
-        "text": "Because managers need quality information to plan, direct, and control! Remember the acronym ACCURATE: Accurate, Complete, Cost-effective, Understandable, Relevant, Accessible, Timely, and Easy to use. And it must balance internal and external sources across financial and non-financial metrics.",
-        "startFraction": 0.07284,
-        "endFraction": 0.17048
+        "text": "Spot on Dan! We use the ACCURATE mnemonic. It stands for Accurate, Complete, Cost-effective, Understandable, Relevant, Adaptable, Timely, and Easy to use. If a report is a thousand pages of noise, it fails the relevant test and causes costly information overload. Examiners love it when you critique whether internal data sources are reliable and whether external market intelligence is integrated without exceeding collection costs. Good information must outweigh its production costs to be genuinely useful for decision-making.",
+        "startFraction": 0.03724,
+        "endFraction": 0.13319
       },
       {
         "speaker": "Dan",
-        "text": "Got it. And what about Management Information Systems, or MIS? How do they help decision-making?",
-        "startFraction": 0.17048,
-        "endFraction": 0.20212
+        "text": "So MIS converts raw data into decision tools for different levels. How do senior execs differ from operational managers using these systems, and how does the lean approach prevent information bloat in corporate reporting?",
+        "startFraction": 0.13319,
+        "endFraction": 0.18408
       },
       {
         "speaker": "Denitta",
-        "text": "An MIS converts data into useful information. We have Executive Information Systems for senior managers with drill-down detail, Decision Support Systems to test scenarios, Transaction Processing Systems for daily ops, and Expert Systems holding specialist knowledge for non-experts.",
-        "startFraction": 0.20212,
-        "endFraction": 0.29031
+        "text": "Executive Information Systems give senior leaders high-level summaries with drill-down capability, while Transaction Processing Systems handle daily operational logs and expert systems hold specialist advisory knowledge. To keep any MIS lean, apply the 5 Ss: Structure, Systemise, Sanitise, Standardise, and Sustain to eliminate waste! This ensures reports go only to authorised users, removing obsolete duplicates and streamlining performance workflows across the entire organisation. Eliminating unnecessary reporting steps guarantees optimal efficiency.",
+        "startFraction": 0.18408,
+        "endFraction": 0.2694
       },
       {
         "speaker": "Dan",
-        "text": "We also talked about lean MIS approaches using the 5 Ss framework. Refresh us on that!",
-        "startFraction": 0.29031,
-        "endFraction": 0.32019
+        "text": "I see exam scenarios tearing apart companies where finance and sales use completely separate databases. Why are data silos such a disaster for corporate performance management and inter-departmental collaboration?",
+        "startFraction": 0.27033,
+        "endFraction": 0.30667
       },
       {
         "speaker": "Denitta",
-        "text": "Structure your IS for quick access, Systemise to improve efficiency and eliminate duplication, Sanitise by removing obsolete data and reports, Standardise output reports consistently, and practice Self-discipline for continuous improvement.",
-        "startFraction": 0.32019,
-        "endFraction": 0.39524
+        "text": "Data silos create invisible barriers! When sales data doesn't talk to inventory, you get duplication, conflicting numbers, and slow coordination. Different parts of the business prioritize narrow local objectives instead of global goals. We bust silos through cloud tech, data warehouses, unified corporate databases, and changing company culture to encourage sharing, ensuring smooth cross-functional alignment and timely decision-making. Resolving these bottlenecks prevents expensive operational friction.",
+        "startFraction": 0.30667,
+        "endFraction": 0.38656
       },
       {
         "speaker": "Dan",
-        "text": "That sounds super tidy. But what happens when companies grow and data gets trapped in separate departments?",
-        "startFraction": 0.39524,
-        "endFraction": 0.426
+        "text": "ERP systems tie everything together from manufacturing to HR. How does this massive database shift the actual job of the management accountant, and what strategic benefits do these integrated corporate networks deliver?",
+        "startFraction": 0.38656,
+        "endFraction": 0.42312
       },
       {
         "speaker": "Denitta",
-        "text": "Data silos! They cause duplicated, costly information and block collaboration. Organisations solve this by adopting cloud technology, enterprise networks, and changing their internal culture to encourage open information sharing.",
-        "startFraction": 0.426,
-        "endFraction": 0.49822
+        "text": "With an ERP, routine data gathering vanishes because managers pull reports directly from a single shared database. Management accountants stop wasting hours assembling spreadsheets and start analyzing insights, partnering with operations, and designing strategic solutions across the business! Senior managers gain instant access to resource plans, eliminating data duplication and extending connectivity seamlessly to external suppliers and customers. This centralization drastically reduces administrative burdens.",
+        "startFraction": 0.42312,
+        "endFraction": 0.51163
       },
       {
         "speaker": "Dan",
-        "text": "Speaking of tech developments, what are the big ones we need to know for the APM exam?",
-        "startFraction": 0.49822,
-        "endFraction": 0.52231
+        "text": "We hear buzzwords like CRM, KMS, AI, and Cloud everywhere in APM. Can you break down what examiners actually test about them, including Radio Frequency Identification devices and process automation?",
+        "startFraction": 0.51256,
+        "endFraction": 0.54526
       },
       {
         "speaker": "Denitta",
-        "text": "We have Enterprise Resource Planning Systems, or ERPS, which unify corporate databases into a single system. Plus data warehouses, customer relationship management systems, radio frequency identification for real-time asset tracking, knowledge management systems, process automation, and artificial intelligence.",
-        "startFraction": 0.52231,
-        "endFraction": 0.62119
+        "text": "CRMs capture customer data to bridge service gaps and target retention. Knowledge Management Systems store both explicit documents and tacit human expertise. AI and process automation handle repetitive low-value tasks with speed, while Cloud computing offers scalable pay-as-you-go remote infrastructure. Meanwhile, RFID tags provide real-time asset tracking, though companies must manage strict security threats and operational dependencies. Evaluating these tools requires balancing productivity gains against integration risks.",
+        "startFraction": 0.54526,
+        "endFraction": 0.63964
       },
       {
         "speaker": "Dan",
-        "text": "And how do ERPS change the role of the management accountant?",
-        "startFraction": 0.62119,
-        "endFraction": 0.6383
+        "text": "Big Data involves the 5Vs like Volume, Velocity, and Veracity. But how do companies actually turn messy big data into strategic decisions without getting bogged down in useless relationships and poor data quality?",
+        "startFraction": 0.63964,
+        "endFraction": 0.67206
       },
       {
         "speaker": "Denitta",
-        "text": "Less routine assembly of data and more high-value analysis! Accountants partner with business managers and data scientists, working as data managers, data champions, and finance business partners.",
-        "startFraction": 0.6383,
-        "endFraction": 0.69749
+        "text": "We climb the analytics pyramid! We start descriptive with past reports, move to diagnostic to find why things happened, use predictive forecasting for future trends, and reach prescriptive analysis where AI and algorithms tell us exactly what action to take! However, poor veracity and high hardware costs remain major risks that managers must evaluate. Maintaining data integrity ensures analytics generate reliable insights rather than costly errors.",
+        "startFraction": 0.67206,
+        "endFraction": 0.75787
       },
       {
         "speaker": "Dan",
-        "text": "Now let's tackle big data and the 5 Vs. What are they?",
-        "startFraction": 0.69749,
-        "endFraction": 0.71683
+        "text": "The syllabus lists tools like regression, decision trees, and sentiment analysis. How do these fit into quantitative versus qualitative data exam questions, and how do tools like data visualisation improve managerial understanding?",
+        "startFraction": 0.7588,
+        "endFraction": 0.79633
       },
       {
         "speaker": "Denitta",
-        "text": "Volume, Variety, Velocity, Veracity, and Value! We extract insights using data analytics and visualisation. The analysis methods move from descriptive looking backward, to diagnostic, predictive, and prescriptive looking forward using tools like linear regression, decision trees, and simulation.",
-        "startFraction": 0.71683,
-        "endFraction": 0.81396
+        "text": "Linear regression, expected values, and standard deviation handle quantitative forecasting and risk. Decision trees map multi-stage choices, while time series models capture trends and seasonal variations. For unstructured data, we use sentiment, text, image, and voice analytics. Data visualisation then transforms these complex analytical outputs into accessible, visually appealing dashboards for busy decision-makers. Clear visual formats reduce cognitive overload for executive users.",
+        "startFraction": 0.79633,
+        "endFraction": 0.87936
       },
       {
         "speaker": "Dan",
-        "text": "We also use sentiment, text, image, and voice analytics. But what are the main ethical traps here?",
-        "startFraction": 0.81396,
-        "endFraction": 0.8457
+        "text": "This chapter covers a massive tech landscape. What is our golden rule when an APM case study asks us to evaluate a new IT investment, weighing up financial costs against operational performance improvements?",
+        "startFraction": 0.87936,
+        "endFraction": 0.92475
       },
       {
         "speaker": "Denitta",
-        "text": "Big risks include data security, poor veracity, and black box algorithms that do not explain their workings. Companies should adopt Corporate Digital Responsibility, comply with GDPR, and use explainable AI with full audit trails to maintain public trust.",
-        "startFraction": 0.8457,
-        "endFraction": 0.92484
-      },
-      {
-        "speaker": "Dan",
-        "text": "That is a lot of tech packed into three minutes. What is our golden rule exam takeaway?",
-        "startFraction": 0.92484,
-        "endFraction": 0.94965
-      },
-      {
-        "speaker": "Denitta",
-        "text": "Always evaluate how technology choices strategically enhance performance measurement while actively mitigating data silos, security risks, and algorithmic bias.",
-        "startFraction": 0.94965,
+        "text": "Never recommend tech just for the sake of shiny gadgets! Always link technology back to strategic performance improvement, verify data security and veracity, and address ethical risks like algorithmic bias and data privacy breaches. Consider implementation costs, system integration challenges, and change management requirements. Hit those points and you'll ace Chapter 7 with confidence! Sound justification guarantees top marks in complex scenarios.",
+        "startFraction": 0.92475,
         "endFraction": 1.0
       }
     ],
-    "podcastWords": 452,
+    "podcastWords": 789,
     "audioUrl": "./hub/audio/chapters/ch07.mp3",
-    "durationSec": 193,
-    "audioSizeBytes": 1548332
+    "durationSec": 377,
+    "audioSizeBytes": 3769724,
+    "videoUrl": "./hub/video/chapters/ch07.mp4",
+    "videoSizeBytes": 17431577,
+    "ttsEngine": "gemini-3.8-flash-tts"
   },
   {
     "chapter": 8,
