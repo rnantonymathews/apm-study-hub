@@ -578,7 +578,21 @@
         "Environmental Management Accounting (EMA): Input/Output, Flow Cost, Env ABC, Life-Cycle Costing",
         "US EPA 4 Environmental Cost Categories (Conventional, Potentially Hidden, Contingent, Image & Relationship)"
       ],
-      "formulasRefs": [],
+      "formulasRefs": [
+        "Expected Value (EV)",
+        "Mean",
+        "Variance",
+        "Standard deviation",
+        "Sensitivity analysis",
+        "Environmental cost percentage",
+        "Total environmental costs",
+        "Material loss",
+        "Material loss percentage",
+        "Material cost of loss",
+        "ABC cost driver rate",
+        "ABC cost allocated",
+        "Life-cycle cost"
+      ],
       "questionTypes": [
         "Calculate & recommend decisions under Maximax, Maximin, Minimax Regret & EV linking to board risk appetite",
         "Classify environmental costs using US EPA 4 categories & apply EMA Input/Output mass balance waste analysis",
@@ -588,13 +602,520 @@
         "cbe-q25",
         "cbe-q32"
       ],
-      "audioUrl": "",
-      "audioSizeBytes": 0,
-      "durationSec": 600,
-      "wordCount": 0,
-      "ttsEngine": "",
-      "acts": [],
-      "cues": []
+      "audioUrl": "./hub/audio/finale/ep02.mp3",
+      "audioSizeBytes": 7289324,
+      "durationSec": 607,
+      "wordCount": 1429,
+      "ttsEngine": "gemini-3.8-flash-tts",
+      "acts": [
+        {
+          "act": 1,
+          "actLabel": "Act 1",
+          "setName": "cold_open",
+          "layout": "cold_open",
+          "sfxCue": "pop",
+          "spec": {
+            "setting": "Study HQ at 3:00 AM",
+            "hookHeadline": "Rolling the Dice on ESG",
+            "subLine": "When Maximax meets mass balance sheets and stakeholder wrath!",
+            "starring": [
+              "Dan",
+              "Denitta",
+              "Coffee Mug",
+              "Trap Siren"
+            ]
+          },
+          "startSec": 0.0,
+          "endSec": 76.36
+        },
+        {
+          "act": 2,
+          "actLabel": "Act 2",
+          "setName": "title_card",
+          "layout": "title_card",
+          "sfxCue": "title_sting",
+          "spec": {
+            "bannerTitle": "CHAPTER SUMMARIES · CH 3 & CH 4"
+          },
+          "startSec": 76.36,
+          "endSec": 155.699
+        },
+        {
+          "act": 3,
+          "actLabel": "Act 3",
+          "setName": "models_atlas",
+          "layout": "models_atlas",
+          "sfxCue": "swoosh",
+          "spec": {
+            "bannerTitle": "CORE FLAGSHIP MODELS ATLAS",
+            "cards": [
+              {
+                "title": "Risk vs Uncertainty",
+                "detail": "Risk has known probabilities; uncertainty has unknown probabilities. Exogenous variables are external.",
+                "trap": "Treating uncertainty like risk and assigning fake probabilities.",
+                "theme": "blue"
+              },
+              {
+                "title": "Payoff Decision Rules",
+                "detail": "Maximax (optimistic), Maximin (pessimistic), Minimax Regret (opportunity loss).",
+                "trap": "Applying Maximax when the board is notoriously risk-averse.",
+                "theme": "emerald"
+              },
+              {
+                "title": "EV & Normal Rule",
+                "detail": "EV = Σpx. Standard deviation measures spread. ~68% falls within ±1 SD.",
+                "trap": "Relying on EV for one-off projects where the average never occurs.",
+                "theme": "amber"
+              },
+              {
+                "title": "Decision Trees & VOPI",
+                "detail": "Decision trees map sequential choices. Value of Perfect Information guides data spending.",
+                "trap": "Forgetting to discount cash flows on multi-stage decision trees.",
+                "theme": "indigo"
+              }
+            ]
+          },
+          "startSec": 155.699,
+          "endSec": 238.728
+        },
+        {
+          "act": 4,
+          "actLabel": "Act 4",
+          "setName": "micro_spotlight",
+          "layout": "micro_spotlight",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "DON'T FORGET THE LITTLE MODELS!",
+            "cards": [
+              {
+                "title": "Mendelow's Matrix",
+                "detail": "Power vs Interest grid: Key Players, Keep Satisfied, Keep Informed, Minimal Effort.",
+                "trap": "Failing to explain how power shifts when minor groups form coalitions.",
+                "theme": "blue"
+              },
+              {
+                "title": "Cyert & March",
+                "detail": "Coalition bargaining: satisficing, sequential attention, side payments, exercising power.",
+                "trap": "Thinking all stakeholders share identical profit-maximising goals.",
+                "theme": "emerald"
+              },
+              {
+                "title": "TBL & Sustainable Models",
+                "detail": "Triple Bottom Line: People, Planet, Profit. Balances social and environmental impact.",
+                "trap": "Treating sustainability as charity rather than core business strategy.",
+                "theme": "amber"
+              },
+              {
+                "title": "GRI, ISSB & <IR>",
+                "detail": "Global Reporting Initiative, ISSB standards, and Integrated Reporting 6 Capitals.",
+                "trap": "Ignoring non-financial capitals like natural, human, and intellectual capital.",
+                "theme": "rose"
+              }
+            ]
+          },
+          "startSec": 238.728,
+          "endSec": 315.143
+        },
+        {
+          "act": 5,
+          "actLabel": "Act 5",
+          "setName": "formula_lab",
+          "layout": "formula_lab",
+          "sfxCue": "ding",
+          "spec": {
+            "bannerTitle": "FORMULAS, RATIOS & MATH TRAPS",
+            "formulas": [
+              {
+                "name": "Expected Value & SD",
+                "equation": "EV = Σpx | SD = √Variance",
+                "takeaway": "Weight outcomes by probability; square deviations for variance, take root for SD.",
+                "theme": "blue"
+              },
+              {
+                "name": "Sensitivity Analysis",
+                "equation": "% Sensitivity = (NPV ÷ PV of variable) × 100",
+                "takeaway": "Smaller percentage means higher vulnerability. Tests single-variable break-even.",
+                "theme": "emerald"
+              },
+              {
+                "name": "Environmental Costs",
+                "equation": "Total Cost = Conventional + Hidden + Contingent + Reputational",
+                "takeaway": "Captures full US EPA footprint. Watch out for omitted clean-up liabilities.",
+                "theme": "indigo"
+              },
+              {
+                "name": "Mass Balance & EMA",
+                "equation": "Material Loss = Input − Good Output",
+                "takeaway": "Physical waste multiplied by unit cost gives monetary loss before system overheads.",
+                "theme": "amber"
+              }
+            ]
+          },
+          "startSec": 315.493,
+          "endSec": 393.748
+        },
+        {
+          "act": 6,
+          "actLabel": "Act 6",
+          "setName": "compare_split",
+          "layout": "compare_split",
+          "sfxCue": "rimshot",
+          "spec": {
+            "bannerTitle": "EXAMINER DEBATE: ESG MYTHS VS REALITY",
+            "leftTitle": "MYTH: ESG Destroys Value",
+            "leftItems": [
+              "Compliance is pure cost",
+              "Shareholders only want cash",
+              "Ignore non-financial risks",
+              "Treat waste as routine overhead"
+            ],
+            "rightTitle": "REALITY: Strategic ESG Value",
+            "rightItems": [
+              "Attracts lower-cost capital",
+              "Reduces regulatory fines",
+              "Enhances brand reputation",
+              "Uncovers hidden efficiencies"
+            ]
+          },
+          "startSec": 393.748,
+          "endSec": 468.526
+        },
+        {
+          "act": 7,
+          "actLabel": "Act 7",
+          "setName": "exam_sketch",
+          "layout": "exam_sketch",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "THE EXAM QUESTION CLINIC",
+            "scenario": "CBE Case Study: Evaluating chemical plant expansion, risk appetites, and environmental costs under strict stakeholder scrutiny.",
+            "archetypes": [
+              {
+                "verb": "Evaluate",
+                "blueprint": "Compare decision rules (Maximax vs Maximin) linking choices directly to board risk appetite."
+              },
+              {
+                "verb": "Classify",
+                "blueprint": "Categorise environmental costs into US EPA 4 tiers and calculate material loss quantities."
+              },
+              {
+                "verb": "Assess",
+                "blueprint": "Map conflicting stakeholder groups using Mendelow and recommend Integrated Reporting improvements."
+              }
+            ]
+          },
+          "startSec": 468.526,
+          "endSec": 542.187
+        },
+        {
+          "act": 8,
+          "actLabel": "Act 8",
+          "setName": "cliffhanger_tag",
+          "layout": "cliffhanger_tag",
+          "sfxCue": "celebrate",
+          "spec": {
+            "bannerTitle": "GOLDEN EXAM RULES & CLIFFHANGER",
+            "cliffhanger": "Next episode: Performance hierarchy, mission drift, and divisional transfer pricing battles!",
+            "rules": [
+              "Always pair EV with Standard Deviation and match decisions to stakeholder risk appetite.",
+              "Classify every environmental cost under US EPA categories and use physical mass balance.",
+              "Integrate TBL and <IR> capitals into strategic recommendations rather than treating them as add-ons."
+            ]
+          },
+          "startSec": 542.187,
+          "endSec": 607.364
+        }
+      ],
+      "cues": [
+        {
+          "turn": 1,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "pop",
+          "text": "Look at this past exam paper, Denitta! I am literally flipping a coin right now between Maximax and Minimax Regret for this factory relocation case. Heads we gamble on maximum profits, tails we cry over opportunity losses! My brain is melting faster than an ice cube in a blast furnace, and I still have to memorize GRI standards and US EPA cost categories before dawn!",
+          "startSec": 0.0,
+          "endSec": 23.165,
+          "startFraction": 0.0,
+          "endFraction": 0.03814
+        },
+        {
+          "turn": 2,
+          "act": 1,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Stop flipping coins in the dark, Dan, before you flip your entire ACCA career! Coin tosses won't save you when the examiners test strategic uncertainty and environmental management accounting. Slap that panic away immediately. Here, let me drop this heavy factory input-output mass balance sheet straight onto your oversized coffee mug to wake you up. We have chapters three and four to conquer!",
+          "startSec": 23.165,
+          "endSec": 49.85,
+          "startFraction": 0.03814,
+          "endFraction": 0.08208
+        },
+        {
+          "turn": 3,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Ow! That mass balance sheet chipped my ceramic mug, Denitta! But okay, I am awake, eyes wide open, twitching on caffeine. If uncertainty rules the board and ESG factors are dominating Section A and B exam scenarios, I need your laser-sharp guidance. Walk me through the master chapter summaries and decision models right now before I start hyperventilating into my revision notes.",
+          "startSec": 49.85,
+          "endSec": 76.36,
+          "startFraction": 0.08208,
+          "endFraction": 0.12572
+        },
+        {
+          "turn": 4,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "rimshot",
+          "text": "Welcome to Chapter Three on Managing Risk and Uncertainty, and Chapter Four on Environmental, Social, and Governance Factors. Chapter Three examines how organisations make strategic choices when future outcomes are unpredictable, using payoff tables, probability distributions, and decision trees. Chapter Four tackles the modern shift from pure shareholder wealth maximisation to stakeholder management, Triple Bottom Line accounting, Integrated Reporting, and Environmental Management Accounting frameworks.",
+          "startSec": 76.36,
+          "endSec": 99.589,
+          "startFraction": 0.12572,
+          "endFraction": 0.16397
+        },
+        {
+          "turn": 5,
+          "act": 2,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "So Chapter Three is all about surviving the unknown when we do not know exact probabilities or payoffs, while Chapter Four forces us to care about Mother Earth, angry local communities, and transparent reporting instead of just raw cash profits. That is a massive mental leap from traditional financial management into advanced strategic performance management techniques that examiners love to test across multiple exam sessions.",
+          "startSec": 99.939,
+          "endSec": 127.784,
+          "startFraction": 0.16455,
+          "endFraction": 0.21039
+        },
+        {
+          "turn": 6,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Precisely, Dan! APM examiners love testing whether you can balance hard financial hurdles with ethical, environmental, and governance imperatives in real-world scenarios. If you treat sustainability as an optional tick-box exercise, you will fail Section B completely. Let us dive straight into the core flagship decision models and risk frameworks that examiners use to trap unprepared candidates across complex corporate case studies.",
+          "startSec": 127.784,
+          "endSec": 155.699,
+          "startFraction": 0.21039,
+          "endFraction": 0.25635
+        },
+        {
+          "turn": 7,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Hold on, Denitta! Let me make sure I have these decision rules straight for the exam. If our board of directors is full of wild venture capitalists who love high-stakes gambles, we use Maximax. If they are nervous lenders holding financial distress papers, we use Maximin. And if they hate experiencing post-decision buyer's remorse, we minimize maximum regret using opportunity loss matrices right away!",
+          "startSec": 155.699,
+          "endSec": 184.624,
+          "startFraction": 0.25635,
+          "endFraction": 0.30398
+        },
+        {
+          "turn": 8,
+          "act": 3,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "trap_buzzer",
+          "text": "Spot on, Dan! But remember the classic exam trap: never recommend Expected Value for a one-off strategic factory investment without mentioning that the EV outcome may literally never happen in reality. Always pair EV with standard deviation to show the true volatility and tie it directly back to the specific stakeholder risk appetite mentioned in the exhibit carefully to score professional marks.",
+          "startSec": 184.624,
+          "endSec": 211.718,
+          "startFraction": 0.30398,
+          "endFraction": 0.34859
+        },
+        {
+          "turn": 9,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Got it! EV is for repeated trials with risk-neutral decision-makers, while one-off disasters require risk appetite alignment. But wait, what about stakeholder politics when different groups start fighting over corporate strategy? Chapter Four introduces Mendelow and coalition bargaining, which looks spicy and unpredictable for our upcoming Section B exam questions, especially when board members have opposing strategic goals.",
+          "startSec": 212.068,
+          "endSec": 238.728,
+          "startFraction": 0.34916,
+          "endFraction": 0.39306
+        },
+        {
+          "turn": 10,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Let us spotlight the niche frameworks that destroy average candidates in Section B case studies. Mendelow's Matrix maps stakeholders by Power and Interest levels. Key Players must be actively involved in decision-making processes. But when stakeholders have conflicting demands, Cyert and March show how management uses side payments, satisficing, and sequential attention to prevent board deadlock during critical merger negotiations.",
+          "startSec": 238.728,
+          "endSec": 265.868,
+          "startFraction": 0.39306,
+          "endFraction": 0.43774
+        },
+        {
+          "turn": 11,
+          "act": 4,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "And I bet the examiner loves testing Integrated Reporting's six capitals too! Financial, manufactured, intellectual, human, social, and natural capital must be balanced. If a company ruins natural capital by dumping toxic waste into a local river, their Integrated Report better account for that depletion instead of hiding behind a glossy marketing brochure designed to trick green-washing regulators during audits.",
+          "startSec": 265.868,
+          "endSec": 290.368,
+          "startFraction": 0.43774,
+          "endFraction": 0.47808
+        },
+        {
+          "turn": 12,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "Brilliant, Dan! You just hit the exact examiner hot button for corporate governance. Modern APM case studies expect you to evaluate GRI and ISSB reporting standards alongside the Triple Bottom Line. Now, let us march over to the Formula Lab and tackle the quantitative math traps on our whiteboard to ensure full numerical marks in the upcoming exam.",
+          "startSec": 290.368,
+          "endSec": 315.143,
+          "startFraction": 0.47808,
+          "endFraction": 0.51887
+        },
+        {
+          "turn": 13,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "ding",
+          "text": "To the whiteboard, Dan! Let us review the critical formulas. Expected Value is Sigma p x. Variance squares the deviations from EV, and Standard Deviation brings us back to original units. For sensitivity analysis, remember the formula: NPV divided by the present value of cash flows relating to that specific variable, multiplied by one hundred. Smaller percentage means extreme vulnerability!",
+          "startSec": 315.493,
+          "endSec": 341.753,
+          "startFraction": 0.51945,
+          "endFraction": 0.56269
+        },
+        {
+          "turn": 14,
+          "act": 5,
+          "speaker": "Denitta",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "And for Environmental Management Accounting, we use Input-Output analysis. Material loss equals material input minus sellable product output. Then we multiply that physical waste quantity by the unit purchase price to get the material cost of loss. But wait, Flow Cost Accounting reminds us we must also add system and disposal costs to get accurate figures across manufacturing lines?",
+          "startSec": 341.753,
+          "endSec": 369.393,
+          "startFraction": 0.56269,
+          "endFraction": 0.60819
+        },
+        {
+          "turn": 15,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Outstanding recall, Dan! You just avoided the classic APM trap of ignoring labour, machine processing, and waste treatment overheads. When calculating total environmental costs using the US EPA four-tier taxonomy, you must combine conventional, hidden, contingent, and reputational costs. Never leave out contingent future fines or brand damage in your professional report for senior management!",
+          "startSec": 369.393,
+          "endSec": 393.748,
+          "startFraction": 0.60819,
+          "endFraction": 0.64829
+        },
+        {
+          "turn": 16,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "rimshot",
+          "text": "Let us settle a fierce debate right here in our study session. Many cynical managers argue that ESG factors conflict with shareholder wealth maximisation because green investments increase operating costs and reduce short-term profits. Why should a factory spend millions on carbon reduction when they can just pay the standard regulatory fines without hurting quarterly dividends distributed to investors?",
+          "startSec": 393.748,
+          "endSec": 420.216,
+          "startFraction": 0.64829,
+          "endFraction": 0.69187
+        },
+        {
+          "turn": 17,
+          "act": 6,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "That is total examiner bait! If a company ignores ESG, institutional investors will yank their funding, customers will boycott their dirty products, and contingent environmental liabilities will eventually bankrupt them. Sustainable business practices actually lower cost of capital, attract top talent, and eliminate hidden waste through rigorous EMA tracking mechanisms daily across all global operational plants.",
+          "startSec": 420.566,
+          "endSec": 444.681,
+          "startFraction": 0.69245,
+          "endFraction": 0.73215
+        },
+        {
+          "turn": 18,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "Music to my ears, Dan! You are thinking like a senior APM consultant advising a multinational board. Compliance and sustainability are not charitable donations; they are core strategic risk management tools. Now let us step into the Exam Question Clinic and examine how these concepts appear in Section A and B exam scenarios to conquer the marking scheme successfully.",
+          "startSec": 444.681,
+          "endSec": 468.526,
+          "startFraction": 0.73215,
+          "endFraction": 0.77141
+        },
+        {
+          "turn": 19,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "trap_buzzer",
+          "text": "Read the CBE requirement with me, Denitta! The board wants us to evaluate whether to build a new chemical plant using payoff matrices, classify all environmental clean-up costs, and resolve a bitter dispute between local environmental activists and profit-hungry shareholders. How do I structure this fifty-mark Section A answer without running out of time during the exam?",
+          "startSec": 468.526,
+          "endSec": 494.131,
+          "startFraction": 0.77141,
+          "endFraction": 0.81357
+        },
+        {
+          "turn": 20,
+          "act": 7,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Structure is everything, Dan, so listen closely. First, calculate your Expected Values, Standard Deviations, and Minimax Regret tables, making sure you explicitly cite the board's risk appetite from the exhibit. Second, construct an Input-Output mass balance table and categorise costs using the US EPA four-tier framework. Third, map your stakeholders on Mendelow and explain Cyert and March bargaining clearly!",
+          "startSec": 494.131,
+          "endSec": 519.697,
+          "startFraction": 0.81357,
+          "endFraction": 0.85567
+        },
+        {
+          "turn": 21,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "That gives me a crystal-clear roadmap for the exam hall. Calculate the math, justify the decision rule, expose the hidden environmental costs, and resolve the stakeholder gridlock. I feel like I can actually tackle Meikle and Avich past exam papers now without having a total meltdown in front of the computer screen during the ACCA session!",
+          "startSec": 520.047,
+          "endSec": 542.187,
+          "startFraction": 0.85624,
+          "endFraction": 0.89269
+        },
+        {
+          "turn": 22,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "You survived Episode Two, Dan! Here are your top three golden rules for the exam room. First, never use Expected Value blindly without checking standard deviation and stakeholder risk appetite. Second, always apply mass balance logic to unearth hidden environmental costs. Third, weave Triple Bottom Line and Integrated Reporting capitals directly into your strategic advice to gain professional marks.",
+          "startSec": 542.187,
+          "endSec": 566.182,
+          "startFraction": 0.89269,
+          "endFraction": 0.9322
+        },
+        {
+          "turn": 23,
+          "act": 8,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "My coffee mug is empty, my sticky notes cover the entire desk, and my brain is fully optimized for ESG and risk uncertainty topics. I am officially ready to crush this exam. Bring on the next chapter, Denitta! What terrifying strategic nightmare are we dissecting next in our rigorous study schedule for advanced performance management?",
+          "startSec": 566.182,
+          "endSec": 585.827,
+          "startFraction": 0.9322,
+          "endFraction": 0.96455
+        },
+        {
+          "turn": 24,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "In Episode Three, we dive into Performance Hierarchies, Mission Drift, and vicious divisional transfer pricing battles where divisional managers start sabotaging each other's production lines. Get your calculators charged and your sharpest critique ready, because the ACCA examiners are not holding back on numerical rigor, and neither are we in this masterclass!",
+          "startSec": 585.827,
+          "endSec": 607.364,
+          "startFraction": 0.96455,
+          "endFraction": 1.0
+        }
+      ]
     },
     {
       "ep": 3,
