@@ -542,161 +542,174 @@
     "turns": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your top ACCA APM revision podcast. Let is dive straight into Chapter Four on Environmental, Social, and Governance factors. Denitta, companies usually focus on maximizing shareholder wealth. Why should we care about anyone else?"
+        "text": "Dan here! We always talk about maximising shareholder wealth in APM. But how do we handle all those other stakeholders who can wreck our strategy if we ignore them? Corporate social responsibility requires us to be sensitive to everyone affected by our business operations."
       },
       {
         "speaker": "Denitta",
-        "text": "Because ignoring stakeholders is career suicide in APM. A stakeholder is anyone with an interest or power to influence strategy. We use Mendelow is matrix to map them by power and interest, splitting them into four quadrants: minimal effort, keep informed, keep satisfied, and key players. You must prioritize those key players."
+        "text": "Spot on Dan! Stakeholders are anyone with an interest or expectation. We use Mendelow's Matrix mapping Power against Interest. Key players get active partnership, while keep-satisfied folks need careful reassurance so they don't block our strategic moves. Ignoring these groups can lead to severe reputational damage, customer boycotts, or damaging activist campaigns that destroy long-term corporate value and threaten the firm's survival."
       },
       {
         "speaker": "Dan",
-        "text": "Got it. Map power and interest, then prioritize. And that brings us to CSR, corporate social responsibility, meaning companies must be sensitive to all stakeholders, not just shareholders. But how does that connect to ESG?"
+        "text": "What happens when key players want high dividends while environmental activists demand heavy green spending? Deadlock is guaranteed in exam scenarios! How do we navigate these competing pressures without destroying organizational harmony or alienating powerful institutional investors?"
       },
       {
         "speaker": "Denitta",
-        "text": "ESG covers environmental, social, and governance factors. It is closely tied to sustainability and the triple bottom line, the three Ps: Planet, People, and Profit. It is about economic prosperity, environmental quality, and social justice."
+        "text": "That is where conflict resolution kicks in Dan. We use negotiation for satisficing compromises, side payments, sequential attention, or senior management exercising power to break deadlocks. Then we align our mission, CSFs, and operational KPIs accordingly. Management must prioritize stakeholders carefully, establish clear accountability, and ensure that tactical operational objectives remain fully synchronized with the overarching strategic mission. Examiners frequently penalize students who fail to map conflicting stakeholder demands accurately using Mendelow's matrix."
       },
       {
         "speaker": "Dan",
-        "text": "And management accountants are right at the heart of this. How do we embed sustainability into performance management?"
+        "text": "So sustainability is not just planting trees for PR. It is the Triple Bottom Line of Planet, People, and Profit, backed by 17 UN Sustainable Development Goals! How do these definitions actually shape everyday corporate strategy and operational decision making?"
       },
       {
         "speaker": "Denitta",
-        "text": "You link it right from the mission statement down to strategic objectives, critical success factors, and key performance indicators. Good sustainability KPIs must actually measure impact, align with the mission, and provide a balanced picture over time."
+        "text": "Exactly! Organisations cannot tackle all 169 targets at once. They must prioritise goals aligned with their core mission where they can make a genuine contribution, backed by rigorous data collection and performance monitoring. Sustainable development means meeting present needs without compromising future generations, balancing economic prosperity, environmental quality, and social justice across all operational layers of the global business. Companies must establish measurable metrics to prove they are achieving these targets rather than engaging in empty greenwashing."
       },
       {
         "speaker": "Dan",
-        "text": "Speaking of reporting, what is the latest framework we need to know for the exam?"
+        "text": "Some board members argue that ESG distracts from shareholder wealth maximisation and inflates operating costs. How do we counter that in section D exam answers when candidates face skeptical management arguments and tight budget constraints?"
       },
       {
         "speaker": "Denitta",
-        "text": "Watch out for Integrated Reporting, or IR, which connects strategy and performance with the preservation of six capitals: natural, human, social, intellectual, manufactured, and financial. Plus, the UN has seventeen Sustainable Development Goals, and the ISSB is pushing for global ESG reporting standards."
+        "text": "We argue that ESG mitigates catastrophic risk, lowers capital costs, and secures long-term survival. Management accountants act as the voice of conscience, embedding sustainability metrics directly into budgeting, KPIs, and reporting. Furthermore, strong ESG performance attracts higher-calibre human resources, unlocks green government subsidies, fulfills evolving stakeholder demands, and prevents costly regulatory fines or disruptive lawsuits. Integrating ESG into business models is no longer optional for modern corporations."
       },
       {
         "speaker": "Dan",
-        "text": "Now let is talk about Environmental Management Accounting, or EMA. Traditional systems hide environmental costs in overheads. What are the four cost categories we must memorize?"
+        "text": "Instead of churning out massive standalone sustainability reports nobody reads, companies now use Integrated Reporting. How do the six capitals fit into this framework and how do they connect with traditional financial reporting standards?"
       },
       {
         "speaker": "Denitta",
-        "text": "Conventional costs like energy, contingent costs like site decommissioning, relationship costs like reporting, and reputational costs for failing to address environmental risks. Managers often ignore hidden and contingent costs because of short term focus."
+        "text": "Integrated Reporting connects past performance with future strategy across six capitals. Natural, human, and social capitals drive long-term financial and manufactured success, balancing quantitative and qualitative data in one concise report. Management accountants must ensure information links past actions with future outlooks, considers regulatory impacts, assesses risk and opportunity, and correctly allocates resources across all capital types. This holistic view reassures investors that long-term value creation is sustainable and well-managed."
       },
       {
         "speaker": "Dan",
-        "text": "How do we fix that with EMA techniques?"
+        "text": "Traditional accounting buries environmental costs inside general overhead pools. That is a massive exam pitfall! How does EMA fix this distortion and help managers identify hidden waste?"
       },
       {
         "speaker": "Denitta",
-        "text": "We use Activity Based Costing to trace environment driven costs to products, Lifecycle Costing to capture whole life costs and revenues, Input Output Analysis where material inflows must equal outflows, and Flow Cost Accounting to track material flows and losses through production stages."
+        "text": "EMA categorises costs into conventional, contingent, relationship, and reputational buckets. By tracking these properly, managers stop cross-subsidising dirty products and realise the true cost of waste and emissions. Environmental management accounting specifically focuses on the information needs of managers, helping them control and reduce environmental impacts while simultaneously improving financial and economic performance. Uncovering these hidden environmental costs is crucial for accurate product pricing and strategic profitability analysis."
       },
       {
         "speaker": "Dan",
-        "text": "We can even map environmental costs to quality failures. Prevention, appraisal, internal failure, and external failure costs all apply to the environment just like traditional quality management."
+        "text": "We need to master EMA techniques like Activity-Based Costing, Lifecycle Costing, and Input-Output Analysis. What is the core rule examiners love to test regarding material flows and overhead allocation?"
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. Examiners love testing EMA calculations and stakeholder analysis together in Section Two."
+        "text": "Mass balance! What comes in must go out. Input-output analysis reconciles material inflows with product outputs and waste. Combined with ABC and lifecycle costing, it traces environmental overheads directly to the offending products. Lifecycle costing evaluates costs from cradle to grave, capturing R&D, manufacturing, and decommissioning phases to ensure all environmental burdens are fully accounted for. Students must calculate waste output percentages and trace overheads accurately to score well in computational questions."
       },
       {
         "speaker": "Dan",
-        "text": "Perfect. Here is your fast exam takeaway: Always link stakeholder power using Mendelow, classify environmental costs accurately, and integrate the six capitals into sustainable strategic performance measures."
+        "text": "We have covered stakeholders, Mendelow, TBL, SDGs, Integrated Reporting, and EMA techniques. Ready to crush Section A and B APM exam questions on sustainability and strategic performance management?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You bet Dan! Remember, never treat sustainability as a tick-box exercise. Always link ESG factors to value creation, risk mitigation, and strategic success. Now go ace that exam by demonstrating robust technical knowledge combined with commercial acumen and professional skepticism! Practice past paper questions under timed conditions to ensure you can apply these advanced frameworks seamlessly to complex case study scenarios."
       }
     ],
     "cues": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your top ACCA APM revision podcast. Let is dive straight into Chapter Four on Environmental, Social, and Governance factors. Denitta, companies usually focus on maximizing shareholder wealth. Why should we care about anyone else?",
+        "text": "Dan here! We always talk about maximising shareholder wealth in APM. But how do we handle all those other stakeholders who can wreck our strategy if we ignore them? Corporate social responsibility requires us to be sensitive to everyone affected by our business operations.",
         "startFraction": 0.0,
-        "endFraction": 0.07982
+        "endFraction": 0.03969
       },
       {
         "speaker": "Denitta",
-        "text": "Because ignoring stakeholders is career suicide in APM. A stakeholder is anyone with an interest or power to influence strategy. We use Mendelow is matrix to map them by power and interest, splitting them into four quadrants: minimal effort, keep informed, keep satisfied, and key players. You must prioritize those key players.",
-        "startFraction": 0.07982,
-        "endFraction": 0.1924
+        "text": "Spot on Dan! Stakeholders are anyone with an interest or expectation. We use Mendelow's Matrix mapping Power against Interest. Key players get active partnership, while keep-satisfied folks need careful reassurance so they don't block our strategic moves. Ignoring these groups can lead to severe reputational damage, customer boycotts, or damaging activist campaigns that destroy long-term corporate value and threaten the firm's survival.",
+        "startFraction": 0.03969,
+        "endFraction": 0.11087
       },
       {
         "speaker": "Dan",
-        "text": "Got it. Map power and interest, then prioritize. And that brings us to CSR, corporate social responsibility, meaning companies must be sensitive to all stakeholders, not just shareholders. But how does that connect to ESG?",
-        "startFraction": 0.1924,
-        "endFraction": 0.26829
+        "text": "What happens when key players want high dividends while environmental activists demand heavy green spending? Deadlock is guaranteed in exam scenarios! How do we navigate these competing pressures without destroying organizational harmony or alienating powerful institutional investors?",
+        "startFraction": 0.11087,
+        "endFraction": 0.16282
       },
       {
         "speaker": "Denitta",
-        "text": "ESG covers environmental, social, and governance factors. It is closely tied to sustainability and the triple bottom line, the three Ps: Planet, People, and Profit. It is about economic prosperity, environmental quality, and social justice.",
-        "startFraction": 0.26829,
-        "endFraction": 0.35319
+        "text": "That is where conflict resolution kicks in Dan. We use negotiation for satisficing compromises, side payments, sequential attention, or senior management exercising power to break deadlocks. Then we align our mission, CSFs, and operational KPIs accordingly. Management must prioritize stakeholders carefully, establish clear accountability, and ensure that tactical operational objectives remain fully synchronized with the overarching strategic mission. Examiners frequently penalize students who fail to map conflicting stakeholder demands accurately using Mendelow's matrix.",
+        "startFraction": 0.16282,
+        "endFraction": 0.2481
       },
       {
         "speaker": "Dan",
-        "text": "And management accountants are right at the heart of this. How do we embed sustainability into performance management?",
-        "startFraction": 0.35319,
-        "endFraction": 0.3866
+        "text": "So sustainability is not just planting trees for PR. It is the Triple Bottom Line of Planet, People, and Profit, backed by 17 UN Sustainable Development Goals! How do these definitions actually shape everyday corporate strategy and operational decision making?",
+        "startFraction": 0.24898,
+        "endFraction": 0.29079
       },
       {
         "speaker": "Denitta",
-        "text": "You link it right from the mission statement down to strategic objectives, critical success factors, and key performance indicators. Good sustainability KPIs must actually measure impact, align with the mission, and provide a balanced picture over time.",
-        "startFraction": 0.3866,
-        "endFraction": 0.46418
+        "text": "Exactly! Organisations cannot tackle all 169 targets at once. They must prioritise goals aligned with their core mission where they can make a genuine contribution, backed by rigorous data collection and performance monitoring. Sustainable development means meeting present needs without compromising future generations, balancing economic prosperity, environmental quality, and social justice across all operational layers of the global business. Companies must establish measurable metrics to prove they are achieving these targets rather than engaging in empty greenwashing.",
+        "startFraction": 0.29079,
+        "endFraction": 0.38764
       },
       {
         "speaker": "Dan",
-        "text": "Speaking of reporting, what is the latest framework we need to know for the exam?",
-        "startFraction": 0.46418,
-        "endFraction": 0.48804
+        "text": "Some board members argue that ESG distracts from shareholder wealth maximisation and inflates operating costs. How do we counter that in section D exam answers when candidates face skeptical management arguments and tight budget constraints?",
+        "startFraction": 0.38764,
+        "endFraction": 0.44072
       },
       {
         "speaker": "Denitta",
-        "text": "Watch out for Integrated Reporting, or IR, which connects strategy and performance with the preservation of six capitals: natural, human, social, intellectual, manufactured, and financial. Plus, the UN has seventeen Sustainable Development Goals, and the ISSB is pushing for global ESG reporting standards.",
-        "startFraction": 0.48804,
-        "endFraction": 0.59287
+        "text": "We argue that ESG mitigates catastrophic risk, lowers capital costs, and secures long-term survival. Management accountants act as the voice of conscience, embedding sustainability metrics directly into budgeting, KPIs, and reporting. Furthermore, strong ESG performance attracts higher-calibre human resources, unlocks green government subsidies, fulfills evolving stakeholder demands, and prevents costly regulatory fines or disruptive lawsuits. Integrating ESG into business models is no longer optional for modern corporations.",
+        "startFraction": 0.44072,
+        "endFraction": 0.50976
       },
       {
         "speaker": "Dan",
-        "text": "Now let is talk about Environmental Management Accounting, or EMA. Traditional systems hide environmental costs in overheads. What are the four cost categories we must memorize?",
-        "startFraction": 0.59287,
-        "endFraction": 0.64845
+        "text": "Instead of churning out massive standalone sustainability reports nobody reads, companies now use Integrated Reporting. How do the six capitals fit into this framework and how do they connect with traditional financial reporting standards?",
+        "startFraction": 0.51064,
+        "endFraction": 0.54488
       },
       {
         "speaker": "Denitta",
-        "text": "Conventional costs like energy, contingent costs like site decommissioning, relationship costs like reporting, and reputational costs for failing to address environmental risks. Managers often ignore hidden and contingent costs because of short term focus.",
-        "startFraction": 0.64845,
-        "endFraction": 0.72931
+        "text": "Integrated Reporting connects past performance with future strategy across six capitals. Natural, human, and social capitals drive long-term financial and manufactured success, balancing quantitative and qualitative data in one concise report. Management accountants must ensure information links past actions with future outlooks, considers regulatory impacts, assesses risk and opportunity, and correctly allocates resources across all capital types. This holistic view reassures investors that long-term value creation is sustainable and well-managed.",
+        "startFraction": 0.54488,
+        "endFraction": 0.6401
       },
       {
         "speaker": "Dan",
-        "text": "How do we fix that with EMA techniques?",
-        "startFraction": 0.72931,
-        "endFraction": 0.74279
+        "text": "Traditional accounting buries environmental costs inside general overhead pools. That is a massive exam pitfall! How does EMA fix this distortion and help managers identify hidden waste?",
+        "startFraction": 0.6401,
+        "endFraction": 0.6711
       },
       {
         "speaker": "Denitta",
-        "text": "We use Activity Based Costing to trace environment driven costs to products, Lifecycle Costing to capture whole life costs and revenues, Input Output Analysis where material inflows must equal outflows, and Flow Cost Accounting to track material flows and losses through production stages.",
-        "startFraction": 0.74279,
-        "endFraction": 0.83321
+        "text": "EMA categorises costs into conventional, contingent, relationship, and reputational buckets. By tracking these properly, managers stop cross-subsidising dirty products and realise the true cost of waste and emissions. Environmental management accounting specifically focuses on the information needs of managers, helping them control and reduce environmental impacts while simultaneously improving financial and economic performance. Uncovering these hidden environmental costs is crucial for accurate product pricing and strategic profitability analysis.",
+        "startFraction": 0.6711,
+        "endFraction": 0.76277
       },
       {
         "speaker": "Dan",
-        "text": "We can even map environmental costs to quality failures. Prevention, appraisal, internal failure, and external failure costs all apply to the environment just like traditional quality management.",
-        "startFraction": 0.83321,
-        "endFraction": 0.89386
+        "text": "We need to master EMA techniques like Activity-Based Costing, Lifecycle Costing, and Input-Output Analysis. What is the core rule examiners love to test regarding material flows and overhead allocation?",
+        "startFraction": 0.76365,
+        "endFraction": 0.79889
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. Examiners love testing EMA calculations and stakeholder analysis together in Section Two.",
-        "startFraction": 0.89386,
-        "endFraction": 0.93263
+        "text": "Mass balance! What comes in must go out. Input-output analysis reconciles material inflows with product outputs and waste. Combined with ABC and lifecycle costing, it traces environmental overheads directly to the offending products. Lifecycle costing evaluates costs from cradle to grave, capturing R&D, manufacturing, and decommissioning phases to ensure all environmental burdens are fully accounted for. Students must calculate waste output percentages and trace overheads accurately to score well in computational questions.",
+        "startFraction": 0.79889,
+        "endFraction": 0.89071
       },
       {
         "speaker": "Dan",
-        "text": "Perfect. Here is your fast exam takeaway: Always link stakeholder power using Mendelow, classify environmental costs accurately, and integrate the six capitals into sustainable strategic performance measures.",
-        "startFraction": 0.93263,
+        "text": "We have covered stakeholders, Mendelow, TBL, SDGs, Integrated Reporting, and EMA techniques. Ready to crush Section A and B APM exam questions on sustainability and strategic performance management?",
+        "startFraction": 0.89071,
+        "endFraction": 0.92352
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You bet Dan! Remember, never treat sustainability as a tick-box exercise. Always link ESG factors to value creation, risk mitigation, and strategic success. Now go ace that exam by demonstrating robust technical knowledge combined with commercial acumen and professional skepticism! Practice past paper questions under timed conditions to ensure you can apply these advanced frameworks seamlessly to complex case study scenarios.",
+        "startFraction": 0.92352,
         "endFraction": 1.0
       }
     ],
-    "podcastWords": 450,
+    "podcastWords": 824,
     "audioUrl": "./hub/audio/chapters/ch04.mp3",
-    "durationSec": 183,
-    "audioSizeBytes": 1465772
+    "durationSec": 398,
+    "audioSizeBytes": 3978044,
+    "videoUrl": "./hub/video/chapters/ch04.mp4",
+    "videoSizeBytes": 18396154,
+    "ttsEngine": "gemini-3.8-flash-tts"
   },
   {
     "chapter": 5,
