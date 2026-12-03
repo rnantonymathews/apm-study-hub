@@ -5610,7 +5610,109 @@
         "Full Ratio & Valuation Toolkit (ROCE Pyramid, ROE, EPS/P/E/TSR/Dividend Cover, Working Capital Days, Operational vs Financial Gearing, NPV/IRR/MIRR)",
         "Divisional Math Vault (ROI, RI, EVA®, NOPAT, WACC, Kd(1-t), MVA, Min/Max Transfer Price Bounds)"
       ],
-      "formulasRefs": [],
+      "formulasRefs": [
+        "Expected Value (EV)",
+        "Mean",
+        "Variance",
+        "Standard deviation",
+        "Sensitivity analysis",
+        "Environmental cost percentage",
+        "Total environmental costs",
+        "Material loss",
+        "Material loss percentage",
+        "Material cost of loss",
+        "ABC cost driver rate",
+        "ABC cost allocated",
+        "Life-cycle cost",
+        "Flexible budget",
+        "High-low variable cost per unit",
+        "High-low fixed cost",
+        "Regression equation",
+        "Regression slope (b)",
+        "Regression intercept (a)",
+        "Learning curve",
+        "Total time",
+        "Sales price variance",
+        "Sales volume profit variance",
+        "Material price variance",
+        "Material usage variance",
+        "Labour rate variance",
+        "Labour efficiency variance",
+        "Labour idle time variance",
+        "Variable overhead expenditure variance",
+        "Variable overhead efficiency variance",
+        "Fixed overhead expenditure variance",
+        "Fixed overhead volume variance",
+        "Material mix variance",
+        "Material yield variance",
+        "Sales mix variance",
+        "Sales quantity variance",
+        "Planning variance",
+        "Operational variance",
+        "Correlation coefficient (r)",
+        "Coefficient of determination (r²)",
+        "Regression equation",
+        "Expected value",
+        "Standard deviation",
+        "Net Promoter Score (NPS)",
+        "Gross profit margin",
+        "Operating profit margin",
+        "ROCE",
+        "Capital employed",
+        "ROE",
+        "Asset turnover",
+        "EPS",
+        "TSR",
+        "DPS",
+        "Dividend yield",
+        "Dividend cover",
+        "P/E ratio",
+        "Earnings yield",
+        "EBITDA",
+        "NPV",
+        "Present value",
+        "Discount factor",
+        "Excel NPV",
+        "Sensitivity analysis",
+        "Current ratio",
+        "Quick ratio / Acid test",
+        "Inventory holding period",
+        "Raw material holding period",
+        "WIP period",
+        "Finished goods holding period",
+        "Receivables collection period",
+        "Payables payment period",
+        "Financial gearing: debt/equity",
+        "Financial gearing: debt/capital",
+        "Operational gearing",
+        "Interest cover",
+        "ROI",
+        "Residual income (RI)",
+        "EVA",
+        "NOPAT",
+        "WACC",
+        "Post-tax cost of debt",
+        "NPV",
+        "MVA",
+        "Net Promoter Score",
+        "Productivity",
+        "Rejection rate",
+        "Absenteeism rate",
+        "Customer retention",
+        "Total cost of quality",
+        "Quality cost percentage",
+        "Target cost",
+        "Cost gap",
+        "Profit margin",
+        "Target cost at margin",
+        "High-low variable overhead rate",
+        "Fixed overhead",
+        "Overhead absorption rate",
+        "Material allowance for wastage",
+        "Labour allowance for idle time",
+        "Cost per unit",
+        "Six Sigma benchmark"
+      ],
       "questionTypes": [
         "Spot subtle calculation exam traps instantly (Wastage 100/(100-w) gross-up, Opening Capital Employed in EVA®, Operational Gearing = Contribution/PBIT, Excel =NPV() Period 0)",
         "Bridge numbers straight to marks: NEVER dump an un-interpreted ratio — tie every variance or metric back to scenario cause & strategic effect"
@@ -5621,13 +5723,520 @@
         "cbe-q32",
         "cbe-q40"
       ],
-      "audioUrl": "",
-      "audioSizeBytes": 0,
-      "durationSec": 600,
-      "wordCount": 0,
-      "ttsEngine": "",
-      "acts": [],
-      "cues": []
+      "audioUrl": "./hub/audio/finale/ep11.mp3",
+      "audioSizeBytes": 7425548,
+      "durationSec": 619,
+      "wordCount": 1544,
+      "ttsEngine": "gemini-3.1-flash-tts-preview",
+      "acts": [
+        {
+          "act": 1,
+          "actLabel": "Act 1",
+          "setName": "Study HQ - Midnight Quantitative Blitz",
+          "layout": "cold_open",
+          "sfxCue": "pop",
+          "spec": {
+            "setting": "Study HQ at 3 AM with coffee mugs, flashing red countdown clocks, and a massive steel vault door marked 'BABI'S FORMULA VAULT'.",
+            "hookHeadline": "THE 123-FORMULA & VARIANCE VAULT",
+            "subLine": "Complete Quantitative Blitz · All 101 Formulas, All 17 Variances & All 5 Cost-Sheet Rules in One Sitcom",
+            "starring": [
+              "Dan's trembling coffee cup",
+              "Denitta's red trap siren",
+              "101 greasy formula cards",
+              "The APM Examiner's shadow"
+            ]
+          },
+          "startSec": 0.0,
+          "endSec": 84.94
+        },
+        {
+          "act": 2,
+          "actLabel": "Act 2",
+          "setName": "Study HQ - Master Curriculum Whiteboard",
+          "layout": "title_card",
+          "sfxCue": "title_sting",
+          "spec": {
+            "bannerTitle": "CHAPTER SUMMARIES & SYLLABUS ARCHITECTURE"
+          },
+          "startSec": 84.94,
+          "endSec": 172.901
+        },
+        {
+          "act": 3,
+          "actLabel": "Act 3",
+          "setName": "Study HQ - Flagship Models Atlas",
+          "layout": "models_atlas",
+          "sfxCue": "swoosh",
+          "spec": {
+            "bannerTitle": "CORE FLAGSHIP MODELS ATLAS",
+            "cards": [
+              {
+                "title": "Risk Math Suite",
+                "detail": "EV = Σpx, Variance = Σ[p(x-EV)²], SD = √Var, Sensitivity = (NPV ÷ PV of Var) × 100.",
+                "trap": "Ignoring subjective probabilities and treating EV as a guaranteed one-off outcome.",
+                "theme": "blue"
+              },
+              {
+                "title": "EMA Math Suite",
+                "detail": "Total Environmental Cost = Conventional + Hidden + Contingent + Reputational (CHCR).",
+                "trap": "Omitting future remediation and brand damage liabilities from project appraisal.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Learning Curve Suite",
+                "detail": "y = axᵇ where b = log(r) ÷ log(2). Total cumulative time = y × x.",
+                "trap": "Multiplying cumulative average time directly for incremental batches instead of subtracting.",
+                "theme": "amber"
+              },
+              {
+                "title": "Balanced Scorecard & Building Block",
+                "detail": "Financial, Customer, Internal Business, Learning & Growth; Standards, Rewards, Commitment.",
+                "trap": "Treating non-financial KPIs as isolated metrics rather than linked strategic drivers.",
+                "theme": "indigo"
+              }
+            ]
+          },
+          "startSec": 172.901,
+          "endSec": 254.864
+        },
+        {
+          "act": 4,
+          "actLabel": "Act 4",
+          "setName": "Study HQ - Micro Spotlight Arena",
+          "layout": "micro_spotlight",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "DON'T FORGET THE LITTLE MODELS!",
+            "cards": [
+              {
+                "title": "Input-Output Analysis",
+                "detail": "Material Loss = Input − Output. Measures physical waste mass balance before costing.",
+                "trap": "Using output instead of input as the denominator for material loss percentage.",
+                "theme": "rose"
+              },
+              {
+                "title": "Flow Cost Accounting",
+                "detail": "Traces material, system (labor/machine), and delivery disposal costs across production flows.",
+                "trap": "Focusing only on raw material purchase price while ignoring system processing costs of waste.",
+                "theme": "amber"
+              },
+              {
+                "title": "5 Ss Lean MIS",
+                "detail": "Sort, Set in order, Shine, Standardize, Sustain. Evaluates information system lean efficiency.",
+                "trap": "Listing Japanese terms without evaluating whether management reports add genuine decision value.",
+                "theme": "blue"
+              },
+              {
+                "title": "Six Sigma DMAIC",
+                "detail": "Define, Measure, Analyze, Improve, Control. Targets 3.4 defects per million opportunities.",
+                "trap": "Treating Six Sigma as a pure manufacturing tool rather than a cross-functional quality framework.",
+                "theme": "emerald"
+              }
+            ]
+          },
+          "startSec": 254.864,
+          "endSec": 326.65
+        },
+        {
+          "act": 5,
+          "actLabel": "Act 5",
+          "setName": "Study HQ - Formula & Variance Lab",
+          "layout": "formula_lab",
+          "sfxCue": "ding",
+          "spec": {
+            "bannerTitle": "THE 17-VARIANCE ARCHITECTURE & GROSS-UP TRAPS",
+            "formulas": [
+              {
+                "name": "Full 17-Variance Suite",
+                "equation": "Sales (Price/Vol/Mix/Yield), Material (Price/Usage/Mix/Yield), Labour (Rate/Eff/Idle), VOH/FOH (Exp/Vol), Planning & Operational",
+                "takeaway": "Always isolate operational variances from management planning revisions.",
+                "theme": "blue"
+              },
+              {
+                "name": "Wastage Gross-Up Trap",
+                "equation": "Required Input = Net Good Output ÷ (1 − waste proportion)",
+                "takeaway": "Never multiply net output by (1 + waste %). Divide by (1 − waste %)!",
+                "theme": "rose"
+              },
+              {
+                "name": "Labour Idle Time Gross-Up",
+                "equation": "Paid Hours = Productive Hours Required ÷ (1 − idle time proportion)",
+                "takeaway": "Idle time is always valued at standard rate and yields an adverse variance.",
+                "theme": "amber"
+              },
+              {
+                "name": "EVA® Core Formula",
+                "equation": "NOPAT − (WACC × Opening Capital Employed with adjustments)",
+                "takeaway": "Add back non-capitalised R&D and provisions to opening capital employed.",
+                "theme": "indigo"
+              }
+            ]
+          },
+          "startSec": 327.0,
+          "endSec": 414.92
+        },
+        {
+          "act": 6,
+          "actLabel": "Act 6",
+          "setName": "Study HQ - Head-to-Head Debate Arena",
+          "layout": "compare_split",
+          "sfxCue": "rimshot",
+          "spec": {
+            "bannerTitle": "EXAMINER MISCONCEPTIONS VS APM REALITY",
+            "leftTitle": "MYTHS DAN BELIEVES",
+            "leftItems": [
+              "Favourable variances always mean good management",
+              "ROI is superior to RI for divisional growth",
+              "High operational gearing is always dangerous",
+              "Static budgets provide great cost control"
+            ],
+            "rightTitle": "APM EXAMINER REALITY",
+            "rightItems": [
+              "Cheap material buying causes adverse usage scrap",
+              "RI encourages goal congruence better than ROI",
+              "Gearing magnifies both profits and downside risk",
+              "Flexible budgets isolate true operational efficiency"
+            ]
+          },
+          "startSec": 414.92,
+          "endSec": 493.732
+        },
+        {
+          "act": 7,
+          "actLabel": "Act 7",
+          "setName": "Study HQ - Exam Question Clinic",
+          "layout": "exam_sketch",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "THE EXAM QUESTION CLINIC",
+            "scenario": "Section A & B exam requirements demanding quantitative calculations followed by strategic multi-paragraph evaluations.",
+            "archetypes": [
+              {
+                "verb": "Calculate",
+                "blueprint": "Show clear working for variances, LCC, EVA, or NPV. Never hard-code final numbers without intermediate step totals."
+              },
+              {
+                "verb": "Evaluate",
+                "blueprint": "Critique quantitative limitations (e.g. ignoring risk, short-term focus) and weigh against qualitative strategic factors."
+              },
+              {
+                "verb": "Recommend",
+                "blueprint": "Provide justified, commercially sound advice linking operational metrics back to shareholder wealth and ESG targets."
+              }
+            ]
+          },
+          "startSec": 493.732,
+          "endSec": 560.82
+        },
+        {
+          "act": 8,
+          "actLabel": "Act 8",
+          "setName": "Study HQ - Sunrise Cliffhanger Tag",
+          "layout": "cliffhanger_tag",
+          "sfxCue": "celebrate",
+          "spec": {
+            "bannerTitle": "GOLDEN EXAM RULES & THE FINALE VISTA",
+            "cliffhanger": "With the 123 formulas mastered and Babi's vault secured, Dan steps out into the sunrise—ready to conquer the APM exam hall!",
+            "rules": [
+              "1. NEVER dump a calculation without explaining its operational cause and strategic effect.",
+              "2. ALWAYS watch out for wastage gross-up denominators (1 − w) and opening capital adjustments.",
+              "3. INTEGRATE financial rigor with ESG, quality costs, and stakeholder risk appetite."
+            ]
+          },
+          "startSec": 560.82,
+          "endSec": 618.709
+        }
+      ],
+      "cues": [
+        {
+          "turn": 1,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "pop",
+          "text": "Code red! The APM exam is hours away, and my brain is leaking numbers! I just tried to calculate a standard material usage variance while subtracting inventory holding costs, and my calculator started smoking! Denitta, look at this steel vault! Babi locked away one hundred and one formulas, seventeen variances, and five cost-sheet gross-up rules! If I don't master every single quantitative trap right now, the examiner is going to wipe the floor with my professional marks!",
+          "startSec": 0.0,
+          "endSec": 30.635,
+          "startFraction": 0.0,
+          "endFraction": 0.04952
+        },
+        {
+          "turn": 2,
+          "act": 1,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Put down the lukewarm espresso, Dan, and take a deep breath. Panic is not an examinable variable in ACCA Advanced Performance Management! You are looking at the ultimate Quantitative Blitz. The APM exam does not test your ability to blindly memorize formulas like a robot; it tests your razor-sharp ability to calculate figures accurately, spot hidden examiner traps, and instantly bridge those numbers to strategic business decisions. Step away from the vault door and let a professional show you how to crack it wide open.",
+          "startSec": 30.635,
+          "endSec": 62.165,
+          "startFraction": 0.04952,
+          "endFraction": 0.10048
+        },
+        {
+          "turn": 3,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Show me then, Denitta! But please start with the dangerous ones-the ones that look simple in Section A and turn into a bloodbath of negative marks. If you can save me from the wastage gross-up trap and the EVA capital employed adjustments before dawn, I will name my firstborn child after your spreadsheet macro!",
+          "startSec": 62.165,
+          "endSec": 84.94,
+          "startFraction": 0.10048,
+          "endFraction": 0.13729
+        },
+        {
+          "turn": 4,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "title_sting",
+          "text": "Let us map out our battlefield across Chapters three, four, five, seven, ten, eleven, thirteen, and fourteen. Chapter three covers risk and uncertainty, evaluating expected values and standard deviations against stakeholder risk appetite. Chapter four tackles Environmental, Social, and Governance factors using EMA and life-cycle costing. Chapter five masters budgeting methods, high-low analysis, regression equations, learning curves, and the complete seventeen-variance architecture. Chapter seven explores IT, data silos, and big data risks.",
+          "startSec": 84.94,
+          "endSec": 112.431,
+          "startFraction": 0.13729,
+          "endFraction": 0.18172
+        },
+        {
+          "turn": 5,
+          "act": 2,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "And don't forget the rest of the syllabus marathon! Chapters ten and eleven cover financial performance measures, ROCE pyramids, TSR, EPS, residual income, EVA, and transfer pricing bounds. Chapter thirteen dives into non-financial performance indicators, Kaplan and Norton's Balanced Scorecard, and Fitzgerald and Moon's Building Block model. Chapter fourteen rounds it all up with quality costs, Kaizen costing, target costing, Just-in-Time, and Six Sigma DMAIC. That is a mountain of technical ground to cover in one night!",
+          "startSec": 112.781,
+          "endSec": 144.631,
+          "startFraction": 0.18229,
+          "endFraction": 0.23377
+        },
+        {
+          "turn": 6,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "It is a mountain, Dan, but we are going to conquer it with surgical precision. ACCA APM expects you to connect quantitative analysis directly to strategic intent. When a scenario presents financial ratios or variance reports, you never just state the numbers. You explain the operational cause, evaluate the strategic impact, and recommend actionable solutions. Now, let us dive straight into the core flagship models of the syllabus.",
+          "startSec": 144.631,
+          "endSec": 172.901,
+          "startFraction": 0.23377,
+          "endFraction": 0.27946
+        },
+        {
+          "turn": 7,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "swoosh",
+          "text": "Look at that Risk Math Suite! Every time I see standard deviation and sensitivity analysis together in an exam exhibit, my eyes cross. If Project A has a higher expected value but a massive standard deviation, does the risk-neutral board automatically reject it? And what on earth is the examiner testing when they ask for sensitivity percentage?",
+          "startSec": 172.901,
+          "endSec": 194.526,
+          "startFraction": 0.27946,
+          "endFraction": 0.31441
+        },
+        {
+          "turn": 8,
+          "act": 3,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "A risk-neutral board focuses purely on maximizing Expected Value, Dan! But real-world stakeholders like lenders and undiversified managers are risk-averse; they care deeply about standard deviation and downside volatility. As for sensitivity percentage, remember our golden formula: current NPV divided by the present value of cash flows relating to that specific variable, multiplied by one hundred. A lower percentage means the project is razor-thin and highly sensitive to adverse shifts!",
+          "startSec": 194.526,
+          "endSec": 225.149,
+          "startFraction": 0.31441,
+          "endFraction": 0.36391
+        },
+        {
+          "turn": 9,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Got it! Buffer divided by driver, multiplied by one hundred. And for the learning curve equation y = ax, b is log of the learning rate divided by log two. If an eighty percent learning rate applies, doubling output reduces cumulative average time to eighty percent. To find the exact labour time for unit sixteen alone, I must take total time for sixteen units and subtract total time for fifteen units. Never multiply y directly for a single batch!",
+          "startSec": 225.499,
+          "endSec": 254.864,
+          "startFraction": 0.36447,
+          "endFraction": 0.41193
+        },
+        {
+          "turn": 10,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "trap_buzzer",
+          "text": "Trap siren active, Dan! Many candidates breeze past the micro-models in Chapters four, seven, and fourteen, assuming only big financial models appear. Then Section B drops an Input-Output mass balance question or a Flow Cost Accounting scenario on toxic waste! Remember, material loss percentage uses material INPUT as its denominator, not output. If you divide by output, your yield efficiency calculation is completely flawed.",
+          "startSec": 254.864,
+          "endSec": 281.619,
+          "startFraction": 0.41193,
+          "endFraction": 0.45518
+        },
+        {
+          "turn": 11,
+          "act": 4,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "And Flow Cost Accounting reminds us that waste isn't just about the cost of the raw material thrown away. You have to add system costs-the labour, machine depreciation, and energy consumed processing that wasted material-plus disposal and environmental fees! It is like paying for a gourmet meal, throwing half of it in the bin, and still paying full chef wages for the privilege of cooking it.",
+          "startSec": 281.619,
+          "endSec": 308.284,
+          "startFraction": 0.45518,
+          "endFraction": 0.49828
+        },
+        {
+          "turn": 12,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "Brilliant analogy, Dan! Exactly right. And when evaluating management information systems under the 5 Ss or reviewing Six Sigma's DMAIC methodology, always link your critique back to whether the data reduces process variation and delivers decision-useful information. Now, prepare your whiteboard markers because Act 5 is the Formula Lab.",
+          "startSec": 308.284,
+          "endSec": 326.65,
+          "startFraction": 0.49828,
+          "endFraction": 0.52796
+        },
+        {
+          "turn": 13,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "ding",
+          "text": "Welcome to the Formula Lab, Dan. Here live the seventeen variances and our two infamous gross-up traps. First, the wastage trap: if a client needs one thousand units of net good output and the production process suffers ten percent scrap wastage, what is the required raw material input? Candidates panic and multiply by one point one. Wrong! You must divide net output by one minus zero point one, giving one thousand one hundred units!",
+          "startSec": 327.0,
+          "endSec": 356.405,
+          "startFraction": 0.52853,
+          "endFraction": 0.57605
+        },
+        {
+          "turn": 14,
+          "act": 5,
+          "speaker": "Denitta",
+          "pose": "panic",
+          "sfx": "",
+          "text": "That division trick has haunted my nightmares! One thousand divided by zero point nine gives eleven hundred and eleven units because some waste is generated on the wasted units themselves! And what about labour idle time? If workers need eight hundred productive hours and ten percent is paid idle time, we divide eight hundred by zero point nine to find total paid hours. Idle hours are eighty, valued at standard wage rate as an automatic adverse variance.",
+          "startSec": 356.405,
+          "endSec": 388.51,
+          "startFraction": 0.57605,
+          "endFraction": 0.62795
+        },
+        {
+          "turn": 15,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Flawless execution, Dan! You have mastered the gross-up rules. Now look at EVA-Economic Value Added. To calculate true economic profit, take Net Operating Profit After Tax and subtract WACC multiplied by opening capital employed. Remember your capital adjustments: capitalize R&D, add back cumulative amortization, and treat general provisions as equity reserves. If you miss those capital adjustments, your EVA figure is completely useless for strategic divisional appraisal.",
+          "startSec": 388.51,
+          "endSec": 414.92,
+          "startFraction": 0.62795,
+          "endFraction": 0.67063
+        },
+        {
+          "turn": 16,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "rimshot",
+          "text": "It is time for our head-to-head showdown against examiner misconceptions! Dan walks in believing that a favourable material price variance always signals brilliant procurement management. Smash that buzzer! In APM reality, buying cheap substandard raw material generates a sparkling favourable price variance while triggering a catastrophic adverse usage and scrap variance in production!",
+          "startSec": 414.92,
+          "endSec": 437.802,
+          "startFraction": 0.67063,
+          "endFraction": 0.70762
+        },
+        {
+          "turn": 17,
+          "act": 6,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Ouch! The classic cheap-material trap. And what about ROI versus Residual Income? I used to think Return on Investment was the gold standard for comparing divisions of different sizes. But Denitta hammered into my skull that ROI causes dysfunctional behavior: a high-ROI division will reject a new project yielding fifteen percent if its current ROI is twenty percent, even though the company's cost of capital is ten percent!",
+          "startSec": 438.152,
+          "endSec": 466.482,
+          "startFraction": 0.70818,
+          "endFraction": 0.75397
+        },
+        {
+          "turn": 18,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "Spot on! Residual Income solves that dysfunction because any project earning a return above the cost of capital increases total residual income, encouraging true goal congruence. Furthermore, operational gearing-measured as contribution divided by PBIT-magnifies volatility. High fixed costs are fantastic when demand booms, but they create lethal losses during a downturn. Never evaluate financial metrics in a vacuum!",
+          "startSec": 466.482,
+          "endSec": 493.732,
+          "startFraction": 0.75397,
+          "endFraction": 0.79802
+        },
+        {
+          "turn": 19,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "trap_buzzer",
+          "text": "Let us look at a Section A exam scenario! The requirement says: 'Calculate the revised planning and operational variances for Arkaig Manufacturing, evaluate the limitations of traditional budgeting, and recommend whether process automation should proceed.' My fingers are shaking over the CBE keyboard. How do I structure a fifty-mark answer without running out of time or missing technical marks?",
+          "startSec": 493.732,
+          "endSec": 518.612,
+          "startFraction": 0.79802,
+          "endFraction": 0.83823
+        },
+        {
+          "turn": 20,
+          "act": 7,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Structure is your salvation, Dan. For calculation verbs, lay out your tables clearly with sub-totals for standard, revised, and actual figures so the marker can award method marks even if your arithmetic slips. For evaluate verbs, never just dump numbers-explain the organizational cause from the scenario exhibit. For recommend verbs, give a balanced, decisive business case linking operational efficiency to long-term shareholder value.",
+          "startSec": 518.612,
+          "endSec": 545.695,
+          "startFraction": 0.83823,
+          "endFraction": 0.882
+        },
+        {
+          "turn": 21,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "And when evaluating advanced performance reports like Freuchie or Aviss, I must connect financial metrics like ROCE and TSR with non-financial drivers from the Balanced Scorecard and environmental cost percentages. Numbers provide the evidence, but the narrative explanation earns the professional marks!",
+          "startSec": 546.045,
+          "endSec": 560.82,
+          "startFraction": 0.88257,
+          "endFraction": 0.90645
+        },
+        {
+          "turn": 22,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "celebrate",
+          "text": "Look at that sunrise over Study HQ, Dan! We cracked Babi's steel vault, conquered all one hundred and one formulas, wrestled the seventeen variances to the ground, and mastered every cost-sheet gross-up rule from Chapter three to Chapter fourteen. You are no longer the panicked candidate who started this shift; you are an ACCA APM exam-slaying machine!",
+          "startSec": 560.82,
+          "endSec": 580.05,
+          "startFraction": 0.90645,
+          "endFraction": 0.93753
+        },
+        {
+          "turn": 23,
+          "act": 8,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "I can feel the power coursing through my calculator! My golden rules are locked in: never dump an uninterpreted number, always divide net output by one minus waste to gross up inputs, and tie every variance straight back to operational causes and strategic goals. Thank you, Denitta. I am walking into that exam hall ready to take down Section A and Section B with lethal precision.",
+          "startSec": 580.05,
+          "endSec": 604.125,
+          "startFraction": 0.93753,
+          "endFraction": 0.97644
+        },
+        {
+          "turn": 24,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Go get those professional marks, Dan! And remember, when the exam clock ticks down and the screen flashes green, you own that paper. Now pack up your sticky notes-Episode Twelve awaits, and we are closing out the ultimate stickman sitcom in style!",
+          "startSec": 604.125,
+          "endSec": 618.709,
+          "startFraction": 0.97644,
+          "endFraction": 1.0
+        }
+      ]
     },
     {
       "ep": 12,
