@@ -43,6 +43,7 @@ const MIME_TYPES = {
   '.pdf': 'application/pdf',
   '.mp3': 'audio/mpeg',
   '.wav': 'audio/wav',
+  '.mp4': 'video/mp4',
   '.xlsx': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
   '.md': 'text/markdown; charset=utf-8',
 };
@@ -285,7 +286,7 @@ function serveStaticFile(req, res, urlPath) {
   const contentType = MIME_TYPES[ext] || 'application/octet-stream';
   const range = req.headers.range;
 
-  if (range && (ext === '.pdf' || ext === '.mp3' || ext === '.wav')) {
+  if (range && (ext === '.pdf' || ext === '.mp3' || ext === '.wav' || ext === '.mp4')) {
     const match = /^bytes=(\d*)-(\d*)$/.exec(range);
     if (!match) {
       res.writeHead(416, { 'Content-Range': `bytes */${stat.size}` });

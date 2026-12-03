@@ -240,7 +240,7 @@
           <div class="ap-shell article-podcast-player">
             <div class="ap-topbar">
               <div>
-                <div class="eyebrow" style="margin:0;">Kaplan Pocket Notes · 3-Min Revision Podcast</div>
+                <div id="chPodEyebrow" class="eyebrow" style="margin:0;">Kaplan Pocket Notes · 3-Min Revision Podcast</div>
                 <h2 id="chPodTitle" class="ap-title" style="margin-top:4px;">Chapter Podcast</h2>
               </div>
               <div class="ap-selects">
@@ -255,7 +255,10 @@
               </div>
             </div>
             <p id="chPodStatus" class="ap-status">Tap Play for a 3-minute Kaplan Pocket Notes revision briefing.</p>
-            <div class="ap-controls">
+            <div id="chPodVideoWrap" class="ch-pod-video-wrap hidden">
+              <video id="chPodVideoEl" class="ch-pod-video" controls playsinline preload="metadata"></video>
+            </div>
+            <div id="chPodAudioControls" class="ap-controls">
               <div class="ap-seek-row">
                 <span id="chPodTimeCur" class="ap-time">0:00</span>
                 <input id="chPodSeek" class="ap-seek-range" type="range" min="0" max="1000" value="0" aria-label="Seek chapter podcast" />

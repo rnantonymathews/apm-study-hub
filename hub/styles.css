@@ -4061,6 +4061,24 @@ textarea {
   gap: 12px;
 }
 
+.ch-pod-video-wrap {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  background: #0F172A;
+  box-shadow: var(--shadow-sm);
+}
+
+.ch-pod-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: min(62vh, 520px);
+  background: #0F172A;
+  outline: none;
+}
+
 .ch-pod-turn {
   padding: 14px 16px;
   border-radius: 14px;

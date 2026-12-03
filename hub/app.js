@@ -1117,13 +1117,13 @@ class ApmStudyHubApp {
           ? `<button class="babi-chip" type="button" data-ch-formulas="${ch.chapter}">${chFormulasCount} Formulas</button>`
           : '';
         const podChip = chPod
-          ? `<button class="babi-chip" type="button" data-ch-podcast="${ch.chapter}">🎙 3m Pod</button>`
+          ? `<button class="babi-chip" type="button" data-ch-podcast="${ch.chapter}">${chPod.videoUrl ? '🎬 3m Video' : '🎙 3m Pod'}</button>`
           : '';
         const sourceList = [
           ch.babiPdfUrl ? 'Babi' : null,
           ch.pocketPdfUrl ? 'Pocket' : null,
           'Study Text',
-          chPod ? 'Podcast' : null,
+          chPod ? (chPod.videoUrl ? 'Video' : 'Podcast') : null,
         ]
           .filter(Boolean)
           .join(' · ');
@@ -1923,7 +1923,9 @@ class ApmStudyHubApp {
       document.getElementById('pdfPagesContainer')?.classList.add('hidden');
       document.getElementById('pdfExternalLink')?.classList.add('hidden');
       document.getElementById('chapterPodcastView')?.classList.remove('hidden');
-      document.getElementById('pdfDocMeta').textContent = `Kaplan Pocket Notes · ~${Math.max(1, Math.round((chPod.durationSec || 180) / 60))} min Podcast`;
+      document.getElementById('pdfDocMeta').textContent = chPod.videoUrl
+        ? `Stickman Explainer Video · ~${Math.max(1, Math.round((chPod.durationSec || 180) / 60))} min`
+        : `Kaplan Pocket Notes · ~${Math.max(1, Math.round((chPod.durationSec || 180) / 60))} min Podcast`;
       this._renderChapterPodcast(chPod);
       window.scrollTo({ top: 0, behavior: 'instant' });
       return;
@@ -1946,7 +1948,28 @@ class ApmStudyHubApp {
     document.getElementById('chPodSpeed')?.addEventListener('change', (e) => {
       const rate = parseFloat(e.target.value || '1');
       if (this.chPodAudioEl) this.chPodAudioEl.playbackRate = rate;
+      if (this.chPodVideoEl) this.chPodVideoEl.playbackRate = rate;
     });
+
+    this.chPodVideoEl = document.getElementById('chPodVideoEl');
+    if (this.chPodVideoEl) {
+      this.chPodVideoEl.addEventListener('play', () => {
+        this._stopAudio();
+        this._stopArticleAudio();
+        if (this.chPodAudioEl && !this.chPodAudioEl.paused) this.chPodAudioEl.pause();
+        const rate = parseFloat(document.getElementById('chPodSpeed')?.value || '1');
+        this.chPodVideoEl.playbackRate = rate;
+        this.chPodMode = 'playing';
+      });
+      this.chPodVideoEl.addEventListener('pause', () => {
+        if (this.chPodMode === 'playing' && !this.chPodVideoEl.ended) {
+          this.chPodMode = 'paused';
+        }
+      });
+      this.chPodVideoEl.addEventListener('timeupdate', () => this._syncChPodProgress());
+      this.chPodVideoEl.addEventListener('loadedmetadata', () => this._syncChPodProgress());
+      this.chPodVideoEl.addEventListener('ended', () => this._onChPodEnded());
+    }
 
     const bar = document.getElementById('chPodSeek');
     if (bar) {
@@ -1970,6 +1993,9 @@ class ApmStudyHubApp {
   }
 
   _getChPodDurationSec(chPod) {
+    if (chPod?.videoUrl && this.chPodVideoEl && Number.isFinite(this.chPodVideoEl.duration) && this.chPodVideoEl.duration > 0) {
+      return this.chPodVideoEl.duration;
+    }
     if (this.chPodAudioEl && Number.isFinite(this.chPodAudioEl.duration) && this.chPodAudioEl.duration > 0) {
       return this.chPodAudioEl.duration;
     }
@@ -1981,18 +2007,45 @@ class ApmStudyHubApp {
     this._stopArticleAudio();
     this._stopChapterPodcast();
 
+    const isVideo = Boolean(chPod.videoUrl && this.chPodVideoEl);
+    document.getElementById('chPodEyebrow').textContent = isVideo
+      ? 'Kaplan Pocket Notes · Stickman Video Explainer (Gemini TTS)'
+      : 'Kaplan Pocket Notes · 3-Min Revision Podcast';
     document.getElementById('chPodTitle').textContent = `Ch ${chPod.chapter}: ${chPod.title}`;
     document.getElementById('chPodTimeCur').textContent = '0:00';
     document.getElementById('chPodTimeTot').textContent = this._formatMmSs(chPod.durationSec || 180);
     document.getElementById('chPodSeek').value = '0';
-    document.getElementById('chPodStatus').textContent = chPod.audioUrl
-      ? 'Ready — tap Play to listen to Dan & Denitta (3-minute KapPok briefing).'
-      : 'Transcript ready.';
+
+    const videoWrap = document.getElementById('chPodVideoWrap');
+    const audioControls = document.getElementById('chPodAudioControls');
+    if (isVideo) {
+      videoWrap?.classList.remove('hidden');
+      audioControls?.classList.add('hidden');
+      const targetUrl = new URL(chPod.videoUrl, window.location.href).href;
+      if (this.chPodVideoEl.src !== targetUrl) {
+        this.chPodVideoEl.src = chPod.videoUrl;
+        this.chPodVideoEl.load();
+      }
+      document.getElementById('chPodStatus').textContent =
+        'Stickman explainer video with Gemini multi-speaker TTS — press Play or tap any transcript block below to jump.';
+    } else {
+      videoWrap?.classList.add('hidden');
+      audioControls?.classList.remove('hidden');
+      document.getElementById('chPodStatus').textContent = chPod.audioUrl
+        ? 'Ready — tap Play to listen to Dan & Denitta (3-minute KapPok briefing).'
+        : 'Transcript ready.';
+    }
 
     const dl = document.getElementById('chPodDownload');
-    if (chPod.audioUrl) {
+    if (isVideo) {
+      dl.href = chPod.videoUrl;
+      dl.download = `StudyStation-Ch${String(chPod.chapter).padStart(2, '0')}-Stickman.mp4`;
+      dl.textContent = '⬇ MP4';
+      dl.classList.remove('hidden');
+    } else if (chPod.audioUrl) {
       dl.href = chPod.audioUrl;
       dl.download = `StudyStation-Ch${String(chPod.chapter).padStart(2, '0')}-Podcast.mp3`;
+      dl.textContent = '⬇ MP3';
       dl.classList.remove('hidden');
     } else {
       dl.classList.add('hidden');
@@ -2090,6 +2143,12 @@ class ApmStudyHubApp {
   }
 
   _stopChapterPodcast() {
+    if (this.chPodVideoEl) {
+      this.chPodVideoEl.pause();
+      try {
+        this.chPodVideoEl.currentTime = 0;
+      } catch {}
+    }
     if (this.chPodAudioEl) {
       this.chPodAudioEl.pause();
       try {
@@ -2112,15 +2171,19 @@ class ApmStudyHubApp {
     const playBtn = document.getElementById('chPodPlayBtn');
     if (playBtn) playBtn.textContent = '▶';
     const statusEl = document.getElementById('chPodStatus');
-    if (statusEl) statusEl.textContent = 'Chapter briefing complete!';
+    const chPod = this._currentChapterPodcast();
+    if (statusEl) statusEl.textContent = chPod?.videoUrl ? 'Chapter 13 video briefing complete!' : 'Chapter briefing complete!';
   }
 
   _syncChPodProgress() {
     const chPod = this._currentChapterPodcast();
-    if (!chPod || !this.chPodAudioEl) return;
+    if (!chPod) return;
+    const isVideo = Boolean(chPod.videoUrl && this.chPodVideoEl);
+    const mediaEl = isVideo ? this.chPodVideoEl : this.chPodAudioEl;
+    if (!mediaEl) return;
     const dur = this._getChPodDurationSec(chPod);
-    const cur = this.chPodAudioEl.currentTime || 0;
-    if (!this.chPodSeekDragging) {
+    const cur = mediaEl.currentTime || 0;
+    if (!isVideo && !this.chPodSeekDragging) {
       const curEl = document.getElementById('chPodTimeCur');
       const totEl = document.getElementById('chPodTimeTot');
       const bar = document.getElementById('chPodSeek');
@@ -2154,8 +2217,25 @@ class ApmStudyHubApp {
 
   _seekChPodToFraction(frac, autoStart = false) {
     const chPod = this._currentChapterPodcast();
-    if (!chPod || !this.chPodAudioEl) return;
+    if (!chPod) return;
     const f = Math.max(0, Math.min(0.995, frac));
+    if (chPod.videoUrl && this.chPodVideoEl) {
+      const applyVideoSeek = () => {
+        const dur = this._getChPodDurationSec(chPod);
+        this.chPodVideoEl.currentTime = f * dur;
+        this.chPodVideoEl.playbackRate = parseFloat(document.getElementById('chPodSpeed')?.value || '1');
+        this._syncChPodProgress();
+        if (autoStart) this.chPodVideoEl.play().catch(() => {});
+      };
+      if (this.chPodVideoEl.readyState >= 1) {
+        applyVideoSeek();
+      } else {
+        this.chPodVideoEl.addEventListener('loadedmetadata', applyVideoSeek, { once: true });
+        this.chPodVideoEl.load();
+      }
+      return;
+    }
+    if (!this.chPodAudioEl) return;
     const cues = chPod.cues || [];
     let cueIdx = 0;
     for (let i = 0; i < cues.length; i++) {

@@ -2068,91 +2068,94 @@
         "speaker": "Dan",
         "text": "Welcome back to APM revision with Dan and Denitta. Today we are tackling Chapter 13 on Non-Financial Performance Indicators, or NFPIs, straight from the Kaplan Pocket Notes. Denitta, why do we even bother ditching pure financials?",
         "startFraction": 0.0,
-        "endFraction": 0.07844
+        "endFraction": 0.07809
       },
       {
         "speaker": "Denitta",
         "text": "Because financial indicators are completely backward-looking, Dan! They encourage short-termism, allow result manipulation, and miss the big picture. We use FPIs to reveal results of past actions, while NFPIs reflect long-term health and drive future performance.",
-        "startFraction": 0.07844,
-        "endFraction": 0.16237
+        "startFraction": 0.07809,
+        "endFraction": 0.16527
       },
       {
         "speaker": "Dan",
         "text": "True. And NFPIs cover HR management like time to fill a vacancy, training feedback, and employee satisfaction. Plus product quality, customer satisfaction, and brand awareness. But to pull this together, we need proper frameworks. Enter Kaplan and Norton's Balanced Scorecard.",
-        "startFraction": 0.16237,
-        "endFraction": 0.25664
+        "startFraction": 0.16696,
+        "endFraction": 0.2539
       },
       {
         "speaker": "Denitta",
         "text": "Exactly. The Balanced Scorecard looks at four perspectives driven by vision and strategy. Financial, customer, internal business, and innovation and learning. Remember the core questions. Financial is how we look to shareholders, customer is how customers see us, internal is what we must excel at, and innovation asks if we can keep creating value.",
-        "startFraction": 0.25664,
-        "endFraction": 0.37032
+        "startFraction": 0.2539,
+        "endFraction": 0.36171
       },
       {
         "speaker": "Dan",
         "text": "What are the big pros and cons of the Balanced Scorecard for the exam?",
-        "startFraction": 0.37032,
-        "endFraction": 0.39001
+        "startFraction": 0.36341,
+        "endFraction": 0.38205
       },
       {
         "speaker": "Denitta",
         "text": "Pros include mixing financial and non-financial measures, making distortion harder, and covering internal and external matters. But watch out for disadvantages like information overload, conflicting measures, qualitative data processing difficulties, lack of senior management commitment, or missing modern perspectives like ESG.",
-        "startFraction": 0.39001,
-        "endFraction": 0.49472
+        "startFraction": 0.38205,
+        "endFraction": 0.48619
       },
       {
         "speaker": "Dan",
         "text": "And how do we implement it? Make the strategy explicit using strategy mapping, choose aligned measures, define and refine so it becomes company language, and deal with people by aligning rewards. But what if we are in the service sector, Denitta?",
-        "startFraction": 0.49472,
-        "endFraction": 0.57017
+        "startFraction": 0.48788,
+        "endFraction": 0.56795
       },
       {
         "speaker": "Denitta",
         "text": "Then we switch to Fitzgerald and Moon's Building Block model, Dan! It is built on three blocks: Standards, Rewards, and Dimensions. Standards need ownership, achievability, and fairness. Rewards must be clear, tied to controllable factors, and desirable.",
-        "startFraction": 0.57017,
-        "endFraction": 0.6541
+        "startFraction": 0.56795,
+        "endFraction": 0.65107
       },
       {
         "speaker": "Dan",
         "text": "And what are the six dimensions of the Building Block model?",
-        "startFraction": 0.6541,
-        "endFraction": 0.67015
+        "startFraction": 0.65276,
+        "endFraction": 0.66749
       },
       {
         "speaker": "Denitta",
         "text": "They split into downstream results, which are financial performance and competitiveness, and upstream determinants, which are quality of service, flexibility, resource utilisation, and innovation. The model is tailormade for services, though it lacks an explicit link to overarching strategic vision.",
-        "startFraction": 0.67015,
-        "endFraction": 0.76425
+        "startFraction": 0.66749,
+        "endFraction": 0.76347
       },
       {
         "speaker": "Dan",
         "text": "Finally, we have the Performance Pyramid. What does that do?",
-        "startFraction": 0.76425,
-        "endFraction": 0.78411
+        "startFraction": 0.76517,
+        "endFraction": 0.78347
       },
       {
         "speaker": "Denitta",
         "text": "It links objectives and performance measures hierarchically across four levels, from corporate vision down to departments and business operating systems. It ensures daily activities support corporate goals by balancing external effectiveness and internal efficiency.",
-        "startFraction": 0.78411,
-        "endFraction": 0.86374
+        "startFraction": 0.78347,
+        "endFraction": 0.86194
       },
       {
         "speaker": "Dan",
         "text": "The pyramid is process-focused and considers both horizontal and vertical measure interactions, but it is quite complicated and resource-heavy. Denitta, give us the ultimate exam takeaway!",
-        "startFraction": 0.86374,
-        "endFraction": 0.92352
+        "startFraction": 0.86363,
+        "endFraction": 0.92189
       },
       {
         "speaker": "Denitta",
         "text": "Never evaluate performance using financials alone; always integrate NFPIs using structured frameworks like the Balanced Scorecard, Building Block model, or Performance Pyramid while critically assessing data reliability and strategic alignment.",
-        "startFraction": 0.92352,
+        "startFraction": 0.92189,
         "endFraction": 1.0
       }
     ],
     "podcastWords": 450,
     "audioUrl": "./hub/audio/chapters/ch13.mp3",
-    "durationSec": 184,
-    "audioSizeBytes": 1471532
+    "durationSec": 207,
+    "audioSizeBytes": 2482316,
+    "videoUrl": "./hub/video/chapters/ch13.mp4",
+    "videoSizeBytes": 19557478,
+    "ttsEngine": "gemini-3.8-flash-tts"
   },
   {
     "chapter": 14,
