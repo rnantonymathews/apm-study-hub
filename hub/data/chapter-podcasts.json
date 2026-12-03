@@ -720,121 +720,174 @@
     "turns": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your go-to ACCA APM revision podcast. I am Dan, joined by the brilliant Denitta, and today we are tackling Chapter 5 on Budgeting and Control. Denitta, budgets are meant to help planning and control, but are traditional fixed budgets dead in today is turbulent world?"
+        "text": "Budgets are just quantitative plans, right? Why do we spend weeks arguing over them in APM exams? It feels like administrative busywork when markets change so fast and operations demand constant flexibility."
       },
       {
         "speaker": "Denitta",
-        "text": "Pretty much, Dan. Traditional budgeting is often slow, costly, and inward-looking. In APM, we need to look at purpose. Budgets help with planning, responsibility, integration, motivation, and evaluation. But how we set them matters. Top-down budgets avoid slack and speed things up, while bottom-up budgets boost participation and motivation."
+        "text": "They drive planning, coordination, evaluation, and motivation! But top-down versus bottom-up participation changes everything. Top-down prevents slack and speeds things up, while bottom-up builds genuine ownership and motivation. In the exam, always evaluate whether senior management can afford to delegate control without risking severe dysfunctional behaviour from divisional managers. Remember that top-down budgets are imposed by senior leaders to retain strict control, whereas bottom-up processes leverage local expertise to set realistic performance targets."
       },
       {
         "speaker": "Dan",
-        "text": "Got it. And then we have our budgeting methods. Fixed versus flexible budgets, and incremental budgeting, which just tweaks last year is numbers for inflation. It is quick and cheap, but it can lock in old inefficiencies."
+        "text": "Incremental budgeting is super easy because we just take last year and add inflation. Is zero-based budgeting really worth the massive operational headache and paperwork it creates for department heads?"
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. That is why dynamic businesses use Zero-Based Budgeting or ZBB. ZBB builds every cost from scratch through decision packages ranked by cost-benefit analysis. It is brilliant for high discretionary costs or public sector orgs. Then we have rolling budgets, which add a new period as the old one expires, keeping planning continuous."
+        "text": "Incremental carries forward historical waste and inefficiencies! Zero-based budgeting forces managers to justify every single activity from scratch, building decision packages and ranking them through rigorous cost-benefit analysis for discretionary costs. While ZBB requires immense time and effort, it is vital for identifying obsolete operations and reallocating resources efficiently. In fast-moving or public sector organisations, ZBB prevents complacency and ensures resources are allocated to activities that genuinely add strategic value."
       },
       {
         "speaker": "Dan",
-        "text": "And let us not forget Activity-Based Budgeting or ABB, which flows straight from Activity-Based Costing. ABC groups overheads into cost pools and drives them by activity, giving us strategic and operational Activity-Based Management or ABM to cut non-value-adding tasks."
+        "text": "Rolling budgets keep adding a quarter so we always look forward. How does activity-based budgeting connect into all of this cost management framework and modern manufacturing complexity?"
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on, Dan. Moving on to control, variance analysis compares actual results to flexed standards. But APM loves splitting variances into planning and operational. If the original budget was flawed due to external factors, we split out the planning variance so managers are only held accountable for operational variances they actually control."
+        "text": "ABB uses activity-based costing principles! You identify overhead cost pools, determine cost drivers, forecast driver volumes, and build activity-based budgets that control overheads far better than traditional methods. This highlights non-value-adding activities, connects cost with quality in TQM environments, and gives managers accurate operational insights. ABB forces businesses to understand that overheads are driven by complex activities rather than just production volume, making it essential for modern manufacturing."
       },
       {
         "speaker": "Dan",
-        "text": "That is a classic exam trap, isn't it? Blaming managers for bad initial forecasts. But what about when organisations ditch budgets entirely? Enter Beyond Budgeting."
+        "text": "Why is comparing actual results directly to an unflexed original budget such a classic management trap in corporate performance evaluation when volumes shift unexpectedly during the trading period?"
       },
       {
         "speaker": "Denitta",
-        "text": "Beyond Budgeting replaces rigid central plans with empowered teams, rolling forecasts, and relative performance contracts linked to shareholder value and transparency. It makes firms proactive, though setting it up is complex and costly."
+        "text": "Because volume changes! If sales double, your variable costs will naturally surge. A flexible budget recalculates what costs should have been at the actual activity level, preventing unfair performance evaluations. Fixed budgets are only useful when business activity remains completely stable and cost control is straightforward. Flexing budgets separates volume effects from cost control performance, giving managers meaningful variances for corrective action."
       },
       {
         "speaker": "Dan",
-        "text": "Finally, let us touch on forecasting tools from PM that pop up in APM. We use the high-low method for semi-variable costs, regression analysis for linear trends, time series analysis for seasonality, and the learning curve model for labour time reduction as cumulative production doubles."
+        "text": "If the original market forecast was completely wrong due to external shocks, why should operational managers take the blame for bad cost variances that were completely out of their hands?"
       },
       {
         "speaker": "Denitta",
-        "text": "You nailed it, Dan. Remember for the exam, don't just calculate variances or budget numbers; evaluate the strategic suitability of the method for the given scenario."
+        "text": "They shouldn't! APM loves testing planning and operational variances. We split the variance by revising the standard: planning variances capture external forecasting errors, while operational variances isolate true managerial performance. Holding managers accountable for uncontrollable external shifts destroys workplace motivation entirely. By isolating planning variances, senior leadership takes ownership of environmental inaccuracies while holding operational teams strictly accountable for controllable efficiencies."
       },
       {
         "speaker": "Dan",
-        "text": "Brilliant advice as always, Denitta. Join us next time for Chapter 6!"
+        "text": "Traditional budgets take months to prepare, and by the time they are finally finished, they are already completely obsolete in volatile markets where agility is everything!"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on! Traditional budgets encourage gaming, create silo mentalities, and promote short-termism where managers spend cash just to protect next year's allowance. That's why forward-thinking firms are ditching them. Modern businesses operating in turbulent environments need adaptability rather than rigid compliance to outdated plans. Traditional incremental models focus excessively on internal financial metrics while ignoring critical external competitive dynamics."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Beyond Budgeting sounds radical and chaotic. How do you actually run a multi-million-dollar company with zero fixed annual budgets and decentralized decision-making structures?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You replace rigid targets with relative performance contracts! Powered by fast IT systems, empowered teams use rolling forecasts, relative benchmarks, and core values to react dynamically to market shifts without fixed budget constraints. Although setup costs and staff resistance can be challenging, the strategic agility gained is often worth it. BB decentralises decision-making, allowing frontline teams to respond to customers instantly without seeking budgetary approval from distant executives."
+      },
+      {
+        "speaker": "Dan",
+        "text": "That wraps up Chapter 5 on budgeting and control! What is our absolute golden rule for the APM exam when tackling complex budgeting case study questions?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Always match the budgeting method to the business environment! Use ZBB for dynamic discretionary costs, flex budgets for accurate variance control, and separate planning variances so managers are only judged on what they can actually control. Master these principles to handle complex case studies effortlessly. Examiners reward candidates who critically evaluate contextual suitability rather than blindly recommending traditional approaches for turbulent industries."
       }
     ],
     "cues": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your go-to ACCA APM revision podcast. I am Dan, joined by the brilliant Denitta, and today we are tackling Chapter 5 on Budgeting and Control. Denitta, budgets are meant to help planning and control, but are traditional fixed budgets dead in today is turbulent world?",
+        "text": "Budgets are just quantitative plans, right? Why do we spend weeks arguing over them in APM exams? It feels like administrative busywork when markets change so fast and operations demand constant flexibility.",
         "startFraction": 0.0,
-        "endFraction": 0.10089
+        "endFraction": 0.03529
       },
       {
         "speaker": "Denitta",
-        "text": "Pretty much, Dan. Traditional budgeting is often slow, costly, and inward-looking. In APM, we need to look at purpose. Budgets help with planning, responsibility, integration, motivation, and evaluation. But how we set them matters. Top-down budgets avoid slack and speed things up, while bottom-up budgets boost participation and motivation.",
-        "startFraction": 0.10089,
-        "endFraction": 0.23375
+        "text": "They drive planning, coordination, evaluation, and motivation! But top-down versus bottom-up participation changes everything. Top-down prevents slack and speeds things up, while bottom-up builds genuine ownership and motivation. In the exam, always evaluate whether senior management can afford to delegate control without risking severe dysfunctional behaviour from divisional managers. Remember that top-down budgets are imposed by senior leaders to retain strict control, whereas bottom-up processes leverage local expertise to set realistic performance targets.",
+        "startFraction": 0.03529,
+        "endFraction": 0.13497
       },
       {
         "speaker": "Dan",
-        "text": "Got it. And then we have our budgeting methods. Fixed versus flexible budgets, and incremental budgeting, which just tweaks last year is numbers for inflation. It is quick and cheap, but it can lock in old inefficiencies.",
-        "startFraction": 0.23375,
-        "endFraction": 0.31034
+        "text": "Incremental budgeting is super easy because we just take last year and add inflation. Is zero-based budgeting really worth the massive operational headache and paperwork it creates for department heads?",
+        "startFraction": 0.13497,
+        "endFraction": 0.16807
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. That is why dynamic businesses use Zero-Based Budgeting or ZBB. ZBB builds every cost from scratch through decision packages ranked by cost-benefit analysis. It is brilliant for high discretionary costs or public sector orgs. Then we have rolling budgets, which add a new period as the old one expires, keeping planning continuous.",
-        "startFraction": 0.31034,
-        "endFraction": 0.43848
+        "text": "Incremental carries forward historical waste and inefficiencies! Zero-based budgeting forces managers to justify every single activity from scratch, building decision packages and ranking them through rigorous cost-benefit analysis for discretionary costs. While ZBB requires immense time and effort, it is vital for identifying obsolete operations and reallocating resources efficiently. In fast-moving or public sector organisations, ZBB prevents complacency and ensures resources are allocated to activities that genuinely add strategic value.",
+        "startFraction": 0.16807,
+        "endFraction": 0.27606
       },
       {
         "speaker": "Dan",
-        "text": "And let us not forget Activity-Based Budgeting or ABB, which flows straight from Activity-Based Costing. ABC groups overheads into cost pools and drives them by activity, giving us strategic and operational Activity-Based Management or ABM to cut non-value-adding tasks.",
-        "startFraction": 0.43848,
-        "endFraction": 0.54244
+        "text": "Rolling budgets keep adding a quarter so we always look forward. How does activity-based budgeting connect into all of this cost management framework and modern manufacturing complexity?",
+        "startFraction": 0.27702,
+        "endFraction": 0.30884
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on, Dan. Moving on to control, variance analysis compares actual results to flexed standards. But APM loves splitting variances into planning and operational. If the original budget was flawed due to external factors, we split out the planning variance so managers are only held accountable for operational variances they actually control.",
-        "startFraction": 0.54244,
-        "endFraction": 0.66554
+        "text": "ABB uses activity-based costing principles! You identify overhead cost pools, determine cost drivers, forecast driver volumes, and build activity-based budgets that control overheads far better than traditional methods. This highlights non-value-adding activities, connects cost with quality in TQM environments, and gives managers accurate operational insights. ABB forces businesses to understand that overheads are driven by complex activities rather than just production volume, making it essential for modern manufacturing.",
+        "startFraction": 0.30884,
+        "endFraction": 0.40769
       },
       {
         "speaker": "Dan",
-        "text": "That is a classic exam trap, isn't it? Blaming managers for bad initial forecasts. But what about when organisations ditch budgets entirely? Enter Beyond Budgeting.",
-        "startFraction": 0.66554,
-        "endFraction": 0.72488
+        "text": "Why is comparing actual results directly to an unflexed original budget such a classic management trap in corporate performance evaluation when volumes shift unexpectedly during the trading period?",
+        "startFraction": 0.40769,
+        "endFraction": 0.44206
       },
       {
         "speaker": "Denitta",
-        "text": "Beyond Budgeting replaces rigid central plans with empowered teams, rolling forecasts, and relative performance contracts linked to shareholder value and transparency. It makes firms proactive, though setting it up is complex and costly.",
-        "startFraction": 0.72488,
-        "endFraction": 0.80914
+        "text": "Because volume changes! If sales double, your variable costs will naturally surge. A flexible budget recalculates what costs should have been at the actual activity level, preventing unfair performance evaluations. Fixed budgets are only useful when business activity remains completely stable and cost control is straightforward. Flexing budgets separates volume effects from cost control performance, giving managers meaningful variances for corrective action.",
+        "startFraction": 0.44206,
+        "endFraction": 0.52613
       },
       {
         "speaker": "Dan",
-        "text": "Finally, let us touch on forecasting tools from PM that pop up in APM. We use the high-low method for semi-variable costs, regression analysis for linear trends, time series analysis for seasonality, and the learning curve model for labour time reduction as cumulative production doubles.",
-        "startFraction": 0.80914,
-        "endFraction": 0.91151
+        "text": "If the original market forecast was completely wrong due to external shocks, why should operational managers take the blame for bad cost variances that were completely out of their hands?",
+        "startFraction": 0.52709,
+        "endFraction": 0.55761
       },
       {
         "speaker": "Denitta",
-        "text": "You nailed it, Dan. Remember for the exam, don't just calculate variances or budget numbers; evaluate the strategic suitability of the method for the given scenario.",
-        "startFraction": 0.91151,
-        "endFraction": 0.97189
+        "text": "They shouldn't! APM loves testing planning and operational variances. We split the variance by revising the standard: planning variances capture external forecasting errors, while operational variances isolate true managerial performance. Holding managers accountable for uncontrollable external shifts destroys workplace motivation entirely. By isolating planning variances, senior leadership takes ownership of environmental inaccuracies while holding operational teams strictly accountable for controllable efficiencies.",
+        "startFraction": 0.55761,
+        "endFraction": 0.65495
       },
       {
         "speaker": "Dan",
-        "text": "Brilliant advice as always, Denitta. Join us next time for Chapter 6!",
-        "startFraction": 0.97189,
+        "text": "Traditional budgets take months to prepare, and by the time they are finally finished, they are already completely obsolete in volatile markets where agility is everything!",
+        "startFraction": 0.65495,
+        "endFraction": 0.68071
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on! Traditional budgets encourage gaming, create silo mentalities, and promote short-termism where managers spend cash just to protect next year's allowance. That's why forward-thinking firms are ditching them. Modern businesses operating in turbulent environments need adaptability rather than rigid compliance to outdated plans. Traditional incremental models focus excessively on internal financial metrics while ignoring critical external competitive dynamics.",
+        "startFraction": 0.68071,
+        "endFraction": 0.7649
+      },
+      {
+        "speaker": "Dan",
+        "text": "Beyond Budgeting sounds radical and chaotic. How do you actually run a multi-million-dollar company with zero fixed annual budgets and decentralized decision-making structures?",
+        "startFraction": 0.76587,
+        "endFraction": 0.79468
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You replace rigid targets with relative performance contracts! Powered by fast IT systems, empowered teams use rolling forecasts, relative benchmarks, and core values to react dynamically to market shifts without fixed budget constraints. Although setup costs and staff resistance can be challenging, the strategic agility gained is often worth it. BB decentralises decision-making, allowing frontline teams to respond to customers instantly without seeking budgetary approval from distant executives.",
+        "startFraction": 0.79468,
+        "endFraction": 0.88887
+      },
+      {
+        "speaker": "Dan",
+        "text": "That wraps up Chapter 5 on budgeting and control! What is our absolute golden rule for the APM exam when tackling complex budgeting case study questions?",
+        "startFraction": 0.88887,
+        "endFraction": 0.91582
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Always match the budgeting method to the business environment! Use ZBB for dynamic discretionary costs, flex budgets for accurate variance control, and separate planning variances so managers are only judged on what they can actually control. Master these principles to handle complex case studies effortlessly. Examiners reward candidates who critically evaluate contextual suitability rather than blindly recommending traditional approaches for turbulent industries.",
+        "startFraction": 0.91582,
         "endFraction": 1.0
       }
     ],
-    "podcastWords": 419,
+    "podcastWords": 745,
     "audioUrl": "./hub/audio/chapters/ch05.mp3",
-    "durationSec": 163,
-    "audioSizeBytes": 1304300
+    "durationSec": 363,
+    "audioSizeBytes": 3626444,
+    "videoUrl": "./hub/video/chapters/ch05.mp4",
+    "videoSizeBytes": 16591073,
+    "ttsEngine": "gemini-3.8-flash-lite-tts"
   },
   {
     "chapter": 6,
