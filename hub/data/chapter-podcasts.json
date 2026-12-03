@@ -2480,231 +2480,174 @@
     "turns": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to APM revision. I am Dan, staring at twenty professional skills marks and wondering how to grab them. Denitta, help me out."
+        "text": "Denitta, twenty percent of our APM exam is professional skills. How are these twenty marks actually distributed across the paper, and how do we ensure we allocate our time effectively between technical requirements and these professional marks?"
       },
       {
         "speaker": "Denitta",
-        "text": "Relax Dan, twenty percent of your APM exam sits right here. ACCA wants business-ready accountants, not just number crunchers. Let us break down Section E."
+        "text": "They are split across your three-hour exam! Section A gives you ten professional marks for a fifty-mark case study requiring a formal report. Each Section B question gives you five professional marks out of twenty-five. They are earned right alongside your technical points, not separate from them! Remember, because professional skills are integrated into your technical points, you should always allocate your exam writing time based primarily on the total technical marks available for each specific requirement."
       },
       {
         "speaker": "Dan",
-        "text": "Twenty percent sounds huge. How is it split across the exam paper?"
+        "text": "So we have four core pillars: Communication, Analysis and Evaluation, Scepticism, and Commercial Acumen. Do all four of these professional skills appear in every single question across the entire APM examination paper?"
       },
       {
         "speaker": "Denitta",
-        "text": "Total exam is one hundred marks. Eighty technical, twenty professional. Section A gives you forty tech and ten professional. Section B has two twenty-mark questions, each carrying five professional marks. That is ten in Section A and five in each Section B question."
+        "text": "Not quite, Dan! Communication only pops up in Section A where specific report formatting is mandated. However, Analysis and Evaluation is mandatory in every single APM question. Scepticism and Commercial Acumen show up selectively in Section A and across Section B questions depending on the unique operational scenario. Every Section B question will contain a minimum of two professional skills chosen from analysis and evaluation, scepticism, and commercial acumen."
       },
       {
         "speaker": "Dan",
-        "text": "And what are the four magic skills we need to master?"
+        "text": "Communication sounds deceptively easy, but candidates drop marks here all the time. What specific things are examiners looking for in those Section A reports, and how should we structure our written response?"
       },
       {
         "speaker": "Denitta",
-        "text": "Communication, Analysis and Evaluation, Scepticism, and Commercial Acumen. Remember though, Communication is only examined in Section A. Section B tests a mix of the other three."
+        "text": "They want professional formatting! Start with four clear header lines for To, From, Date, and Subject. Then maintain an objective, persuasive tone tailored to senior stakeholders. Never dump raw data onto the page; instead, clarify complex issues and adhere strictly to any specific requests made by management, such as the CEO's instruction to cap extra KPIs at no more than two additional metrics to avoid unnecessary operational confusion."
       },
       {
         "speaker": "Dan",
-        "text": "Communication in Section A. Does that mean formal business reports?"
+        "text": "The Kaplan syllabus combines analysis and evaluation into one single skill. Why did ACCA decide to merge them for these strategic professional options exams?"
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. Use professional headings, logical paragraph structures, and tailor your tone directly to the CEO or Board. Never write a casual chat when addressing company directors."
+        "text": "Because in real life, you never analyse data in a vacuum! You investigate information from various sources and perform calculations-that is your analysis-solely so you can weigh costs, risks, benefits, and opportunities to reach a robust, contextual recommendation. That final balanced judgment and appraisal of future outcomes is your evaluation. APM questions frequently test this by asking you to evaluate reports, budgeting systems, or outsourcing proposals using data."
       },
       {
         "speaker": "Dan",
-        "text": "Got it. What about Analysis and Evaluation?"
+        "text": "Scepticism is notoriously tricky for students. Many think it simply means complaining about every company policy or questioning everything blindly. How do we demonstrate proper professional scepticism in APM?"
       },
       {
         "speaker": "Denitta",
-        "text": "It is not just crunching numbers. You have to calculate accurately, then weigh up pros and cons specifically using the scenario context. Do not just regurgitate textbook lists."
+        "text": "True scepticism requires an enquiring mind and an attitude that looks beyond what is immediately apparent! You must question CEO assumptions, challenge overly optimistic hockey-stick sales forecasts, and spot missing data. If management relies solely on ROCE to judge performance, point out its short-term bias and manipulation risks. Always back your critical challenge with concrete scenario evidence and sound professional reasoning in the public or organizational interest."
       },
       {
         "speaker": "Dan",
-        "text": "That sounds like where students lose easy marks by staying too generic."
+        "text": "Commercial acumen really separates standard accountants from high-level business advisors. What does commercial acumen actually mean for our exam answers and strategic recommendations?"
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on, Dan. Then comes Scepticism. This is where you actively challenge overly optimistic forecasts, management bias, and missing data. If a manager says sales will double next year, ask why, look at past trends, and spot the risks."
+        "text": "It means grounding your answers in real-world commercial reality! Do not just regurgitate textbook management models. You must consider competitor reactions, cash flow constraints, brand reputation, operational bottlenecks, and wider market pressures. Think like a seasoned external consultant advising the board on what will actually work in practice, balancing financial rewards against strategic risks and real operational limitations."
       },
       {
         "speaker": "Dan",
-        "text": "I love that one. Channel your inner detective. And finally, Commercial Acumen?"
+        "text": "Let's look at the pitfalls. What common traps catch candidates off guard when they are trying to grab these professional marks under strict exam conditions?"
       },
       {
         "speaker": "Denitta",
-        "text": "Commercial Acumen is about practical business reality. Think about competitor shifts, cash flow impact, and real strategic risks. Does this proposal actually make business sense in the real world?"
+        "text": "The biggest trap is writing generic, templated advice that could apply to any company! Examiners heavily penalize answers that ignore the case context. You must reference specific case names, figures, stakeholder quotes, and operational constraints. Tailor every analysis, critical challenge, and strategic recommendation directly to the organisation's unique scenario, ensuring your response demonstrates genuine understanding rather than rote memorisation."
       },
       {
         "speaker": "Dan",
-        "text": "How do we actually score these marks in the exam room? Do we write a separate section for professional skills?"
+        "text": "That wraps up Chapter 15 nicely. What are our final golden rules for securing every single professional skills mark on exam day?"
       },
       {
         "speaker": "Denitta",
-        "text": "Never. Professional skills marks are earned as you work through the technical requirements. They are locked into how you frame your answer. Allocate your time strictly based on the technical marks available."
-      },
-      {
-        "speaker": "Dan",
-        "text": "So if a requirement has ten technical marks and five professional marks, I just tackle the technical task with high professional quality."
-      },
-      {
-        "speaker": "Denitta",
-        "text": "You nailed it, Dan. Good technical answers delivered with strong scepticism, commercial sense, and clear communication pick up both sets of marks automatically."
-      },
-      {
-        "speaker": "Dan",
-        "text": "That makes life easier. No extra fluff, just sharp, professional answers."
-      },
-      {
-        "speaker": "Denitta",
-        "text": "Exactly. Master the four skills, keep your eyes on the scenario data, and those twenty marks are yours for the taking."
-      },
-      {
-        "speaker": "Dan",
-        "text": "Brilliant. Time to ace Section E."
-      },
-      {
-        "speaker": "Denitta",
-        "text": "Here is your final takeaway. Professional skills are not a separate exam section, they are the professional lens through which you answer every technical requirement."
+        "text": "Rule one: weave professional skills seamlessly into your technical points. Rule two: nail that Section A report structure and formatting. Rule three: stay actively sceptical of management claims, scrutinize underlying data, and ground all your advice in genuine commercial reality. Master these three rules, and those twenty professional marks are entirely within your grasp to help secure your pass!"
       }
     ],
     "cues": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to APM revision. I am Dan, staring at twenty professional skills marks and wondering how to grab them. Denitta, help me out.",
+        "text": "Denitta, twenty percent of our APM exam is professional skills. How are these twenty marks actually distributed across the paper, and how do we ensure we allocate our time effectively between technical requirements and these professional marks?",
         "startFraction": 0.0,
-        "endFraction": 0.05063
+        "endFraction": 0.04574
       },
       {
         "speaker": "Denitta",
-        "text": "Relax Dan, twenty percent of your APM exam sits right here. ACCA wants business-ready accountants, not just number crunchers. Let us break down Section E.",
-        "startFraction": 0.05063,
-        "endFraction": 0.10753
+        "text": "They are split across your three-hour exam! Section A gives you ten professional marks for a fifty-mark case study requiring a formal report. Each Section B question gives you five professional marks out of twenty-five. They are earned right alongside your technical points, not separate from them! Remember, because professional skills are integrated into your technical points, you should always allocate your exam writing time based primarily on the total technical marks available for each specific requirement.",
+        "startFraction": 0.04574,
+        "endFraction": 0.13492
       },
       {
         "speaker": "Dan",
-        "text": "Twenty percent sounds huge. How is it split across the exam paper?",
-        "startFraction": 0.10753,
-        "endFraction": 0.13076
+        "text": "So we have four core pillars: Communication, Analysis and Evaluation, Scepticism, and Commercial Acumen. Do all four of these professional skills appear in every single question across the entire APM examination paper?",
+        "startFraction": 0.13492,
+        "endFraction": 0.17915
       },
       {
         "speaker": "Denitta",
-        "text": "Total exam is one hundred marks. Eighty technical, twenty professional. Section A gives you forty tech and ten professional. Section B has two twenty-mark questions, each carrying five professional marks. That is ten in Section A and five in each Section B question.",
-        "startFraction": 0.13076,
-        "endFraction": 0.22473
+        "text": "Not quite, Dan! Communication only pops up in Section A where specific report formatting is mandated. However, Analysis and Evaluation is mandatory in every single APM question. Scepticism and Commercial Acumen show up selectively in Section A and across Section B questions depending on the unique operational scenario. Every Section B question will contain a minimum of two professional skills chosen from analysis and evaluation, scepticism, and commercial acumen.",
+        "startFraction": 0.17915,
+        "endFraction": 0.26641
       },
       {
         "speaker": "Dan",
-        "text": "And what are the four magic skills we need to master?",
-        "startFraction": 0.22473,
-        "endFraction": 0.24141
+        "text": "Communication sounds deceptively easy, but candidates drop marks here all the time. What specific things are examiners looking for in those Section A reports, and how should we structure our written response?",
+        "startFraction": 0.26742,
+        "endFraction": 0.30533
       },
       {
         "speaker": "Denitta",
-        "text": "Communication, Analysis and Evaluation, Scepticism, and Commercial Acumen. Remember though, Communication is only examined in Section A. Section B tests a mix of the other three.",
-        "startFraction": 0.24141,
-        "endFraction": 0.30914
+        "text": "They want professional formatting! Start with four clear header lines for To, From, Date, and Subject. Then maintain an objective, persuasive tone tailored to senior stakeholders. Never dump raw data onto the page; instead, clarify complex issues and adhere strictly to any specific requests made by management, such as the CEO's instruction to cap extra KPIs at no more than two additional metrics to avoid unnecessary operational confusion.",
+        "startFraction": 0.30533,
+        "endFraction": 0.39636
       },
       {
         "speaker": "Dan",
-        "text": "Communication in Section A. Does that mean formal business reports?",
-        "startFraction": 0.30914,
-        "endFraction": 0.33306
+        "text": "The Kaplan syllabus combines analysis and evaluation into one single skill. Why did ACCA decide to merge them for these strategic professional options exams?",
+        "startFraction": 0.39636,
+        "endFraction": 0.43874
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. Use professional headings, logical paragraph structures, and tailor your tone directly to the CEO or Board. Never write a casual chat when addressing company directors.",
-        "startFraction": 0.33306,
-        "endFraction": 0.39644
+        "text": "Because in real life, you never analyse data in a vacuum! You investigate information from various sources and perform calculations-that is your analysis-solely so you can weigh costs, risks, benefits, and opportunities to reach a robust, contextual recommendation. That final balanced judgment and appraisal of future outcomes is your evaluation. APM questions frequently test this by asking you to evaluate reports, budgeting systems, or outsourcing proposals using data.",
+        "startFraction": 0.43874,
+        "endFraction": 0.52196
       },
       {
         "speaker": "Dan",
-        "text": "Got it. What about Analysis and Evaluation?",
-        "startFraction": 0.39644,
-        "endFraction": 0.41452
+        "text": "Scepticism is notoriously tricky for students. Many think it simply means complaining about every company policy or questioning everything blindly. How do we demonstrate proper professional scepticism in APM?",
+        "startFraction": 0.52297,
+        "endFraction": 0.56375
       },
       {
         "speaker": "Denitta",
-        "text": "It is not just crunching numbers. You have to calculate accurately, then weigh up pros and cons specifically using the scenario context. Do not just regurgitate textbook lists.",
-        "startFraction": 0.41452,
-        "endFraction": 0.47263
+        "text": "True scepticism requires an enquiring mind and an attitude that looks beyond what is immediately apparent! You must question CEO assumptions, challenge overly optimistic hockey-stick sales forecasts, and spot missing data. If management relies solely on ROCE to judge performance, point out its short-term bias and manipulation risks. Always back your critical challenge with concrete scenario evidence and sound professional reasoning in the public or organizational interest.",
+        "startFraction": 0.56375,
+        "endFraction": 0.65919
       },
       {
         "speaker": "Dan",
-        "text": "That sounds like where students lose easy marks by staying too generic.",
-        "startFraction": 0.47263,
-        "endFraction": 0.49476
+        "text": "Commercial acumen really separates standard accountants from high-level business advisors. What does commercial acumen actually mean for our exam answers and strategic recommendations?",
+        "startFraction": 0.65919,
+        "endFraction": 0.69418
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on, Dan. Then comes Scepticism. This is where you actively challenge overly optimistic forecasts, management bias, and missing data. If a manager says sales will double next year, ask why, look at past trends, and spot the risks.",
-        "startFraction": 0.49476,
-        "endFraction": 0.57847
+        "text": "It means grounding your answers in real-world commercial reality! Do not just regurgitate textbook management models. You must consider competitor reactions, cash flow constraints, brand reputation, operational bottlenecks, and wider market pressures. Think like a seasoned external consultant advising the board on what will actually work in practice, balancing financial rewards against strategic risks and real operational limitations.",
+        "startFraction": 0.69418,
+        "endFraction": 0.77836
       },
       {
         "speaker": "Dan",
-        "text": "I love that one. Channel your inner detective. And finally, Commercial Acumen?",
-        "startFraction": 0.57847,
-        "endFraction": 0.60779
+        "text": "Let's look at the pitfalls. What common traps catch candidates off guard when they are trying to grab these professional marks under strict exam conditions?",
+        "startFraction": 0.77937,
+        "endFraction": 0.80545
       },
       {
         "speaker": "Denitta",
-        "text": "Commercial Acumen is about practical business reality. Think about competitor shifts, cash flow impact, and real strategic risks. Does this proposal actually make business sense in the real world?",
-        "startFraction": 0.60779,
-        "endFraction": 0.67372
+        "text": "The biggest trap is writing generic, templated advice that could apply to any company! Examiners heavily penalize answers that ignore the case context. You must reference specific case names, figures, stakeholder quotes, and operational constraints. Tailor every analysis, critical challenge, and strategic recommendation directly to the organisation's unique scenario, ensuring your response demonstrates genuine understanding rather than rote memorisation.",
+        "startFraction": 0.80545,
+        "endFraction": 0.89569
       },
       {
         "speaker": "Dan",
-        "text": "How do we actually score these marks in the exam room? Do we write a separate section for professional skills?",
-        "startFraction": 0.67372,
-        "endFraction": 0.7072
+        "text": "That wraps up Chapter 15 nicely. What are our final golden rules for securing every single professional skills mark on exam day?",
+        "startFraction": 0.89569,
+        "endFraction": 0.92372
       },
       {
         "speaker": "Denitta",
-        "text": "Never. Professional skills marks are earned as you work through the technical requirements. They are locked into how you frame your answer. Allocate your time strictly based on the technical marks available.",
-        "startFraction": 0.7072,
-        "endFraction": 0.77186
-      },
-      {
-        "speaker": "Dan",
-        "text": "So if a requirement has ten technical marks and five professional marks, I just tackle the technical task with high professional quality.",
-        "startFraction": 0.77186,
-        "endFraction": 0.81496
-      },
-      {
-        "speaker": "Denitta",
-        "text": "You nailed it, Dan. Good technical answers delivered with strong scepticism, commercial sense, and clear communication pick up both sets of marks automatically.",
-        "startFraction": 0.81496,
-        "endFraction": 0.86779
-      },
-      {
-        "speaker": "Dan",
-        "text": "That makes life easier. No extra fluff, just sharp, professional answers.",
-        "startFraction": 0.86779,
-        "endFraction": 0.89711
-      },
-      {
-        "speaker": "Denitta",
-        "text": "Exactly. Master the four skills, keep your eyes on the scenario data, and those twenty marks are yours for the taking.",
-        "startFraction": 0.89711,
-        "endFraction": 0.93592
-      },
-      {
-        "speaker": "Dan",
-        "text": "Brilliant. Time to ace Section E.",
-        "startFraction": 0.93592,
-        "endFraction": 0.94994
-      },
-      {
-        "speaker": "Denitta",
-        "text": "Here is your final takeaway. Professional skills are not a separate exam section, they are the professional lens through which you answer every technical requirement.",
-        "startFraction": 0.94994,
+        "text": "Rule one: weave professional skills seamlessly into your technical points. Rule two: nail that Section A report structure and formatting. Rule three: stay actively sceptical of management claims, scrutinize underlying data, and ground all your advice in genuine commercial reality. Master these three rules, and those twenty professional marks are entirely within your grasp to help secure your pass!",
+        "startFraction": 0.92372,
         "endFraction": 1.0
       }
     ],
-    "podcastWords": 464,
+    "podcastWords": 749,
     "audioUrl": "./hub/audio/chapters/ch15.mp3",
-    "durationSec": 173,
-    "audioSizeBytes": 1381484
+    "durationSec": 346,
+    "audioSizeBytes": 3462524,
+    "videoUrl": "./hub/video/chapters/ch15.mp4",
+    "videoSizeBytes": 15730905,
+    "ttsEngine": "gemini-3.1-flash-tts-preview"
   },
   {
     "chapter": 16,
