@@ -2820,7 +2820,39 @@
         "Project Appraisal: NPV, IRR Reinvestment Flaw, MIRR, Annuity/Perpetuity Factors & Sensitivity Margin",
         "The Classic ACCA CBE Excel =NPV() Period-Zero Trap (=NPV(r, C1:Cn) + C0)"
       ],
-      "formulasRefs": [],
+      "formulasRefs": [
+        "Gross profit margin",
+        "Operating profit margin",
+        "ROCE",
+        "Capital employed",
+        "ROE",
+        "Asset turnover",
+        "EPS",
+        "TSR",
+        "DPS",
+        "Dividend yield",
+        "Dividend cover",
+        "P/E ratio",
+        "Earnings yield",
+        "EBITDA",
+        "NPV",
+        "Present value",
+        "Discount factor",
+        "Excel NPV",
+        "Sensitivity analysis",
+        "Current ratio",
+        "Quick ratio / Acid test",
+        "Inventory holding period",
+        "Raw material holding period",
+        "WIP period",
+        "Finished goods holding period",
+        "Receivables collection period",
+        "Payables payment period",
+        "Financial gearing: debt/equity",
+        "Financial gearing: debt/capital",
+        "Operational gearing",
+        "Interest cover"
+      ],
       "questionTypes": [
         "Assess overall financial performance & position across Profitability, Liquidity, Gearing & Investor value",
         "Diagnose Operational Gearing risk in high fixed-cost tech/service expansion scenarios",
@@ -2830,13 +2862,520 @@
         "cbe-q4",
         "cbe-q7"
       ],
-      "audioUrl": "",
-      "audioSizeBytes": 0,
-      "durationSec": 600,
-      "wordCount": 0,
-      "ttsEngine": "",
-      "acts": [],
-      "cues": []
+      "audioUrl": "./hub/audio/finale/ep06.mp3",
+      "audioSizeBytes": 6577388,
+      "durationSec": 548,
+      "wordCount": 1283,
+      "ttsEngine": "gemini-3.8-flash-lite-tts",
+      "acts": [
+        {
+          "act": 1,
+          "actLabel": "Act 1",
+          "setName": "Study HQ Cold Open",
+          "layout": "cold_open",
+          "sfxCue": "pop",
+          "spec": {
+            "setting": "Study HQ at 2 AM with empty coffee mugs and sticky notes everywhere",
+            "hookHeadline": "The 500% ROCE Mirage",
+            "subLine": "When ancient machinery creates a false sense of financial genius",
+            "starring": [
+              "Dan",
+              "Denitta",
+              "Coffee Mug #4",
+              "The Red Trap Siren"
+            ]
+          },
+          "startSec": 0.0,
+          "endSec": 75.9
+        },
+        {
+          "act": 2,
+          "actLabel": "Act 2",
+          "setName": "Chapter 10 Masterplan",
+          "layout": "title_card",
+          "sfxCue": "title_sting",
+          "spec": {
+            "bannerTitle": "CHAPTER 10: FINANCIAL PERFORMANCE MEASURES IN THE PRIVATE SECTOR"
+          },
+          "startSec": 75.9,
+          "endSec": 150.634
+        },
+        {
+          "act": 3,
+          "actLabel": "Act 3",
+          "setName": "Core Models Atlas",
+          "layout": "models_atlas",
+          "sfxCue": "swoosh",
+          "spec": {
+            "bannerTitle": "CORE FINANCIAL & VALUATION MODELS",
+            "cards": [
+              {
+                "title": "Value-Based Management",
+                "detail": "Aligns strategy and operations to maximise shareholder value.",
+                "trap": "Confusing short-term profit with cash creation.",
+                "theme": "blue"
+              },
+              {
+                "title": "ROCE Pyramid & DuPont",
+                "detail": "Operating Margin x Asset Turnover = ROCE.",
+                "trap": "Ignoring asset age distortions.",
+                "theme": "emerald"
+              },
+              {
+                "title": "EBITDA & Cash Conversion",
+                "detail": "Proxy for operating cash flow before interest and tax.",
+                "trap": "Ignoring capex and working capital swings.",
+                "theme": "amber"
+              },
+              {
+                "title": "Project Appraisal NPV",
+                "detail": "Gold standard discounting future cash flows at WACC.",
+                "trap": "Ignoring real options and risk shifts.",
+                "theme": "indigo"
+              }
+            ]
+          },
+          "startSec": 150.634,
+          "endSec": 223.644
+        },
+        {
+          "act": 4,
+          "actLabel": "Act 4",
+          "setName": "Micro Models Spotlight",
+          "layout": "micro_spotlight",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "DON'T FORGET THE LITTLE MODELS!",
+            "cards": [
+              {
+                "title": "Investor Ratios",
+                "detail": "EPS, DPS, Dividend Yield, Cover, P/E, Yield, TSR.",
+                "trap": "EPS ignores risk and cost of equity.",
+                "theme": "rose"
+              },
+              {
+                "title": "Working Capital Cycle",
+                "detail": "Inventory, Receivables, Payables holding days.",
+                "trap": "Using revenue instead of cost of sales for inventory.",
+                "theme": "blue"
+              },
+              {
+                "title": "Financial Gearing",
+                "detail": "Debt/Equity vs Debt/Capital ratios.",
+                "trap": "Confusing 50% D/C with 50% D/E.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Operational Gearing",
+                "detail": "Contribution ÷ PBIT sensitivity measure.",
+                "trap": "Combining high financial and operational gearing.",
+                "theme": "amber"
+              }
+            ]
+          },
+          "startSec": 223.644,
+          "endSec": 293.985
+        },
+        {
+          "act": 5,
+          "actLabel": "Act 5",
+          "setName": "Formula Lab Whiteboard",
+          "layout": "formula_lab",
+          "sfxCue": "ding",
+          "spec": {
+            "bannerTitle": "WHITEBOARD: THE EXCEL =NPV() & GEARING TRAPS",
+            "formulas": [
+              {
+                "name": "Excel =NPV() Trap",
+                "equation": "=NPV(rate, CF1:CFn) + CF0",
+                "takeaway": "Never include Year 0 inside NPV range!",
+                "theme": "blue"
+              },
+              {
+                "name": "Operational Gearing",
+                "equation": "Contribution ÷ PBIT",
+                "takeaway": "High fixed costs magnify profit volatility.",
+                "theme": "emerald"
+              },
+              {
+                "name": "Interest Cover",
+                "equation": "PBIT ÷ Interest Charges",
+                "takeaway": "Must exceed 3-5x for debt safety.",
+                "theme": "indigo"
+              },
+              {
+                "name": "Sensitivity Margin",
+                "equation": "(NPV ÷ PV of Variable) × 100",
+                "takeaway": "Smaller percentage means higher risk.",
+                "theme": "amber"
+              }
+            ]
+          },
+          "startSec": 294.335,
+          "endSec": 356.8
+        },
+        {
+          "act": 6,
+          "actLabel": "Act 6",
+          "setName": "Compare Split Debate",
+          "layout": "compare_split",
+          "sfxCue": "rimshot",
+          "spec": {
+            "bannerTitle": "EXAMINER MYTHBUSTER: EBITDA VS FREE CASH FLOW",
+            "leftTitle": "EBITDA ILLUSION",
+            "leftItems": [
+              "Treated as pure cash",
+              "Ignores capex needs",
+              "Ignores working capital",
+              "Easily manipulated"
+            ],
+            "rightTitle": "APM REALITY",
+            "rightItems": [
+              "Free Cash Flow is king",
+              "Replacement capex is vital",
+              "Working capital drains cash",
+              "NPV aligns with wealth"
+            ]
+          },
+          "startSec": 356.8,
+          "endSec": 420.512
+        },
+        {
+          "act": 7,
+          "actLabel": "Act 7",
+          "setName": "Exam Question Clinic",
+          "layout": "exam_sketch",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "SECTION A CLINIC: FREUCHIE & ARKAIG",
+            "scenario": "Critiquing financial performance, operational gearing risk, and flawed investment appraisal.",
+            "archetypes": [
+              {
+                "verb": "Assess",
+                "blueprint": "Evaluate profitability, liquidity, and gearing together; never analyse ratios in isolation."
+              },
+              {
+                "verb": "Diagnose",
+                "blueprint": "Calculate operational gearing and link high fixed overheads to recession vulnerability."
+              },
+              {
+                "verb": "Recommend",
+                "blueprint": "Advise on shareholder wealth maximisation using NPV, MIRR, and TSR metrics."
+              }
+            ]
+          },
+          "startSec": 420.512,
+          "endSec": 485.064
+        },
+        {
+          "act": 8,
+          "actLabel": "Act 8",
+          "setName": "Cliffhanger Tag",
+          "layout": "cliffhanger_tag",
+          "sfxCue": "celebrate",
+          "spec": {
+            "bannerTitle": "GOLDEN RULES & NEXT STOP: CHAPTER 11",
+            "cliffhanger": "Dan tries to calculate MIRR while chugging espresso, only to discover the reinvestment rate trap!",
+            "rules": [
+              "1. Never evaluate ratios in isolation — always benchmark against competitors or history.",
+              "2. Always fix the Excel =NPV() Year-Zero trap in CBE Section A & B.",
+              "3. Balance profitability with liquidity and gearing — high leverage kills."
+            ]
+          },
+          "startSec": 485.064,
+          "endSec": 548.024
+        }
+      ],
+      "cues": [
+        {
+          "turn": 1,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "Denitta! Look at this incredible printout from our divisional management meeting! My manufacturing division just hit a staggering five hundred percent Return on Capital Employed! I am an absolute financial titan! Forget finishing ACCA, Harvard Business School is going to hand me an honorary doctorate by sunrise for this masterclass in capital allocation strategies across global markets today!",
+          "startSec": 0.0,
+          "endSec": 25.72,
+          "startFraction": 0.0,
+          "endFraction": 0.04693
+        },
+        {
+          "turn": 2,
+          "act": 1,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "pop",
+          "text": "Put down the whiteboard marker right now, Dan, and listen carefully to my critique. Let me check your denominator formula before you embarrass yourself in front of senior management. When was the absolute last time your division purchased a single new machine or replaced a rusted-out forklift? Your non-current assets look completely prehistoric on these financial statements without doubt!",
+          "startSec": 25.72,
+          "endSec": 47.235,
+          "startFraction": 0.04693,
+          "endFraction": 0.08619
+        },
+        {
+          "turn": 3,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "Well, strictly speaking, it was back in 1998 during the dot-com boom. But hey, zero capital employed equals infinity ROCE in our calculations, right? Why buy expensive new assets when you can just fully depreciate everything into complete oblivion and bask in the golden glory of fake high returns that fool nobody in the real corporate world of competitive global financial markets?",
+          "startSec": 47.235,
+          "endSec": 75.9,
+          "startFraction": 0.08619,
+          "endFraction": 0.1385
+        },
+        {
+          "turn": 4,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "title_sting",
+          "text": "Welcome to Chapter Ten, Dan, where we dismantle every lazy assumption you learned in PM and rebuild your brain for APM. Examiners do not care about rote ratio crunching; they want strategic evaluation of profitability, liquidity, gearing, and long-term shareholder value creation using deep critical analysis of real business scenarios without any shortcuts across complex modern operating environments.",
+          "startSec": 75.9,
+          "endSec": 100.424,
+          "startFraction": 0.1385,
+          "endFraction": 0.18325
+        },
+        {
+          "turn": 5,
+          "act": 2,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "So profit is not king anymore? My entire accounting life has been a complete lie! What on earth is the primary objective of the firm if making massive operating profits year after year is not enough to satisfy the board of directors and institutional investors who demand consistent cash returns in competitive markets facing constant economic disruption?",
+          "startSec": 100.774,
+          "endSec": 127.089,
+          "startFraction": 0.18389,
+          "endFraction": 0.23191
+        },
+        {
+          "turn": 6,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Maximising long-term shareholder wealth, Dan! Through Value-Based Management and EVA, we evaluate whether operating returns genuinely exceed the weighted average cost of capital, examining cash flows, risk, and strategic viability rather than short-term accounting earnings games that manipulate net profit figures to artificially boost management performance bonuses and mislead external stakeholders.",
+          "startSec": 127.089,
+          "endSec": 150.634,
+          "startFraction": 0.23191,
+          "endFraction": 0.27487
+        },
+        {
+          "turn": 7,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "swoosh",
+          "text": "Alright, the classic ROCE Pyramid of Ratios is brilliant! Operating Margin multiplied by Asset Turnover gives ROCE. So if my profit margin is twenty percent and asset turnover is two times, my ROCE is forty percent. These are super easy Section A exam points to secure quickly without thinking about complex strategic nuances and operational bottlenecks.",
+          "startSec": 150.634,
+          "endSec": 175.944,
+          "startFraction": 0.27487,
+          "endFraction": 0.32105
+        },
+        {
+          "turn": 8,
+          "act": 3,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Not so fast, financial hero of spreadsheets. Asset turnover can look artificially high purely because your non-current assets are fully depreciated old books. If you finally replace them, capital employed spikes and your ROCE plummets unless PBIT surges immediately to match the brand new asset base and capital intensity demanded by modern manufacturing standards.",
+          "startSec": 175.944,
+          "endSec": 199.379,
+          "startFraction": 0.32105,
+          "endFraction": 0.36382
+        },
+        {
+          "turn": 9,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "So ambitious operational managers intentionally avoid buying new machinery just to protect their annual ROCE bonus! That is the exact destructive short-termism trap ACCA loves to penalise in Section A scenario questions where divisional managers prioritize personal payouts over sustainable corporate growth and long-term competitive advantage in fast-moving global industry sectors.",
+          "startSec": 199.729,
+          "endSec": 223.644,
+          "startFraction": 0.36446,
+          "endFraction": 0.40809
+        },
+        {
+          "turn": 10,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "trap_buzzer",
+          "text": "Now for the niche models Dan loves to skip! Important investor ratios! Total Shareholder Return combines share price growth and dividends. Price to Earnings reflects market growth expectations. Dividend cover ensures cash payouts are safe. Always verify if high dividend yields reflect genuine financial success or crashing share prices in volatile market conditions.",
+          "startSec": 223.644,
+          "endSec": 244.249,
+          "startFraction": 0.40809,
+          "endFraction": 0.44569
+        },
+        {
+          "turn": 11,
+          "act": 4,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "And working capital days formulas! Inventory holding period uses Cost of Sales, receivables use Sales, and payables use Purchases! Always divide by 365 days. Never mix up the denominators or Denitta will sound the loud classroom alarm buzzer and make me rewrite the whole textbook from scratch while standing on one leg during our intensive revision bootcamp.",
+          "startSec": 244.249,
+          "endSec": 271.584,
+          "startFraction": 0.44569,
+          "endFraction": 0.49557
+        },
+        {
+          "turn": 12,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Spot on calculation technique! And watch out for payables stretching tactics. Stretching supplier payment days might look like a brilliant short-term cash boost, but in an APM scenario, it destroys vital supplier goodwill and ruins JIT manufacturing reliability when frustrated vendors refuse to deliver raw materials on time during critical production schedules.",
+          "startSec": 271.584,
+          "endSec": 293.985,
+          "startFraction": 0.49557,
+          "endFraction": 0.53645
+        },
+        {
+          "turn": 13,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "ding",
+          "text": "To the CBE spreadsheet whiteboard! The number one spreadsheet disaster in exams is the Excel NPV function. Excel assumes the first cell in your range occurs at Year 1, discounting Year 0 by mistake. You must calculate equals NPV rate, range and add CF0 separately to get the true project value without crashing your entire financial model.",
+          "startSec": 294.335,
+          "endSec": 316.67,
+          "startFraction": 0.53709,
+          "endFraction": 0.57784
+        },
+        {
+          "turn": 14,
+          "act": 5,
+          "speaker": "Denitta",
+          "pose": "panic",
+          "sfx": "",
+          "text": "I lost five crucial marks in my mock exam because I threw Year 0 straight into the range! My project NPV was off by thousands, and the computer marker graded me down as an absolute financial menace to society who should never be allowed near a corporate balance sheet ever again in this lifetime or any other.",
+          "startSec": 316.67,
+          "endSec": 340.275,
+          "startFraction": 0.57784,
+          "endFraction": 0.62092
+        },
+        {
+          "turn": 15,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "And remember operational gearing: Contribution divided by PBIT. High fixed costs create massive earnings sensitivity. If sales drop ten percent, high operational gearing combined with high financial gearing will completely obliterate your net profit before breakfast and send the company straight into administration without warning across unstable economic cycles.",
+          "startSec": 340.275,
+          "endSec": 356.8,
+          "startFraction": 0.62092,
+          "endFraction": 0.65107
+        },
+        {
+          "turn": 16,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "rimshot",
+          "text": "Let us settle the great EBITDA debate once and for all. Private equity bros love EBITDA because it strips out interest, tax, depreciation, and amortisation, presenting a rosy picture of operating cash earnings. But what does APM say about this metric, Dan, when evaluating performance across complex corporate acquisition targets in global markets?",
+          "startSec": 356.8,
+          "endSec": 379.412,
+          "startFraction": 0.65107,
+          "endFraction": 0.69233
+        },
+        {
+          "turn": 17,
+          "act": 6,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "APM says EBITDA is a dangerous trap! It completely ignores capital expenditure needed to replace worn-out machinery, ignores working capital swings, and ignores tax liabilities. You can have brilliant EBITDA and still go bankrupt from unpaid tax bills and massive inventory bloat in a slowing economy without seeing it coming until too late.",
+          "startSec": 379.762,
+          "endSec": 401.642,
+          "startFraction": 0.69297,
+          "endFraction": 0.7329
+        },
+        {
+          "turn": 18,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Brilliant distinction! EBITDA is definitely not Free Cash Flow. Always critique EBITDA in Section A when private equity or leveraged buyout firms are mentioned in the scenario exhibits to earn professional marks and impress the meticulous marker who loves technical precision regarding true liquidity and cash generation capacity.",
+          "startSec": 401.642,
+          "endSec": 420.512,
+          "startFraction": 0.7329,
+          "endFraction": 0.76733
+        },
+        {
+          "turn": 19,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "trap_buzzer",
+          "text": "Look at Freuchie and Arkaig past papers! The requirement asks us to assess overall financial performance across profitability, liquidity, and risk, then explain why the divisional manager rejected a positive NPV project that shareholders desperately wanted the company to undertake immediately to secure future market share against aggressive international competitors.",
+          "startSec": 420.512,
+          "endSec": 444.122,
+          "startFraction": 0.76733,
+          "endFraction": 0.81041
+        },
+        {
+          "turn": 20,
+          "act": 7,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Classic performance conflict! The manager is appraised on short-term ROI, so taking on a large capital project lowers their annual ROI in Year 1 due to depreciation, even though it adds millions in long-term NPV. You must highlight this dysfunctional behavior clearly to score well on strategic evaluation and professional skill marks.",
+          "startSec": 444.122,
+          "endSec": 465.179,
+          "startFraction": 0.81041,
+          "endFraction": 0.84884
+        },
+        {
+          "turn": 21,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "So we recommend switching manager incentives from short-term ROCE to Residual Income, Economic Value Added, or long-term TSR targets to align their personal performance bonus with true shareholder wealth maximisation instead of letting them play accounting games with capital employed and asset bases to secure undeserved payouts.",
+          "startSec": 465.529,
+          "endSec": 485.064,
+          "startFraction": 0.84947,
+          "endFraction": 0.88512
+        },
+        {
+          "turn": 22,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "celebrate",
+          "text": "We have successfully conquered Chapter Ten! Let us review our top three golden exam rules: never evaluate financial ratios in isolation, always fix the Excel NPV range trap, and remember that high financial gearing plus high operational gearing is financial suicide for any firm facing severe market downturns and unexpected macroeconomic shocks.",
+          "startSec": 485.064,
+          "endSec": 506.954,
+          "startFraction": 0.88512,
+          "endFraction": 0.92506
+        },
+        {
+          "turn": 23,
+          "act": 8,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "My brain is glowing with advanced financial wisdom. I am completely ready to take on Freuchie, Arkaig, and any other brutal beast the ACCA examiner throws at me tomorrow morning in the exam hall without breaking a single sweat under pressure during the grueling three-hour sitting across advanced professional papers.",
+          "startSec": 506.954,
+          "endSec": 528.054,
+          "startFraction": 0.92506,
+          "endFraction": 0.96357
+        },
+        {
+          "turn": 24,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Do not get too cocky yet, Dan. In Episode Seven, we dive into Chapter Eleven: Divisional Financial Performance, Transfer Pricing wars, and Economic Value Added calculations. Get some solid sleep right now so your brain is fully prepared for tomorrow's epic study session tackling complex divisional structures!",
+          "startSec": 528.054,
+          "endSec": 548.024,
+          "startFraction": 0.96357,
+          "endFraction": 1.0
+        }
+      ]
     },
     {
       "ep": 7,
