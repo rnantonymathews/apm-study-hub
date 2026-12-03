@@ -3956,13 +3956,514 @@
         "cbe-q18",
         "cbe-q21"
       ],
-      "audioUrl": "",
-      "audioSizeBytes": 0,
-      "durationSec": 600,
-      "wordCount": 0,
-      "ttsEngine": "",
-      "acts": [],
-      "cues": []
+      "audioUrl": "./hub/audio/finale/ep08.mp3",
+      "audioSizeBytes": 7061516,
+      "durationSec": 588,
+      "wordCount": 1359,
+      "ttsEngine": "gemini-3.8-flash-lite-tts",
+      "acts": [
+        {
+          "act": 1,
+          "actLabel": "Act 1",
+          "setName": "Study HQ",
+          "layout": "cold_open",
+          "sfxCue": "pop",
+          "spec": {
+            "setting": "Study HQ at 3 AM with empty coffee cups and frantic sticky notes",
+            "hookHeadline": "The 3 E's & Public Sector Madness",
+            "subLine": "Ch 12 · Not-for-Profit Constraints, Value for Money & League Tables",
+            "starring": [
+              "Dan's profit margin spreadsheet",
+              "Denitta's red Trap Siren",
+              "The Ministry of Defence",
+              "The 3 E's Framework"
+            ]
+          },
+          "startSec": 0.0,
+          "endSec": 80.2
+        },
+        {
+          "act": 2,
+          "actLabel": "Act 2",
+          "setName": "Study HQ",
+          "layout": "title_card",
+          "sfxCue": "title_sting",
+          "spec": {
+            "bannerTitle": "CHAPTER 12: PERFORMANCE MANAGEMENT IN NOT-FOR-PROFIT ORGANISATIONS"
+          },
+          "startSec": 80.2,
+          "endSec": 163.212
+        },
+        {
+          "act": 3,
+          "actLabel": "Act 3",
+          "setName": "Study HQ",
+          "layout": "models_atlas",
+          "sfxCue": "swoosh",
+          "spec": {
+            "bannerTitle": "CORE PUBLIC SECTOR & VFM MODELS ATLAS",
+            "cards": [
+              {
+                "title": "NFPO Characteristics",
+                "detail": "No external shareholders; primary objective is maximising beneficiary welfare across social, cultural, and welfare dimensions.",
+                "trap": "Assuming financial viability is the primary goal.",
+                "theme": "blue"
+              },
+              {
+                "title": "Value for Money (VFM)",
+                "detail": "Core triad assessing Economy (input cost quality), Efficiency (input-to-output productivity), and Effectiveness (strategic outcome delivery).",
+                "trap": "Confusing low input cost with high effectiveness.",
+                "theme": "emerald"
+              },
+              {
+                "title": "3 E's Conflict Analysis",
+                "detail": "Cheaper inputs can ruin effectiveness, while excessive quality can inflate costs beyond budget limits.",
+                "trap": "Treating the three E's as independent silos.",
+                "theme": "amber"
+              },
+              {
+                "title": "Mendelow in Public Agencies",
+                "detail": "Balancing power and interest across diverse stakeholders like taxpayers, government ministers, employees, and vulnerable beneficiaries.",
+                "trap": "Ignoring high-power political overseers.",
+                "theme": "indigo"
+              }
+            ]
+          },
+          "startSec": 163.212,
+          "endSec": 243.398
+        },
+        {
+          "act": 4,
+          "actLabel": "Act 4",
+          "setName": "Study HQ",
+          "layout": "micro_spotlight",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "MICRO SPOTLIGHT: PUBLIC LEAGUE TABLES & TARGET GAMING",
+            "cards": [
+              {
+                "title": "League Table Gaming",
+                "detail": "Publicly ranking hospitals or schools creates intense pressure, leading to data manipulation and tunnel vision.",
+                "trap": "Treating league positions as objective proof of quality.",
+                "theme": "rose"
+              },
+              {
+                "title": "Cream-Skimming",
+                "detail": "Organisations select easy cases to boost success metrics while ignoring complex, high-need beneficiaries.",
+                "trap": "Ignoring demographic bias in raw performance scores.",
+                "theme": "amber"
+              },
+              {
+                "title": "Morale Collapse",
+                "detail": "Poor public ranking damages staff morale, increases turnover, and causes a downward spiral in future performance.",
+                "trap": "Assuming public shaming motivates staff to improve.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Measurement vs Improvement",
+                "detail": "Excessive resources spent on measuring and reporting targets instead of actually delivering front-line public services.",
+                "trap": "Confusing bureaucratic compliance with service excellence.",
+                "theme": "blue"
+              }
+            ]
+          },
+          "startSec": 243.398,
+          "endSec": 317.061
+        },
+        {
+          "act": 5,
+          "actLabel": "Act 5",
+          "setName": "Study HQ",
+          "layout": "formula_lab",
+          "sfxCue": "ding",
+          "spec": {
+            "bannerTitle": "PUBLIC SECTOR METRICS & VFM QUANTITATIVE LOGIC",
+            "formulas": [
+              {
+                "name": "Economy Ratio",
+                "equation": "Actual Input Cost vs Budgeted Input Cost & Quality Benchmarks",
+                "takeaway": "Ensures appropriate quantity and quality of resources bought at lowest possible cost without compromising standards.",
+                "theme": "blue"
+              },
+              {
+                "name": "Efficiency Ratio",
+                "equation": "Outputs Generated divided by Inputs Consumed (e.g., Patients Treated per Nurse Hour)",
+                "takeaway": "Measures productivity and optimisation of conversion processes from resources to results.",
+                "theme": "emerald"
+              },
+              {
+                "name": "Effectiveness Indicator",
+                "equation": "Actual Results Achieved vs Stated Mission Objectives (e.g., Cured Patients, Literacy Rates)",
+                "takeaway": "Captures qualitative and non-financial mission impact that traditional profit metrics entirely miss.",
+                "theme": "indigo"
+              }
+            ]
+          },
+          "startSec": 317.411,
+          "endSec": 392.636
+        },
+        {
+          "act": 6,
+          "actLabel": "Act 6",
+          "setName": "Study HQ",
+          "layout": "compare_split",
+          "sfxCue": "rimshot",
+          "spec": {
+            "bannerTitle": "EXAMINER DEBATE: PRIVATE SECTOR VS PUBLIC SECTOR",
+            "leftTitle": "Private Sector Mindset",
+            "leftItems": [
+              "Maximise shareholder wealth",
+              "Clear financial profit streams",
+              "Market-driven pricing and outputs",
+              "Shareholder power dominance"
+            ],
+            "rightTitle": "Public/NFP Sector Reality",
+            "rightItems": [
+              "Maximise beneficiary welfare",
+              "Cash-limited fixed budgets",
+              "Non-quantifiable social outcomes",
+              "Diverse political stakeholders"
+            ]
+          },
+          "startSec": 392.636,
+          "endSec": 454.991
+        },
+        {
+          "act": 7,
+          "actLabel": "Act 7",
+          "setName": "Study HQ",
+          "layout": "exam_sketch",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "EXAM QUESTION CLINIC: SECTION A & B BLUEPRINTS",
+            "scenario": "CBE Scenario: Evaluating a public healthcare provider or charity under budget pressure and published league tables.",
+            "archetypes": [
+              {
+                "verb": "Evaluate VFM",
+                "blueprint": "Strictly separate Economy, Efficiency and Effectiveness; provide specific KPIs for each; highlight trade-offs where cost-cutting harms service delivery."
+              },
+              {
+                "verb": "Critique League Tables",
+                "blueprint": "Identify data gaming, cream-skimming, unadjusted demographic differences, and negative impacts on employee morale and public trust."
+              },
+              {
+                "verb": "Balance Stakeholders",
+                "blueprint": "Apply Mendelow's matrix to resolve conflicts between government budget constraints, donor demands, and vulnerable beneficiary needs."
+              }
+            ]
+          },
+          "startSec": 454.991,
+          "endSec": 522.07
+        },
+        {
+          "act": 8,
+          "actLabel": "Act 8",
+          "setName": "Study HQ",
+          "layout": "cliffhanger_tag",
+          "sfxCue": "celebrate",
+          "spec": {
+            "bannerTitle": "EPISODE 8 WRAP-UP & GOLDEN EXAM RULES",
+            "cliffhanger": "With NFPOs mastered, Dan's study clock strikes 4 AM, and Chapter 13's Transfer Pricing monsters awaken!",
+            "rules": [
+              "1. Never use profit maximisation as an objective for Not-for-Profit entities.",
+              "2. Always evaluate VFM by separating Economy, Efficiency and Effectiveness.",
+              "3. Critically appraise public league tables for data gaming and demographic bias."
+            ]
+          },
+          "startSec": 522.07,
+          "endSec": 588.376
+        }
+      ],
+      "cues": [
+        {
+          "turn": 1,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "pop",
+          "text": "Look at my brilliant spreadsheet for St Jude's Charity Hospital, Denitta! I added a gorgeous forty percent profit margin by outsourcing ambulance cleaning to the lowest bidder and charging patients a twenty-pound parking fee at the accident entrance. We are practically a lean, mean corporate machine ready to conquer the healthcare market today, maximising shareholder wealth just like a true commercial business enterprise!",
+          "startSec": 0.0,
+          "endSec": 29.125,
+          "startFraction": 0.0,
+          "endFraction": 0.0495
+        },
+        {
+          "turn": 2,
+          "act": 1,
+          "speaker": "Denitta",
+          "pose": "panic",
+          "sfx": "trap_buzzer",
+          "text": "Stop right there, Dan! That is an absolute disaster for our ACCA APM exam preparation! You cannot apply private sector profit maximisation to a not-for-profit hospital. Charities and public sector bodies exist to maximise benefits to beneficiaries, not shareholder wealth. Your aggressive cost-cutting just triggered my NFPO Trap Siren because you completely ignored stakeholder conflict, public accountability, and essential clinical service quality!",
+          "startSec": 29.125,
+          "endSec": 53.48,
+          "startFraction": 0.0495,
+          "endFraction": 0.0909
+        },
+        {
+          "turn": 3,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Wait, really? But money is money, right? If the hospital makes a surplus, surely everyone is happy? Why can't I just treat patients like profitable retail customers and measure success with traditional return on capital employed? Surely financial returns matter everywhere in business life, and surely making a profit proves that our hospital is operating efficiently and effectively across all departments!",
+          "startSec": 53.48,
+          "endSec": 80.2,
+          "startFraction": 0.0909,
+          "endFraction": 0.13631
+        },
+        {
+          "turn": 4,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Welcome to Chapter Twelve, where we unpack public sector constraints, multiple conflicting stakeholders, and the famous Value for Money framework. Unlike profit-seeking corporations, NFP organisations face cash-limited budgets, political oversight, and non-quantifiable outcomes. You must master how to evaluate them without standard financial metrics like profit margins or earnings per share, because financial profit is simply not their primary objective, forcing us to use alternative strategic appraisal models during complex professional exams.",
+          "startSec": 80.2,
+          "endSec": 111.996,
+          "startFraction": 0.13631,
+          "endFraction": 0.19035
+        },
+        {
+          "turn": 5,
+          "act": 2,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "So we are ditching standard net profit and ROCE completely? What do we use instead when there is no commercial revenue stream or when government funding is fixed in advance every single year, leaving management with rigid budgetary caps and zero pricing power over the vulnerable patients they treat across the entire national healthcare grid?",
+          "startSec": 112.346,
+          "endSec": 138.321,
+          "startFraction": 0.19094,
+          "endFraction": 0.23509
+        },
+        {
+          "turn": 6,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "We rely on non-financial performance indicators and the Value for Money framework, balancing Economy, Efficiency, and Effectiveness carefully. Plus, we must navigate public league tables, political interference, and severe data quality issues that examiners love to test in Section A and B case studies, ensuring our students never confuse commercial targets with public service obligations and statutory duties.",
+          "startSec": 138.321,
+          "endSec": 163.212,
+          "startFraction": 0.23509,
+          "endFraction": 0.2774
+        },
+        {
+          "turn": 7,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Let me check I have this straight in my revision notes. The Value for Money framework splits performance into Economy, Efficiency, and Effectiveness. Economy checks if we bought resources cheaply, Efficiency checks how well inputs became outputs, and Effectiveness checks if we actually achieved our social mission for patients, ensuring our community actually benefits from every single pound spent by taxpayers across the entire fiscal year!",
+          "startSec": 163.212,
+          "endSec": 189.311,
+          "startFraction": 0.2774,
+          "endFraction": 0.32176
+        },
+        {
+          "turn": 8,
+          "act": 3,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Spot on, Dan! But the real ACCA exam trap is the conflict between them. If you slash input costs for economy, you might buy cheap surgical gloves that tear easily, destroying clinical effectiveness through soaring infection rates. You must evaluate the delicate trade-offs rather than praising blind cost-cutting, because cheap inputs often create massive downstream failures in service delivery that ruin institutional reputations permanently.",
+          "startSec": 189.311,
+          "endSec": 218.773,
+          "startFraction": 0.32176,
+          "endFraction": 0.37183
+        },
+        {
+          "turn": 9,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "Ouch, that is brutal and completely counter-intuitive. So buying cheap cleaning fluid to save money on paper looks great for economy, but if patients get sick, effectiveness collapses. Examiners will definitely test whether cost savings compromised the actual mission, meaning my spreadsheet logic would fail every single professional mark on the exam paper if I completely ignore quality control measures!",
+          "startSec": 219.123,
+          "endSec": 243.398,
+          "startFraction": 0.37242,
+          "endFraction": 0.41368
+        },
+        {
+          "turn": 10,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "trap_buzzer",
+          "text": "Now let us examine public sector league tables and government targets closely. When schools or hospitals are publicly ranked, perverse incentives emerge. Institutions engage in target gaming, cream-skimming easy patients, and tunnel vision, focusing solely on measured metrics while neglecting complex emergency care, leading to distorted public reporting and severe administrative corruption within public administration systems everywhere.",
+          "startSec": 243.398,
+          "endSec": 270.903,
+          "startFraction": 0.41368,
+          "endFraction": 0.46043
+        },
+        {
+          "turn": 11,
+          "act": 4,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Like when a hospital focuses entirely on hitting elective surgery waiting time targets by cancelling complex emergency operations so their league table score looks artificially shiny and impressive to government regulators, completely ignoring the dying patients waiting outside in the ambulance bay during freezing winter nights while administrators collect their annual performance bonuses without shame?",
+          "startSec": 270.903,
+          "endSec": 293.283,
+          "startFraction": 0.46043,
+          "endFraction": 0.49847
+        },
+        {
+          "turn": 12,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Exactly! Furthermore, poor rankings destroy staff morale and public trust, creating a vicious cycle. When evaluating published league tables in exam questions, you must critique data quality, demographic differences, and whether the measures reflect true value or mere bureaucratic compliance, keeping your critical analysis completely objective and professional throughout your entire written submission to secure passing marks.",
+          "startSec": 293.283,
+          "endSec": 317.061,
+          "startFraction": 0.49847,
+          "endFraction": 0.53888
+        },
+        {
+          "turn": 13,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "ding",
+          "text": "Even though this chapter is heavy on narrative and governance, we still need rigorous quantitative logic for VFM exams. We calculate unit costs for economy, patient throughput per staff hour for efficiency, and long-term recovery rates for effectiveness, ensuring our numerical analysis supports our qualitative arguments seamlessly across all quantitative requirements stated in the exam paper!",
+          "startSec": 317.411,
+          "endSec": 342.011,
+          "startFraction": 0.53948,
+          "endFraction": 0.58129
+        },
+        {
+          "turn": 14,
+          "act": 5,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Correct, Dan! The trap is calculating efficiency in isolation without checking outcomes. If a school increases student-teacher ratios to boost efficiency, but exam pass rates plummet, your effectiveness metric exposes the failure. Always link quantitative ratios back to qualitative mission goals, proving you understand holistic performance management principles that senior markers demand from every aspiring chartered accountant.",
+          "startSec": 342.011,
+          "endSec": 368.441,
+          "startFraction": 0.58129,
+          "endFraction": 0.62621
+        },
+        {
+          "turn": 15,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Got it! Numbers without context are useless in public sector evaluations. I will make sure my exam answers explicitly separate Economy, Efficiency, and Effectiveness with distinct KPIs and balanced commentary, scoring maximum professional marks from the senior markers by demonstrating real commercial acumen and deep conceptual understanding across all complex narrative scenarios presented.",
+          "startSec": 368.441,
+          "endSec": 392.636,
+          "startFraction": 0.62621,
+          "endFraction": 0.66733
+        },
+        {
+          "turn": 16,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "rimshot",
+          "text": "Let us settle the classic examiner misconception once and for all. Many candidates try applying private sector ROI and profit margin logic directly to public bodies like police forces or national parks. That is an instant fail because public sector outputs cannot be priced in a free competitive market environment where profit maximization rules supreme!",
+          "startSec": 392.636,
+          "endSec": 414.971,
+          "startFraction": 0.66733,
+          "endFraction": 0.70529
+        },
+        {
+          "turn": 17,
+          "act": 6,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "Phew, good save! I was about to suggest putting a ticket toll on public library entrances. So public bodies must use non-financial performance indicators because financial profit is completely irrelevant to their core survival and statutory duties under government legislation governing public service delivery models across the entire jurisdiction of the state apparatus.",
+          "startSec": 415.321,
+          "endSec": 436.151,
+          "startFraction": 0.70588,
+          "endFraction": 0.74129
+        },
+        {
+          "turn": 18,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Precisely. They survive on government grants and donations, accountable to taxpayers, donors, and regulators. Their success is judged by social impact, equity of access, and long-term community benefit, not earnings per share, making stakeholder management absolutely vital for high exam scores and corporate governance compliance under strict international standards.",
+          "startSec": 436.151,
+          "endSec": 454.991,
+          "startFraction": 0.74129,
+          "endFraction": 0.77331
+        },
+        {
+          "turn": 19,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "trap_buzzer",
+          "text": "Look at this Section B requirement from past exam EHAS! The board wants us to evaluate hospital performance using Value for Money and critique their new national league table ranking. Where do I even start writing this comprehensive answer under intense time pressure during the live examination without missing crucial professional marks?",
+          "startSec": 454.991,
+          "endSec": 476.686,
+          "startFraction": 0.77331,
+          "endFraction": 0.81018
+        },
+        {
+          "turn": 20,
+          "act": 7,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Structure your answer cleanly using headings for Economy, Efficiency, and Effectiveness. Then, evaluate the league table by exposing data limitations, gaming behaviours, and lack of risk adjustment for patient demographics. Never mix up the three E's, or you will lose precious professional marks instantly from the strict examining team who grade your scripts!",
+          "startSec": 476.686,
+          "endSec": 498.274,
+          "startFraction": 0.81018,
+          "endFraction": 0.84687
+        },
+        {
+          "turn": 21,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Understood! I will analyze input costs for economy, patient throughput for efficiency, and clinical outcomes for effectiveness. And I will call out management if they manipulated data to climb the league table, securing a brilliant pass on exam day with flawless professional technique and structured arguments that impress even the most cynical markers.",
+          "startSec": 498.625,
+          "endSec": 522.07,
+          "startFraction": 0.84747,
+          "endFraction": 0.88732
+        },
+        {
+          "turn": 22,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "Brilliant work tonight, Dan! You have conquered Chapter Twelve, masterfully avoiding all public sector traps, understanding the three E's, and seeing right through the dangers of toxic league table gaming with exceptional professional insight and clarity that will serve you tremendously well on exam day when facing complex case studies!",
+          "startSec": 522.07,
+          "endSec": 543.014,
+          "startFraction": 0.88732,
+          "endFraction": 0.92291
+        },
+        {
+          "turn": 23,
+          "act": 8,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "I feel unstoppable! Charities and public bodies hold no secrets from me anymore. No more confusing low input costs with high effectiveness. Bring on the exam questions because I am ready to dominate every single scenario the examiners throw at my revision papers with absolute confidence and peerless analytical precision!",
+          "startSec": 543.014,
+          "endSec": 567.435,
+          "startFraction": 0.92291,
+          "endFraction": 0.96442
+        },
+        {
+          "turn": 24,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "celebrate",
+          "text": "Hold that confidence, because Episode Nine awaits with divisional transfer pricing and multinational performance evaluation. Keep that coffee hot and get ready for the ultimate divisional warfare that will test your financial calculations to the absolute limit across complex global corporate structures operating in multiple competitive tax jurisdictions!",
+          "startSec": 567.435,
+          "endSec": 588.376,
+          "startFraction": 0.96442,
+          "endFraction": 1.0
+        }
+      ]
     },
     {
       "ep": 9,
