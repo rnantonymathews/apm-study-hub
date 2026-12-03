@@ -4482,7 +4482,13 @@
         "Fitzgerald & Moon Building Block Model (Services!: 6 Dimensions [Results: Competitiveness, Financial | Determinants: Quality, Flexibility, Resource Utilisation, Innovation], 3 Standards [Ownership, Achievability, Equity], 3 Rewards [Clarity, Motivation, Controllability])",
         "Lynch & Cross Performance Pyramid (Corporate Vision -> Business Units -> Operating Systems -> Work Centres; External Effectiveness vs Internal Efficiency)"
       ],
-      "formulasRefs": [],
+      "formulasRefs": [
+        "Net Promoter Score",
+        "Productivity",
+        "Rejection rate",
+        "Absenteeism rate",
+        "Customer retention"
+      ],
       "questionTypes": [
         "Critique an inadequate Consultant/Director Balanced Scorecard & redesign missing perspective goals/KPIs (Neaty / JMR style)",
         "Evaluate a service business using ALL THREE pillars of Fitzgerald & Moon (Dimensions + Standards + Rewards!)",
@@ -4494,13 +4500,520 @@
         "cbe-q56",
         "cbe-q58"
       ],
-      "audioUrl": "",
-      "audioSizeBytes": 0,
-      "durationSec": 600,
-      "wordCount": 0,
-      "ttsEngine": "",
-      "acts": [],
-      "cues": []
+      "audioUrl": "./hub/audio/finale/ep09.mp3",
+      "audioSizeBytes": 7556876,
+      "durationSec": 630,
+      "wordCount": 1513,
+      "ttsEngine": "gemini-3.1-flash-tts-preview",
+      "acts": [
+        {
+          "act": 1,
+          "actLabel": "Act 1: Cold Open",
+          "setName": "Study HQ",
+          "layout": "cold_open",
+          "sfxCue": "pop",
+          "spec": {
+            "setting": "Study HQ, 2 AM",
+            "hookHeadline": "The Famous Trio: BSC, Building Blocks & Pyramid",
+            "subLine": "Why are Kaplan, Fitzgerald, and Lynch copying each other?",
+            "starring": [
+              "Dan",
+              "Denitta",
+              "Coffee Mug",
+              "Sticky Notes"
+            ]
+          },
+          "startSec": 0.0,
+          "endSec": 78.225
+        },
+        {
+          "act": 2,
+          "actLabel": "Act 2: Title Card & Big Picture",
+          "setName": "Study HQ",
+          "layout": "title_card",
+          "sfxCue": "title_sting",
+          "spec": {
+            "bannerTitle": "CHAPTER 13: NON-FINANCIAL PERFORMANCE INDICATORS & THE FAMOUS TRIO"
+          },
+          "startSec": 78.225,
+          "endSec": 166.764
+        },
+        {
+          "act": 3,
+          "actLabel": "Act 3: Core Models Atlas",
+          "setName": "Study HQ",
+          "layout": "models_atlas",
+          "sfxCue": "swoosh",
+          "spec": {
+            "bannerTitle": "THE FLAGSHIP TRIO & CORE MODELS",
+            "cards": [
+              {
+                "title": "Balanced Scorecard",
+                "detail": "4 Perspectives: Financial, Customer, Internal Business Process, Innovation & Learning linking vision to strategy.",
+                "trap": "Forgetting ESG or failing to show cause-and-effect links between measures.",
+                "theme": "blue"
+              },
+              {
+                "title": "Building Block Model",
+                "detail": "Service sector tool: 6 Dimensions, 3 Standards (Ownership, Achievability, Equity), and 3 Rewards.",
+                "trap": "Confusing upstream determinants with downstream results.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Performance Pyramid",
+                "detail": "Cascades corporate vision down to work centres across external effectiveness and internal efficiency.",
+                "trap": "Treating levels in isolation instead of a vertical strategic cascade.",
+                "theme": "indigo"
+              },
+              {
+                "title": "Drawbacks of FPIs",
+                "detail": "Short-termism, internal focus, missing intangible drivers, historical bias, and data manipulation.",
+                "trap": "Assuming NFPIs cannot also be manipulated by biased surveys.",
+                "theme": "amber"
+              }
+            ]
+          },
+          "startSec": 166.764,
+          "endSec": 246.217
+        },
+        {
+          "act": 4,
+          "actLabel": "Act 4: Micro Spotlight & Niche Frameworks",
+          "setName": "Study HQ",
+          "layout": "micro_spotlight",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "MICRO SPOTLIGHT: SERVICE BLOCKS & PYRAMID LEVELS",
+            "cards": [
+              {
+                "title": "Downstream Results",
+                "detail": "Financial performance and Competitiveness. These are the ultimate outcomes of upstream efforts.",
+                "trap": "Evaluating results without checking the operational drivers.",
+                "theme": "blue"
+              },
+              {
+                "title": "Upstream Determinants",
+                "detail": "Quality, Flexibility, Resource Utilisation, and Innovation. These drive future downstream results.",
+                "trap": "Ignoring resource utilisation trade-offs.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Standards & Rewards",
+                "detail": "Standards need Ownership, Achievability, Fairness. Rewards need Clarity, Motivation, Controllability.",
+                "trap": "Setting unachievable targets that destroy staff morale.",
+                "theme": "indigo"
+              },
+              {
+                "title": "Lynch & Cross Pyramid",
+                "detail": "Links Vision, Business Units, Operating Systems, Work Centres with External Effectiveness vs Internal Efficiency.",
+                "trap": "Mismatching cycle time or waste metrics at the wrong pyramid level.",
+                "theme": "rose"
+              }
+            ]
+          },
+          "startSec": 246.217,
+          "endSec": 331.384
+        },
+        {
+          "act": 5,
+          "actLabel": "Act 5: Formula Lab & Math Traps",
+          "setName": "Study HQ",
+          "layout": "formula_lab",
+          "sfxCue": "ding",
+          "spec": {
+            "bannerTitle": "FORMULA LAB & QUANTITATIVE NFPI METRICS",
+            "formulas": [
+              {
+                "name": "Net Promoter Score",
+                "equation": "% Promoters (9-10) − % Detractors (0-6)",
+                "takeaway": "Measures customer advocacy and brand loyalty ranging from -100 to +100.",
+                "theme": "blue"
+              },
+              {
+                "name": "Productivity",
+                "equation": "Output ÷ Input",
+                "takeaway": "Tracks resource utilisation efficiency without pricing noise.",
+                "theme": "emerald"
+              },
+              {
+                "name": "Rejection Rate",
+                "equation": "(Rejected Units ÷ Total Units Produced) × 100",
+                "takeaway": "Core internal quality failure metric; links directly to material scrap.",
+                "theme": "indigo"
+              },
+              {
+                "name": "Absenteeism & Retention",
+                "equation": "Absence Days ÷ Total Days | Retained Cust ÷ Opening Cust",
+                "takeaway": "Vital HR and customer stability indicators predicting future profitability.",
+                "theme": "amber"
+              }
+            ]
+          },
+          "startSec": 331.734,
+          "endSec": 404.449
+        },
+        {
+          "act": 6,
+          "actLabel": "Act 6: Compare Split & Examiner Traps",
+          "setName": "Study HQ",
+          "layout": "compare_split",
+          "sfxCue": "rimshot",
+          "spec": {
+            "bannerTitle": "HEAD-TO-HEAD: BSC VS BUILDING BLOCKS & EXAMINER MYTHS",
+            "leftTitle": "Balanced Scorecard (Kaplan)",
+            "leftItems": [
+              "Strategic multi-perspective focus",
+              "Broad applicability across sectors",
+              "Links long-term vision to KPIs",
+              "Risk of information overload"
+            ],
+            "rightTitle": "Building Block Model (Fitzgerald)",
+            "rightItems": [
+              "Tailored specifically for service firms",
+              "Separates results and determinants",
+              "Explicit focus on staff rewards",
+              "Lacks explicit strategic map link"
+            ]
+          },
+          "startSec": 404.449,
+          "endSec": 483.085
+        },
+        {
+          "act": 7,
+          "actLabel": "Act 7: Exam Question Clinic",
+          "setName": "Study HQ",
+          "layout": "exam_sketch",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "THE EXAM QUESTION CLINIC: NEATY, JMR & BORRALAN",
+            "scenario": "Section A/B requirement: Critiquing consultant scorecards, service building blocks, and pyramid cascades.",
+            "archetypes": [
+              {
+                "verb": "Critique",
+                "blueprint": "Evaluate existing inadequate BSC or Building Blocks; identify missing perspectives, misaligned rewards, or unmeasurable KPIs."
+              },
+              {
+                "verb": "Redesign",
+                "blueprint": "Propose robust SMART financial and non-financial KPIs linked directly to corporate strategy and operational reality."
+              },
+              {
+                "verb": "Audit",
+                "blueprint": "Assess operational waste, cycle times, and quality metrics against the Lynch & Cross Performance Pyramid levels."
+              }
+            ]
+          },
+          "startSec": 483.085,
+          "endSec": 564.056
+        },
+        {
+          "act": 8,
+          "actLabel": "Act 8: Cliffhanger Tag",
+          "setName": "Study HQ",
+          "layout": "cliffhanger_tag",
+          "sfxCue": "celebrate",
+          "spec": {
+            "bannerTitle": "GOLDEN RULES & NEXT EPISODE PREVIEW",
+            "cliffhanger": "Dan tries to calculate his cat's Net Promoter Score and discovers a severe negative rating.",
+            "rules": [
+              "Always balance backward FPIs with forward-looking NFPIs across clear strategic perspectives.",
+              "Match Fitzgerald & Moon strictly to service businesses, covering dimensions, standards, and controllable rewards.",
+              "Ensure every proposed KPI drives ethical behavior and avoids perverse short-term manipulation."
+            ]
+          },
+          "startSec": 564.056,
+          "endSec": 629.642
+        }
+      ],
+      "cues": [
+        {
+          "turn": 1,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "Denitta, look at this! I have stacked Kaplan and Norton's Balanced Scorecard upside down on top of Fitzgerald and Moon's Building Blocks, and jammed Lynch and Cross's Performance Pyramid right through the middle! They are all talking about financial and non-financial metrics, customer satisfaction, and internal processes! Did these strategy gurus just copy each other's homework and change the headings?",
+          "startSec": 0.0,
+          "endSec": 25.94,
+          "startFraction": 0.0,
+          "endFraction": 0.0412
+        },
+        {
+          "turn": 2,
+          "act": 1,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "pop",
+          "text": "Put down the sticky notes before you break something, Dan. They are not copying homework; they are looking at performance measurement from different strategic angles! Kaplan gives you the strategic four-perspective view, Fitzgerald is custom-built for service businesses with dimensions, standards, and rewards, and Lynch and Cross connect top corporate vision to bottom-level daily operations. The ACCA exam will test whether you know which tool fits which exact business model!",
+          "startSec": 25.94,
+          "endSec": 53.355,
+          "startFraction": 0.0412,
+          "endFraction": 0.08474
+        },
+        {
+          "turn": 3,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Well, my brain is currently operating at zero percent capacity, which feels like a terrible non-financial indicator for my studies. Let us dive straight into Chapter 13 before I accidentally adopt a balanced scorecard for my messy kitchen. Walk me through why pure financial reporting is basically driving a car by only staring in the rearview mirror instead of looking forward.",
+          "startSec": 53.355,
+          "endSec": 78.225,
+          "startFraction": 0.08474,
+          "endFraction": 0.12424
+        },
+        {
+          "turn": 4,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Welcome to Chapter 13, Dan. Traditional financial performance indicators like Return on Capital Employed or EBITDA are purely backward-looking. They report past actions, can be easily manipulated by aggressive accounting policies, encourage dangerous short-termism where managers slash essential R&D just to boost current profit, and completely ignore external drivers like customer loyalty and product quality. That is why we must combine FPIs with robust non-financial performance indicators to evaluate true success.",
+          "startSec": 78.225,
+          "endSec": 110.614,
+          "startFraction": 0.12424,
+          "endFraction": 0.17568
+        },
+        {
+          "turn": 5,
+          "act": 2,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "So FPIs tell us what already happened, while NFPIs act like glowing headlights showing what is coming down the road! If our employee turnover is spiking or our customer rejection rate is climbing, our future financial results are going to crash long before the quarterly P&L statement actually prints the losses. It is absolute predictive analytics in action, proving why integrated scorecards are critical for strategic ACCA exam success.",
+          "startSec": 110.964,
+          "endSec": 137.969,
+          "startFraction": 0.17623,
+          "endFraction": 0.21912
+        },
+        {
+          "turn": 6,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Precisely. Chapter 13 covers the fundamental shift towards balancing financial and non-financial metrics, managing human resources, tracking product quality, building brand awareness, and mastering the big three evaluation frameworks: Kaplan and Norton's Balanced Scorecard, Fitzgerald and Moon's Building Block model, and Lynch and Cross's Performance Pyramid. Let us break them down into exact exam-grade detail right now to ensure you secure every single professional mark available.",
+          "startSec": 137.969,
+          "endSec": 166.764,
+          "startFraction": 0.21912,
+          "endFraction": 0.26486
+        },
+        {
+          "turn": 7,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Let us start with Kaplan and Norton's Balanced Scorecard. It has four distinct perspectives: Financial asking how we look to shareholders, Customer asking how customers see us, Internal Business Process asking what we must excel at, and Innovation and Learning asking if we can continue to improve and create value. What is the absolute biggest exam trap students fall into regarding these four interconnected strategic business perspectives?",
+          "startSec": 166.764,
+          "endSec": 192.619,
+          "startFraction": 0.26486,
+          "endFraction": 0.30592
+        },
+        {
+          "turn": 8,
+          "act": 3,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "swoosh",
+          "text": "Students list the four perspectives and stop there, Dan! The examiner wants you to show how measures link together in a cause-and-effect chain. For instance, better staff training in Innovation leads to fewer errors in Internal Processes, which boosts Customer Satisfaction, ultimately driving Financial revenue. Plus, modern exams often penalize scorecards that completely omit vital contemporary perspectives like Environmental, Social, and Governance factors that shareholders increasingly demand.",
+          "startSec": 192.619,
+          "endSec": 220.837,
+          "startFraction": 0.30592,
+          "endFraction": 0.35074
+        },
+        {
+          "turn": 9,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "That makes total sense. Now what about Fitzgerald and Moon's Building Block model? I know it is specially designed for service businesses because traditional manufacturing metrics just do not capture the intangible nature of serving a customer face-to-face or via a digital cloud platform where personal interaction dictates the overall business success and long-term viability in competitive modern global markets today.",
+          "startSec": 221.187,
+          "endSec": 246.217,
+          "startFraction": 0.35129,
+          "endFraction": 0.39104
+        },
+        {
+          "turn": 10,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "trap_buzzer",
+          "text": "Trap buzzer! Fitzgerald and Moon's Building Block model is an absolute powerhouse for service firms. It splits performance into three pillars. First, Dimensions: downstream results like financial performance and competitiveness, and upstream determinants like quality, flexibility, resource utilisation, and innovation. Second, Standards: targets must have ownership, achievability, and equity. Third, Rewards: incentives must be clear, desirable, and linked directly to controllable factors.",
+          "startSec": 246.217,
+          "endSec": 272.907,
+          "startFraction": 0.39104,
+          "endFraction": 0.43343
+        },
+        {
+          "turn": 11,
+          "act": 4,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "Wait, let me get this straight! If a call centre manager is rewarded on overall company profit, that fails the controllability requirement in Rewards because customer service reps cannot control macro interest rates or head office overhead allocations! That is an instant exam fail if you do not spot it in the scenario data and recommend adjusting the bonus metrics to reflect only controllable divisional performance outcomes.",
+          "startSec": 272.907,
+          "endSec": 303.967,
+          "startFraction": 0.43343,
+          "endFraction": 0.48276
+        },
+        {
+          "turn": 12,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Spot on, Dan! And then there is Lynch and Cross's Performance Pyramid, which sorts out the vertical strategy cascade. Level one is corporate vision, level two is business units focusing on market and financial goals, level three is operating systems focusing on customer satisfaction, flexibility, and productivity, and level four is work centres tracking quality, delivery, cycle time, and manufacturing waste across the operational floor.",
+          "startSec": 303.967,
+          "endSec": 331.384,
+          "startFraction": 0.48276,
+          "endFraction": 0.52631
+        },
+        {
+          "turn": 13,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "ding",
+          "text": "To the Formula Lab! Let us examine the quantitative NFPIs on our master sheet. First, Net Promoter Score: percentage of Promoters scoring 9 to 10 minus percentage of Detractors scoring 0 to 6. Remember, Passives scoring 7 to 8 stay in the denominator but are subtracted out. Second, Productivity is Output divided by Input. Third, Rejection Rate is rejected units divided by total units produced times 100.",
+          "startSec": 331.734,
+          "endSec": 356.714,
+          "startFraction": 0.52686,
+          "endFraction": 0.56654
+        },
+        {
+          "turn": 14,
+          "act": 5,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "And we also have Absenteeism Rate, which is staff absence days divided by total available working days times 100, and Customer Retention Rate, which is customers retained divided by customers at the start of the period. What is the classic exam trap with customer retention calculations, Denitta, that catches so many unprepared candidates off guard during high-pressure ACCA exam sessions?",
+          "startSec": 356.714,
+          "endSec": 379.574,
+          "startFraction": 0.56654,
+          "endFraction": 0.60284
+        },
+        {
+          "turn": 15,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Candidates always forget to check whether newly acquired customers during the period were accidentally included in the opening base or retention count! Always apply the organization's exact stated convention. Furthermore, never look at productivity in isolation: if a factory pushes output per hour too fast, the rejection rate spikes, wiping out any potential cost savings and damaging long-term customer brand loyalty permanently.",
+          "startSec": 379.574,
+          "endSec": 404.449,
+          "startFraction": 0.60284,
+          "endFraction": 0.64235
+        },
+        {
+          "turn": 16,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "rimshot",
+          "text": "Let us settle the debate between Kaplan's Balanced Scorecard and Fitzgerald and Moon's Building Blocks. Candidates often try to apply the Building Block model to a heavy manufacturing plant. Rimshot! Fitzgerald is strictly designed for service businesses where quality, flexibility, and intangible customer interactions dominate. Conversely, Kaplan's BSC is universal but can suffer from strategic misalignment if managers pick vanity KPIs that fail to drive real financial growth.",
+          "startSec": 404.449,
+          "endSec": 431.505,
+          "startFraction": 0.64235,
+          "endFraction": 0.68532
+        },
+        {
+          "turn": 17,
+          "act": 6,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "Another trap! I used to think non-financial data was completely objective. But Chapter 13 explicitly warns that qualitative data like customer satisfaction surveys, employee morale scores, and brand awareness ratings are deeply subjective and wide open to survey bias. If only angry customers reply to a feedback survey, your NPS is severely distorted and management makes terrible strategic decisions based on flawed operational metrics.",
+          "startSec": 431.855,
+          "endSec": 460.13,
+          "startFraction": 0.68588,
+          "endFraction": 0.73078
+        },
+        {
+          "turn": 18,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Spot on, Dan. Qualitative data is notoriously difficult to record, process, and interpret consistently across diverse departments. That is why examiners love presenting a flawed consultant report where subjective NFPIs are tied blindly to senior executive bonuses without verifying data integrity, statistical sample sizes, or genuine managerial controllability over those specific operational metrics.",
+          "startSec": 460.13,
+          "endSec": 483.085,
+          "startFraction": 0.73078,
+          "endFraction": 0.76724
+        },
+        {
+          "turn": 19,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "trap_buzzer",
+          "text": "Time for the Exam Clinic! I am looking at past CBE cases like NEATY, JMR, and Borralan. The examiner gives me a terrible Balanced Scorecard designed by an overpaid consultant, and asks me to critique it and redesign missing goals and KPIs. What is the exact blueprint for crushing this requirement and earning maximum professional marks on exam day?",
+          "startSec": 483.085,
+          "endSec": 509.81,
+          "startFraction": 0.76724,
+          "endFraction": 0.80968
+        },
+        {
+          "turn": 20,
+          "act": 7,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Structure your answer using the four BSC perspectives or the three Building Block pillars as clear headings. First, state whether the current KPI aligns with the strategic objective. Second, explain why the existing metric is flawed, such as being backward-looking, uncontrollable, or purely financial. Third, recommend a specific SMART alternative NFPI, like Net Promoter Score or Rejection Rate, and explain its behavioral impact on staff.",
+          "startSec": 509.81,
+          "endSec": 538.131,
+          "startFraction": 0.80968,
+          "endFraction": 0.85466
+        },
+        {
+          "turn": 21,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "And if it is a service firm like Barscobe, I pull out Fitzgerald and Moon, check all six dimensions, verify if the standards have ownership and achievability, and ensure the reward system is crystal clear and fully controllable. Nothing gets past us now on exam day because we know how to dissect every single performance evaluation scenario the examiner throws our way.",
+          "startSec": 538.481,
+          "endSec": 564.056,
+          "startFraction": 0.85522,
+          "endFraction": 0.89584
+        },
+        {
+          "turn": 22,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "celebrate",
+          "text": "Magnificent work, Dan! You have conquered Chapter 13 performance measurement. Here are your top three golden exam rules. First, always balance financial results with forward-looking non-financial indicators. Second, match Fitzgerald and Moon strictly to service businesses, ensuring standards and controllable rewards are watertight. Third, ensure every KPI promotes ethical long-term behavior rather than short-term gaming that destroys enterprise value.",
+          "startSec": 564.056,
+          "endSec": 586.876,
+          "startFraction": 0.89584,
+          "endFraction": 0.93208
+        },
+        {
+          "turn": 23,
+          "act": 8,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "That feels amazing. My brain is fully loaded with scorecards, building blocks, and pyramids. But wait... what is coming up next in Episode 10 as we march closer to exam night and tackle more advanced strategic management accounting topics that frequently appear in Section C of the ACCA Advanced Performance Management exam paper?",
+          "startSec": 586.876,
+          "endSec": 607.151,
+          "startFraction": 0.93208,
+          "endFraction": 0.96428
+        },
+        {
+          "turn": 24,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "In Episode 10, we tackle Transfer Pricing and Divisional Performance Measurement! Get ready for ROI, Residual Income, transfer price negotiation ranges, and multinational tax evasion traps. Do not fall asleep yet, Dan-we have accounting divisions to conquer, divisional friction to resolve, and master calculations to perform before the clock runs out on our revision schedule!",
+          "startSec": 607.151,
+          "endSec": 629.642,
+          "startFraction": 0.96428,
+          "endFraction": 1.0
+        }
+      ]
     },
     {
       "ep": 10,
