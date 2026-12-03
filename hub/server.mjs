@@ -41,9 +41,88 @@ const MIME_TYPES = {
   '.jpeg': 'image/jpeg',
   '.webp': 'image/webp',
   '.pdf': 'application/pdf',
+  '.mp3': 'audio/mpeg',
+  '.wav': 'audio/wav',
   '.xlsx': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
   '.md': 'text/markdown; charset=utf-8',
 };
+
+const ACCA_INDEX_URL =
+  'https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p5/technical-articles.html';
+
+function decodeEntities(str) {
+  return String(str || '')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/gi, '&')
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&rsquo;|&lsquo;/gi, "'")
+    .replace(/&rdquo;|&ldquo;/gi, '"')
+    .replace(/&ndash;/gi, '–')
+    .replace(/&mdash;/gi, '—')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCharCode(parseInt(h, 16)));
+}
+
+function stripHtmlTags(html) {
+  return decodeEntities(String(html || '').replace(/<[^>]+>/g, ' '))
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function resolveAccaUrl(href) {
+  if (!href) return '';
+  if (/^https?:\/\//i.test(href)) return href;
+  if (href.startsWith('//')) return `https:${href}`;
+  if (href.startsWith('/')) return `https://www.accaglobal.com${href}`;
+  return `https://www.accaglobal.com/${href.replace(/^\.\//, '')}`;
+}
+
+async function checkAccaArticlesUpdates() {
+  const resp = await fetch(ACCA_INDEX_URL, {
+    headers: {
+      'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36',
+      Accept: 'text/html,application/xhtml+xml,*/*',
+    },
+  });
+  if (!resp.ok) {
+    throw new Error(`ACCA Global returned HTTP ${resp.status}`);
+  }
+  const html = await resp.text();
+  const lastModMatch = /<meta\b[^>]*name=["']lastModDate["'][^>]*content=["']([^"']+)["']/i.exec(html);
+  const remoteLastModDate = lastModMatch ? lastModMatch[1] : '';
+
+  const mainMatch = /<main\b[^>]*>([\s\S]*?)<\/main>/i.exec(html);
+  const scope = (mainMatch ? mainMatch[1] : html).replace(/<(script|style|noscript|svg)\b[^>]*>[\s\S]*?<\/\1>/gi, '');
+
+  const anchorRe = /<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+  const liveLinks = [];
+  const seen = new Set();
+  let m;
+  while ((m = anchorRe.exec(scope)) !== null) {
+    const url = resolveAccaUrl(m[1].trim());
+    const title = stripHtmlTags(m[2]);
+    if (!/technical-articles\//i.test(url) || !title || seen.has(url)) continue;
+    seen.add(url);
+    liveLinks.push({ url, title });
+  }
+
+  const localPath = path.join(ROOT, 'hub/data/acca-articles.json');
+  const localData = fs.existsSync(localPath) ? JSON.parse(fs.readFileSync(localPath, 'utf8')) : { articles: [] };
+  const localUrls = new Set((localData.articles || []).map((a) => a.url));
+
+  const newArticles = liveLinks.filter((item) => !localUrls.has(item.url));
+  return {
+    checkedAt: new Date().toISOString(),
+    remoteLastModDate,
+    localLastModDate: localData.lastModDate || '',
+    remoteCount: liveLinks.length,
+    localCount: (localData.articles || []).length,
+    newArticles,
+  };
+}
 
 function sendJson(res, status, data) {
   const body = JSON.stringify(data);
@@ -206,7 +285,7 @@ function serveStaticFile(req, res, urlPath) {
   const contentType = MIME_TYPES[ext] || 'application/octet-stream';
   const range = req.headers.range;
 
-  if (range && ext === '.pdf') {
+  if (range && (ext === '.pdf' || ext === '.mp3' || ext === '.wav')) {
     const match = /^bytes=(\d*)-(\d*)$/.exec(range);
     if (!match) {
       res.writeHead(416, { 'Content-Range': `bytes */${stat.size}` });
@@ -243,6 +322,15 @@ function serveStaticFile(req, res, urlPath) {
 const server = http.createServer(async (req, res) => {
   const urlPath = req.url || '/';
 
+  if (req.method === 'GET' && urlPath === '/api/acca/check') {
+    try {
+      const report = await checkAccaArticlesUpdates();
+      return sendJson(res, 200, report);
+    } catch (err) {
+      return sendJson(res, 502, { error: err.message });
+    }
+  }
+
   if (req.method === 'GET' && urlPath === '/api/ai/status') {
     const env = loadEnvFile();
     return sendJson(res, 200, {
@@ -250,6 +338,32 @@ const server = http.createServer(async (req, res) => {
       hasServerGeminiKey: Boolean(env.GEMINI_API_KEY),
       hasServerOpenAIKey: Boolean(env.OPENAI_API_KEY),
     });
+  }
+
+  if (req.method === 'POST' && urlPath === '/api/ai/live-token') {
+    try {
+      const payload = await readBodyJson(req);
+      const env = loadEnvFile();
+      const apiKey = payload.apiKey || env.GEMINI_API_KEY || '';
+      if (!apiKey) {
+        return sendJson(res, 400, { error: 'No Gemini API key configured for Gemini Live.' });
+      }
+      const resp = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/auth_tokens?key=${encodeURIComponent(apiKey)}`,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ uses: 1 }),
+        }
+      );
+      const json = await resp.json();
+      if (!resp.ok || !json?.name) {
+        return sendJson(res, 400, { error: json?.error?.message || `Live token HTTP ${resp.status}` });
+      }
+      return sendJson(res, 200, { token: json.name, model: 'models/gemini-4-live' });
+    } catch (err) {
+      return sendJson(res, 400, { error: err.message });
+    }
   }
 
   if (req.method === 'POST' && urlPath === '/api/ai/chat') {

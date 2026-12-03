@@ -104,8 +104,8 @@ export class BlankNotebookModal {
     const stage = document.getElementById('nbStage');
     if (!stage || !this.canvas) return;
     const rect = stage.getBoundingClientRect();
-    const w = Math.max(300, Math.floor(rect.width || 760));
-    const h = Math.max(360, Math.floor(rect.height || 460));
+    const w = Math.max(260, Math.floor(rect.width || 760));
+    const h = Math.max(220, Math.floor(rect.height || 380));
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     this.canvas.width = w * dpr;
     this.canvas.height = h * dpr;

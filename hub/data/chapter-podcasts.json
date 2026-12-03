@@ -1,0 +1,2762 @@
+[
+  {
+    "chapter": 1,
+    "title": "Introduction to Performance Management",
+    "syllabusArea": "A · Strategic Management & Value Creation",
+    "pocketPdfUrl": "./KapPok/Chapter01_Introduction_to_Performance_Management.pdf",
+    "sourceWordCount": 1200,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your APM pocket notes revision podcast with Dan and Denitta. Today we are kicking off Part A with Chapter 1, Introduction to Performance Management. Denitta, let us set the strategic scene."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Absolutely Dan. Management accountants do not just crunch numbers, they manage strategy. Think of the performance hierarchy flowing from a broad mission statement down through strategic planning, tactical planning, and operational planning."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And remember the classic clash, strategic planning is long term, top down, external, and qualitative, focusing heavily on planning. Operational planning is short term, internal, detailed, quantitative, and focuses tightly on control."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on. And that mission statement cascades into SMART strategic objectives. From there, we hit Critical Success Factors, or CSFs, which are the vital areas where things must go right."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Right, and how do we know if those CSFs are actually working?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "We use Key Performance Indicators, or KPIs, complete with targeted metrics. CSFs can be monitoring or building, internal or external. And remember, what gets measured gets done. If you do not measure results against objectives, you cannot take corrective action."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Which brings us straight to benchmarking. What is the core aim there, Denitta?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Benchmarking evaluates our current position against best practice to spot improvement areas. The seven step process is simple. Determine areas and set objectives, identify KPIs, select partners, measure partner performance using those KPIs, measure your own performance to find the gap, decide on actions to close it, and finally implement and monitor."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And we have got different types of benchmarking to master for the exam. Internal benchmarking compares divisions, sharing best practice easily, though it lacks an external focus and innovation."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Competitor benchmarking uses direct industry rivals to find competitive advantages, but good luck getting them to share data freely. That is why process or functional benchmarking looks at similar processes in non competing organisations, making information sharing much easier."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Let us not forget the evaluation traps. Advantages include spotting performance gaps and fighting complacency. But disadvantages? It is not forward looking, finding true best practice is tough, it takes time and cost, and management can lack commitment."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Watch out for exam traps too. Students often confuse tactical planning with operational control, or fail to link KPIs directly back to CSFs and the mission statement. Always trace your performance hierarchy logically."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Brilliant summary as always. Join us next time for Chapter 2 as we dive deeper into strategic performance measures."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your APM pocket notes revision podcast with Dan and Denitta. Today we are kicking off Part A with Chapter 1, Introduction to Performance Management. Denitta, let us set the strategic scene.",
+        "startFraction": 0.0,
+        "endFraction": 0.07735
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Absolutely Dan. Management accountants do not just crunch numbers, they manage strategy. Think of the performance hierarchy flowing from a broad mission statement down through strategic planning, tactical planning, and operational planning.",
+        "startFraction": 0.07735,
+        "endFraction": 0.16067
+      },
+      {
+        "speaker": "Dan",
+        "text": "And remember the classic clash, strategic planning is long term, top down, external, and qualitative, focusing heavily on planning. Operational planning is short term, internal, detailed, quantitative, and focuses tightly on control.",
+        "startFraction": 0.16067,
+        "endFraction": 0.25814
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on. And that mission statement cascades into SMART strategic objectives. From there, we hit Critical Success Factors, or CSFs, which are the vital areas where things must go right.",
+        "startFraction": 0.25814,
+        "endFraction": 0.32851
+      },
+      {
+        "speaker": "Dan",
+        "text": "Right, and how do we know if those CSFs are actually working?",
+        "startFraction": 0.32851,
+        "endFraction": 0.3518
+      },
+      {
+        "speaker": "Denitta",
+        "text": "We use Key Performance Indicators, or KPIs, complete with targeted metrics. CSFs can be monitoring or building, internal or external. And remember, what gets measured gets done. If you do not measure results against objectives, you cannot take corrective action.",
+        "startFraction": 0.3518,
+        "endFraction": 0.44838
+      },
+      {
+        "speaker": "Dan",
+        "text": "Which brings us straight to benchmarking. What is the core aim there, Denitta?",
+        "startFraction": 0.44838,
+        "endFraction": 0.47547
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Benchmarking evaluates our current position against best practice to spot improvement areas. The seven step process is simple. Determine areas and set objectives, identify KPIs, select partners, measure partner performance using those KPIs, measure your own performance to find the gap, decide on actions to close it, and finally implement and monitor.",
+        "startFraction": 0.47547,
+        "endFraction": 0.61102
+      },
+      {
+        "speaker": "Dan",
+        "text": "And we have got different types of benchmarking to master for the exam. Internal benchmarking compares divisions, sharing best practice easily, though it lacks an external focus and innovation.",
+        "startFraction": 0.61102,
+        "endFraction": 0.67803
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Competitor benchmarking uses direct industry rivals to find competitive advantages, but good luck getting them to share data freely. That is why process or functional benchmarking looks at similar processes in non competing organisations, making information sharing much easier.",
+        "startFraction": 0.67803,
+        "endFraction": 0.77657
+      },
+      {
+        "speaker": "Dan",
+        "text": "Let us not forget the evaluation traps. Advantages include spotting performance gaps and fighting complacency. But disadvantages? It is not forward looking, finding true best practice is tough, it takes time and cost, and management can lack commitment.",
+        "startFraction": 0.77657,
+        "endFraction": 0.87036
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Watch out for exam traps too. Students often confuse tactical planning with operational control, or fail to link KPIs directly back to CSFs and the mission statement. Always trace your performance hierarchy logically.",
+        "startFraction": 0.87036,
+        "endFraction": 0.95552
+      },
+      {
+        "speaker": "Dan",
+        "text": "Brilliant summary as always. Join us next time for Chapter 2 as we dive deeper into strategic performance measures.",
+        "startFraction": 0.95552,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 403,
+    "audioUrl": "./hub/audio/chapters/ch01.mp3",
+    "durationSec": 158,
+    "audioSizeBytes": 1261292
+  },
+  {
+    "chapter": 2,
+    "title": "Strategy and Performance",
+    "syllabusArea": "A · Strategic Management & Value Creation",
+    "pocketPdfUrl": "./KapPok/Chapter02_Strategy_and_Performance.pdf",
+    "sourceWordCount": 1026,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to APM revision with Dan and Denitta. Today we are tackling Chapter 2, Strategy and Performance, focusing on strategic management and value creation. Denitta, let us kick off with the strategic planning framework. What is the core process here?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It is split into three neat stages, Dan. First, strategic analysis using external checks like PEST and Porter's Five Forces, internal checks for strengths and weaknesses, stakeholder mapping for power and interest, and gap analysis. Second, strategic choice, where we pick competitive strategies, growth directions, and organic growth versus acquisitions or joint ventures. Third, strategic implementation, which means budgets, KPI targets, and monitoring."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. Now, the Kaplan pocket notes love SWOT analysis. How does it tie into performance management?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "SWOT does more than list facts. It helps us match strengths with opportunities, convert threats into opportunities, and turn weaknesses into strengths. Critically, it links straight to setting Critical Success Factors and KPIs."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And what about external tools like PEST and Porter's Five Forces?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "PEST covers political, economic, social, and technological factors to spot macro risks and opportunities. Porter's Five Forces assesses industry attractiveness through rivalry, buyer and supplier power, substitutes, and new entrants. In APM, you must measure and monitor these forces using targeted performance indicators."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Let us talk portfolio management. The Boston Consulting Group matrix. How do we manage Stars, Cash Cows, Problem Children, and Dogs?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Stars need heavy reinvestment to sustain market share and track customer perception. Cash Cows generate cash with minimal investment, but watch out for erosion toward Dog status. Problem Children need investment or divestment based on promotional effectiveness and contribution. Dogs require monitoring contribution to decide whether to exit quickly or divest slowly."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Are there any APM exam traps with the BCG matrix?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Absolutely, Dan. Remember its limitations. It is simplistic, it assesses the portfolio as a whole rather than individual parts, defining high and low is subjective, and it was designed for portfolio analysis, not direct performance management."
+      },
+      {
+        "speaker": "Dan",
+        "text": "What about the planning gap and Ansoff's matrix?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "The planning gap is the difference between your target and your initial forecast. Ansoff's matrix helps close it. We use market penetration for the efficiency gap, product and market development for the expansion gap, and diversification for the diversification gap."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And finally, Porter's generic strategies. How do they shape performance management?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Companies compete on cost leadership, differentiation, cost focus, or differentiation focus. Your performance measures must align tightly with your chosen competitive base."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Brilliant summary. Let us hit our golden rule. What is our fast exam takeaway, Denitta?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Always link strategic models directly to your performance measures, KPIs, and CSFs, because the examiner wants to see how strategy translates into day-to-day operational control."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to APM revision with Dan and Denitta. Today we are tackling Chapter 2, Strategy and Performance, focusing on strategic management and value creation. Denitta, let us kick off with the strategic planning framework. What is the core process here?",
+        "startFraction": 0.0,
+        "endFraction": 0.08394
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It is split into three neat stages, Dan. First, strategic analysis using external checks like PEST and Porter's Five Forces, internal checks for strengths and weaknesses, stakeholder mapping for power and interest, and gap analysis. Second, strategic choice, where we pick competitive strategies, growth directions, and organic growth versus acquisitions or joint ventures. Third, strategic implementation, which means budgets, KPI targets, and monitoring.",
+        "startFraction": 0.08394,
+        "endFraction": 0.23309
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. Now, the Kaplan pocket notes love SWOT analysis. How does it tie into performance management?",
+        "startFraction": 0.23309,
+        "endFraction": 0.26685
+      },
+      {
+        "speaker": "Denitta",
+        "text": "SWOT does more than list facts. It helps us match strengths with opportunities, convert threats into opportunities, and turn weaknesses into strengths. Critically, it links straight to setting Critical Success Factors and KPIs.",
+        "startFraction": 0.26685,
+        "endFraction": 0.33552
+      },
+      {
+        "speaker": "Dan",
+        "text": "And what about external tools like PEST and Porter's Five Forces?",
+        "startFraction": 0.33552,
+        "endFraction": 0.35599
+      },
+      {
+        "speaker": "Denitta",
+        "text": "PEST covers political, economic, social, and technological factors to spot macro risks and opportunities. Porter's Five Forces assesses industry attractiveness through rivalry, buyer and supplier power, substitutes, and new entrants. In APM, you must measure and monitor these forces using targeted performance indicators.",
+        "startFraction": 0.35599,
+        "endFraction": 0.46339
+      },
+      {
+        "speaker": "Dan",
+        "text": "Let us talk portfolio management. The Boston Consulting Group matrix. How do we manage Stars, Cash Cows, Problem Children, and Dogs?",
+        "startFraction": 0.46339,
+        "endFraction": 0.51133
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Stars need heavy reinvestment to sustain market share and track customer perception. Cash Cows generate cash with minimal investment, but watch out for erosion toward Dog status. Problem Children need investment or divestment based on promotional effectiveness and contribution. Dogs require monitoring contribution to decide whether to exit quickly or divest slowly.",
+        "startFraction": 0.51133,
+        "endFraction": 0.6265
+      },
+      {
+        "speaker": "Dan",
+        "text": "Are there any APM exam traps with the BCG matrix?",
+        "startFraction": 0.6265,
+        "endFraction": 0.64648
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Absolutely, Dan. Remember its limitations. It is simplistic, it assesses the portfolio as a whole rather than individual parts, defining high and low is subjective, and it was designed for portfolio analysis, not direct performance management.",
+        "startFraction": 0.64648,
+        "endFraction": 0.72724
+      },
+      {
+        "speaker": "Dan",
+        "text": "What about the planning gap and Ansoff's matrix?",
+        "startFraction": 0.72724,
+        "endFraction": 0.74311
+      },
+      {
+        "speaker": "Denitta",
+        "text": "The planning gap is the difference between your target and your initial forecast. Ansoff's matrix helps close it. We use market penetration for the efficiency gap, product and market development for the expansion gap, and diversification for the diversification gap.",
+        "startFraction": 0.74311,
+        "endFraction": 0.82808
+      },
+      {
+        "speaker": "Dan",
+        "text": "And finally, Porter's generic strategies. How do they shape performance management?",
+        "startFraction": 0.82808,
+        "endFraction": 0.85473
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Companies compete on cost leadership, differentiation, cost focus, or differentiation focus. Your performance measures must align tightly with your chosen competitive base.",
+        "startFraction": 0.85473,
+        "endFraction": 0.9124
+      },
+      {
+        "speaker": "Dan",
+        "text": "Brilliant summary. Let us hit our golden rule. What is our fast exam takeaway, Denitta?",
+        "startFraction": 0.9124,
+        "endFraction": 0.94288
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Always link strategic models directly to your performance measures, KPIs, and CSFs, because the examiner wants to see how strategy translates into day-to-day operational control.",
+        "startFraction": 0.94288,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 448,
+    "audioUrl": "./hub/audio/chapters/ch02.mp3",
+    "durationSec": 183,
+    "audioSizeBytes": 1462700
+  },
+  {
+    "chapter": 3,
+    "title": "Managing Risk and Uncertainty",
+    "syllabusArea": "A · Strategic Management & Value Creation",
+    "pocketPdfUrl": "./KapPok/Chapter03_Managing_Risk_and_Uncertainty.pdf",
+    "sourceWordCount": 619,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your APM pocket notes review. I'm Dan."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "And I'm Denitta. Chapter three is all about managing risk and uncertainty in strategic planning. Let's dive straight in."
+      },
+      {
+        "speaker": "Dan",
+        "text": "So what's the actual difference between risk and uncertainty? It sounds like jargon."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It's all about probabilities. Risk means there are multiple possible outcomes, but you know the probability of each one happening. Uncertainty means those probabilities are completely unknown."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. And what about where these variables come from?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exogenous variables originate outside the organisation and management can't control them. Endogenous variables are internal factors that management can control. Now, let's hit the four key decision-making tools."
+      },
+      {
+        "speaker": "Dan",
+        "text": "First up, expected values. What's the deal there?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Expected values give you the average return if a decision is repeated over and over. It's suited for risk-neutral organisations. But exam trap, it's useless for one-off decisions, or if your probabilities and values are shaky."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Next is Maximax. My personal favourite."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Of course it is, because it's for risk-seeking optimists. You look at the maximum return for each course of action and pick the highest. The limitation? It's overly optimistic and risks terrible losses if the best-case scenario fails."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Then we have Maximin. The total opposite."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. Maximin is for the risk-averse pessimist. You look at the minimum return for each option and choose the highest minimum. You play it safe, but you miss out on massive profits."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And the fourth tool is Minimax regret."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "That's where you look at the maximum regret or opportunity cost for each action, and choose the option that minimises that maximum regret. You want to avoid making the wrong call."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Now, how do stakeholder risk appetites link to these tools?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "This is crucial for APM section B and C exam questions. Shareholders are commonly risk-seeking because they hold diversified portfolios, so Maximax suits them. But if the company's in financial distress, they turn risk-averse, making Maximin or expected values better."
+      },
+      {
+        "speaker": "Dan",
+        "text": "What about banks?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Banks are conservative. They want to secure their funds and returns, so Maximin or expected values fit best."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And venture capitalists?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "They're rational investors seeking maximum returns for minimum risk. They use portfolios, monitor progress, and place their own people on the board, so Maximax is very suitable."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Finally, what about employees and managers?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "They're conflicted. They might be risk-averse if job security or base pay is on the line, pushing them toward Maximin. But if huge bonuses hang on stellar results, they'll happily pivot to risk-seeking Maximax."
+      },
+      {
+        "speaker": "Dan",
+        "text": "That's a lot of strategic depth packed into one chapter."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It sure is. Always match your decision-making technique directly to the stakeholder's risk appetite in your exam answers to score those vital professional marks."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your APM pocket notes review. I'm Dan.",
+        "startFraction": 0.0,
+        "endFraction": 0.02254
+      },
+      {
+        "speaker": "Denitta",
+        "text": "And I'm Denitta. Chapter three is all about managing risk and uncertainty in strategic planning. Let's dive straight in.",
+        "startFraction": 0.02254,
+        "endFraction": 0.06493
+      },
+      {
+        "speaker": "Dan",
+        "text": "So what's the actual difference between risk and uncertainty? It sounds like jargon.",
+        "startFraction": 0.06493,
+        "endFraction": 0.09352
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It's all about probabilities. Risk means there are multiple possible outcomes, but you know the probability of each one happening. Uncertainty means those probabilities are completely unknown.",
+        "startFraction": 0.09352,
+        "endFraction": 0.15774
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. And what about where these variables come from?",
+        "startFraction": 0.15774,
+        "endFraction": 0.17618
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exogenous variables originate outside the organisation and management can't control them. Endogenous variables are internal factors that management can control. Now, let's hit the four key decision-making tools.",
+        "startFraction": 0.17618,
+        "endFraction": 0.24733
+      },
+      {
+        "speaker": "Dan",
+        "text": "First up, expected values. What's the deal there?",
+        "startFraction": 0.24733,
+        "endFraction": 0.26887
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Expected values give you the average return if a decision is repeated over and over. It's suited for risk-neutral organisations. But exam trap, it's useless for one-off decisions, or if your probabilities and values are shaky.",
+        "startFraction": 0.26887,
+        "endFraction": 0.34807
+      },
+      {
+        "speaker": "Dan",
+        "text": "Next is Maximax. My personal favourite.",
+        "startFraction": 0.34807,
+        "endFraction": 0.36779
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Of course it is, because it's for risk-seeking optimists. You look at the maximum return for each course of action and pick the highest. The limitation? It's overly optimistic and risks terrible losses if the best-case scenario fails.",
+        "startFraction": 0.36779,
+        "endFraction": 0.44599
+      },
+      {
+        "speaker": "Dan",
+        "text": "Then we have Maximin. The total opposite.",
+        "startFraction": 0.44599,
+        "endFraction": 0.46319
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. Maximin is for the risk-averse pessimist. You look at the minimum return for each option and choose the highest minimum. You play it safe, but you miss out on massive profits.",
+        "startFraction": 0.46319,
+        "endFraction": 0.52812
+      },
+      {
+        "speaker": "Dan",
+        "text": "And the fourth tool is Minimax regret.",
+        "startFraction": 0.52812,
+        "endFraction": 0.54321
+      },
+      {
+        "speaker": "Denitta",
+        "text": "That's where you look at the maximum regret or opportunity cost for each action, and choose the option that minimises that maximum regret. You want to avoid making the wrong call.",
+        "startFraction": 0.54321,
+        "endFraction": 0.59957
+      },
+      {
+        "speaker": "Dan",
+        "text": "Now, how do stakeholder risk appetites link to these tools?",
+        "startFraction": 0.59957,
+        "endFraction": 0.62029
+      },
+      {
+        "speaker": "Denitta",
+        "text": "This is crucial for APM section B and C exam questions. Shareholders are commonly risk-seeking because they hold diversified portfolios, so Maximax suits them. But if the company's in financial distress, they turn risk-averse, making Maximin or expected values better.",
+        "startFraction": 0.62029,
+        "endFraction": 0.71739
+      },
+      {
+        "speaker": "Dan",
+        "text": "What about banks?",
+        "startFraction": 0.71739,
+        "endFraction": 0.72837
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Banks are conservative. They want to secure their funds and returns, so Maximin or expected values fit best.",
+        "startFraction": 0.72837,
+        "endFraction": 0.76752
+      },
+      {
+        "speaker": "Dan",
+        "text": "And venture capitalists?",
+        "startFraction": 0.76752,
+        "endFraction": 0.7785
+      },
+      {
+        "speaker": "Denitta",
+        "text": "They're rational investors seeking maximum returns for minimum risk. They use portfolios, monitor progress, and place their own people on the board, so Maximax is very suitable.",
+        "startFraction": 0.7785,
+        "endFraction": 0.84132
+      },
+      {
+        "speaker": "Dan",
+        "text": "Finally, what about employees and managers?",
+        "startFraction": 0.84132,
+        "endFraction": 0.85852
+      },
+      {
+        "speaker": "Denitta",
+        "text": "They're conflicted. They might be risk-averse if job security or base pay is on the line, pushing them toward Maximin. But if huge bonuses hang on stellar results, they'll happily pivot to risk-seeking Maximax.",
+        "startFraction": 0.85852,
+        "endFraction": 0.92897
+      },
+      {
+        "speaker": "Dan",
+        "text": "That's a lot of strategic depth packed into one chapter.",
+        "startFraction": 0.92897,
+        "endFraction": 0.94716
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It sure is. Always match your decision-making technique directly to the stakeholder's risk appetite in your exam answers to score those vital professional marks.",
+        "startFraction": 0.94716,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 447,
+    "audioUrl": "./hub/audio/chapters/ch03.mp3",
+    "durationSec": 170,
+    "audioSizeBytes": 1363436
+  },
+  {
+    "chapter": 4,
+    "title": "Environmental, Social and Governance Factors",
+    "syllabusArea": "A · Strategic Management & Value Creation",
+    "pocketPdfUrl": "./KapPok/Chapter04_ESG_Factors.pdf",
+    "sourceWordCount": 2554,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your top ACCA APM revision podcast. Let is dive straight into Chapter Four on Environmental, Social, and Governance factors. Denitta, companies usually focus on maximizing shareholder wealth. Why should we care about anyone else?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Because ignoring stakeholders is career suicide in APM. A stakeholder is anyone with an interest or power to influence strategy. We use Mendelow is matrix to map them by power and interest, splitting them into four quadrants: minimal effort, keep informed, keep satisfied, and key players. You must prioritize those key players."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. Map power and interest, then prioritize. And that brings us to CSR, corporate social responsibility, meaning companies must be sensitive to all stakeholders, not just shareholders. But how does that connect to ESG?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "ESG covers environmental, social, and governance factors. It is closely tied to sustainability and the triple bottom line, the three Ps: Planet, People, and Profit. It is about economic prosperity, environmental quality, and social justice."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And management accountants are right at the heart of this. How do we embed sustainability into performance management?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You link it right from the mission statement down to strategic objectives, critical success factors, and key performance indicators. Good sustainability KPIs must actually measure impact, align with the mission, and provide a balanced picture over time."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Speaking of reporting, what is the latest framework we need to know for the exam?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Watch out for Integrated Reporting, or IR, which connects strategy and performance with the preservation of six capitals: natural, human, social, intellectual, manufactured, and financial. Plus, the UN has seventeen Sustainable Development Goals, and the ISSB is pushing for global ESG reporting standards."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Now let is talk about Environmental Management Accounting, or EMA. Traditional systems hide environmental costs in overheads. What are the four cost categories we must memorize?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Conventional costs like energy, contingent costs like site decommissioning, relationship costs like reporting, and reputational costs for failing to address environmental risks. Managers often ignore hidden and contingent costs because of short term focus."
+      },
+      {
+        "speaker": "Dan",
+        "text": "How do we fix that with EMA techniques?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "We use Activity Based Costing to trace environment driven costs to products, Lifecycle Costing to capture whole life costs and revenues, Input Output Analysis where material inflows must equal outflows, and Flow Cost Accounting to track material flows and losses through production stages."
+      },
+      {
+        "speaker": "Dan",
+        "text": "We can even map environmental costs to quality failures. Prevention, appraisal, internal failure, and external failure costs all apply to the environment just like traditional quality management."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. Examiners love testing EMA calculations and stakeholder analysis together in Section Two."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Perfect. Here is your fast exam takeaway: Always link stakeholder power using Mendelow, classify environmental costs accurately, and integrate the six capitals into sustainable strategic performance measures."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your top ACCA APM revision podcast. Let is dive straight into Chapter Four on Environmental, Social, and Governance factors. Denitta, companies usually focus on maximizing shareholder wealth. Why should we care about anyone else?",
+        "startFraction": 0.0,
+        "endFraction": 0.07982
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Because ignoring stakeholders is career suicide in APM. A stakeholder is anyone with an interest or power to influence strategy. We use Mendelow is matrix to map them by power and interest, splitting them into four quadrants: minimal effort, keep informed, keep satisfied, and key players. You must prioritize those key players.",
+        "startFraction": 0.07982,
+        "endFraction": 0.1924
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. Map power and interest, then prioritize. And that brings us to CSR, corporate social responsibility, meaning companies must be sensitive to all stakeholders, not just shareholders. But how does that connect to ESG?",
+        "startFraction": 0.1924,
+        "endFraction": 0.26829
+      },
+      {
+        "speaker": "Denitta",
+        "text": "ESG covers environmental, social, and governance factors. It is closely tied to sustainability and the triple bottom line, the three Ps: Planet, People, and Profit. It is about economic prosperity, environmental quality, and social justice.",
+        "startFraction": 0.26829,
+        "endFraction": 0.35319
+      },
+      {
+        "speaker": "Dan",
+        "text": "And management accountants are right at the heart of this. How do we embed sustainability into performance management?",
+        "startFraction": 0.35319,
+        "endFraction": 0.3866
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You link it right from the mission statement down to strategic objectives, critical success factors, and key performance indicators. Good sustainability KPIs must actually measure impact, align with the mission, and provide a balanced picture over time.",
+        "startFraction": 0.3866,
+        "endFraction": 0.46418
+      },
+      {
+        "speaker": "Dan",
+        "text": "Speaking of reporting, what is the latest framework we need to know for the exam?",
+        "startFraction": 0.46418,
+        "endFraction": 0.48804
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Watch out for Integrated Reporting, or IR, which connects strategy and performance with the preservation of six capitals: natural, human, social, intellectual, manufactured, and financial. Plus, the UN has seventeen Sustainable Development Goals, and the ISSB is pushing for global ESG reporting standards.",
+        "startFraction": 0.48804,
+        "endFraction": 0.59287
+      },
+      {
+        "speaker": "Dan",
+        "text": "Now let is talk about Environmental Management Accounting, or EMA. Traditional systems hide environmental costs in overheads. What are the four cost categories we must memorize?",
+        "startFraction": 0.59287,
+        "endFraction": 0.64845
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Conventional costs like energy, contingent costs like site decommissioning, relationship costs like reporting, and reputational costs for failing to address environmental risks. Managers often ignore hidden and contingent costs because of short term focus.",
+        "startFraction": 0.64845,
+        "endFraction": 0.72931
+      },
+      {
+        "speaker": "Dan",
+        "text": "How do we fix that with EMA techniques?",
+        "startFraction": 0.72931,
+        "endFraction": 0.74279
+      },
+      {
+        "speaker": "Denitta",
+        "text": "We use Activity Based Costing to trace environment driven costs to products, Lifecycle Costing to capture whole life costs and revenues, Input Output Analysis where material inflows must equal outflows, and Flow Cost Accounting to track material flows and losses through production stages.",
+        "startFraction": 0.74279,
+        "endFraction": 0.83321
+      },
+      {
+        "speaker": "Dan",
+        "text": "We can even map environmental costs to quality failures. Prevention, appraisal, internal failure, and external failure costs all apply to the environment just like traditional quality management.",
+        "startFraction": 0.83321,
+        "endFraction": 0.89386
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. Examiners love testing EMA calculations and stakeholder analysis together in Section Two.",
+        "startFraction": 0.89386,
+        "endFraction": 0.93263
+      },
+      {
+        "speaker": "Dan",
+        "text": "Perfect. Here is your fast exam takeaway: Always link stakeholder power using Mendelow, classify environmental costs accurately, and integrate the six capitals into sustainable strategic performance measures.",
+        "startFraction": 0.93263,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 450,
+    "audioUrl": "./hub/audio/chapters/ch04.mp3",
+    "durationSec": 183,
+    "audioSizeBytes": 1465772
+  },
+  {
+    "chapter": 5,
+    "title": "Budgeting and Control",
+    "syllabusArea": "B · Performance Optimisation",
+    "pocketPdfUrl": "./KapPok/Chapter05_Budgeting_and_Control.pdf",
+    "sourceWordCount": 2025,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your go-to ACCA APM revision podcast. I am Dan, joined by the brilliant Denitta, and today we are tackling Chapter 5 on Budgeting and Control. Denitta, budgets are meant to help planning and control, but are traditional fixed budgets dead in today is turbulent world?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Pretty much, Dan. Traditional budgeting is often slow, costly, and inward-looking. In APM, we need to look at purpose. Budgets help with planning, responsibility, integration, motivation, and evaluation. But how we set them matters. Top-down budgets avoid slack and speed things up, while bottom-up budgets boost participation and motivation."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. And then we have our budgeting methods. Fixed versus flexible budgets, and incremental budgeting, which just tweaks last year is numbers for inflation. It is quick and cheap, but it can lock in old inefficiencies."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. That is why dynamic businesses use Zero-Based Budgeting or ZBB. ZBB builds every cost from scratch through decision packages ranked by cost-benefit analysis. It is brilliant for high discretionary costs or public sector orgs. Then we have rolling budgets, which add a new period as the old one expires, keeping planning continuous."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And let us not forget Activity-Based Budgeting or ABB, which flows straight from Activity-Based Costing. ABC groups overheads into cost pools and drives them by activity, giving us strategic and operational Activity-Based Management or ABM to cut non-value-adding tasks."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on, Dan. Moving on to control, variance analysis compares actual results to flexed standards. But APM loves splitting variances into planning and operational. If the original budget was flawed due to external factors, we split out the planning variance so managers are only held accountable for operational variances they actually control."
+      },
+      {
+        "speaker": "Dan",
+        "text": "That is a classic exam trap, isn't it? Blaming managers for bad initial forecasts. But what about when organisations ditch budgets entirely? Enter Beyond Budgeting."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Beyond Budgeting replaces rigid central plans with empowered teams, rolling forecasts, and relative performance contracts linked to shareholder value and transparency. It makes firms proactive, though setting it up is complex and costly."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Finally, let us touch on forecasting tools from PM that pop up in APM. We use the high-low method for semi-variable costs, regression analysis for linear trends, time series analysis for seasonality, and the learning curve model for labour time reduction as cumulative production doubles."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You nailed it, Dan. Remember for the exam, don't just calculate variances or budget numbers; evaluate the strategic suitability of the method for the given scenario."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Brilliant advice as always, Denitta. Join us next time for Chapter 6!"
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your go-to ACCA APM revision podcast. I am Dan, joined by the brilliant Denitta, and today we are tackling Chapter 5 on Budgeting and Control. Denitta, budgets are meant to help planning and control, but are traditional fixed budgets dead in today is turbulent world?",
+        "startFraction": 0.0,
+        "endFraction": 0.10089
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Pretty much, Dan. Traditional budgeting is often slow, costly, and inward-looking. In APM, we need to look at purpose. Budgets help with planning, responsibility, integration, motivation, and evaluation. But how we set them matters. Top-down budgets avoid slack and speed things up, while bottom-up budgets boost participation and motivation.",
+        "startFraction": 0.10089,
+        "endFraction": 0.23375
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. And then we have our budgeting methods. Fixed versus flexible budgets, and incremental budgeting, which just tweaks last year is numbers for inflation. It is quick and cheap, but it can lock in old inefficiencies.",
+        "startFraction": 0.23375,
+        "endFraction": 0.31034
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. That is why dynamic businesses use Zero-Based Budgeting or ZBB. ZBB builds every cost from scratch through decision packages ranked by cost-benefit analysis. It is brilliant for high discretionary costs or public sector orgs. Then we have rolling budgets, which add a new period as the old one expires, keeping planning continuous.",
+        "startFraction": 0.31034,
+        "endFraction": 0.43848
+      },
+      {
+        "speaker": "Dan",
+        "text": "And let us not forget Activity-Based Budgeting or ABB, which flows straight from Activity-Based Costing. ABC groups overheads into cost pools and drives them by activity, giving us strategic and operational Activity-Based Management or ABM to cut non-value-adding tasks.",
+        "startFraction": 0.43848,
+        "endFraction": 0.54244
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on, Dan. Moving on to control, variance analysis compares actual results to flexed standards. But APM loves splitting variances into planning and operational. If the original budget was flawed due to external factors, we split out the planning variance so managers are only held accountable for operational variances they actually control.",
+        "startFraction": 0.54244,
+        "endFraction": 0.66554
+      },
+      {
+        "speaker": "Dan",
+        "text": "That is a classic exam trap, isn't it? Blaming managers for bad initial forecasts. But what about when organisations ditch budgets entirely? Enter Beyond Budgeting.",
+        "startFraction": 0.66554,
+        "endFraction": 0.72488
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Beyond Budgeting replaces rigid central plans with empowered teams, rolling forecasts, and relative performance contracts linked to shareholder value and transparency. It makes firms proactive, though setting it up is complex and costly.",
+        "startFraction": 0.72488,
+        "endFraction": 0.80914
+      },
+      {
+        "speaker": "Dan",
+        "text": "Finally, let us touch on forecasting tools from PM that pop up in APM. We use the high-low method for semi-variable costs, regression analysis for linear trends, time series analysis for seasonality, and the learning curve model for labour time reduction as cumulative production doubles.",
+        "startFraction": 0.80914,
+        "endFraction": 0.91151
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You nailed it, Dan. Remember for the exam, don't just calculate variances or budget numbers; evaluate the strategic suitability of the method for the given scenario.",
+        "startFraction": 0.91151,
+        "endFraction": 0.97189
+      },
+      {
+        "speaker": "Dan",
+        "text": "Brilliant advice as always, Denitta. Join us next time for Chapter 6!",
+        "startFraction": 0.97189,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 419,
+    "audioUrl": "./hub/audio/chapters/ch05.mp3",
+    "durationSec": 163,
+    "audioSizeBytes": 1304300
+  },
+  {
+    "chapter": 6,
+    "title": "Business Structure and Performance Management",
+    "syllabusArea": "B · Performance Optimisation",
+    "pocketPdfUrl": "./KapPok/Chapter06_Business_Structure_and_PM.pdf",
+    "sourceWordCount": 1725,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your APM podcast! Today we are tackling Chapter 6 on business structure and performance management. Denitta, let us kick off with organisational forms. What is the big deal between functional and divisional structures?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Functional is centralised, great for standardisation and lower costs, but watch out for empire building and slow decisions. Divisional is decentralised, giving managers autonomy, but it makes control harder. And don't forget responsibility accounting, where managers are only held accountable for costs, profits, or investments they can actually control!"
+      },
+      {
+        "speaker": "Dan",
+        "text": "Right, autonomy is key there. But what about modern virtual or network organisations?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "They use shared goals and contractual agreements, offering massive flexibility. But planning and monitoring can be a nightmare without a sophisticated IS. That is why service level agreements, or SLAs, are so vital to keep everyone aligned!"
+      },
+      {
+        "speaker": "Dan",
+        "text": "Speaking of complex structures, what about joint ventures and strategic alliances?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "A joint venture creates a brand-new separate business entity to share risks and costs. A strategic alliance skips the separate entity for extra flexibility, but both suffer from planning, control, and performance measurement nightmares because partners might clash over goals or withhold information."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And supply chains add even more complexity, right?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. You have to align multiple partners, though complex supply chains can drive huge competitive advantage if managed well. But let us shift gears to services. Why are they so tricky to measure?"
+      },
+      {
+        "speaker": "Dan",
+        "text": "Ah, SHIP! Simultaneity, heterogeneity, intangibility, perishability, and no transfer of ownership. They make standardising performance measures really tough!"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on. Now, how do we fix poor integration across all these structures? We use frameworks like Porter's value chain, looking at primary and support activities, and extending out to the value system of suppliers and customers."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Plus McKinsey's seven S model! Three hard elements being strategy, structure, and systems, and four soft ones like shared values, style, staff, and skills. All seven must stay aligned during change."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. And if tweaking isn't enough, we bring in the heavy artillery, Business Process Re-engineering, or BPR. That is the fundamental rethinking and radical redesign of business processes for dramatic performance improvements."
+      },
+      {
+        "speaker": "Dan",
+        "text": "But BPR has risks, doesn't it? Like high costs for new IT, demoralising staff cuts, or just automating a bad process instead of actually redesigning it."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Precisely. Examiners love testing whether you can recommend a true process view rather than just a superficial fix."
+      },
+      {
+        "speaker": "Dan",
+        "text": "That is Chapter 6 wrapped up! Here is your final takeaway. To ace APM questions on structures, value chains, and BPR, always link your performance measures directly to strategic goals and process integration, rather than just isolated departments."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your APM podcast! Today we are tackling Chapter 6 on business structure and performance management. Denitta, let us kick off with organisational forms. What is the big deal between functional and divisional structures?",
+        "startFraction": 0.0,
+        "endFraction": 0.07992
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Functional is centralised, great for standardisation and lower costs, but watch out for empire building and slow decisions. Divisional is decentralised, giving managers autonomy, but it makes control harder. And don't forget responsibility accounting, where managers are only held accountable for costs, profits, or investments they can actually control!",
+        "startFraction": 0.07992,
+        "endFraction": 0.19655
+      },
+      {
+        "speaker": "Dan",
+        "text": "Right, autonomy is key there. But what about modern virtual or network organisations?",
+        "startFraction": 0.19655,
+        "endFraction": 0.22869
+      },
+      {
+        "speaker": "Denitta",
+        "text": "They use shared goals and contractual agreements, offering massive flexibility. But planning and monitoring can be a nightmare without a sophisticated IS. That is why service level agreements, or SLAs, are so vital to keep everyone aligned!",
+        "startFraction": 0.22869,
+        "endFraction": 0.30942
+      },
+      {
+        "speaker": "Dan",
+        "text": "Speaking of complex structures, what about joint ventures and strategic alliances?",
+        "startFraction": 0.30942,
+        "endFraction": 0.33795
+      },
+      {
+        "speaker": "Denitta",
+        "text": "A joint venture creates a brand-new separate business entity to share risks and costs. A strategic alliance skips the separate entity for extra flexibility, but both suffer from planning, control, and performance measurement nightmares because partners might clash over goals or withhold information.",
+        "startFraction": 0.33795,
+        "endFraction": 0.43411
+      },
+      {
+        "speaker": "Dan",
+        "text": "And supply chains add even more complexity, right?",
+        "startFraction": 0.43411,
+        "endFraction": 0.4532
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. You have to align multiple partners, though complex supply chains can drive huge competitive advantage if managed well. But let us shift gears to services. Why are they so tricky to measure?",
+        "startFraction": 0.4532,
+        "endFraction": 0.52082
+      },
+      {
+        "speaker": "Dan",
+        "text": "Ah, SHIP! Simultaneity, heterogeneity, intangibility, perishability, and no transfer of ownership. They make standardising performance measures really tough!",
+        "startFraction": 0.52082,
+        "endFraction": 0.58178
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on. Now, how do we fix poor integration across all these structures? We use frameworks like Porter's value chain, looking at primary and support activities, and extending out to the value system of suppliers and customers.",
+        "startFraction": 0.58178,
+        "endFraction": 0.65706
+      },
+      {
+        "speaker": "Dan",
+        "text": "Plus McKinsey's seven S model! Three hard elements being strategy, structure, and systems, and four soft ones like shared values, style, staff, and skills. All seven must stay aligned during change.",
+        "startFraction": 0.65706,
+        "endFraction": 0.73373
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. And if tweaking isn't enough, we bring in the heavy artillery, Business Process Re-engineering, or BPR. That is the fundamental rethinking and radical redesign of business processes for dramatic performance improvements.",
+        "startFraction": 0.73373,
+        "endFraction": 0.81209
+      },
+      {
+        "speaker": "Dan",
+        "text": "But BPR has risks, doesn't it? Like high costs for new IT, demoralising staff cuts, or just automating a bad process instead of actually redesigning it.",
+        "startFraction": 0.81209,
+        "endFraction": 0.87026
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Precisely. Examiners love testing whether you can recommend a true process view rather than just a superficial fix.",
+        "startFraction": 0.87026,
+        "endFraction": 0.91063
+      },
+      {
+        "speaker": "Dan",
+        "text": "That is Chapter 6 wrapped up! Here is your final takeaway. To ace APM questions on structures, value chains, and BPR, always link your performance measures directly to strategic goals and process integration, rather than just isolated departments.",
+        "startFraction": 0.91063,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 430,
+    "audioUrl": "./hub/audio/chapters/ch06.mp3",
+    "durationSec": 172,
+    "audioSizeBytes": 1380140
+  },
+  {
+    "chapter": 7,
+    "title": "Information Systems and Developments in Technology",
+    "syllabusArea": "D · Data Science & Technology",
+    "pocketPdfUrl": "./KapPok/Chapter07_Information_Systems_and_Technology.pdf",
+    "sourceWordCount": 2764,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your favorite APM revision podcast. Let's dive straight into Chapter 7 on information systems and technology developments. Denitta, why does good management information matter so much for managers planning and controlling operations?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Because managers need quality information to plan, direct, and control! Remember the acronym ACCURATE: Accurate, Complete, Cost-effective, Understandable, Relevant, Accessible, Timely, and Easy to use. And it must balance internal and external sources across financial and non-financial metrics."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. And what about Management Information Systems, or MIS? How do they help decision-making?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "An MIS converts data into useful information. We have Executive Information Systems for senior managers with drill-down detail, Decision Support Systems to test scenarios, Transaction Processing Systems for daily ops, and Expert Systems holding specialist knowledge for non-experts."
+      },
+      {
+        "speaker": "Dan",
+        "text": "We also talked about lean MIS approaches using the 5 Ss framework. Refresh us on that!"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Structure your IS for quick access, Systemise to improve efficiency and eliminate duplication, Sanitise by removing obsolete data and reports, Standardise output reports consistently, and practice Self-discipline for continuous improvement."
+      },
+      {
+        "speaker": "Dan",
+        "text": "That sounds super tidy. But what happens when companies grow and data gets trapped in separate departments?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Data silos! They cause duplicated, costly information and block collaboration. Organisations solve this by adopting cloud technology, enterprise networks, and changing their internal culture to encourage open information sharing."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Speaking of tech developments, what are the big ones we need to know for the APM exam?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "We have Enterprise Resource Planning Systems, or ERPS, which unify corporate databases into a single system. Plus data warehouses, customer relationship management systems, radio frequency identification for real-time asset tracking, knowledge management systems, process automation, and artificial intelligence."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And how do ERPS change the role of the management accountant?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Less routine assembly of data and more high-value analysis! Accountants partner with business managers and data scientists, working as data managers, data champions, and finance business partners."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Now let's tackle big data and the 5 Vs. What are they?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Volume, Variety, Velocity, Veracity, and Value! We extract insights using data analytics and visualisation. The analysis methods move from descriptive looking backward, to diagnostic, predictive, and prescriptive looking forward using tools like linear regression, decision trees, and simulation."
+      },
+      {
+        "speaker": "Dan",
+        "text": "We also use sentiment, text, image, and voice analytics. But what are the main ethical traps here?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Big risks include data security, poor veracity, and black box algorithms that do not explain their workings. Companies should adopt Corporate Digital Responsibility, comply with GDPR, and use explainable AI with full audit trails to maintain public trust."
+      },
+      {
+        "speaker": "Dan",
+        "text": "That is a lot of tech packed into three minutes. What is our golden rule exam takeaway?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Always evaluate how technology choices strategically enhance performance measurement while actively mitigating data silos, security risks, and algorithmic bias."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your favorite APM revision podcast. Let's dive straight into Chapter 7 on information systems and technology developments. Denitta, why does good management information matter so much for managers planning and controlling operations?",
+        "startFraction": 0.0,
+        "endFraction": 0.07284
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Because managers need quality information to plan, direct, and control! Remember the acronym ACCURATE: Accurate, Complete, Cost-effective, Understandable, Relevant, Accessible, Timely, and Easy to use. And it must balance internal and external sources across financial and non-financial metrics.",
+        "startFraction": 0.07284,
+        "endFraction": 0.17048
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. And what about Management Information Systems, or MIS? How do they help decision-making?",
+        "startFraction": 0.17048,
+        "endFraction": 0.20212
+      },
+      {
+        "speaker": "Denitta",
+        "text": "An MIS converts data into useful information. We have Executive Information Systems for senior managers with drill-down detail, Decision Support Systems to test scenarios, Transaction Processing Systems for daily ops, and Expert Systems holding specialist knowledge for non-experts.",
+        "startFraction": 0.20212,
+        "endFraction": 0.29031
+      },
+      {
+        "speaker": "Dan",
+        "text": "We also talked about lean MIS approaches using the 5 Ss framework. Refresh us on that!",
+        "startFraction": 0.29031,
+        "endFraction": 0.32019
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Structure your IS for quick access, Systemise to improve efficiency and eliminate duplication, Sanitise by removing obsolete data and reports, Standardise output reports consistently, and practice Self-discipline for continuous improvement.",
+        "startFraction": 0.32019,
+        "endFraction": 0.39524
+      },
+      {
+        "speaker": "Dan",
+        "text": "That sounds super tidy. But what happens when companies grow and data gets trapped in separate departments?",
+        "startFraction": 0.39524,
+        "endFraction": 0.426
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Data silos! They cause duplicated, costly information and block collaboration. Organisations solve this by adopting cloud technology, enterprise networks, and changing their internal culture to encourage open information sharing.",
+        "startFraction": 0.426,
+        "endFraction": 0.49822
+      },
+      {
+        "speaker": "Dan",
+        "text": "Speaking of tech developments, what are the big ones we need to know for the APM exam?",
+        "startFraction": 0.49822,
+        "endFraction": 0.52231
+      },
+      {
+        "speaker": "Denitta",
+        "text": "We have Enterprise Resource Planning Systems, or ERPS, which unify corporate databases into a single system. Plus data warehouses, customer relationship management systems, radio frequency identification for real-time asset tracking, knowledge management systems, process automation, and artificial intelligence.",
+        "startFraction": 0.52231,
+        "endFraction": 0.62119
+      },
+      {
+        "speaker": "Dan",
+        "text": "And how do ERPS change the role of the management accountant?",
+        "startFraction": 0.62119,
+        "endFraction": 0.6383
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Less routine assembly of data and more high-value analysis! Accountants partner with business managers and data scientists, working as data managers, data champions, and finance business partners.",
+        "startFraction": 0.6383,
+        "endFraction": 0.69749
+      },
+      {
+        "speaker": "Dan",
+        "text": "Now let's tackle big data and the 5 Vs. What are they?",
+        "startFraction": 0.69749,
+        "endFraction": 0.71683
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Volume, Variety, Velocity, Veracity, and Value! We extract insights using data analytics and visualisation. The analysis methods move from descriptive looking backward, to diagnostic, predictive, and prescriptive looking forward using tools like linear regression, decision trees, and simulation.",
+        "startFraction": 0.71683,
+        "endFraction": 0.81396
+      },
+      {
+        "speaker": "Dan",
+        "text": "We also use sentiment, text, image, and voice analytics. But what are the main ethical traps here?",
+        "startFraction": 0.81396,
+        "endFraction": 0.8457
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Big risks include data security, poor veracity, and black box algorithms that do not explain their workings. Companies should adopt Corporate Digital Responsibility, comply with GDPR, and use explainable AI with full audit trails to maintain public trust.",
+        "startFraction": 0.8457,
+        "endFraction": 0.92484
+      },
+      {
+        "speaker": "Dan",
+        "text": "That is a lot of tech packed into three minutes. What is our golden rule exam takeaway?",
+        "startFraction": 0.92484,
+        "endFraction": 0.94965
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Always evaluate how technology choices strategically enhance performance measurement while actively mitigating data silos, security risks, and algorithmic bias.",
+        "startFraction": 0.94965,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 452,
+    "audioUrl": "./hub/audio/chapters/ch07.mp3",
+    "durationSec": 193,
+    "audioSizeBytes": 1548332
+  },
+  {
+    "chapter": 8,
+    "title": "Performance Reports for Management",
+    "syllabusArea": "C · Performance Measurement & Control",
+    "pocketPdfUrl": "./KapPok/Chapter08_Performance_Reports.pdf",
+    "sourceWordCount": 862,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to APM revision with Dan and Denitta. Today we are cracking open Chapter 8 on performance reports for management. Denitta, why do performance reports make or break an exam question?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Because candidates regurgitate dry numbers, Dan, but APM examiners want to see if managers actually get what they need. A good performance report must be tailored to the user, match the mission and objectives, avoid information overload, and blend financial and non-financial, internal and external metrics. Never use a one size fits all template."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. Tailor the report and dodge information overload. Now, Chapter 8 also talks about data visualisation. Is that just making pretty pie charts?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Not quite, Dan. Data visualisation turns complex data into accessible, real time insights, like live KPI dashboards. It drives performance optimisation, but it must still respect purpose, audience, information and layout. If a dashboard is cluttered, it fails."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Makes total sense. But what about quantitative data pitfalls? The pocket notes list loads of traps like looking at figures in isolation, confusing correlation with causality, inappropriate benchmarks, and failing to understand percentages."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. Exam scenarios love testing those numerical blunders. Candidates also fall into traps like selective use of figures, bad data processing, failing to grasp underlying samples, and ignoring root causes. If revenue is up, don't just cheer. Check if costs doubled or if it's a one off bloe."
+      },
+      {
+        "speaker": "Dan",
+        "text": "That is such a classic APM trap. What about qualitative data? It's subjective and hard to pin down, so people usually ignore it to their peril."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on, Dan. Qualitative data is often opinion based, incomplete because it relies on samples, and managers aren't always familiar with it because systems default to numbers. To fix it, you coordinate opinions by tracking trends, transforming them into quantitative metrics using data analytics, upgrading systems, and training staff."
+      },
+      {
+        "speaker": "Dan",
+        "text": "So qualitative data still drives decisions even if it's messy. Let's look at exam trends. Chapter 8 pops up constantly in Section A, like March June 2023 and September December 2021, where students had to critique both quantitative and qualitative performance reports."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Yes, and remember the syllabus demands that you can evaluate narrative commentaries and advise how numerical and narrative presentations mislead users. So when you critique a report in the exam, check if the narrative spins a false success story while underlying quality metrics rot."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Brilliant advice as always, Denitta. Tailor the report, respect qualitative factors, and never let flashy dashboards hide dodgy numbers."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You've nailed it, Dan. Here is your final exam takeaway. Always evaluate management reports against user needs, watch out for numerical traps like confusing correlation with causality, and never dismiss qualitative data just because it is hard to measure."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to APM revision with Dan and Denitta. Today we are cracking open Chapter 8 on performance reports for management. Denitta, why do performance reports make or break an exam question?",
+        "startFraction": 0.0,
+        "endFraction": 0.06537
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Because candidates regurgitate dry numbers, Dan, but APM examiners want to see if managers actually get what they need. A good performance report must be tailored to the user, match the mission and objectives, avoid information overload, and blend financial and non-financial, internal and external metrics. Never use a one size fits all template.",
+        "startFraction": 0.06537,
+        "endFraction": 0.18324
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. Tailor the report and dodge information overload. Now, Chapter 8 also talks about data visualisation. Is that just making pretty pie charts?",
+        "startFraction": 0.18324,
+        "endFraction": 0.23631
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Not quite, Dan. Data visualisation turns complex data into accessible, real time insights, like live KPI dashboards. It drives performance optimisation, but it must still respect purpose, audience, information and layout. If a dashboard is cluttered, it fails.",
+        "startFraction": 0.23631,
+        "endFraction": 0.3331
+      },
+      {
+        "speaker": "Dan",
+        "text": "Makes total sense. But what about quantitative data pitfalls? The pocket notes list loads of traps like looking at figures in isolation, confusing correlation with causality, inappropriate benchmarks, and failing to understand percentages.",
+        "startFraction": 0.3331,
+        "endFraction": 0.41168
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. Exam scenarios love testing those numerical blunders. Candidates also fall into traps like selective use of figures, bad data processing, failing to grasp underlying samples, and ignoring root causes. If revenue is up, don't just cheer. Check if costs doubled or if it's a one off bloe.",
+        "startFraction": 0.41168,
+        "endFraction": 0.5195
+      },
+      {
+        "speaker": "Dan",
+        "text": "That is such a classic APM trap. What about qualitative data? It's subjective and hard to pin down, so people usually ignore it to their peril.",
+        "startFraction": 0.5195,
+        "endFraction": 0.57051
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on, Dan. Qualitative data is often opinion based, incomplete because it relies on samples, and managers aren't always familiar with it because systems default to numbers. To fix it, you coordinate opinions by tracking trends, transforming them into quantitative metrics using data analytics, upgrading systems, and training staff.",
+        "startFraction": 0.57051,
+        "endFraction": 0.68298
+      },
+      {
+        "speaker": "Dan",
+        "text": "So qualitative data still drives decisions even if it's messy. Let's look at exam trends. Chapter 8 pops up constantly in Section A, like March June 2023 and September December 2021, where students had to critique both quantitative and qualitative performance reports.",
+        "startFraction": 0.68298,
+        "endFraction": 0.7796
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Yes, and remember the syllabus demands that you can evaluate narrative commentaries and advise how numerical and narrative presentations mislead users. So when you critique a report in the exam, check if the narrative spins a false success story while underlying quality metrics rot.",
+        "startFraction": 0.7796,
+        "endFraction": 0.86863
+      },
+      {
+        "speaker": "Dan",
+        "text": "Brilliant advice as always, Denitta. Tailor the report, respect qualitative factors, and never let flashy dashboards hide dodgy numbers.",
+        "startFraction": 0.86863,
+        "endFraction": 0.91786
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You've nailed it, Dan. Here is your final exam takeaway. Always evaluate management reports against user needs, watch out for numerical traps like confusing correlation with causality, and never dismiss qualitative data just because it is hard to measure.",
+        "startFraction": 0.91786,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 448,
+    "audioUrl": "./hub/audio/chapters/ch08.mp3",
+    "durationSec": 174,
+    "audioSizeBytes": 1393388
+  },
+  {
+    "chapter": 9,
+    "title": "Human Resource Aspects of Performance Management",
+    "syllabusArea": "C · Performance Measurement & Control",
+    "pocketPdfUrl": "./KapPok/Chapter09_HR_Aspects_of_PM.pdf",
+    "sourceWordCount": 1808,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to APM revision. Today we are tackling Chapter nine on human resource aspects of performance management. Denitta, why do people matter so much in APM?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Because employees are no longer seen as just an expensive necessity, Dan. They are a strategic resource providing a competitive advantage. HRM covers everything from recruitment to termination, but in APM, our focus is squarely on performance measurement and reward practices."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. And when managers are being appraised, Hopwood identified three distinct management styles we need to know for the exam. What are they?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "First, budget constrained, where short-term financial targets like ROCE rule. It ensures targets are met, but it causes stress, short-termism, and data manipulation. Second, profit-conscious, linking rewards to long-term profitability like project NPV, reducing stress but risking cash flow issues or ignoring ESG factors."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And the third Hopwood style?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Non-accounting, focusing on drivers like employee satisfaction and productivity. It targets causes rather than financial effects, though it can neglect financial implications. But remember, exam caution is needed with data manipulation. Accounting data isn't easily faked; manipulation usually means policy changes, not outright fraud."
+      },
+      {
+        "speaker": "Dan",
+        "text": "That is a crucial tip for our APM answers. Now, what is the actual purpose of a reward system?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It is the monetary, non-monetary, and psychological payments for work done. The golden rules are what gets measured gets done, what gets measured and fed back gets done well, and what gets rewarded gets repeated. It aligns employee behaviour with strategic goals."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Makes total sense. What methods of reward can companies use?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "There is basic pay, which is cheap and meets basic needs but doesn't motivate performance. Then benefits like health insurance, executive share option schemes aligning management with shareholders, and performance-related pay linked to individual or group results."
+      },
+      {
+        "speaker": "Dan",
+        "text": "But poorly designed reward schemes bring massive risks, right?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Absolutely, Dan. We face strategic, behavioural, financial, and legal risks. If your reward scheme is out of sync, you attract the wrong people and encourage toxic, dysfunctional behaviour."
+      },
+      {
+        "speaker": "Dan",
+        "text": "So how do we design proper performance-related pay targets?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "They must be SMART, controllable by the employee, kept as a small prioritised set, and rewarded appropriately. Linking them correctly makes everyone see that performance creates organisational success and continuous improvement."
+      },
+      {
+        "speaker": "Dan",
+        "text": "But get it wrong, and you trigger classic APM dysfunctions like myopia, gaming, measure fixation, sub-optimisation, tunnel vision, misrepresentation, misinterpretation, and ossification."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on. Poorly designed systems destroy trust and create massive stress."
+      },
+      {
+        "speaker": "Dan",
+        "text": "That was a whistle-stop tour. What is our final takeaway for the exam?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Always check if your reward schemes and SMART targets truly drive strategic alignment instead of triggering gaming and dysfunctional behaviour."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to APM revision. Today we are tackling Chapter nine on human resource aspects of performance management. Denitta, why do people matter so much in APM?",
+        "startFraction": 0.0,
+        "endFraction": 0.0562
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Because employees are no longer seen as just an expensive necessity, Dan. They are a strategic resource providing a competitive advantage. HRM covers everything from recruitment to termination, but in APM, our focus is squarely on performance measurement and reward practices.",
+        "startFraction": 0.0562,
+        "endFraction": 0.14854
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. And when managers are being appraised, Hopwood identified three distinct management styles we need to know for the exam. What are they?",
+        "startFraction": 0.14854,
+        "endFraction": 0.19411
+      },
+      {
+        "speaker": "Denitta",
+        "text": "First, budget constrained, where short-term financial targets like ROCE rule. It ensures targets are met, but it causes stress, short-termism, and data manipulation. Second, profit-conscious, linking rewards to long-term profitability like project NPV, reducing stress but risking cash flow issues or ignoring ESG factors.",
+        "startFraction": 0.19411,
+        "endFraction": 0.31043
+      },
+      {
+        "speaker": "Dan",
+        "text": "And the third Hopwood style?",
+        "startFraction": 0.31043,
+        "endFraction": 0.32106
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Non-accounting, focusing on drivers like employee satisfaction and productivity. It targets causes rather than financial effects, though it can neglect financial implications. But remember, exam caution is needed with data manipulation. Accounting data isn't easily faked; manipulation usually means policy changes, not outright fraud.",
+        "startFraction": 0.32106,
+        "endFraction": 0.43454
+      },
+      {
+        "speaker": "Dan",
+        "text": "That is a crucial tip for our APM answers. Now, what is the actual purpose of a reward system?",
+        "startFraction": 0.43454,
+        "endFraction": 0.46767
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It is the monetary, non-monetary, and psychological payments for work done. The golden rules are what gets measured gets done, what gets measured and fed back gets done well, and what gets rewarded gets repeated. It aligns employee behaviour with strategic goals.",
+        "startFraction": 0.46767,
+        "endFraction": 0.55018
+      },
+      {
+        "speaker": "Dan",
+        "text": "Makes total sense. What methods of reward can companies use?",
+        "startFraction": 0.55018,
+        "endFraction": 0.57257
+      },
+      {
+        "speaker": "Denitta",
+        "text": "There is basic pay, which is cheap and meets basic needs but doesn't motivate performance. Then benefits like health insurance, executive share option schemes aligning management with shareholders, and performance-related pay linked to individual or group results.",
+        "startFraction": 0.57257,
+        "endFraction": 0.65428
+      },
+      {
+        "speaker": "Dan",
+        "text": "But poorly designed reward schemes bring massive risks, right?",
+        "startFraction": 0.65428,
+        "endFraction": 0.6761
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Absolutely, Dan. We face strategic, behavioural, financial, and legal risks. If your reward scheme is out of sync, you attract the wrong people and encourage toxic, dysfunctional behaviour.",
+        "startFraction": 0.6761,
+        "endFraction": 0.74224
+      },
+      {
+        "speaker": "Dan",
+        "text": "So how do we design proper performance-related pay targets?",
+        "startFraction": 0.74224,
+        "endFraction": 0.76327
+      },
+      {
+        "speaker": "Denitta",
+        "text": "They must be SMART, controllable by the employee, kept as a small prioritised set, and rewarded appropriately. Linking them correctly makes everyone see that performance creates organisational success and continuous improvement.",
+        "startFraction": 0.76327,
+        "endFraction": 0.83799
+      },
+      {
+        "speaker": "Dan",
+        "text": "But get it wrong, and you trigger classic APM dysfunctions like myopia, gaming, measure fixation, sub-optimisation, tunnel vision, misrepresentation, misinterpretation, and ossification.",
+        "startFraction": 0.83799,
+        "endFraction": 0.90743
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on. Poorly designed systems destroy trust and create massive stress.",
+        "startFraction": 0.90743,
+        "endFraction": 0.93579
+      },
+      {
+        "speaker": "Dan",
+        "text": "That was a whistle-stop tour. What is our final takeaway for the exam?",
+        "startFraction": 0.93579,
+        "endFraction": 0.9584
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Always check if your reward schemes and SMART targets truly drive strategic alignment instead of triggering gaming and dysfunctional behaviour.",
+        "startFraction": 0.9584,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 436,
+    "audioUrl": "./hub/audio/chapters/ch09.mp3",
+    "durationSec": 176,
+    "audioSizeBytes": 1408364
+  },
+  {
+    "chapter": 10,
+    "title": "Financial Performance Measures in the Private Sector",
+    "syllabusArea": "C · Performance Measurement & Control",
+    "pocketPdfUrl": "./KapPok/Chapter10_Financial_Performance_Private_Sector.pdf",
+    "sourceWordCount": 1307,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to APM revision with Dan and Denitta. Today we are cracking Chapter 10 from the Kaplan Pocket Notes, focusing on financial performance measures in the private sector. Denitta, let us kick off with the ultimate goal of any profit-seeking business."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It is all about the shareholders, Dan, because they are the legal owners. The main objective of the business is to maximise shareholder wealth. But remember, APM is a critical exam. You cannot just crunch numbers in isolation. You must compare your ratios against previous periods, competitors, industry averages, or set targets, and then give proper performance management advice."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. Context is king. Let us talk profitability measures. We have gross and operating profit margins, ROCE, which is operating profit divided by capital employed, and EPS, which is earnings per share. What is the big catch with all of them?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "They all have poor correlation to shareholder wealth and can be distorted by accounting policies. Then there is EBITDA, which stands for earnings before interest, tax, depreciation, and amortisation. It is a proxy for operating cash flow because it strips out non-cash write-offs and external financing costs. However, it can be easily manipulated and ignores working capital changes and asset replacements."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And we also have other vital whole-organisation metrics like asset turnover, return on equity, dividend cover, dividend yield, price-earnings ratio, and earnings yield. But profitability is only half the story, right?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly, because you have to balance profitability with liquidity and risk. For liquidity, we look at the current ratio, acid test, inventory period, receivables period, and payables period. Always watch out for the trade-off between liquidity and profitability."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Then for risk, we evaluate financial gearing, which is long-term debt and preference shares over shareholders funds, operating gearing, which is contribution over PBIT, and interest cover, which is PBIT over interest. High financial gearing means higher financial risk if profits drop, while high operating gearing means higher business risk from sales volume fluctuations."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on, Dan. Finally, let us touch on short versus long-term performance. Focusing too much on short-term financial measures causes managers to cut asset investment, training, and development, which destroys shareholder wealth. To fix short-termism, companies should use a mix of financial and non-financial measures, shift away from a budget-constrained style, link bonuses to long-term performance, and use DCF techniques like NPV, IRR, and MIRR for projects."
+      },
+      {
+        "speaker": "Dan",
+        "text": "NPV is brilliant because it uses cash flows and the time value of money, perfectly aligning with shareholder wealth. IRR is the discount rate where NPV equals zero, and MIRR gives the actual project return, eliminating multiple IRR issues."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Perfect summary, Dan. Here is your golden exam takeaway. Never calculate ratios mechanically in an APM exam. Always evaluate their limitations, consider liquidity and risk alongside profitability, and tailor your strategic advice directly to the scenario."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to APM revision with Dan and Denitta. Today we are cracking Chapter 10 from the Kaplan Pocket Notes, focusing on financial performance measures in the private sector. Denitta, let us kick off with the ultimate goal of any profit-seeking business.",
+        "startFraction": 0.0,
+        "endFraction": 0.08074
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It is all about the shareholders, Dan, because they are the legal owners. The main objective of the business is to maximise shareholder wealth. But remember, APM is a critical exam. You cannot just crunch numbers in isolation. You must compare your ratios against previous periods, competitors, industry averages, or set targets, and then give proper performance management advice.",
+        "startFraction": 0.08074,
+        "endFraction": 0.1978
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. Context is king. Let us talk profitability measures. We have gross and operating profit margins, ROCE, which is operating profit divided by capital employed, and EPS, which is earnings per share. What is the big catch with all of them?",
+        "startFraction": 0.1978,
+        "endFraction": 0.27967
+      },
+      {
+        "speaker": "Denitta",
+        "text": "They all have poor correlation to shareholder wealth and can be distorted by accounting policies. Then there is EBITDA, which stands for earnings before interest, tax, depreciation, and amortisation. It is a proxy for operating cash flow because it strips out non-cash write-offs and external financing costs. However, it can be easily manipulated and ignores working capital changes and asset replacements.",
+        "startFraction": 0.27967,
+        "endFraction": 0.40418
+      },
+      {
+        "speaker": "Dan",
+        "text": "And we also have other vital whole-organisation metrics like asset turnover, return on equity, dividend cover, dividend yield, price-earnings ratio, and earnings yield. But profitability is only half the story, right?",
+        "startFraction": 0.40418,
+        "endFraction": 0.4772
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly, because you have to balance profitability with liquidity and risk. For liquidity, we look at the current ratio, acid test, inventory period, receivables period, and payables period. Always watch out for the trade-off between liquidity and profitability.",
+        "startFraction": 0.4772,
+        "endFraction": 0.56502
+      },
+      {
+        "speaker": "Dan",
+        "text": "Then for risk, we evaluate financial gearing, which is long-term debt and preference shares over shareholders funds, operating gearing, which is contribution over PBIT, and interest cover, which is PBIT over interest. High financial gearing means higher financial risk if profits drop, while high operating gearing means higher business risk from sales volume fluctuations.",
+        "startFraction": 0.56502,
+        "endFraction": 0.68273
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on, Dan. Finally, let us touch on short versus long-term performance. Focusing too much on short-term financial measures causes managers to cut asset investment, training, and development, which destroys shareholder wealth. To fix short-termism, companies should use a mix of financial and non-financial measures, shift away from a budget-constrained style, link bonuses to long-term performance, and use DCF techniques like NPV, IRR, and MIRR for projects.",
+        "startFraction": 0.68273,
+        "endFraction": 0.83594
+      },
+      {
+        "speaker": "Dan",
+        "text": "NPV is brilliant because it uses cash flows and the time value of money, perfectly aligning with shareholder wealth. IRR is the discount rate where NPV equals zero, and MIRR gives the actual project return, eliminating multiple IRR issues.",
+        "startFraction": 0.83594,
+        "endFraction": 0.91577
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Perfect summary, Dan. Here is your golden exam takeaway. Never calculate ratios mechanically in an APM exam. Always evaluate their limitations, consider liquidity and risk alongside profitability, and tailor your strategic advice directly to the scenario.",
+        "startFraction": 0.91577,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 469,
+    "audioUrl": "./hub/audio/chapters/ch10.mp3",
+    "durationSec": 186,
+    "audioSizeBytes": 1491692
+  },
+  {
+    "chapter": 11,
+    "title": "Divisional Performance Appraisal",
+    "syllabusArea": "C · Performance Measurement & Control",
+    "pocketPdfUrl": "./KapPok/Chapter11_Divisional_Performance_and_Transfer_Pricing.pdf",
+    "sourceWordCount": 2062,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your top APM revision podcast, let us smash Chapter 11 on divisional performance appraisal and transfer pricing. Denitta, why do firms even decentralize if it causes so many coordination headaches?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Because splitting a business into semi-autonomous divisions gives local managers devolved authority, Dan. But it triggers classic APM issues like sub-optimal decisions, interdependence, and head office cost reapportionment disputes."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Right, responsibility accounting says managers should only be judged on what they actually control. So, what is the difference between cost, profit, and investment centres?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Cost centres track expenses and efficiency, profit centres add revenues and profitability ratios, and investment centres also give managers authority over capital investment, measured using ROI, RI, or EVA."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Ah, ROI, the divisional ROCE. Calculate controllable operating profit divided by controllable capital employed, multiply by one hundred. But it causes dysfunctional behaviour like rejecting projects that lower divisional ROI even if they boost group wealth, or holding onto clapped-out old assets."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly, which is why we use Residual Income. RI is controllable operating profit minus imputed interest, which is capital employed times the cost of capital. Accept positive RI projects. It highlights financing costs, but absolute figures make comparing divisions of different sizes tricky."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Enter Economic Value Added, or EVA, the ultimate shareholder wealth metric. EVA equals NOPAT minus adjusted capital employed multiplied by WACC. It capitalizes long-term investments like R and D and training, stopping managers from cutting them to chase short-term bonuses."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on, Dan, though it needs heavy adjustments like adding back non-cash expenses and deducting economic depreciation. EVA anchors Value-Based Management, aligning strategy, culture, and targets to maximize discounted cash flow value through cascading value drivers."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Now let us talk transfer pricing, the price charged when divisions trade internally. A good transfer price must encourage goal congruence, maintain divisional autonomy, and consider spare capacity."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Under perfect competition, transfer at market price minus minor delivery savings. If there is surplus capacity, the minimum price for the selling division is marginal cost, and the maximum for the buying division is external price or net marginal revenue."
+      },
+      {
+        "speaker": "Dan",
+        "text": "But under production constraints, the selling division adds lost contribution. Sellers want total cost plus profit markup, while buyers just want marginal cost to avoid paying for seller inefficiencies. Standard cost must be used for planning."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "To fix these disputes, use a two-part tariff with marginal cost plus a fixed lump sum, or dual pricing, though dual pricing needs messy end-of-period ledger adjustments."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And watch out for international transfer pricing traps like differing tax rates, remittance controls, protectionist tariffs, and exchange rate fluctuations that force arm length pricing rules."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Master responsibility accounting, calculate your EVA adjustments accurately, and always test transfer prices against capacity constraints to secure those APM exam passes."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your top APM revision podcast, let us smash Chapter 11 on divisional performance appraisal and transfer pricing. Denitta, why do firms even decentralize if it causes so many coordination headaches?",
+        "startFraction": 0.0,
+        "endFraction": 0.06704
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Because splitting a business into semi-autonomous divisions gives local managers devolved authority, Dan. But it triggers classic APM issues like sub-optimal decisions, interdependence, and head office cost reapportionment disputes.",
+        "startFraction": 0.06704,
+        "endFraction": 0.13736
+      },
+      {
+        "speaker": "Dan",
+        "text": "Right, responsibility accounting says managers should only be judged on what they actually control. So, what is the difference between cost, profit, and investment centres?",
+        "startFraction": 0.13736,
+        "endFraction": 0.1902
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Cost centres track expenses and efficiency, profit centres add revenues and profitability ratios, and investment centres also give managers authority over capital investment, measured using ROI, RI, or EVA.",
+        "startFraction": 0.1902,
+        "endFraction": 0.26469
+      },
+      {
+        "speaker": "Dan",
+        "text": "Ah, ROI, the divisional ROCE. Calculate controllable operating profit divided by controllable capital employed, multiply by one hundred. But it causes dysfunctional behaviour like rejecting projects that lower divisional ROI even if they boost group wealth, or holding onto clapped-out old assets.",
+        "startFraction": 0.26469,
+        "endFraction": 0.36161
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly, which is why we use Residual Income. RI is controllable operating profit minus imputed interest, which is capital employed times the cost of capital. Accept positive RI projects. It highlights financing costs, but absolute figures make comparing divisions of different sizes tricky.",
+        "startFraction": 0.36161,
+        "endFraction": 0.45463
+      },
+      {
+        "speaker": "Dan",
+        "text": "Enter Economic Value Added, or EVA, the ultimate shareholder wealth metric. EVA equals NOPAT minus adjusted capital employed multiplied by WACC. It capitalizes long-term investments like R and D and training, stopping managers from cutting them to chase short-term bonuses.",
+        "startFraction": 0.45463,
+        "endFraction": 0.54838
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on, Dan, though it needs heavy adjustments like adding back non-cash expenses and deducting economic depreciation. EVA anchors Value-Based Management, aligning strategy, culture, and targets to maximize discounted cash flow value through cascading value drivers.",
+        "startFraction": 0.54838,
+        "endFraction": 0.63417
+      },
+      {
+        "speaker": "Dan",
+        "text": "Now let us talk transfer pricing, the price charged when divisions trade internally. A good transfer price must encourage goal congruence, maintain divisional autonomy, and consider spare capacity.",
+        "startFraction": 0.63417,
+        "endFraction": 0.69371
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Under perfect competition, transfer at market price minus minor delivery savings. If there is surplus capacity, the minimum price for the selling division is marginal cost, and the maximum for the buying division is external price or net marginal revenue.",
+        "startFraction": 0.69371,
+        "endFraction": 0.76984
+      },
+      {
+        "speaker": "Dan",
+        "text": "But under production constraints, the selling division adds lost contribution. Sellers want total cost plus profit markup, while buyers just want marginal cost to avoid paying for seller inefficiencies. Standard cost must be used for planning.",
+        "startFraction": 0.76984,
+        "endFraction": 0.84279
+      },
+      {
+        "speaker": "Denitta",
+        "text": "To fix these disputes, use a two-part tariff with marginal cost plus a fixed lump sum, or dual pricing, though dual pricing needs messy end-of-period ledger adjustments.",
+        "startFraction": 0.84279,
+        "endFraction": 0.89131
+      },
+      {
+        "speaker": "Dan",
+        "text": "And watch out for international transfer pricing traps like differing tax rates, remittance controls, protectionist tariffs, and exchange rate fluctuations that force arm length pricing rules.",
+        "startFraction": 0.89131,
+        "endFraction": 0.94742
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Master responsibility accounting, calculate your EVA adjustments accurately, and always test transfer prices against capacity constraints to secure those APM exam passes.",
+        "startFraction": 0.94742,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 456,
+    "audioUrl": "./hub/audio/chapters/ch11.mp3",
+    "durationSec": 189,
+    "audioSizeBytes": 1516076
+  },
+  {
+    "chapter": 12,
+    "title": "Performance Management in Not-for-Profit Organisations",
+    "syllabusArea": "C · Performance Measurement & Control",
+    "pocketPdfUrl": "./KapPok/Chapter12_Performance_Management_NFP.pdf",
+    "sourceWordCount": 1112,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your APM revision podcast. I am Dan, and with me is Denitta. Today we are tackling Chapter twelve on not-for-profit organisations. Denitta, what sets an NFP apart from the private sector?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Hi Dan. Simple. NFPs like charities, sports clubs, healthcare and defence do not aim to maximise shareholder wealth. Instead, their core goal is to maximise benefits for their beneficiaries."
+      },
+      {
+        "speaker": "Dan",
+        "text": "That sounds straightforward, but Kaplan highlights major performance management problems. Let us break them down. First, non-quantifiable costs and benefits. How do we fix that?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You use cost benefit analysis to try to quantify everything in monetary terms, or you assess value for money. Then there is the funding issue. Many public sector bodies do not generate revenue; funds are invested by the government. So how do we know if funds are well spent?"
+      },
+      {
+        "speaker": "Dan",
+        "text": "Through a value for money framework. But wait, what about stakeholder conflict?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. Multiple stakeholders mean multiple, diverse, and often conflicting objectives. Solutions include prioritising objectives, making compromises, and using that same VFM framework. Plus, you cannot ignore politics. High public scrutiny makes health and education prime targets for political interference, demanding a long-term focus."
+      },
+      {
+        "speaker": "Dan",
+        "text": "That is why we rely so heavily on non-financial performance indicators, right?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on. NFPIs are vital because NFPs lack profit goals and revenue streams, making traditional financial indicators less relevant. They capture the subjective, non-financial mission."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Which brings us straight to the classic three Es of value for money. Walk us through them, Denitta."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Economy checks if the appropriate quantity and quality of resources inputs are bought at the lowest cost possible. Efficiency measures how well those inputs are converted into outputs. And effectiveness looks at how well those actual outputs help achieve the organisation stated objectives. Sometimes a fourth E, equity, is also added."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Brilliant. Now what about benchmarking and league tables in the public sector? What are the pros and cons?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Pros include stimulating competition, ensuring accountability, making performance transparent, and letting consumers choose. But the cons are brutal. You get weighted average score distortions, dysfunctional behaviour if targets miss the mission, gaming, creative reporting, and poor rankings destroying staff morale and public trust."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And targets have their own issues too, like central control struggles, setting the wrong difficulty level, all-or-nothing traps, and lack of staff ownership."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Absolutely, Dan. It is a minefield."
+      },
+      {
+        "speaker": "Dan",
+        "text": "So what is our killer exam takeaway for this chapter?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Always evaluate NFP performance by balancing the three Es of value for money while critically assessing the dysfunctional behavioral risks of targets and league tables."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your APM revision podcast. I am Dan, and with me is Denitta. Today we are tackling Chapter twelve on not-for-profit organisations. Denitta, what sets an NFP apart from the private sector?",
+        "startFraction": 0.0,
+        "endFraction": 0.07506
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Hi Dan. Simple. NFPs like charities, sports clubs, healthcare and defence do not aim to maximise shareholder wealth. Instead, their core goal is to maximise benefits for their beneficiaries.",
+        "startFraction": 0.07506,
+        "endFraction": 0.14882
+      },
+      {
+        "speaker": "Dan",
+        "text": "That sounds straightforward, but Kaplan highlights major performance management problems. Let us break them down. First, non-quantifiable costs and benefits. How do we fix that?",
+        "startFraction": 0.14882,
+        "endFraction": 0.21409
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You use cost benefit analysis to try to quantify everything in monetary terms, or you assess value for money. Then there is the funding issue. Many public sector bodies do not generate revenue; funds are invested by the government. So how do we know if funds are well spent?",
+        "startFraction": 0.21409,
+        "endFraction": 0.30545
+      },
+      {
+        "speaker": "Dan",
+        "text": "Through a value for money framework. But wait, what about stakeholder conflict?",
+        "startFraction": 0.30545,
+        "endFraction": 0.33439
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. Multiple stakeholders mean multiple, diverse, and often conflicting objectives. Solutions include prioritising objectives, making compromises, and using that same VFM framework. Plus, you cannot ignore politics. High public scrutiny makes health and education prime targets for political interference, demanding a long-term focus.",
+        "startFraction": 0.33439,
+        "endFraction": 0.45898
+      },
+      {
+        "speaker": "Dan",
+        "text": "That is why we rely so heavily on non-financial performance indicators, right?",
+        "startFraction": 0.45898,
+        "endFraction": 0.48822
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on. NFPIs are vital because NFPs lack profit goals and revenue streams, making traditional financial indicators less relevant. They capture the subjective, non-financial mission.",
+        "startFraction": 0.48822,
+        "endFraction": 0.55851
+      },
+      {
+        "speaker": "Dan",
+        "text": "Which brings us straight to the classic three Es of value for money. Walk us through them, Denitta.",
+        "startFraction": 0.55851,
+        "endFraction": 0.59115
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Economy checks if the appropriate quantity and quality of resources inputs are bought at the lowest cost possible. Efficiency measures how well those inputs are converted into outputs. And effectiveness looks at how well those actual outputs help achieve the organisation stated objectives. Sometimes a fourth E, equity, is also added.",
+        "startFraction": 0.59115,
+        "endFraction": 0.7044
+      },
+      {
+        "speaker": "Dan",
+        "text": "Brilliant. Now what about benchmarking and league tables in the public sector? What are the pros and cons?",
+        "startFraction": 0.7044,
+        "endFraction": 0.74121
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Pros include stimulating competition, ensuring accountability, making performance transparent, and letting consumers choose. But the cons are brutal. You get weighted average score distortions, dysfunctional behaviour if targets miss the mission, gaming, creative reporting, and poor rankings destroying staff morale and public trust.",
+        "startFraction": 0.74121,
+        "endFraction": 0.85709
+      },
+      {
+        "speaker": "Dan",
+        "text": "And targets have their own issues too, like central control struggles, setting the wrong difficulty level, all-or-nothing traps, and lack of staff ownership.",
+        "startFraction": 0.85709,
+        "endFraction": 0.90906
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Absolutely, Dan. It is a minefield.",
+        "startFraction": 0.90906,
+        "endFraction": 0.92696
+      },
+      {
+        "speaker": "Dan",
+        "text": "So what is our killer exam takeaway for this chapter?",
+        "startFraction": 0.92696,
+        "endFraction": 0.94445
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Always evaluate NFP performance by balancing the three Es of value for money while critically assessing the dysfunctional behavioral risks of targets and league tables.",
+        "startFraction": 0.94445,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 423,
+    "audioUrl": "./hub/audio/chapters/ch12.mp3",
+    "durationSec": 168,
+    "audioSizeBytes": 1341356
+  },
+  {
+    "chapter": 13,
+    "title": "Non-Financial Performance Indicators",
+    "syllabusArea": "C · Performance Measurement & Control",
+    "pocketPdfUrl": "./KapPok/Chapter13_Non_Financial_Performance_Indicators.pdf",
+    "sourceWordCount": 1224,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to APM revision with Dan and Denitta. Today we are tackling Chapter 13 on Non-Financial Performance Indicators, or NFPIs, straight from the Kaplan Pocket Notes. Denitta, why do we even bother ditching pure financials?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Because financial indicators are completely backward-looking, Dan! They encourage short-termism, allow result manipulation, and miss the big picture. We use FPIs to reveal results of past actions, while NFPIs reflect long-term health and drive future performance."
+      },
+      {
+        "speaker": "Dan",
+        "text": "True. And NFPIs cover HR management like time to fill a vacancy, training feedback, and employee satisfaction. Plus product quality, customer satisfaction, and brand awareness. But to pull this together, we need proper frameworks. Enter Kaplan and Norton's Balanced Scorecard."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. The Balanced Scorecard looks at four perspectives driven by vision and strategy. Financial, customer, internal business, and innovation and learning. Remember the core questions. Financial is how we look to shareholders, customer is how customers see us, internal is what we must excel at, and innovation asks if we can keep creating value."
+      },
+      {
+        "speaker": "Dan",
+        "text": "What are the big pros and cons of the Balanced Scorecard for the exam?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Pros include mixing financial and non-financial measures, making distortion harder, and covering internal and external matters. But watch out for disadvantages like information overload, conflicting measures, qualitative data processing difficulties, lack of senior management commitment, or missing modern perspectives like ESG."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And how do we implement it? Make the strategy explicit using strategy mapping, choose aligned measures, define and refine so it becomes company language, and deal with people by aligning rewards. But what if we are in the service sector, Denitta?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Then we switch to Fitzgerald and Moon's Building Block model, Dan! It is built on three blocks: Standards, Rewards, and Dimensions. Standards need ownership, achievability, and fairness. Rewards must be clear, tied to controllable factors, and desirable."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And what are the six dimensions of the Building Block model?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "They split into downstream results, which are financial performance and competitiveness, and upstream determinants, which are quality of service, flexibility, resource utilisation, and innovation. The model is tailormade for services, though it lacks an explicit link to overarching strategic vision."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Finally, we have the Performance Pyramid. What does that do?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It links objectives and performance measures hierarchically across four levels, from corporate vision down to departments and business operating systems. It ensures daily activities support corporate goals by balancing external effectiveness and internal efficiency."
+      },
+      {
+        "speaker": "Dan",
+        "text": "The pyramid is process-focused and considers both horizontal and vertical measure interactions, but it is quite complicated and resource-heavy. Denitta, give us the ultimate exam takeaway!"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Never evaluate performance using financials alone; always integrate NFPIs using structured frameworks like the Balanced Scorecard, Building Block model, or Performance Pyramid while critically assessing data reliability and strategic alignment."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to APM revision with Dan and Denitta. Today we are tackling Chapter 13 on Non-Financial Performance Indicators, or NFPIs, straight from the Kaplan Pocket Notes. Denitta, why do we even bother ditching pure financials?",
+        "startFraction": 0.0,
+        "endFraction": 0.07844
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Because financial indicators are completely backward-looking, Dan! They encourage short-termism, allow result manipulation, and miss the big picture. We use FPIs to reveal results of past actions, while NFPIs reflect long-term health and drive future performance.",
+        "startFraction": 0.07844,
+        "endFraction": 0.16237
+      },
+      {
+        "speaker": "Dan",
+        "text": "True. And NFPIs cover HR management like time to fill a vacancy, training feedback, and employee satisfaction. Plus product quality, customer satisfaction, and brand awareness. But to pull this together, we need proper frameworks. Enter Kaplan and Norton's Balanced Scorecard.",
+        "startFraction": 0.16237,
+        "endFraction": 0.25664
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. The Balanced Scorecard looks at four perspectives driven by vision and strategy. Financial, customer, internal business, and innovation and learning. Remember the core questions. Financial is how we look to shareholders, customer is how customers see us, internal is what we must excel at, and innovation asks if we can keep creating value.",
+        "startFraction": 0.25664,
+        "endFraction": 0.37032
+      },
+      {
+        "speaker": "Dan",
+        "text": "What are the big pros and cons of the Balanced Scorecard for the exam?",
+        "startFraction": 0.37032,
+        "endFraction": 0.39001
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Pros include mixing financial and non-financial measures, making distortion harder, and covering internal and external matters. But watch out for disadvantages like information overload, conflicting measures, qualitative data processing difficulties, lack of senior management commitment, or missing modern perspectives like ESG.",
+        "startFraction": 0.39001,
+        "endFraction": 0.49472
+      },
+      {
+        "speaker": "Dan",
+        "text": "And how do we implement it? Make the strategy explicit using strategy mapping, choose aligned measures, define and refine so it becomes company language, and deal with people by aligning rewards. But what if we are in the service sector, Denitta?",
+        "startFraction": 0.49472,
+        "endFraction": 0.57017
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Then we switch to Fitzgerald and Moon's Building Block model, Dan! It is built on three blocks: Standards, Rewards, and Dimensions. Standards need ownership, achievability, and fairness. Rewards must be clear, tied to controllable factors, and desirable.",
+        "startFraction": 0.57017,
+        "endFraction": 0.6541
+      },
+      {
+        "speaker": "Dan",
+        "text": "And what are the six dimensions of the Building Block model?",
+        "startFraction": 0.6541,
+        "endFraction": 0.67015
+      },
+      {
+        "speaker": "Denitta",
+        "text": "They split into downstream results, which are financial performance and competitiveness, and upstream determinants, which are quality of service, flexibility, resource utilisation, and innovation. The model is tailormade for services, though it lacks an explicit link to overarching strategic vision.",
+        "startFraction": 0.67015,
+        "endFraction": 0.76425
+      },
+      {
+        "speaker": "Dan",
+        "text": "Finally, we have the Performance Pyramid. What does that do?",
+        "startFraction": 0.76425,
+        "endFraction": 0.78411
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It links objectives and performance measures hierarchically across four levels, from corporate vision down to departments and business operating systems. It ensures daily activities support corporate goals by balancing external effectiveness and internal efficiency.",
+        "startFraction": 0.78411,
+        "endFraction": 0.86374
+      },
+      {
+        "speaker": "Dan",
+        "text": "The pyramid is process-focused and considers both horizontal and vertical measure interactions, but it is quite complicated and resource-heavy. Denitta, give us the ultimate exam takeaway!",
+        "startFraction": 0.86374,
+        "endFraction": 0.92352
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Never evaluate performance using financials alone; always integrate NFPIs using structured frameworks like the Balanced Scorecard, Building Block model, or Performance Pyramid while critically assessing data reliability and strategic alignment.",
+        "startFraction": 0.92352,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 450,
+    "audioUrl": "./hub/audio/chapters/ch13.mp3",
+    "durationSec": 184,
+    "audioSizeBytes": 1471532
+  },
+  {
+    "chapter": 14,
+    "title": "The Role of Quality in Performance Measurement",
+    "syllabusArea": "C · Performance Measurement & Control",
+    "pocketPdfUrl": "./KapPok/Chapter14_Role_of_Quality_in_PM.pdf",
+    "sourceWordCount": 1056,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to APM revision with chapter fourteen on the role of quality in performance management. Denitta, quality is massive for strategy and competitive advantage, right?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Absolutely Dan, because quality means being error free, fit for use, and meeting customer needs. And to manage it, companies track four key quality costs: prevention, appraisal, internal failure, and external failure costs."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. Now what about Six Sigma? That one sounds like a martial art."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It is a powerhouse for reducing faults down to a strict tolerance level of three point four defects per one million units produced. The steps are DMAIC, which means Define, Measure, Analyse, Improve, and Control."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Smooth. Next up is Kaizen costing versus target costing, which always confuses people in the exam."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Let us clear that up. Target costing happens at the start. You take a competitive market price, subtract your desired profit margin, and find your cost gap. Then you use value analysis to close that gap during the design phase."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And Kaizen costing takes over once production starts, right?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on. Kaizen focuses on continuous, long term, small incremental cost reductions throughout the product's life. Traditional costing systems just do not work in a Kaizen environment."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Moving on to Total Quality Management, or TQM. What are its core features?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Prevention of errors before they happen, total management commitment, continual improvement, and real participation by all staff. It links performance measures directly to critical success factors."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Then we have Just In Time, or JIT, which aims to produce components only as they are needed instead of holding inventory."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Remember that JIT requires high quality, speed, flexibility, and zero waste. Traditional measures like inventory turnover get replaced by metrics like head count and productivity."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Which brings us nicely to lean production, a philosophy of cutting out waste across seven classic areas."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Name them: over production, inventory, waiting, defective units, motion, transportation, and over processing. Lean also uses the five Ss concept for workplace order."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Let us run through those five Ss quickly. Structure, systemise, sanitise, standardise, and self discipline."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Perfect. In the exam, you might get asked to evaluate whether systems are lean or apply techniques like Kaizen, target costing, JIT, Six Sigma, and cost of quality, just like past papers in September twenty twenty and March twenty twenty."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Brilliant summary as always, Denitta."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Now go crush that quality question in the exam."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to APM revision with chapter fourteen on the role of quality in performance management. Denitta, quality is massive for strategy and competitive advantage, right?",
+        "startFraction": 0.0,
+        "endFraction": 0.06566
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Absolutely Dan, because quality means being error free, fit for use, and meeting customer needs. And to manage it, companies track four key quality costs: prevention, appraisal, internal failure, and external failure costs.",
+        "startFraction": 0.06566,
+        "endFraction": 0.15664
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. Now what about Six Sigma? That one sounds like a martial art.",
+        "startFraction": 0.15664,
+        "endFraction": 0.1849
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It is a powerhouse for reducing faults down to a strict tolerance level of three point four defects per one million units produced. The steps are DMAIC, which means Define, Measure, Analyse, Improve, and Control.",
+        "startFraction": 0.1849,
+        "endFraction": 0.26686
+      },
+      {
+        "speaker": "Dan",
+        "text": "Smooth. Next up is Kaizen costing versus target costing, which always confuses people in the exam.",
+        "startFraction": 0.26686,
+        "endFraction": 0.31027
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Let us clear that up. Target costing happens at the start. You take a competitive market price, subtract your desired profit margin, and find your cost gap. Then you use value analysis to close that gap during the design phase.",
+        "startFraction": 0.31027,
+        "endFraction": 0.39422
+      },
+      {
+        "speaker": "Dan",
+        "text": "And Kaizen costing takes over once production starts, right?",
+        "startFraction": 0.39422,
+        "endFraction": 0.41909
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on. Kaizen focuses on continuous, long term, small incremental cost reductions throughout the product's life. Traditional costing systems just do not work in a Kaizen environment.",
+        "startFraction": 0.41909,
+        "endFraction": 0.49338
+      },
+      {
+        "speaker": "Dan",
+        "text": "Moving on to Total Quality Management, or TQM. What are its core features?",
+        "startFraction": 0.49338,
+        "endFraction": 0.5233
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Prevention of errors before they happen, total management commitment, continual improvement, and real participation by all staff. It links performance measures directly to critical success factors.",
+        "startFraction": 0.5233,
+        "endFraction": 0.59683
+      },
+      {
+        "speaker": "Dan",
+        "text": "Then we have Just In Time, or JIT, which aims to produce components only as they are needed instead of holding inventory.",
+        "startFraction": 0.59683,
+        "endFraction": 0.63826
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Remember that JIT requires high quality, speed, flexibility, and zero waste. Traditional measures like inventory turnover get replaced by metrics like head count and productivity.",
+        "startFraction": 0.63826,
+        "endFraction": 0.70916
+      },
+      {
+        "speaker": "Dan",
+        "text": "Which brings us nicely to lean production, a philosophy of cutting out waste across seven classic areas.",
+        "startFraction": 0.70916,
+        "endFraction": 0.74739
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Name them: over production, inventory, waiting, defective units, motion, transportation, and over processing. Lean also uses the five Ss concept for workplace order.",
+        "startFraction": 0.74739,
+        "endFraction": 0.82213
+      },
+      {
+        "speaker": "Dan",
+        "text": "Let us run through those five Ss quickly. Structure, systemise, sanitise, standardise, and self discipline.",
+        "startFraction": 0.82213,
+        "endFraction": 0.87079
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Perfect. In the exam, you might get asked to evaluate whether systems are lean or apply techniques like Kaizen, target costing, JIT, Six Sigma, and cost of quality, just like past papers in September twenty twenty and March twenty twenty.",
+        "startFraction": 0.87079,
+        "endFraction": 0.96407
+      },
+      {
+        "speaker": "Dan",
+        "text": "Brilliant summary as always, Denitta.",
+        "startFraction": 0.96407,
+        "endFraction": 0.98018
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Now go crush that quality question in the exam.",
+        "startFraction": 0.98018,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 395,
+    "audioUrl": "./hub/audio/chapters/ch14.mp3",
+    "durationSec": 156,
+    "audioSizeBytes": 1251692
+  },
+  {
+    "chapter": 15,
+    "title": "Professional Skills",
+    "syllabusArea": "E · Professional Skills",
+    "pocketPdfUrl": "./KapPok/Chapter15_Professional_Skills.pdf",
+    "sourceWordCount": 284,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to APM revision. I am Dan, staring at twenty professional skills marks and wondering how to grab them. Denitta, help me out."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Relax Dan, twenty percent of your APM exam sits right here. ACCA wants business-ready accountants, not just number crunchers. Let us break down Section E."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Twenty percent sounds huge. How is it split across the exam paper?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Total exam is one hundred marks. Eighty technical, twenty professional. Section A gives you forty tech and ten professional. Section B has two twenty-mark questions, each carrying five professional marks. That is ten in Section A and five in each Section B question."
+      },
+      {
+        "speaker": "Dan",
+        "text": "And what are the four magic skills we need to master?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Communication, Analysis and Evaluation, Scepticism, and Commercial Acumen. Remember though, Communication is only examined in Section A. Section B tests a mix of the other three."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Communication in Section A. Does that mean formal business reports?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. Use professional headings, logical paragraph structures, and tailor your tone directly to the CEO or Board. Never write a casual chat when addressing company directors."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. What about Analysis and Evaluation?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It is not just crunching numbers. You have to calculate accurately, then weigh up pros and cons specifically using the scenario context. Do not just regurgitate textbook lists."
+      },
+      {
+        "speaker": "Dan",
+        "text": "That sounds like where students lose easy marks by staying too generic."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on, Dan. Then comes Scepticism. This is where you actively challenge overly optimistic forecasts, management bias, and missing data. If a manager says sales will double next year, ask why, look at past trends, and spot the risks."
+      },
+      {
+        "speaker": "Dan",
+        "text": "I love that one. Channel your inner detective. And finally, Commercial Acumen?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Commercial Acumen is about practical business reality. Think about competitor shifts, cash flow impact, and real strategic risks. Does this proposal actually make business sense in the real world?"
+      },
+      {
+        "speaker": "Dan",
+        "text": "How do we actually score these marks in the exam room? Do we write a separate section for professional skills?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Never. Professional skills marks are earned as you work through the technical requirements. They are locked into how you frame your answer. Allocate your time strictly based on the technical marks available."
+      },
+      {
+        "speaker": "Dan",
+        "text": "So if a requirement has ten technical marks and five professional marks, I just tackle the technical task with high professional quality."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You nailed it, Dan. Good technical answers delivered with strong scepticism, commercial sense, and clear communication pick up both sets of marks automatically."
+      },
+      {
+        "speaker": "Dan",
+        "text": "That makes life easier. No extra fluff, just sharp, professional answers."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. Master the four skills, keep your eyes on the scenario data, and those twenty marks are yours for the taking."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Brilliant. Time to ace Section E."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Here is your final takeaway. Professional skills are not a separate exam section, they are the professional lens through which you answer every technical requirement."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to APM revision. I am Dan, staring at twenty professional skills marks and wondering how to grab them. Denitta, help me out.",
+        "startFraction": 0.0,
+        "endFraction": 0.05063
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Relax Dan, twenty percent of your APM exam sits right here. ACCA wants business-ready accountants, not just number crunchers. Let us break down Section E.",
+        "startFraction": 0.05063,
+        "endFraction": 0.10753
+      },
+      {
+        "speaker": "Dan",
+        "text": "Twenty percent sounds huge. How is it split across the exam paper?",
+        "startFraction": 0.10753,
+        "endFraction": 0.13076
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Total exam is one hundred marks. Eighty technical, twenty professional. Section A gives you forty tech and ten professional. Section B has two twenty-mark questions, each carrying five professional marks. That is ten in Section A and five in each Section B question.",
+        "startFraction": 0.13076,
+        "endFraction": 0.22473
+      },
+      {
+        "speaker": "Dan",
+        "text": "And what are the four magic skills we need to master?",
+        "startFraction": 0.22473,
+        "endFraction": 0.24141
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Communication, Analysis and Evaluation, Scepticism, and Commercial Acumen. Remember though, Communication is only examined in Section A. Section B tests a mix of the other three.",
+        "startFraction": 0.24141,
+        "endFraction": 0.30914
+      },
+      {
+        "speaker": "Dan",
+        "text": "Communication in Section A. Does that mean formal business reports?",
+        "startFraction": 0.30914,
+        "endFraction": 0.33306
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. Use professional headings, logical paragraph structures, and tailor your tone directly to the CEO or Board. Never write a casual chat when addressing company directors.",
+        "startFraction": 0.33306,
+        "endFraction": 0.39644
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. What about Analysis and Evaluation?",
+        "startFraction": 0.39644,
+        "endFraction": 0.41452
+      },
+      {
+        "speaker": "Denitta",
+        "text": "It is not just crunching numbers. You have to calculate accurately, then weigh up pros and cons specifically using the scenario context. Do not just regurgitate textbook lists.",
+        "startFraction": 0.41452,
+        "endFraction": 0.47263
+      },
+      {
+        "speaker": "Dan",
+        "text": "That sounds like where students lose easy marks by staying too generic.",
+        "startFraction": 0.47263,
+        "endFraction": 0.49476
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Spot on, Dan. Then comes Scepticism. This is where you actively challenge overly optimistic forecasts, management bias, and missing data. If a manager says sales will double next year, ask why, look at past trends, and spot the risks.",
+        "startFraction": 0.49476,
+        "endFraction": 0.57847
+      },
+      {
+        "speaker": "Dan",
+        "text": "I love that one. Channel your inner detective. And finally, Commercial Acumen?",
+        "startFraction": 0.57847,
+        "endFraction": 0.60779
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Commercial Acumen is about practical business reality. Think about competitor shifts, cash flow impact, and real strategic risks. Does this proposal actually make business sense in the real world?",
+        "startFraction": 0.60779,
+        "endFraction": 0.67372
+      },
+      {
+        "speaker": "Dan",
+        "text": "How do we actually score these marks in the exam room? Do we write a separate section for professional skills?",
+        "startFraction": 0.67372,
+        "endFraction": 0.7072
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Never. Professional skills marks are earned as you work through the technical requirements. They are locked into how you frame your answer. Allocate your time strictly based on the technical marks available.",
+        "startFraction": 0.7072,
+        "endFraction": 0.77186
+      },
+      {
+        "speaker": "Dan",
+        "text": "So if a requirement has ten technical marks and five professional marks, I just tackle the technical task with high professional quality.",
+        "startFraction": 0.77186,
+        "endFraction": 0.81496
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You nailed it, Dan. Good technical answers delivered with strong scepticism, commercial sense, and clear communication pick up both sets of marks automatically.",
+        "startFraction": 0.81496,
+        "endFraction": 0.86779
+      },
+      {
+        "speaker": "Dan",
+        "text": "That makes life easier. No extra fluff, just sharp, professional answers.",
+        "startFraction": 0.86779,
+        "endFraction": 0.89711
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. Master the four skills, keep your eyes on the scenario data, and those twenty marks are yours for the taking.",
+        "startFraction": 0.89711,
+        "endFraction": 0.93592
+      },
+      {
+        "speaker": "Dan",
+        "text": "Brilliant. Time to ace Section E.",
+        "startFraction": 0.93592,
+        "endFraction": 0.94994
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Here is your final takeaway. Professional skills are not a separate exam section, they are the professional lens through which you answer every technical requirement.",
+        "startFraction": 0.94994,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 464,
+    "audioUrl": "./hub/audio/chapters/ch15.mp3",
+    "durationSec": 173,
+    "audioSizeBytes": 1381484
+  },
+  {
+    "chapter": 16,
+    "title": "Employability and Technology Skills",
+    "syllabusArea": "E · Employability & Technology",
+    "pocketPdfUrl": "./KapPok/Chapter16_Employability_and_Technology_Skills.pdf",
+    "sourceWordCount": 217,
+    "turns": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your go-to APM revision podcast. I am Dan, and with me is Denitta, our resident APM guru. Today we are tackling Chapter Sixteen, focusing on Employability and Technology Skills. Denitta, why does APM even care about software skills? We are accountants, not IT techs."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Think about the modern workplace, Dan. ACCA wants you equipped with practical, applied software skills alongside your technical knowledge. The computer-based exam platform replicates real-world accounting software, and knowing how to use its tools efficiently can make or break your exam performance."
+      },
+      {
+        "speaker": "Dan",
+        "text": "So it is all about mastering the workspace tools in the CBE platform. What tools are we actually dealing with in the exam?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You have three main areas to master: the word processor, the spreadsheet, and the exhibits with the scratch pad. Each has a specific job. Don't mix them up or you will waste precious time."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Let us start with the word processor. How do we maximize marks there?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "For discursive answers, always use the word processor. Make it easy for the marker to award marks by using clear headings, bullet points, and concise narrative commentary. Structure your professional reports logically with appropriate headings for each section."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. Headings and bullets keep the marker happy. What about crunching numbers in the exam?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "That is where the spreadsheet tool takes center stage. Use the spreadsheet for all calculations. Make sure you use proper formulas like SUM and NPV, and always include clear row and column labels so the marker knows what your numbers actually represent."
+      },
+      {
+        "speaker": "Dan",
+        "text": "NPV formulas in the exam spreadsheet? I need to practice that. How should we handle the exhibits and the scratch pad?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Use the exhibits to highlight key numbers and context from the scenario before you start typing. And use the scratch pad to plan your answer structure. Scribble your main headings and arguments there first so your final response flows logically without rambling."
+      },
+      {
+        "speaker": "Dan",
+        "text": "It sounds like time management is huge here. Is there any excuse for not knowing the software layout?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "None at all. Candidates must use the ACCA Exam Practice Platform to get fully familiar with the software interface before exam day. If you are learning how to use the spreadsheet tool during the live exam, you have already lost the battle."
+      },
+      {
+        "speaker": "Dan",
+        "text": "That is a scary thought. So match your task to the tool. Word processor for prose, spreadsheet for math, scratch pad for planning."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. Master the CBE workspace tools, practice your spreadsheet formulas, and structure your discursive answers professionally to sail through the technology requirements of APM."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Time for our final golden rule. Denitta, drop the ultimate exam takeaway."
+      },
+      {
+        "speaker": "Denitta",
+        "text": "To conquer APM technology skills, match your task to the right CBE tool by using the word processor for discursive narrative commentary and the spreadsheet for labeled calculations with proper formulas."
+      }
+    ],
+    "cues": [
+      {
+        "speaker": "Dan",
+        "text": "Welcome back to your go-to APM revision podcast. I am Dan, and with me is Denitta, our resident APM guru. Today we are tackling Chapter Sixteen, focusing on Employability and Technology Skills. Denitta, why does APM even care about software skills? We are accountants, not IT techs.",
+        "startFraction": 0.0,
+        "endFraction": 0.11399
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Think about the modern workplace, Dan. ACCA wants you equipped with practical, applied software skills alongside your technical knowledge. The computer-based exam platform replicates real-world accounting software, and knowing how to use its tools efficiently can make or break your exam performance.",
+        "startFraction": 0.11399,
+        "endFraction": 0.21164
+      },
+      {
+        "speaker": "Dan",
+        "text": "So it is all about mastering the workspace tools in the CBE platform. What tools are we actually dealing with in the exam?",
+        "startFraction": 0.21164,
+        "endFraction": 0.25275
+      },
+      {
+        "speaker": "Denitta",
+        "text": "You have three main areas to master: the word processor, the spreadsheet, and the exhibits with the scratch pad. Each has a specific job. Don't mix them up or you will waste precious time.",
+        "startFraction": 0.25275,
+        "endFraction": 0.31937
+      },
+      {
+        "speaker": "Dan",
+        "text": "Let us start with the word processor. How do we maximize marks there?",
+        "startFraction": 0.31937,
+        "endFraction": 0.34372
+      },
+      {
+        "speaker": "Denitta",
+        "text": "For discursive answers, always use the word processor. Make it easy for the marker to award marks by using clear headings, bullet points, and concise narrative commentary. Structure your professional reports logically with appropriate headings for each section.",
+        "startFraction": 0.34372,
+        "endFraction": 0.4322
+      },
+      {
+        "speaker": "Dan",
+        "text": "Got it. Headings and bullets keep the marker happy. What about crunching numbers in the exam?",
+        "startFraction": 0.4322,
+        "endFraction": 0.46529
+      },
+      {
+        "speaker": "Denitta",
+        "text": "That is where the spreadsheet tool takes center stage. Use the spreadsheet for all calculations. Make sure you use proper formulas like SUM and NPV, and always include clear row and column labels so the marker knows what your numbers actually represent.",
+        "startFraction": 0.46529,
+        "endFraction": 0.55056
+      },
+      {
+        "speaker": "Dan",
+        "text": "NPV formulas in the exam spreadsheet? I need to practice that. How should we handle the exhibits and the scratch pad?",
+        "startFraction": 0.55056,
+        "endFraction": 0.59124
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Use the exhibits to highlight key numbers and context from the scenario before you start typing. And use the scratch pad to plan your answer structure. Scribble your main headings and arguments there first so your final response flows logically without rambling.",
+        "startFraction": 0.59124,
+        "endFraction": 0.67565
+      },
+      {
+        "speaker": "Dan",
+        "text": "It sounds like time management is huge here. Is there any excuse for not knowing the software layout?",
+        "startFraction": 0.67565,
+        "endFraction": 0.70741
+      },
+      {
+        "speaker": "Denitta",
+        "text": "None at all. Candidates must use the ACCA Exam Practice Platform to get fully familiar with the software interface before exam day. If you are learning how to use the spreadsheet tool during the live exam, you have already lost the battle.",
+        "startFraction": 0.70741,
+        "endFraction": 0.78745
+      },
+      {
+        "speaker": "Dan",
+        "text": "That is a scary thought. So match your task to the tool. Word processor for prose, spreadsheet for math, scratch pad for planning.",
+        "startFraction": 0.78745,
+        "endFraction": 0.83555
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Exactly. Master the CBE workspace tools, practice your spreadsheet formulas, and structure your discursive answers professionally to sail through the technology requirements of APM.",
+        "startFraction": 0.83555,
+        "endFraction": 0.90247
+      },
+      {
+        "speaker": "Dan",
+        "text": "Time for our final golden rule. Denitta, drop the ultimate exam takeaway.",
+        "startFraction": 0.90247,
+        "endFraction": 0.9315
+      },
+      {
+        "speaker": "Denitta",
+        "text": "To conquer APM technology skills, match your task to the right CBE tool by using the word processor for discursive narrative commentary and the spreadsheet for labeled calculations with proper formulas.",
+        "startFraction": 0.9315,
+        "endFraction": 1.0
+      }
+    ],
+    "podcastWords": 468,
+    "audioUrl": "./hub/audio/chapters/ch16.mp3",
+    "durationSec": 165,
+    "audioSizeBytes": 1317740
+  }
+]

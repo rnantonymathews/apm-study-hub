@@ -1,6 +1,7 @@
 import { PdfChapterReader } from './pdf-reader.js';
 import { ApmAiEngine } from './ai.js';
 import { BlankNotebookModal } from './notebook.js';
+import { GeminiLiveTutor } from './live-tutor.js';
 
 const STORAGE = {
   readProgress: 'apm_read_progress_v1',
@@ -212,7 +213,7 @@ function renderMarkdownRich(md) {
         html += `<tr>${cells.map((c) => `<${tag}>${inlineMd(c)}</${tag}>`).join('')}</tr>`;
       });
       html += '</table>';
-      out.push(html);
+      out.push(`<div class="table-scroll-wrap">${html}</div>`);
     }
     inTable = false;
     tableRows = [];
@@ -288,6 +289,10 @@ class ApmStudyHubApp {
   constructor() {
     this.ai = new ApmAiEngine();
     this.notebook = new BlankNotebookModal({ storageKey: 'apm_chapter_notebooks_v1' });
+    this.liveTutor = null;
+    this.liveTranscriptTurns = [];
+    this.liveDraftStudentEl = null;
+    this.liveDraftTutorEl = null;
     this.chapters = [];
     this.formulasData = { formulas: [], quickVarianceSheet: [], costSheet: [] };
     this.flashcards = [];
@@ -295,6 +300,8 @@ class ApmStudyHubApp {
     this.questions = [];
     this.cbeCases = [];
     this.flowcharts = [];
+    this.accaData = { articles: [], videos: [], lastModDate: '', sourceUrl: '' };
+    this.chapterPodcasts = [];
 
     this.activeView = 'read';
     this.activeExamMode = 'rapid'; // 'rapid' | 'cbe'
@@ -346,6 +353,33 @@ class ApmStudyHubApp {
     if (this.geminiAudioEl) {
       this.geminiAudioEl.addEventListener('timeupdate', () => this._syncGeminiLyricsProgress());
       this.geminiAudioEl.addEventListener('loadedmetadata', () => this._syncGeminiLyricsProgress());
+    }
+
+    // ACCA Articles & Dan/Denitta Podcast state
+    this.currentArticleIdx = 0;
+    this.articleViewTab = 'podcast';
+    this.articleAudioEl = typeof Audio !== 'undefined' ? new Audio() : null;
+    this.articleAudioMode = 'idle'; // 'idle' | 'playing' | 'paused' | 'speech' | 'speech-paused'
+    this.articleAudioActiveCue = -1;
+    this.articleSeekDragging = false;
+    this.articleSpeechTimer = null;
+    this.articleSpeechCueIdx = 0;
+    if (this.articleAudioEl) {
+      this.articleAudioEl.addEventListener('timeupdate', () => this._syncArticleAudioProgress());
+      this.articleAudioEl.addEventListener('loadedmetadata', () => this._syncArticleAudioProgress());
+      this.articleAudioEl.addEventListener('ended', () => this._onArticleAudioEnded());
+      this.articleAudioEl.addEventListener('error', () => this._onArticleAudioError());
+    }
+
+    // Chapter 3-min KapPok Podcast state
+    this.chPodAudioEl = typeof Audio !== 'undefined' ? new Audio() : null;
+    this.chPodMode = 'idle'; // 'idle' | 'playing' | 'paused'
+    this.chPodActiveCue = -1;
+    this.chPodSeekDragging = false;
+    if (this.chPodAudioEl) {
+      this.chPodAudioEl.addEventListener('timeupdate', () => this._syncChPodProgress());
+      this.chPodAudioEl.addEventListener('loadedmetadata', () => this._syncChPodProgress());
+      this.chPodAudioEl.addEventListener('ended', () => this._onChPodEnded());
     }
 
     this.deferredInstallPrompt = null;
@@ -428,6 +462,7 @@ class ApmStudyHubApp {
     this._populateChapterFilters();
     this._renderChapters();
     this._renderLongbooks();
+    this._renderArticles();
     this._startNewQuizSession();
     this._initCbeModule();
     this._initFlashcardDeck();
@@ -828,7 +863,7 @@ class ApmStudyHubApp {
         'Study Checklist',
         `
         <form id="todoAddForm" style="display:flex;gap:8px;margin-bottom:12px;">
-          <input id="todoNewInput" type="text" class="field-input" style="flex:1;" placeholder="Add chapter, formula, or exam task..." required />
+          <input id="todoNewInput" type="text" class="field-input" style="flex:1;min-width:0;" placeholder="Add chapter, formula, or exam task..." required />
           <button type="submit" class="btn-primary">Add</button>
         </form>
         <div style="display:flex;flex-direction:column;gap:8px;">${rows}</div>
@@ -865,7 +900,7 @@ class ApmStudyHubApp {
   }
 
   async _loadData() {
-    const [chapters, formulasData, flashcards, discussions, questions, cbeCases, flowcharts] = await Promise.all([
+    const [chapters, formulasData, flashcards, discussions, questions, cbeCases, flowcharts, accaData, chapterPodcasts] = await Promise.all([
       fetch('./hub/data/chapters.json').then((r) => r.json()),
       fetch('./hub/data/formulas.json').then((r) => r.json()),
       fetch('./hub/data/flashcards.json').then((r) => r.json()),
@@ -873,6 +908,12 @@ class ApmStudyHubApp {
       fetch('./hub/data/questions.json').then((r) => r.json()),
       fetch('./hub/data/cbe-cases.json').then((r) => r.json()),
       fetch('./hub/data/flowcharts.json').then((r) => r.json()),
+      fetch('./hub/data/acca-articles.json')
+        .then((r) => (r.ok ? r.json() : { articles: [], videos: [] }))
+        .catch(() => ({ articles: [], videos: [] })),
+      fetch('./hub/data/chapter-podcasts.json')
+        .then((r) => (r.ok ? r.json() : []))
+        .catch(() => []),
     ]);
     this.chapters = chapters;
     this.formulasData = formulasData;
@@ -881,6 +922,8 @@ class ApmStudyHubApp {
     this.questions = questions;
     this.cbeCases = cbeCases;
     this.flowcharts = flowcharts;
+    this.accaData = accaData || { articles: [], videos: [] };
+    this.chapterPodcasts = Array.isArray(chapterPodcasts) ? chapterPodcasts : [];
   }
 
   _bindChrome() {
@@ -904,6 +947,10 @@ class ApmStudyHubApp {
       setTimeout(() => this._showNextRoboBubble(), 300);
     }
 
+    if (view !== 'write' && this.liveTutor && this.liveTutor.state !== 'idle') {
+      this._stopLiveSession();
+    }
+
     if (view === 'write' && this.activeExamMode === 'rapid' && prevView !== 'write') {
       const hasDraft = this.quizAnswers.size > 0 && this.quizResults.size < this.quizAnswers.size;
       if (!hasDraft) this._startNewQuizSession();
@@ -915,10 +962,12 @@ class ApmStudyHubApp {
   _populateChapterFilters() {
     const writeSel = document.getElementById('writeChapterFilter');
     const eyesSel = document.getElementById('eyesScopeFilter');
+    const liveSel = document.getElementById('liveChapterFilter');
 
     for (const ch of this.chapters) {
       const label = `Ch ${ch.chapter}: ${ch.title}`;
-      for (const sel of [writeSel, eyesSel]) {
+      for (const sel of [writeSel, eyesSel, liveSel]) {
+        if (!sel) continue;
         const opt = document.createElement('option');
         opt.value = String(ch.chapter);
         opt.textContent = label;
@@ -953,7 +1002,11 @@ class ApmStudyHubApp {
       document.getElementById('read-chapters-view').classList.remove('hidden');
     });
 
+    this._bindArticleEvents();
+    this._bindChapterPodcastEvents();
+
     document.getElementById('pdfBackBtn').addEventListener('click', () => {
+      this._stopChapterPodcast();
       this.reader.destroy();
       this.lastReaderPage = null;
       this.currentChapterObj = null;
@@ -1059,13 +1112,18 @@ class ApmStudyHubApp {
         const babiBadge = ch.babiPdfUrl
           ? `<span class="badge-pill badge-emerald">Babi First</span>`
           : `<span class="badge-pill badge-slate">Pocket + Study</span>`;
+        const chPod = this.chapterPodcasts.find((p) => p.chapter === ch.chapter);
         const formulaChip = chFormulasCount
           ? `<button class="babi-chip" type="button" data-ch-formulas="${ch.chapter}">${chFormulasCount} Formulas</button>`
+          : '';
+        const podChip = chPod
+          ? `<button class="babi-chip" type="button" data-ch-podcast="${ch.chapter}">🎙 3m Pod</button>`
           : '';
         const sourceList = [
           ch.babiPdfUrl ? 'Babi' : null,
           ch.pocketPdfUrl ? 'Pocket' : null,
           'Study Text',
+          chPod ? 'Podcast' : null,
         ]
           .filter(Boolean)
           .join(' · ');
@@ -1086,8 +1144,9 @@ class ApmStudyHubApp {
                   : ''
               }
               <div class="chapter-block-foot">
-                <span>${sourceList} · ${ch.pageCount} pp</span>
-                <div style="display:flex;align-items:center;gap:6px;">
+                <span class="chapter-foot-meta">${sourceList} · ${ch.pageCount} pp</span>
+                <div class="chapter-foot-actions">
+                  ${podChip}
                   ${formulaChip}
                   <strong style="color:var(--accent-deep);">${prog ? `p.${prog.page}` : 'Open →'}</strong>
                 </div>
@@ -1118,7 +1177,29 @@ class ApmStudyHubApp {
         `
         : '';
 
-    grid.innerHTML = chaptersHtml + longbooksCard;
+    const artList = this.accaData?.articles || [];
+    const audioReadyCount = artList.filter((a) => Boolean(a.audioUrl)).length;
+    const articlesCard =
+      !query || 'articles acca technical podcast dan denitta explainer videos'.includes(query)
+        ? `
+          <article class="chapter-block articles-block" id="openArticlesCard" tabindex="0" role="button" aria-label="Open ACCA Articles and Podcasts">
+            <div>
+              <div class="chapter-block-top">
+                <span class="chapter-num-badge">ACCA APM</span>
+                <span class="badge-pill badge-amber">🎙 Podcasts</span>
+              </div>
+              <h2 class="chapter-title" style="margin-top:10px;">Articles</h2>
+              <p class="section-desc" style="font-size:0.83rem;">Official ACCA technical articles with 10-min Dan &amp; Denitta comedy podcasts + live update check.</p>
+            </div>
+            <div class="chapter-block-foot">
+              <span>${artList.length} articles · ${audioReadyCount} podcasts</span>
+              <strong style="color:var(--accent-deep);">Open Articles →</strong>
+            </div>
+          </article>
+        `
+        : '';
+
+    grid.innerHTML = chaptersHtml + longbooksCard + articlesCard;
 
     grid.querySelectorAll('[data-open-ch]').forEach((card) => {
       const chNum = Number(card.dataset.openCh);
@@ -1129,7 +1210,7 @@ class ApmStudyHubApp {
         this._openChapterPdf(chObj, savedPage, defaultKind);
       };
       card.addEventListener('click', (e) => {
-        if (e.target.closest('[data-ch-formulas]')) return;
+        if (e.target.closest('[data-ch-formulas]') || e.target.closest('[data-ch-podcast]')) return;
         openHandler();
       });
       card.addEventListener('keydown', (e) => {
@@ -1137,6 +1218,15 @@ class ApmStudyHubApp {
           e.preventDefault();
           openHandler();
         }
+      });
+    });
+
+    grid.querySelectorAll('[data-ch-podcast]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const chNum = Number(btn.dataset.chPodcast);
+        const chObj = this.chapters.find((c) => c.chapter === chNum);
+        if (chObj) this._openChapterPdf(chObj, 1, 'podcast');
       });
     });
 
@@ -1151,12 +1241,563 @@ class ApmStudyHubApp {
 
     const lbCard = document.getElementById('openLongbooksCard');
     if (lbCard) {
-      lbCard.addEventListener('click', () => {
+      const openLb = () => {
         document.getElementById('read-chapters-view').classList.add('hidden');
+        document.getElementById('read-articles-view').classList.add('hidden');
         document.getElementById('read-longbooks-view').classList.remove('hidden');
         window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+      lbCard.addEventListener('click', openLb);
+      lbCard.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openLb();
+        }
       });
     }
+
+    const artCard = document.getElementById('openArticlesCard');
+    if (artCard) {
+      const openArt = () => {
+        document.getElementById('read-chapters-view').classList.add('hidden');
+        document.getElementById('read-longbooks-view').classList.add('hidden');
+        document.getElementById('read-articles-view').classList.remove('hidden');
+        document.getElementById('articlesListWrap').classList.remove('hidden');
+        document.getElementById('articleDetailWrap').classList.add('hidden');
+        this._renderArticles();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+      artCard.addEventListener('click', openArt);
+      artCard.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openArt();
+        }
+      });
+    }
+  }
+
+  _bindArticleEvents() {
+    document.getElementById('articlesBackBtn')?.addEventListener('click', () => {
+      this._stopArticleAudio();
+      document.getElementById('read-articles-view').classList.add('hidden');
+      document.getElementById('read-chapters-view').classList.remove('hidden');
+      this._renderChapters();
+    });
+
+    document.getElementById('articleSearch')?.addEventListener('input', () => this._renderArticles());
+    document.getElementById('articleSectionFilter')?.addEventListener('change', () => this._renderArticles());
+    document.getElementById('checkAccaArticlesBtn')?.addEventListener('click', () => this._checkAccaForNewArticles());
+
+    document.getElementById('articleDetailBackBtn')?.addEventListener('click', () => {
+      this._stopArticleAudio();
+      document.getElementById('articleDetailWrap').classList.add('hidden');
+      document.getElementById('articlesListWrap').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    document.querySelectorAll('#articleContentToggle [data-article-tab]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        this.articleViewTab = btn.dataset.articleTab || 'podcast';
+        document.querySelectorAll('#articleContentToggle [data-article-tab]').forEach((b) => {
+          b.classList.toggle('active', b === btn);
+        });
+        this._renderArticleBodyStage();
+      });
+    });
+
+    document.getElementById('articlePlayBtn')?.addEventListener('click', () => this._toggleArticlePlay());
+    document.getElementById('articleStopBtn')?.addEventListener('click', () => this._stopArticleAudio());
+    document.getElementById('articleRewBtn')?.addEventListener('click', () => this._seekArticleRelative(-15));
+    document.getElementById('articleFwdBtn')?.addEventListener('click', () => this._seekArticleRelative(15));
+    document.getElementById('articlePrevBtn')?.addEventListener('click', () => this._stepArticle(-1));
+    document.getElementById('articleNextBtn')?.addEventListener('click', () => this._stepArticle(1));
+    document.getElementById('articleAudioSpeed')?.addEventListener('change', (e) => {
+      const rate = parseFloat(e.target.value || '1');
+      if (this.articleAudioEl) this.articleAudioEl.playbackRate = rate;
+    });
+
+    const seekBar = document.getElementById('articleSeekBar');
+    if (seekBar) {
+      seekBar.addEventListener('input', () => {
+        this.articleSeekDragging = true;
+        const art = this._currentArticle();
+        if (!art) return;
+        const dur = this._getArticleDurationSec(art);
+        const frac = Number(seekBar.value) / 1000;
+        document.getElementById('articleTimeCurrent').textContent = this._formatMmSs(frac * dur);
+      });
+      seekBar.addEventListener('change', () => {
+        this.articleSeekDragging = false;
+        const frac = Number(seekBar.value) / 1000;
+        this._seekArticleToFraction(frac);
+      });
+    }
+  }
+
+  _currentArticle() {
+    const list = this.accaData?.articles || [];
+    return list[this.currentArticleIdx] || null;
+  }
+
+  _getArticleDurationSec(art) {
+    if (this.articleAudioEl && Number.isFinite(this.articleAudioEl.duration) && this.articleAudioEl.duration > 0) {
+      return this.articleAudioEl.duration;
+    }
+    return art?.durationSec || art?.estDurationSec || 600;
+  }
+
+  _renderArticles() {
+    const grid = document.getElementById('articlesGrid');
+    const statusBadge = document.getElementById('articlesSyncStatus');
+    if (!grid) return;
+
+    const articles = this.accaData?.articles || [];
+    const videos = this.accaData?.videos || [];
+    const audioCount = articles.filter((a) => Boolean(a.audioUrl)).length;
+    if (statusBadge && !statusBadge.dataset.checked) {
+      const dateStr = this.accaData?.lastModDate ? ` · ACCA ${this.accaData.lastModDate.slice(0, 10)}` : '';
+      statusBadge.textContent = `${articles.length} articles · ${audioCount} MP3s${dateStr}`;
+    }
+
+    const q = (document.getElementById('articleSearch')?.value || '').trim().toLowerCase();
+    const sec = document.getElementById('articleSectionFilter')?.value || 'all';
+
+    if (sec === 'videos') {
+      const filteredVids = videos.filter((v) => !q || `${v.title} ${v.description} ${v.sectionTitle}`.toLowerCase().includes(q));
+      grid.innerHTML = filteredVids.length
+        ? filteredVids
+            .map(
+              (v) => `
+          <a class="chapter-block" href="${escapeHtml(v.url)}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
+            <div>
+              <div class="chapter-block-top">
+                <span class="chapter-num-badge">VIDEO · ${escapeHtml(v.sectionCode)}</span>
+                <span class="badge-pill badge-slate">YouTube</span>
+              </div>
+              <h2 class="chapter-title" style="margin-top:10px;">${escapeHtml(v.title)}</h2>
+              <p class="section-desc" style="font-size:0.82rem;">${escapeHtml(v.description)}</p>
+            </div>
+            <div class="chapter-block-foot">
+              <span>${escapeHtml(v.sectionTitle)}</span>
+              <strong style="color:var(--accent-deep);">Watch ↗</strong>
+            </div>
+          </a>`
+            )
+            .join('')
+        : `<div class="quiz-card">No topic explainer videos match your filter.</div>`;
+      return;
+    }
+
+    const filtered = articles.filter((a) => {
+      if (sec !== 'all' && a.sectionCode !== sec) return false;
+      if (!q) return true;
+      return `${a.title} ${a.blurb} ${a.sectionTitle}`.toLowerCase().includes(q);
+    });
+
+    if (!filtered.length) {
+      grid.innerHTML = `<div class="quiz-card">No ACCA articles match your search.</div>`;
+      return;
+    }
+
+    grid.innerHTML = filtered
+      .map((a) => {
+        const hasAudio = Boolean(a.audioUrl);
+        const hasScript = Boolean(a.podcastTurns?.length);
+        const durMin = Math.max(1, Math.round((a.durationSec || a.estDurationSec || 600) / 60));
+        const badgeHtml = hasAudio
+          ? `<span class="badge-pill badge-emerald">🎙 ${durMin} min MP3</span>`
+          : hasScript
+          ? `<span class="badge-pill badge-amber">📝 Script (~${durMin} min)</span>`
+          : `<span class="badge-pill badge-slate">📄 Article</span>`;
+
+        return `
+        <article class="chapter-block" data-article-id="${escapeHtml(a.id)}" tabindex="0" role="button">
+          <div>
+            <div class="chapter-block-top">
+              <span class="chapter-num-badge">ART ${String(a.index).padStart(2, '0')} · ${escapeHtml(a.sectionCode)}</span>
+              ${badgeHtml}
+            </div>
+            <h2 class="chapter-title" style="margin-top:10px;">${escapeHtml(a.title)}</h2>
+            <p class="section-desc" style="font-size:0.82rem;">${escapeHtml(a.blurb || a.sectionTitle)}</p>
+          </div>
+          <div class="chapter-block-foot">
+            <span>${hasAudio ? 'Dan &amp; Denitta Podcast' : `${a.wordCount || 0} words`}</span>
+            <strong style="color:var(--accent-deep);">${hasAudio || hasScript ? 'Listen / Read →' : 'Read →'}</strong>
+          </div>
+        </article>`;
+      })
+      .join('');
+
+    grid.querySelectorAll('[data-article-id]').forEach((card) => {
+      const open = () => {
+        const idx = (this.accaData?.articles || []).findIndex((x) => x.id === card.dataset.articleId);
+        if (idx >= 0) this._openArticleDetail(idx);
+      };
+      card.addEventListener('click', open);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          open();
+        }
+      });
+    });
+  }
+
+  async _checkAccaForNewArticles() {
+    const btn = document.getElementById('checkAccaArticlesBtn');
+    const statusBadge = document.getElementById('articlesSyncStatus');
+    const banner = document.getElementById('articlesCheckBanner');
+    if (!btn || !statusBadge || !banner) return;
+
+    btn.disabled = true;
+    btn.textContent = 'Checking ACCA...';
+    try {
+      const resp = await fetch('./api/acca/check');
+      const data = await resp.json();
+      if (!resp.ok) throw new Error(data.error || `HTTP ${resp.status}`);
+
+      statusBadge.dataset.checked = '1';
+      if (data.newArticles?.length) {
+        statusBadge.textContent = `${data.newArticles.length} NEW on ACCA!`;
+        statusBadge.className = 'badge-pill badge-amber';
+        banner.classList.remove('hidden');
+        banner.innerHTML = `
+          <div>
+            <span class="eyebrow">New Articles Detected on ACCA Global</span>
+            <strong>${data.newArticles.length} new article(s) found (${escapeHtml(data.remoteLastModDate?.slice(0, 10) || '')})</strong>
+            <div style="margin-top:6px;display:flex;flex-direction:column;gap:4px;">
+              ${data.newArticles
+                .map((n) => `<a href="${escapeHtml(n.url)}" target="_blank" rel="noopener">${escapeHtml(n.title)} ↗</a>`)
+                .join('')}
+            </div>
+          </div>`;
+      } else {
+        statusBadge.textContent = `Up to date · ${data.remoteCount} on ACCA`;
+        statusBadge.className = 'badge-pill badge-emerald';
+        banner.classList.remove('hidden');
+        banner.innerHTML = `
+          <div>
+            <span class="eyebrow">Checked Live Just Now</span>
+            <strong>All ${data.remoteCount} ACCA APM technical articles are already in StudyStation</strong>
+            <span class="badge-pill badge-slate" style="margin-left:8px;">ACCA updated: ${escapeHtml((data.remoteLastModDate || '').slice(0, 10) || 'Unknown')}</span>
+          </div>`;
+      }
+    } catch (err) {
+      statusBadge.dataset.checked = '1';
+      statusBadge.textContent = 'Live check needs local server';
+      statusBadge.className = 'badge-pill badge-slate';
+      banner.classList.remove('hidden');
+      banner.innerHTML = `
+        <div>
+          <span class="eyebrow">Static Mode Notice</span>
+          <strong>Live ACCA scraping requires running StudyStation locally (<code>npm start</code>) due to browser CORS</strong>
+          <p class="section-desc" style="margin-top:4px;font-size:0.82rem;">(${escapeHtml(err.message)}) — You can still open the <a href="https://www.accaglobal.com/gb/en/student/exam-support-resources/professional-exams-study-resources/p5/technical-articles.html" target="_blank" rel="noopener">live ACCA APM Articles page ↗</a> anytime.</p>
+        </div>`;
+    } finally {
+      btn.disabled = false;
+      btn.textContent = 'Check for New Articles';
+    }
+  }
+
+  _openArticleDetail(idx) {
+    const list = this.accaData?.articles || [];
+    if (idx < 0 || idx >= list.length) return;
+    this._stopAudio();
+    this._stopArticleAudio();
+    this.currentArticleIdx = idx;
+    const art = list[idx];
+
+    document.getElementById('articlesListWrap').classList.add('hidden');
+    document.getElementById('articleDetailWrap').classList.remove('hidden');
+
+    document.getElementById('articleDetailTitle').textContent = art.title;
+    document.getElementById('articleDetailMeta').textContent = `${art.sectionTitle} · ${art.podcastWords || art.wordCount || 0} words`;
+    document.getElementById('articleOriginalLink').href = art.url;
+
+    const dlBtn = document.getElementById('articleDownloadMp3');
+    if (art.audioUrl) {
+      dlBtn.href = art.audioUrl;
+      dlBtn.download = `${art.id}-dan-denitta.mp3`;
+      dlBtn.classList.remove('hidden');
+    } else {
+      dlBtn.classList.add('hidden');
+    }
+
+    const totalSec = art.durationSec || art.estDurationSec || 600;
+    document.getElementById('articleTimeCurrent').textContent = '0:00';
+    document.getElementById('articleTimeTotal').textContent = this._formatMmSs(totalSec);
+    document.getElementById('articleSeekBar').value = '0';
+    document.getElementById('articleAudioStatus').textContent = art.audioUrl
+      ? 'Pre-generated Dan & Denitta MP3 ready — tap Play.'
+      : 'Script ready — tap Play for live voice playback.';
+
+    this.articleViewTab = art.podcastTurns?.length ? 'podcast' : 'article';
+    document.querySelectorAll('#articleContentToggle [data-article-tab]').forEach((b) => {
+      b.classList.toggle('active', b.dataset.articleTab === this.articleViewTab);
+    });
+    this._renderArticleBodyStage();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  _renderArticleBodyStage() {
+    const stage = document.getElementById('articleBodyStage');
+    const art = this._currentArticle();
+    if (!stage || !art) return;
+
+    if (this.articleViewTab === 'article') {
+      stage.innerHTML = `<div class="article-full-body">${formatSimpleMarkdown(art.content || art.blurb || 'Article text unavailable.')}</div>`;
+      return;
+    }
+
+    const turns = art.podcastTurns || [];
+    if (!turns.length) {
+      stage.innerHTML = `<p class="section-desc">No podcast script generated for this article yet.</p>`;
+      return;
+    }
+
+    stage.innerHTML = turns
+      .map((t, i) => {
+        const spClass = t.speaker.toLowerCase() === 'denitta' ? 'denitta' : 'dan';
+        const activeCls = i === this.articleAudioActiveCue ? 'is-active' : '';
+        return `
+        <div class="podcast-turn ${activeCls}" data-turn-idx="${i}">
+          <span class="podcast-speaker-pill ${spClass}">${escapeHtml(t.speaker)}</span>
+          <div class="podcast-turn-text">${escapeHtml(t.text)}</div>
+        </div>`;
+      })
+      .join('');
+
+    stage.querySelectorAll('[data-turn-idx]').forEach((el) => {
+      el.addEventListener('click', () => {
+        const turnIdx = Number(el.dataset.turnIdx);
+        const cue = art.podcastCues?.[turnIdx];
+        if (cue) this._seekArticleToFraction(cue.startFraction, true);
+      });
+    });
+  }
+
+  _toggleArticlePlay() {
+    const art = this._currentArticle();
+    if (!art) return;
+    const playBtn = document.getElementById('articlePlayBtn');
+    const statusEl = document.getElementById('articleAudioStatus');
+
+    if (this.articleAudioMode === 'playing' && this.articleAudioEl) {
+      this.articleAudioEl.pause();
+      this.articleAudioMode = 'paused';
+      playBtn.textContent = '▶';
+      statusEl.textContent = 'Paused.';
+      return;
+    }
+
+    if (this.articleAudioMode === 'paused' && this.articleAudioEl && this.articleAudioEl.src) {
+      const rate = parseFloat(document.getElementById('articleAudioSpeed')?.value || '1');
+      this.articleAudioEl.playbackRate = rate;
+      this.articleAudioEl.play().catch(() => {});
+      this.articleAudioMode = 'playing';
+      playBtn.textContent = '⏸';
+      statusEl.textContent = `Playing Dan & Denitta (${rate}×)`;
+      return;
+    }
+
+    if (this.articleAudioMode === 'speech') {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      this.articleAudioMode = 'speech-paused';
+      playBtn.textContent = '▶';
+      statusEl.textContent = 'Paused browser speech.';
+      return;
+    }
+
+    this._startArticlePlayback(this.articleAudioMode === 'speech-paused' ? this.articleSpeechCueIdx : 0);
+  }
+
+  _startArticlePlayback(startTurnIdx = 0) {
+    const art = this._currentArticle();
+    if (!art) return;
+    if (typeof this._stopChapterPodcast === 'function') this._stopChapterPodcast();
+    const playBtn = document.getElementById('articlePlayBtn');
+    const statusEl = document.getElementById('articleAudioStatus');
+    const rate = parseFloat(document.getElementById('articleAudioSpeed')?.value || '1');
+
+    if (art.audioUrl && this.articleAudioEl) {
+      const targetUrl = new URL(art.audioUrl, window.location.href).href;
+      if (this.articleAudioEl.src !== targetUrl) {
+        this.articleAudioEl.src = art.audioUrl;
+      }
+      const seekFrac = art.podcastCues?.[startTurnIdx]?.startFraction || 0;
+      const applySeek = () => {
+        const dur = this._getArticleDurationSec(art);
+        this.articleAudioEl.currentTime =
+          seekFrac > 0 && Number.isFinite(dur) && dur > 0 ? seekFrac * dur : 0;
+        this.articleAudioEl.playbackRate = rate;
+        this.articleAudioEl.play().then(() => {
+          this.articleAudioMode = 'playing';
+          playBtn.textContent = '⏸';
+          statusEl.textContent = `Playing Dan & Denitta (${rate}×)`;
+        }).catch((err) => {
+          statusEl.textContent = `Audio error: ${err.message}`;
+        });
+      };
+
+      if (this.articleAudioEl.readyState >= 1) {
+        applySeek();
+      } else {
+        statusEl.textContent = 'Loading MP3...';
+        this.articleAudioEl.addEventListener('loadedmetadata', applySeek, { once: true });
+        this.articleAudioEl.load();
+      }
+      return;
+    }
+
+    this._playArticleSpeechFallback(art, startTurnIdx);
+  }
+
+  _playArticleSpeechFallback(art, startIdx = 0) {
+    const turns = art.podcastTurns || [];
+    const statusEl = document.getElementById('articleAudioStatus');
+    const playBtn = document.getElementById('articlePlayBtn');
+    if (!turns.length || !('speechSynthesis' in window)) {
+      statusEl.textContent = 'No MP3 or browser speech available for this article yet.';
+      return;
+    }
+
+    window.speechSynthesis.cancel();
+    this.articleAudioMode = 'speech';
+    playBtn.textContent = '⏸';
+    const rate = parseFloat(document.getElementById('articleAudioSpeed')?.value || '1');
+
+    const speakTurn = (idx) => {
+      if (this.articleAudioMode !== 'speech' || idx >= turns.length) {
+        if (idx >= turns.length) this._stopArticleAudio();
+        return;
+      }
+      this.articleSpeechCueIdx = idx;
+      this._highlightArticleCue(idx);
+      const t = turns[idx];
+      statusEl.textContent = `Browser voice · ${t.speaker} (${idx + 1}/${turns.length})`;
+      const utter = new SpeechSynthesisUtterance(`${t.text}`);
+      utter.rate = rate;
+      utter.pitch = t.speaker === 'Denitta' ? 1.12 : 0.94;
+      utter.onend = () => {
+        if (this.articleAudioMode === 'speech') speakTurn(idx + 1);
+      };
+      window.speechSynthesis.speak(utter);
+    };
+
+    speakTurn(startIdx);
+  }
+
+  _stopArticleAudio() {
+    if (this.articleAudioEl) {
+      this.articleAudioEl.pause();
+      try {
+        this.articleAudioEl.currentTime = 0;
+      } catch {}
+    }
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+    this.articleAudioMode = 'idle';
+    this.articleAudioActiveCue = -1;
+    const playBtn = document.getElementById('articlePlayBtn');
+    if (playBtn) playBtn.textContent = '▶';
+    this._highlightArticleCue(-1);
+    const bar = document.getElementById('articleSeekBar');
+    if (bar) bar.value = '0';
+    const curEl = document.getElementById('articleTimeCurrent');
+    if (curEl) curEl.textContent = '0:00';
+  }
+
+  _onArticleAudioEnded() {
+    this.articleAudioMode = 'idle';
+    const playBtn = document.getElementById('articlePlayBtn');
+    if (playBtn) playBtn.textContent = '▶';
+    const statusEl = document.getElementById('articleAudioStatus');
+    if (statusEl) statusEl.textContent = 'Episode finished!';
+  }
+
+  _onArticleAudioError() {
+    const art = this._currentArticle();
+    if (!art || this.articleAudioMode === 'idle') return;
+    this._playArticleSpeechFallback(art, 0);
+  }
+
+  _syncArticleAudioProgress() {
+    const art = this._currentArticle();
+    if (!art || !this.articleAudioEl) return;
+    const dur = this._getArticleDurationSec(art);
+    const cur = this.articleAudioEl.currentTime || 0;
+    if (!this.articleSeekDragging) {
+      const curEl = document.getElementById('articleTimeCurrent');
+      const totEl = document.getElementById('articleTimeTotal');
+      const bar = document.getElementById('articleSeekBar');
+      if (curEl) curEl.textContent = this._formatMmSs(cur);
+      if (totEl) totEl.textContent = this._formatMmSs(dur);
+      if (bar) bar.value = String(Math.round((cur / Math.max(1, dur)) * 1000));
+    }
+    const frac = cur / Math.max(1, dur);
+    const cues = art.podcastCues || [];
+    let cueIdx = cues.length - 1;
+    for (let i = 0; i < cues.length; i++) {
+      if (frac <= cues[i].endFraction) {
+        cueIdx = i;
+        break;
+      }
+    }
+    this._highlightArticleCue(cueIdx);
+  }
+
+  _highlightArticleCue(idx) {
+    if (idx === this.articleAudioActiveCue) return;
+    this.articleAudioActiveCue = idx;
+    const stage = document.getElementById('articleBodyStage');
+    if (!stage || this.articleViewTab !== 'podcast') return;
+    const items = stage.querySelectorAll('.podcast-turn');
+    items.forEach((el, i) => el.classList.toggle('is-active', i === idx));
+    if (idx >= 0 && items[idx]) {
+      items[idx].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
+
+  _seekArticleToFraction(frac, autoStart = false) {
+    const art = this._currentArticle();
+    if (!art) return;
+    const f = Math.max(0, Math.min(0.995, frac));
+    const cues = art.podcastCues || [];
+    let cueIdx = 0;
+    for (let i = 0; i < cues.length; i++) {
+      if (f <= cues[i].endFraction) {
+        cueIdx = i;
+        break;
+      }
+    }
+
+    if (art.audioUrl && this.articleAudioEl && (this.articleAudioMode === 'playing' || this.articleAudioMode === 'paused' || this.articleAudioEl.readyState >= 1)) {
+      const dur = this._getArticleDurationSec(art);
+      this.articleAudioEl.currentTime = f * dur;
+      this._syncArticleAudioProgress();
+      if (autoStart && this.articleAudioMode !== 'playing') {
+        this._toggleArticlePlay();
+      }
+      return;
+    }
+    this._startArticlePlayback(cueIdx);
+  }
+
+  _seekArticleRelative(deltaSec) {
+    const art = this._currentArticle();
+    if (!art || !this.articleAudioEl) return;
+    const dur = this._getArticleDurationSec(art);
+    if (this.articleAudioMode === 'playing' || this.articleAudioMode === 'paused') {
+      this.articleAudioEl.currentTime = Math.max(0, Math.min(dur - 0.5, (this.articleAudioEl.currentTime || 0) + deltaSec));
+      this._syncArticleAudioProgress();
+    }
+  }
+
+  _stepArticle(delta) {
+    const list = this.accaData?.articles || [];
+    if (!list.length) return;
+    const nextIdx = (this.currentArticleIdx + delta + list.length) % list.length;
+    this._openArticleDetail(nextIdx);
   }
 
   _renderLongbooks() {
@@ -1187,12 +1828,17 @@ class ApmStudyHubApp {
   }
 
   _openLongbookPdf(lb) {
+    this._stopChapterPodcast();
     this.currentChapterObj = null;
     this.currentDocKind = 'longbook';
     this.openedFromLongbooks = true;
 
     document.getElementById('read-longbooks-view').classList.add('hidden');
     document.getElementById('read-pdf-view').classList.remove('hidden');
+    document.getElementById('chapterPodcastView')?.classList.add('hidden');
+    document.getElementById('pdfControlsBar')?.classList.remove('hidden');
+    document.getElementById('pdfPagesContainer')?.classList.remove('hidden');
+    document.getElementById('pdfExternalLink')?.classList.remove('hidden');
     document.getElementById('pdfBackLabel').textContent = 'Longbooks';
     document.getElementById('pdfDocTitle').textContent = lb.title;
     document.getElementById('pdfExternalLink').href = encodeURI(lb.url);
@@ -1208,7 +1854,11 @@ class ApmStudyHubApp {
     this.currentChapterObj = chapterObj;
     this.openedFromLongbooks = false;
 
-    if (kind === 'babi' && chapterObj.babiPdfUrl) {
+    const chPod = this.chapterPodcasts.find((p) => p.chapter === chapterObj.chapter);
+
+    if (kind === 'podcast' && chPod) {
+      this.currentDocKind = 'podcast';
+    } else if (kind === 'babi' && chapterObj.babiPdfUrl) {
       this.currentDocKind = 'babi';
     } else if (kind === 'pocket' && chapterObj.pocketPdfUrl) {
       this.currentDocKind = 'pocket';
@@ -1225,19 +1875,27 @@ class ApmStudyHubApp {
 
     document.getElementById('read-chapters-view').classList.add('hidden');
     document.getElementById('read-longbooks-view').classList.add('hidden');
+    document.getElementById('read-articles-view')?.classList.add('hidden');
     document.getElementById('read-pdf-view').classList.remove('hidden');
     document.getElementById('pdfBackLabel').textContent = 'Chapters';
 
     document.getElementById('pdfDocTitle').textContent = `Ch ${chapterObj.chapter}: ${chapterObj.title}`;
-    document.getElementById('pdfExternalLink').href = encodeURI(targetUrl);
+    if (targetUrl) document.getElementById('pdfExternalLink').href = encodeURI(targetUrl);
 
     const toggleWrap = document.getElementById('pdfDocSourceToggle');
-    const availableCount = [chapterObj.babiPdfUrl, chapterObj.pocketPdfUrl, chapterObj.pdfUrl].filter(Boolean).length;
+    const availableCount = [chapterObj.babiPdfUrl, chapterObj.pocketPdfUrl, chapterObj.pdfUrl, chPod].filter(Boolean).length;
     if (availableCount > 1) {
       toggleWrap.classList.remove('hidden');
       toggleWrap.querySelectorAll('button').forEach((b) => {
         const k = b.dataset.docKind;
-        const hasUrl = k === 'babi' ? Boolean(chapterObj.babiPdfUrl) : k === 'pocket' ? Boolean(chapterObj.pocketPdfUrl) : Boolean(chapterObj.pdfUrl);
+        const hasUrl =
+          k === 'babi'
+            ? Boolean(chapterObj.babiPdfUrl)
+            : k === 'pocket'
+            ? Boolean(chapterObj.pocketPdfUrl)
+            : k === 'podcast'
+            ? Boolean(chPod)
+            : Boolean(chapterObj.pdfUrl);
         b.classList.toggle('hidden', !hasUrl);
         b.classList.toggle('active', k === this.currentDocKind);
       });
@@ -1256,11 +1914,279 @@ class ApmStudyHubApp {
 
     this._renderStarterChips();
     this.lastReaderPage = null;
+
+    if (this.currentDocKind === 'podcast' && chPod) {
+      this.reader.destroy();
+      document.getElementById('pdfControlsBar')?.classList.add('hidden');
+      document.getElementById('pdfLoading')?.classList.add('hidden');
+      document.getElementById('pdfError')?.classList.add('hidden');
+      document.getElementById('pdfPagesContainer')?.classList.add('hidden');
+      document.getElementById('pdfExternalLink')?.classList.add('hidden');
+      document.getElementById('chapterPodcastView')?.classList.remove('hidden');
+      document.getElementById('pdfDocMeta').textContent = `Kaplan Pocket Notes · ~${Math.max(1, Math.round((chPod.durationSec || 180) / 60))} min Podcast`;
+      this._renderChapterPodcast(chPod);
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      return;
+    }
+
+    this._stopChapterPodcast();
+    document.getElementById('chapterPodcastView')?.classList.add('hidden');
+    document.getElementById('pdfControlsBar')?.classList.remove('hidden');
+    document.getElementById('pdfPagesContainer')?.classList.remove('hidden');
+    document.getElementById('pdfExternalLink')?.classList.remove('hidden');
     this.reader.load(targetUrl, page);
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
 
-  // ==================== 2. BRAIN ICON MODULE (RAPID + CBE) ====================
+  _bindChapterPodcastEvents() {
+    document.getElementById('chPodPlayBtn')?.addEventListener('click', () => this._toggleChPodPlay());
+    document.getElementById('chPodStopBtn')?.addEventListener('click', () => this._stopChapterPodcast());
+    document.getElementById('chPodRewBtn')?.addEventListener('click', () => this._seekChPodRelative(-10));
+    document.getElementById('chPodFwdBtn')?.addEventListener('click', () => this._seekChPodRelative(10));
+    document.getElementById('chPodSpeed')?.addEventListener('change', (e) => {
+      const rate = parseFloat(e.target.value || '1');
+      if (this.chPodAudioEl) this.chPodAudioEl.playbackRate = rate;
+    });
+
+    const bar = document.getElementById('chPodSeek');
+    if (bar) {
+      bar.addEventListener('input', () => {
+        this.chPodSeekDragging = true;
+        const chPod = this._currentChapterPodcast();
+        const dur = this._getChPodDurationSec(chPod);
+        const frac = Number(bar.value) / 1000;
+        document.getElementById('chPodTimeCur').textContent = this._formatMmSs(frac * dur);
+      });
+      bar.addEventListener('change', () => {
+        this.chPodSeekDragging = false;
+        this._seekChPodToFraction(Number(bar.value) / 1000);
+      });
+    }
+  }
+
+  _currentChapterPodcast() {
+    if (!this.currentChapterObj) return null;
+    return this.chapterPodcasts.find((p) => p.chapter === this.currentChapterObj.chapter) || null;
+  }
+
+  _getChPodDurationSec(chPod) {
+    if (this.chPodAudioEl && Number.isFinite(this.chPodAudioEl.duration) && this.chPodAudioEl.duration > 0) {
+      return this.chPodAudioEl.duration;
+    }
+    return chPod?.durationSec || 180;
+  }
+
+  _renderChapterPodcast(chPod) {
+    this._stopAudio();
+    this._stopArticleAudio();
+    this._stopChapterPodcast();
+
+    document.getElementById('chPodTitle').textContent = `Ch ${chPod.chapter}: ${chPod.title}`;
+    document.getElementById('chPodTimeCur').textContent = '0:00';
+    document.getElementById('chPodTimeTot').textContent = this._formatMmSs(chPod.durationSec || 180);
+    document.getElementById('chPodSeek').value = '0';
+    document.getElementById('chPodStatus').textContent = chPod.audioUrl
+      ? 'Ready — tap Play to listen to Dan & Denitta (3-minute KapPok briefing).'
+      : 'Transcript ready.';
+
+    const dl = document.getElementById('chPodDownload');
+    if (chPod.audioUrl) {
+      dl.href = chPod.audioUrl;
+      dl.download = `StudyStation-Ch${String(chPod.chapter).padStart(2, '0')}-Podcast.mp3`;
+      dl.classList.remove('hidden');
+    } else {
+      dl.classList.add('hidden');
+    }
+
+    const badge = document.getElementById('chPodMetaBadge');
+    if (badge) {
+      badge.textContent = `${chPod.podcastWords || 0} words · ${this._formatMmSs(chPod.durationSec || 180)}`;
+    }
+
+    const body = document.getElementById('chPodTranscriptBody');
+    const turns = chPod.turns || [];
+    body.innerHTML = turns
+      .map((t, idx) => {
+        const spCls = t.speaker.toLowerCase() === 'denitta' ? 'denitta' : 'dan';
+        return `
+        <article class="ch-pod-turn ${spCls}" data-chpod-turn="${idx}">
+          <span class="podcast-speaker-pill ${spCls}">${escapeHtml(t.speaker)}</span>
+          <div class="ch-pod-turn-text">${escapeHtml(t.text)}</div>
+        </article>`;
+      })
+      .join('');
+
+    body.querySelectorAll('[data-chpod-turn]').forEach((el) => {
+      el.addEventListener('click', () => {
+        const idx = Number(el.dataset.chpodTurn);
+        const cue = chPod.cues?.[idx];
+        if (cue) this._seekChPodToFraction(cue.startFraction, true);
+      });
+    });
+  }
+
+  _toggleChPodPlay() {
+    const chPod = this._currentChapterPodcast();
+    if (!chPod || !this.chPodAudioEl) return;
+    const playBtn = document.getElementById('chPodPlayBtn');
+    const statusEl = document.getElementById('chPodStatus');
+    const rate = parseFloat(document.getElementById('chPodSpeed')?.value || '1');
+
+    if (this.chPodMode === 'playing') {
+      this.chPodAudioEl.pause();
+      this.chPodMode = 'paused';
+      playBtn.textContent = '▶';
+      statusEl.textContent = 'Paused.';
+      return;
+    }
+
+    if (this.chPodMode === 'paused' && this.chPodAudioEl.src) {
+      this.chPodAudioEl.playbackRate = rate;
+      this.chPodAudioEl.play().catch(() => {});
+      this.chPodMode = 'playing';
+      playBtn.textContent = '⏸';
+      statusEl.textContent = `Playing Chapter ${chPod.chapter} Podcast (${rate}×)`;
+      return;
+    }
+
+    this._startChPodPlayback(0);
+  }
+
+  _startChPodPlayback(startTurnIdx = 0) {
+    const chPod = this._currentChapterPodcast();
+    if (!chPod || !chPod.audioUrl || !this.chPodAudioEl) return;
+    this._stopAudio();
+    this._stopArticleAudio();
+
+    const playBtn = document.getElementById('chPodPlayBtn');
+    const statusEl = document.getElementById('chPodStatus');
+    const rate = parseFloat(document.getElementById('chPodSpeed')?.value || '1');
+    const targetUrl = new URL(chPod.audioUrl, window.location.href).href;
+    if (this.chPodAudioEl.src !== targetUrl) {
+      this.chPodAudioEl.src = chPod.audioUrl;
+    }
+
+    const seekFrac = chPod.cues?.[startTurnIdx]?.startFraction || 0;
+    const applySeek = () => {
+      const dur = this._getChPodDurationSec(chPod);
+      this.chPodAudioEl.currentTime = seekFrac > 0 && Number.isFinite(dur) && dur > 0 ? seekFrac * dur : 0;
+      this.chPodAudioEl.playbackRate = rate;
+      this.chPodAudioEl.play().then(() => {
+        this.chPodMode = 'playing';
+        playBtn.textContent = '⏸';
+        statusEl.textContent = `Playing Chapter ${chPod.chapter} Podcast (${rate}×)`;
+      }).catch((err) => {
+        statusEl.textContent = `Audio error: ${err.message}`;
+      });
+    };
+
+    if (this.chPodAudioEl.readyState >= 1) {
+      applySeek();
+    } else {
+      statusEl.textContent = 'Loading MP3...';
+      this.chPodAudioEl.addEventListener('loadedmetadata', applySeek, { once: true });
+      this.chPodAudioEl.load();
+    }
+  }
+
+  _stopChapterPodcast() {
+    if (this.chPodAudioEl) {
+      this.chPodAudioEl.pause();
+      try {
+        this.chPodAudioEl.currentTime = 0;
+      } catch {}
+    }
+    this.chPodMode = 'idle';
+    this.chPodActiveCue = -1;
+    const playBtn = document.getElementById('chPodPlayBtn');
+    if (playBtn) playBtn.textContent = '▶';
+    const curEl = document.getElementById('chPodTimeCur');
+    if (curEl) curEl.textContent = '0:00';
+    const bar = document.getElementById('chPodSeek');
+    if (bar) bar.value = '0';
+    this._highlightChPodCue(-1);
+  }
+
+  _onChPodEnded() {
+    this.chPodMode = 'idle';
+    const playBtn = document.getElementById('chPodPlayBtn');
+    if (playBtn) playBtn.textContent = '▶';
+    const statusEl = document.getElementById('chPodStatus');
+    if (statusEl) statusEl.textContent = 'Chapter briefing complete!';
+  }
+
+  _syncChPodProgress() {
+    const chPod = this._currentChapterPodcast();
+    if (!chPod || !this.chPodAudioEl) return;
+    const dur = this._getChPodDurationSec(chPod);
+    const cur = this.chPodAudioEl.currentTime || 0;
+    if (!this.chPodSeekDragging) {
+      const curEl = document.getElementById('chPodTimeCur');
+      const totEl = document.getElementById('chPodTimeTot');
+      const bar = document.getElementById('chPodSeek');
+      if (curEl) curEl.textContent = this._formatMmSs(cur);
+      if (totEl) totEl.textContent = this._formatMmSs(dur);
+      if (bar) bar.value = String(Math.round((cur / Math.max(1, dur)) * 1000));
+    }
+    const frac = cur / Math.max(1, dur);
+    const cues = chPod.cues || [];
+    let cueIdx = cues.length - 1;
+    for (let i = 0; i < cues.length; i++) {
+      if (frac <= cues[i].endFraction) {
+        cueIdx = i;
+        break;
+      }
+    }
+    this._highlightChPodCue(cueIdx);
+  }
+
+  _highlightChPodCue(idx) {
+    if (idx === this.chPodActiveCue) return;
+    this.chPodActiveCue = idx;
+    const body = document.getElementById('chPodTranscriptBody');
+    if (!body) return;
+    const items = body.querySelectorAll('.ch-pod-turn');
+    items.forEach((el, i) => el.classList.toggle('is-active', i === idx));
+    if (idx >= 0 && items[idx]) {
+      items[idx].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
+
+  _seekChPodToFraction(frac, autoStart = false) {
+    const chPod = this._currentChapterPodcast();
+    if (!chPod || !this.chPodAudioEl) return;
+    const f = Math.max(0, Math.min(0.995, frac));
+    const cues = chPod.cues || [];
+    let cueIdx = 0;
+    for (let i = 0; i < cues.length; i++) {
+      if (f <= cues[i].endFraction) {
+        cueIdx = i;
+        break;
+      }
+    }
+    if (this.chPodMode === 'playing' || this.chPodMode === 'paused' || this.chPodAudioEl.readyState >= 1) {
+      const dur = this._getChPodDurationSec(chPod);
+      this.chPodAudioEl.currentTime = f * dur;
+      this._syncChPodProgress();
+      if (autoStart && this.chPodMode !== 'playing') {
+        this._toggleChPodPlay();
+      }
+      return;
+    }
+    this._startChPodPlayback(cueIdx);
+  }
+
+  _seekChPodRelative(deltaSec) {
+    const chPod = this._currentChapterPodcast();
+    if (!chPod || !this.chPodAudioEl) return;
+    const dur = this._getChPodDurationSec(chPod);
+    if (this.chPodMode === 'playing' || this.chPodMode === 'paused') {
+      this.chPodAudioEl.currentTime = Math.max(0, Math.min(dur - 0.5, (this.chPodAudioEl.currentTime || 0) + deltaSec));
+      this._syncChPodProgress();
+    }
+  }
+
+  // ==================== 2. BRAIN ICON MODULE (RAPID + CBE + LIVE) ====================
   _bindExamsEvents() {
     document.querySelectorAll('[data-exam-mode]').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -1272,8 +2198,14 @@ class ApmStudyHubApp {
         });
         document.getElementById('exam-panel-rapid').classList.toggle('active', this.activeExamMode === 'rapid');
         document.getElementById('exam-panel-cbe').classList.toggle('active', this.activeExamMode === 'cbe');
+        document.getElementById('exam-panel-live')?.classList.toggle('active', this.activeExamMode === 'live');
         if (this.activeExamMode === 'cbe' && !this.cbeTimerRunning) {
           this._startCbeTimer();
+        }
+        if (this.activeExamMode === 'live') {
+          this._startLiveSession();
+        } else if (this.liveTutor && this.liveTutor.state !== 'idle') {
+          this._stopLiveSession();
         }
       });
     });
@@ -1282,6 +2214,216 @@ class ApmStudyHubApp {
     document.getElementById('newQuizBtn').addEventListener('click', () => this._startNewQuizSession());
     document.getElementById('writeChapterFilter').addEventListener('change', () => this._startNewQuizSession());
     document.getElementById('validateAllBtn').addEventListener('click', () => this._validateAllQuestions());
+
+    this._bindLiveEvents();
+  }
+
+  _bindLiveEvents() {
+    document.getElementById('liveConnectBtn')?.addEventListener('click', () => this._startLiveSession());
+    document.getElementById('liveEndBtn')?.addEventListener('click', () => this._stopLiveSession());
+
+    document.getElementById('liveMicBtn')?.addEventListener('click', () => {
+      if (!this.liveTutor) return;
+      this.liveTutor.setMicMuted(!this.liveTutor.micMuted);
+    });
+
+    document.getElementById('liveChapterFilter')?.addEventListener('change', () => {
+      if (this.activeExamMode === 'live') this._startLiveSession();
+    });
+    document.getElementById('liveVoiceSelect')?.addEventListener('change', () => {
+      if (this.activeExamMode === 'live') this._startLiveSession();
+    });
+    document.getElementById('liveThinkingSelect')?.addEventListener('change', () => {
+      if (this.activeExamMode === 'live') this._startLiveSession();
+    });
+
+    document.querySelectorAll('#liveQuickChips [data-live-prompt]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const prompt = btn.dataset.livePrompt;
+        if (!this.liveTutor || this.liveTutor.state !== 'ready') {
+          this._startLiveSession().then(() => this.liveTutor?.sendTextTurn(prompt));
+          return;
+        }
+        this.liveTutor.sendTextTurn(prompt);
+      });
+    });
+
+    document.getElementById('liveTextForm')?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('liveTextInput');
+      const text = input?.value.trim();
+      if (!text) return;
+      input.value = '';
+      if (!this.liveTutor || this.liveTutor.state !== 'ready') {
+        this._startLiveSession().then(() => this.liveTutor?.sendTextTurn(text));
+        return;
+      }
+      this.liveTutor.sendTextTurn(text);
+    });
+  }
+
+  _buildLiveSystemInstruction() {
+    const scope = document.getElementById('liveChapterFilter')?.value || 'all';
+    const chNum = scope === 'all' ? null : Number(scope);
+    const ch = chNum ? this.chapters.find((c) => c.chapter === chNum) : null;
+
+    const defs = (this.flashcards || [])
+      .filter((f) => !chNum || f.chapter === chNum)
+      .slice(0, 12)
+      .map((f) => `- ${f.term}: ${f.definition}`)
+      .join('\n');
+
+    const forms = (this.formulasData?.formulas || [])
+      .filter((f) => !chNum || f.chapter === chNum)
+      .slice(0, 10)
+      .map((f) => `- ${f.name}: ${f.formula} (Trap: ${f.examPitfall || 'apply to scenario'})`)
+      .join('\n');
+
+    return [
+      'You are an expert, warm, sharp ACCA Advanced Performance Management (APM) tutor running a live interactive 1-on-1 oral coaching session.',
+      ch ? `Current syllabus focus: Chapter ${ch.chapter} — ${ch.title} (${ch.syllabusArea || ''}).` : 'Current syllabus focus: Whole ACCA APM syllabus.',
+      ch?.objectives?.length ? `Chapter objectives: ${ch.objectives.join('; ')}` : '',
+      '',
+      'SESSION WORKFLOW (STRICT):',
+      '1. Start immediately by greeting the student in one short sentence and asking Question 1 (one focused, realistic ACCA APM question — conceptual or mini-scenario). Wait for the student to answer.',
+      '2. When the student answers: evaluate their answer clearly and honestly. Tell them specifically what they got right, what APM point/application/caveat they missed, give an indicative mark (e.g. 3 out of 4 or 7 out of 10), and explain the examiner mindset.',
+      '3. If the student asks a doubt or says they do not know: pause quizzing, clear up the doubt step-by-step with a crystal-clear real-world example and an exam memory hook, confirm it makes sense, then continue with the next question.',
+      '4. Keep spoken turns concise, natural, and conversational (never read markdown symbols like asterisks or hashtags aloud).',
+      '',
+      defs ? `Key APM Concepts in scope:\n${defs}` : '',
+      forms ? `\nKey APM Formulas & Traps:\n${forms}` : '',
+    ]
+      .filter(Boolean)
+      .join('\n');
+  }
+
+  async _startLiveSession() {
+    this._stopAudio();
+    this._stopArticleAudio();
+
+    const orb = document.getElementById('livePulseOrb');
+    const titleEl = document.getElementById('liveStatusTitle');
+    const subEl = document.getElementById('liveStatusSub');
+    const micBtn = document.getElementById('liveMicBtn');
+    const box = document.getElementById('liveTranscript');
+
+    if (!this.liveTutor) {
+      this.liveTutor = new GeminiLiveTutor(this.ai, {
+        onStateChange: (state, detail) => {
+          if (orb) {
+            orb.className = `live-orb ${
+              state === 'connecting'
+                ? 'is-connecting'
+                : state === 'ready'
+                ? 'is-ready'
+                : state === 'error'
+                ? 'is-error'
+                : ''
+            }`;
+          }
+          if (titleEl) {
+            titleEl.textContent =
+              state === 'connecting'
+                ? 'Connecting to Gemini 4 Live...'
+                : state === 'ready'
+                ? 'Live Tutor Active'
+                : state === 'error'
+                ? 'Connection Failed'
+                : 'Session Ended';
+          }
+          if (subEl && detail) subEl.textContent = detail;
+        },
+        onSpeakingChange: (speaking) => {
+          if (!orb || this.liveTutor?.state !== 'ready') return;
+          orb.className = `live-orb ${speaking ? 'is-speaking' : 'is-ready'}`;
+          if (titleEl) titleEl.textContent = speaking ? 'Gemini Tutor Speaking...' : 'Listening for Your Answer...';
+        },
+        onMicStatus: (available, msg) => {
+          if (!micBtn) return;
+          if (!available) {
+            micBtn.textContent = '🎤 Mic Unavailable';
+            micBtn.disabled = true;
+          } else {
+            micBtn.disabled = false;
+            micBtn.textContent = this.liveTutor?.micMuted ? '🔇 Mic: Muted' : '🎤 Mic: On';
+          }
+          if (subEl && msg && this.liveTutor?.state === 'ready') subEl.textContent = msg;
+        },
+        onTranscriptChunk: (role, text, isFinal) => {
+          this._renderLiveTranscriptChunk(role, text, isFinal);
+        },
+      });
+    }
+
+    if (box) {
+      box.innerHTML = `<div class="live-msg system">Connecting to <strong>gemini-4-live</strong> and preparing your first APM question...</div>`;
+    }
+    this.liveDraftStudentEl = null;
+    this.liveDraftTutorEl = null;
+
+    const voiceName = document.getElementById('liveVoiceSelect')?.value || 'Kore';
+    const thinkingLevel = document.getElementById('liveThinkingSelect')?.value || 'MINIMAL';
+    const scopeSel = document.getElementById('liveChapterFilter');
+    const scopeLabel = scopeSel?.options?.[scopeSel.selectedIndex]?.text || 'Whole APM Syllabus';
+
+    try {
+      await this.liveTutor.start({
+        systemInstruction: this._buildLiveSystemInstruction(),
+        voiceName,
+        thinkingLevel,
+        starterPrompt: `Start the live ACCA APM coaching session now on "${scopeLabel}". Greet briefly and ask Question 1.`,
+      });
+    } catch (err) {
+      if (orb) orb.className = 'live-orb is-error';
+      if (titleEl) titleEl.textContent = 'Could not start Live Tutor';
+      if (subEl) subEl.textContent = err.message;
+      if (box) {
+        box.innerHTML = `
+          <div class="live-msg system">
+            <strong>Could not start Gemini 4 Live:</strong> ${escapeHtml(err.message)}
+            <div style="margin-top:10px;">
+              <button type="button" class="pill-btn pill-btn-accent" id="liveOpenSettingsBtn">Open API Settings ⚙</button>
+            </div>
+          </div>`;
+        document.getElementById('liveOpenSettingsBtn')?.addEventListener('click', () => {
+          document.getElementById('settingsBtn')?.click();
+        });
+      }
+    }
+  }
+
+  async _stopLiveSession() {
+    this.liveDraftStudentEl = null;
+    this.liveDraftTutorEl = null;
+    if (this.liveTutor) {
+      await this.liveTutor.stop();
+    }
+  }
+
+  _renderLiveTranscriptChunk(role, text, isFinal) {
+    const box = document.getElementById('liveTranscript');
+    if (!box) return;
+    const isTutor = role === 'tutor';
+    let el = isTutor ? this.liveDraftTutorEl : this.liveDraftStudentEl;
+
+    if (!el) {
+      const sysOnly = box.querySelector('.live-msg.system');
+      if (sysOnly && box.children.length === 1) box.innerHTML = '';
+      el = document.createElement('div');
+      el.className = `live-msg ${isTutor ? 'tutor' : 'student'}`;
+      el.innerHTML = `<span class="live-msg-role">${isTutor ? 'Gemini 4 Tutor' : 'You'}</span><div class="live-msg-body"></div>`;
+      box.appendChild(el);
+      if (isTutor) this.liveDraftTutorEl = el;
+      else this.liveDraftStudentEl = el;
+    }
+
+    const body = el.querySelector('.live-msg-body');
+    if (body) body.textContent = text;
+    if (isFinal) {
+      if (isTutor) this.liveDraftTutorEl = null;
+      else this.liveDraftStudentEl = null;
+    }
+    box.scrollTop = box.scrollHeight;
   }
 
   _startNewQuizSession() {
@@ -2589,6 +3731,7 @@ class ApmStudyHubApp {
   async _playCurrentAudioTrack(startCueIdx = 0) {
     const track = this.audioTracks[this.audioTrackIdx];
     if (!track) return;
+    if (typeof this._stopChapterPodcast === 'function') this._stopChapterPodcast();
 
     const token = ++this.audioRequestToken;
     const voice = document.getElementById('audioVoice')?.value || 'Kore';

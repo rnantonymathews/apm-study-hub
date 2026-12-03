@@ -1,6 +1,7 @@
 import json
 import os
 import re
+import sys
 import glob
 import pypdf
 
@@ -8,7 +9,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 MD_PATH = os.path.join(ROOT, "00_Source_Materials", "APM Exam Kit 2026-27 ISDC.md")
 DATA_DIR = os.path.join(ROOT, "hub", "data")
 
-TARGET_Q_NUMS = {1, 2, 3, 4, 5, 6, 7, 18, 19, 20, 21, 22, 25, 32, 40, 58, 59}
+TARGET_Q_NUMS = {1, 2, 3, 4, 5, 6, 7, 18, 19, 20, 21, 22, 25, 32, 40, 50, 56, 58, 59}
 
 
 def clean_md_block(lines):
@@ -17,8 +18,12 @@ def clean_md_block(lines):
         s = ln.strip()
         if s in ("KAPLAN PUBLISHING", "**APM** : ADVANCED PERFORMANCE MANAGEMENT"):
             continue
-        if re.match(r"^(PRACTICE QUESTIONS|ANSWERS TO PRACTICE QUESTIONS)\s+[–-]\s+SECTION", s):
+        if re.match(r"^(PRACTICE QUESTIONS|ANSWERS TO PRACTICE QUESTIONS)\s*[:–-]", s):
             continue
+        if re.match(r"^####\s+Section\s+\d+\b", s):
+            break
+        if re.match(r"^###\s+\*\*(?:PRACTICE QUESTIONS|ANSWERS TO PRACTICE QUESTIONS)", s):
+            break
         if re.match(r"^\*\*\d+\*\*$", s):
             continue
         if re.match(r"^P\.\d+$", s):
@@ -42,7 +47,7 @@ def parse_cbe_cases():
         cur_num = None
         cur_title = ""
         buf = []
-        hdr_re = re.compile(r"^#{1,6}\s+\*\*(\d+)\s+([A-Z][A-Z0-9\s,\(\)&'\/\-]{3,})\*\*\s*$")
+        hdr_re = re.compile(r"^(?:#{1,6}|-)\s+\*\*(\d+)\s+([A-Z][A-Z0-9\s,\(\)&'\/\-]{2,})\*\*\s*$")
         for ln in slice_lines:
             m = hdr_re.match(ln.strip())
             if m:
@@ -71,7 +76,10 @@ def parse_cbe_cases():
         _, a_lines = a_blocks[qnum]
 
         # Extract Exhibits & Required inside q_lines
-        exhibit_re = re.compile(r"^(?:#{1,6}\s+)?\*\*(Exhibit\s+\d+\s*[–-]\s*[^*]+)\*\*\s*$", re.IGNORECASE)
+        exhibit_re = re.compile(
+            r"^(?:#{1,6}\s+)?\*{0,2}(Exhibit\s+\d+(?:\*{0,2}\s*[–-]\s*\*{0,2}[^*]+)?)\*{0,2}\s*$",
+            re.IGNORECASE,
+        )
         req_re = re.compile(r"^(?:#{1,6}\s+)?\*\*Required:?\*\*\s*$", re.IGNORECASE)
 
         exhibits = []
@@ -91,13 +99,13 @@ def parse_cbe_cases():
                 mode = "req"
                 continue
             em = exhibit_re.match(s)
-            if em:
+            if em and "**" in s:
                 if mode == "exhibit" and cur_ex_title:
                     exhibits.append({"title": cur_ex_title, "contentMd": clean_md_block(cur_ex_buf)})
                 elif mode == "req":
                     # Appendices after Required!
                     pass
-                cur_ex_title = em.group(1).strip()
+                cur_ex_title = em.group(1).replace("**", "").strip()
                 cur_ex_buf = []
                 mode = "exhibit"
                 continue
@@ -126,12 +134,52 @@ def parse_cbe_cases():
         # Normalize exhibit titles nicely
         clean_exhibits = []
         for idx, ex in enumerate(exhibits, 1):
-            t = re.sub(r"^Exhibit\s+\d+\s*[–-]\s*", "", ex["title"], flags=re.I).strip()
+            t = re.sub(r"^Exhibit\s+\d+(?:\s*[–-]\s*)?", "", ex["title"], flags=re.I).strip()
+            if not t:
+                t = f"Exhibit {idx}"
+            content_md = ex["contentMd"]
+
+            # Clean OCR diagram blocks in Q56 Borralan using exact diagram labels from the PDF
+            if qnum == 56 and "Borralan’s Corporate Steering Wheel" in content_md:
+                content_md = (
+                    "##### **Borralan’s Corporate Steering Wheel**\n\n"
+                    "- **CUSTOMER:**\n"
+                    "  1. Customer complaints\n\n"
+                    "- **FINANCIAL:**\n"
+                    "  1. Net profit margin\n"
+                    "  2. Gross profit margin\n"
+                    "  3. Sales volume\n\n"
+                    "- **INTERNAL FUNCTIONS:**\n"
+                    "  1. Utilisation \\*\n"
+                    "  2. On-time delivery\n\n"
+                    "> * Utilisation is measured by the number of tyres produced / maximum capacity"
+                )
+            elif qnum == 56 and "Corporate<br>Objectives" in content_md:
+                content_md = (
+                    "##### **Lynch & Cross Performance Pyramid**\n\n"
+                    "- **Corporate vision** *(Top-down Objectives ↓ · Bottom-up Measures ↑)*\n"
+                    "- **Business units:** Market *(External effectiveness)* | Financial *(Internal efficiency)*\n"
+                    "- **Business Operating systems:** Customer satisfaction | Flexibility | Productivity\n"
+                    "- **Departments:** Quality | Delivery | Cycle time | Waste\n"
+                    "- **Operations** *(← External effectiveness | Internal efficiency →)*"
+                )
+
             clean_exhibits.append({
                 "id": f"ex-{idx}",
                 "title": f"{idx}. {t}",
-                "contentMd": ex["contentMd"],
+                "contentMd": content_md,
             })
+
+        if qnum == 56:
+            req_md = (
+                "###### **It is now 1 September 20X5.**\n\n"
+                "**Respond to the board of Borralan's request for work on the following areas:**\n\n"
+                "|(a)|Performance Pyramid|(13 marks)|\n"
+                "|---|---|---|\n"
+                "|(b)|Current reward system|(7 marks)|\n\n"
+                "**Professional skills marks will be awarded for the demonstration of analysis and evaluation, scepticism and commercial acumen in your answer. (5 marks)**\n\n"
+                "**(Total: 25 marks)**"
+            )
 
         cases.append({
             "id": f"cbe-q{qnum}",
@@ -252,6 +300,9 @@ def main():
     with open(os.path.join(DATA_DIR, "cbe-cases.json"), "w", encoding="utf-8") as f:
         json.dump(cbe_cases, f, ensure_ascii=False, indent=2)
     print(f"Wrote {len(cbe_cases)} CBE cases to cbe-cases.json")
+
+    if "--cbe-only" in sys.argv:
+        return
 
     flowcharts = parse_babi_flowcharts()
     with open(os.path.join(DATA_DIR, "flowcharts.json"), "w", encoding="utf-8") as f:

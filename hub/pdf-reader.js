@@ -60,9 +60,9 @@ export class PdfChapterReader {
 
   _effectiveBaseScale() {
     if (this.scaleMode === 'custom') return this.customScale;
-    const containerW = Math.max(280, (this.el.pagesContainer.clientWidth || window.innerWidth - 32) - 8);
+    const containerW = Math.max(240, (this.el.pagesContainer.clientWidth || window.innerWidth - 32) - 8);
     // Typical PDF page width ~ 595pt (A4)
-    return Math.min(1.65, Math.max(0.55, containerW / 595));
+    return Math.min(1.65, Math.max(0.45, containerW / 595));
   }
 
   async load(url, startPage = 1) {
@@ -103,11 +103,11 @@ export class PdfChapterReader {
     this.el.pagesContainer.innerHTML = '';
 
     const firstPage = await this.pdfDoc.getPage(1);
-    const containerW = Math.max(280, (this.el.pagesContainer.clientWidth || window.innerWidth - 32) - 8);
+    const containerW = Math.max(240, (this.el.pagesContainer.clientWidth || window.innerWidth - 32) - 8);
     const unscaledVp = firstPage.getViewport({ scale: 1 });
     const computedScale =
       this.scaleMode === 'fit'
-        ? Math.min(1.8, Math.max(0.45, containerW / unscaledVp.width))
+        ? Math.min(1.8, Math.max(0.4, containerW / unscaledVp.width))
         : this.customScale;
     this.activeScale = computedScale;
 

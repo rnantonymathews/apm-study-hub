@@ -1,4 +1,4 @@
-const CACHE_NAME = 'apm-study-hub-v17';
+const CACHE_NAME = 'apm-study-hub-v21';
 
 const APP_SHELL_URLS = [
   './',
@@ -7,6 +7,8 @@ const APP_SHELL_URLS = [
   './hub/styles.css',
   './hub/app.js',
   './hub/ai.js',
+  './hub/live-tutor.js',
+  './hub/live-pcm-worklet.js',
   './hub/notebook.js',
   './hub/pdf-reader.js',
   './hub/icons/icon.svg',
@@ -16,12 +18,14 @@ const APP_SHELL_URLS = [
   './hub/vendor/pdfjs/pdf.worker.min.mjs',
   './hub/vendor/pdfjs/pdf_viewer.css',
   './hub/data/chapters.json',
+  './hub/data/chapter-podcasts.json',
   './hub/data/formulas.json',
   './hub/data/flashcards.json',
   './hub/data/discussions.json',
   './hub/data/questions.json',
   './hub/data/cbe-cases.json',
   './hub/data/flowcharts.json',
+  './hub/data/acca-articles.json',
 ];
 
 self.addEventListener('install', (event) => {
@@ -51,10 +55,13 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Network-first for HTML / JS / CSS so updates appear immediately; fallback to cache offline
+  // Network-first for HTML / JS / CSS and updated JSON datasets
   const isCode =
     req.mode === 'navigate' ||
     /\.(html|js|mjs|css)$/i.test(url.pathname) ||
+    url.pathname.endsWith('/acca-articles.json') ||
+    url.pathname.endsWith('/chapter-podcasts.json') ||
+    url.pathname.endsWith('/cbe-cases.json') ||
     url.pathname.endsWith('/');
   if (isCode) {
     event.respondWith(
