@@ -68,6 +68,7 @@
         </div>
 
         <div id="continueReadingCard" class="continue-card hidden"></div>
+        <div id="finaleSpotlightCard" class="finale-spotlight-card hidden" role="button" tabindex="0" aria-label="Open The Finale 2-Hour Stickman Sitcom Series"></div>
         <div id="chaptersGrid" class="chapters-grid" aria-live="polite"></div>
       </div>
 
@@ -173,6 +174,96 @@
           </div>
 
           <div id="articleBodyStage" class="article-body-stage"></div>
+        </div>
+      </div>
+
+      <!-- The Finale 2-Hour Stickman Sitcom Subview -->
+      <div id="read-finale-view" class="hidden">
+        <div id="finaleShelfWrap">
+          <div class="section-hero">
+            <div>
+              <button id="finaleBackBtn" class="pill-btn" type="button" style="margin-bottom:10px;">← Back to Chapters</button>
+              <p class="eyebrow">Night Before APM · Dan &amp; Denitta Stickman Sitcom</p>
+              <h1 class="section-title">The Finale — 2-Hour Master Series</h1>
+              <p class="section-desc">12 × ~10-min sitcom episodes covering all 16 chapter summaries, every major &amp; niche model, all 123 formulas, and real Section A/B exam question blueprints.</p>
+            </div>
+            <div class="articles-hero-actions">
+              <button id="finaleResumeBtn" class="pill-btn pill-btn-accent" type="button">▶ Start Ep 01</button>
+              <span id="finaleSeasonSummary" class="badge-pill badge-slate">12 episodes · ~2h Sitcom</span>
+            </div>
+          </div>
+
+          <div class="toolbar-row">
+            <div class="search-box search-box-sm">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input id="finaleSearch" type="search" placeholder="Search model, chapter, formula, or exam Q..." autocomplete="off" />
+            </div>
+            <select id="finaleFilterSelect" class="select-pill" aria-label="Filter Finale episodes">
+              <option value="all">All 12 Episodes</option>
+              <option value="ready">Ready to Watch</option>
+              <option value="vault">Ep 11–12 Vault &amp; Blueprint</option>
+            </select>
+          </div>
+
+          <div id="finaleEpisodesGrid" class="chapters-grid" aria-live="polite"></div>
+        </div>
+
+        <div id="finalePlayerWrap" class="hidden">
+          <div class="pdf-toolbar">
+            <button id="finalePlayerBackBtn" class="pill-btn" type="button">← All 12 Episodes</button>
+            <div class="pdf-title-wrap">
+              <div id="finaleEpTitle" class="pdf-doc-title">EP 01 · The Strategy Panic</div>
+              <div id="finaleEpMeta" class="pdf-doc-meta">Dan &amp; Denitta · Study HQ Sitcom</div>
+            </div>
+            <div class="pdf-toolbar-actions">
+              <button id="finaleSfxToggle" class="pill-btn active" type="button">🔊 SFX On</button>
+              <select id="finaleSpeedSelect" class="select-pill" aria-label="Playback speed">
+                <option value="0.85">0.85×</option>
+                <option value="1" selected>1.0×</option>
+                <option value="1.15">1.15×</option>
+                <option value="1.25">1.25×</option>
+                <option value="1.5">1.5×</option>
+              </select>
+              <a id="finaleDownloadMp3" class="pill-btn" download>⬇ MP3</a>
+            </div>
+          </div>
+
+          <div id="finaleStageShell" class="finale-stage-shell">
+            <div class="finale-canvas-wrap">
+              <canvas id="finaleCanvas" class="finale-canvas" width="1280" height="720"></canvas>
+            </div>
+            <audio id="finaleAudioEl" class="hidden" preload="metadata"></audio>
+            <div class="finale-controls-bar">
+              <div class="ap-seek-row">
+                <span id="finaleTimeCurrent" class="ap-time">0:00</span>
+                <input id="finaleSeekBar" class="ap-seek-range" type="range" min="0" max="1000" value="0" aria-label="Seek episode position" />
+                <span id="finaleTimeTotal" class="ap-time">10:00</span>
+              </div>
+              <div class="finale-transport-row">
+                <div class="ap-transport">
+                  <button id="finalePrevEpBtn" class="ap-btn-sm" type="button" aria-label="Previous episode">⏮</button>
+                  <button id="finaleRewBtn" class="ap-btn-md" type="button" aria-label="Rewind 15 seconds">↺ 15s</button>
+                  <button id="finalePlayBtn" class="ap-btn-play" type="button" aria-label="Play or pause episode">▶</button>
+                  <button id="finaleFwdBtn" class="ap-btn-md" type="button" aria-label="Forward 15 seconds">15s ↻</button>
+                  <button id="finaleNextEpBtn" class="ap-btn-sm" type="button" aria-label="Next episode">⏭</button>
+                </div>
+                <button id="finaleFullscreenBtn" class="pill-btn-mini" type="button">⛶ Fullscreen</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="finaleActPills" class="finale-act-pills"></div>
+
+          <div class="finale-drawer-shell">
+            <div class="finale-drawer-head">
+              <strong>Sitcom Script &amp; Exam Vault</strong>
+              <div id="finaleDrawerToggle" class="segmented-mini">
+                <button type="button" data-finale-tab="transcript" class="active">Script</button>
+                <button type="button" data-finale-tab="vault">Models, Formulas &amp; CBEs</button>
+              </div>
+            </div>
+            <div id="finaleDrawerBody" class="ch-pod-transcript-body"></div>
+          </div>
         </div>
       </div>
 

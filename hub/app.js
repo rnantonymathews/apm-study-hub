@@ -2,6 +2,7 @@ import { PdfChapterReader } from './pdf-reader.js';
 import { ApmAiEngine } from './ai.js';
 import { BlankNotebookModal } from './notebook.js';
 import { GeminiLiveTutor } from './live-tutor.js';
+import { FinaleSitcomPlayer } from './finale-player.js';
 
 const STORAGE = {
   readProgress: 'apm_read_progress_v1',
@@ -458,7 +459,23 @@ class ApmStudyHubApp {
     await this.ai.checkServerStatus();
     this._updateAiBadge();
 
+    this.finalePlayer = new FinaleSitcomPlayer({
+      onOpenCbeCase: (cbeId) => {
+        const picked = this.cbeCases.find((c) => c.id === cbeId) || this.cbeCases[0];
+        this.switchView('write');
+        document.querySelector('[data-exam-mode="cbe"]')?.click();
+        if (picked) this._loadCbeCase(picked);
+      },
+      onOpenChapterFormulas: (chNum) => {
+        const chObj = this.chapters.find((c) => c.chapter === chNum);
+        this._showChapterFormulasModal(chNum, chObj?.title || '');
+      },
+      onEpisodeProgress: () => this._renderFinaleSpotlight(document.getElementById('chapterSearch')?.value.trim().toLowerCase() || ''),
+    });
+
     await this._loadData();
+    await this.finalePlayer.loadSeriesData();
+    this.finalePlayer.bindDom();
     this._populateChapterFilters();
     this._renderChapters();
     this._renderLongbooks();
@@ -950,6 +967,9 @@ class ApmStudyHubApp {
     if (view !== 'write' && this.liveTutor && this.liveTutor.state !== 'idle') {
       this._stopLiveSession();
     }
+    if (view !== 'read') {
+      this.finalePlayer?.stopPlayback();
+    }
 
     if (view === 'write' && this.activeExamMode === 'rapid' && prevView !== 'write') {
       const hasDraft = this.quizAnswers.size > 0 && this.quizResults.size < this.quizAnswers.size;
@@ -1064,10 +1084,51 @@ class ApmStudyHubApp {
     this._openModal(`Chapter ${chNum} Formulas${chTitle ? ` — ${chTitle}` : ''}`, `<div style="display:flex;flex-direction:column;gap:12px;">${html}</div>`);
   }
 
+  _renderFinaleSpotlight(query = '') {
+    const el = document.getElementById('finaleSpotlightCard');
+    if (!el || !this.finalePlayer) return;
+    const eps = this.finalePlayer.episodes || [];
+    const matchHay = [
+      'the finale sitcom 2 hour 10 min master series all models niche formulas exam questions archetypes',
+      ...eps.flatMap((e) => [e.title, e.tagline, ...(e.models || []), ...(e.questionTypes || [])]),
+    ]
+      .join(' ')
+      .toLowerCase();
+    if (query && !matchHay.includes(query)) {
+      el.classList.add('hidden');
+      return;
+    }
+    const stats = this.finalePlayer.getSpotlightStats();
+    const statusText = stats.ready > 0
+      ? `${stats.ready}/${stats.total} episodes live · ${stats.watched} watched`
+      : `${stats.total || 12} episodes planned · ~2 hours total`;
+    el.classList.remove('hidden');
+    el.innerHTML = `
+      <div>
+        <span class="chapter-num-badge" style="background:var(--amber-soft);color:var(--amber);border-color:rgba(217,119,6,0.3);">★ THE FINALE · SITCOM MASTER SERIES</span>
+        <h2 class="finale-spotlight-title">The Night Before APM — Complete 2-Hour Stickman Sitcom</h2>
+        <p class="finale-spotlight-desc">Dan &amp; Denitta cover every chapter summary, every major &amp; niche model, all 123 formulas, and Section A/B exam question blueprints across ${stats.total || 12} × ~10-min episodes.</p>
+      </div>
+      <div class="finale-spotlight-cta">
+        <span class="badge-pill badge-emerald">${escapeHtml(statusText)}</span>
+        <span class="pill-btn pill-btn-accent">Watch Series →</span>
+      </div>
+    `;
+    const openFinale = () => this.finalePlayer.openSeriesShelf();
+    el.onclick = openFinale;
+    el.onkeydown = (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openFinale();
+      }
+    };
+  }
+
   _renderChapters() {
     const query = document.getElementById('chapterSearch').value.trim().toLowerCase();
     const grid = document.getElementById('chaptersGrid');
     const contCard = document.getElementById('continueReadingCard');
+    this._renderFinaleSpotlight(query);
 
     if (this.lastRead && !query) {
       const ch = this.chapters.find((c) => c.chapter === this.lastRead.chapter);
@@ -1243,8 +1304,10 @@ class ApmStudyHubApp {
     const lbCard = document.getElementById('openLongbooksCard');
     if (lbCard) {
       const openLb = () => {
+        this.finalePlayer?.stopPlayback();
         document.getElementById('read-chapters-view').classList.add('hidden');
         document.getElementById('read-articles-view').classList.add('hidden');
+        document.getElementById('read-finale-view')?.classList.add('hidden');
         document.getElementById('read-longbooks-view').classList.remove('hidden');
         window.scrollTo({ top: 0, behavior: 'smooth' });
       };
@@ -1260,8 +1323,10 @@ class ApmStudyHubApp {
     const artCard = document.getElementById('openArticlesCard');
     if (artCard) {
       const openArt = () => {
+        this.finalePlayer?.stopPlayback();
         document.getElementById('read-chapters-view').classList.add('hidden');
         document.getElementById('read-longbooks-view').classList.add('hidden');
+        document.getElementById('read-finale-view')?.classList.add('hidden');
         document.getElementById('read-articles-view').classList.remove('hidden');
         document.getElementById('articlesListWrap').classList.remove('hidden');
         document.getElementById('articleDetailWrap').classList.add('hidden');
@@ -1877,6 +1942,8 @@ class ApmStudyHubApp {
     document.getElementById('read-chapters-view').classList.add('hidden');
     document.getElementById('read-longbooks-view').classList.add('hidden');
     document.getElementById('read-articles-view')?.classList.add('hidden');
+    document.getElementById('read-finale-view')?.classList.add('hidden');
+    this.finalePlayer?.stopPlayback();
     document.getElementById('read-pdf-view').classList.remove('hidden');
     document.getElementById('pdfBackLabel').textContent = 'Chapters';
 
@@ -2007,6 +2074,7 @@ class ApmStudyHubApp {
     this._stopAudio();
     this._stopArticleAudio();
     this._stopChapterPodcast();
+    this.finalePlayer?.stopPlayback();
 
     const isVideo = Boolean(chPod.videoUrl && this.chPodVideoEl);
     document.getElementById('chPodEyebrow').textContent = isVideo

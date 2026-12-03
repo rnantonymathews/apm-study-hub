@@ -1,0 +1,1009 @@
+{
+  "seriesTitle": "The Finale: Night Before APM",
+  "subtitle": "2-Hour Stickman Sitcom Master Series · Every Chapter, Every Model, All 123 Formulas & Exam Archetypes",
+  "sfx": {
+    "title_sting": "./hub/audio/sfx/title_sting.mp3",
+    "swoosh": "./hub/audio/sfx/swoosh.mp3",
+    "trap_buzzer": "./hub/audio/sfx/trap_buzzer.mp3",
+    "ding": "./hub/audio/sfx/ding.mp3",
+    "rimshot": "./hub/audio/sfx/rimshot.mp3",
+    "pop": "./hub/audio/sfx/pop.mp3",
+    "gasp_drop": "./hub/audio/sfx/gasp_drop.mp3",
+    "celebrate": "./hub/audio/sfx/celebrate.mp3"
+  },
+  "episodes": [
+    {
+      "ep": 1,
+      "title": "The 2 AM Strategy Panic",
+      "tagline": "Ch 1 & Ch 2 · Every Strategic Model from Anthony's Pyramid to McKinsey-style Fit & BCG",
+      "chapters": [
+        1,
+        2
+      ],
+      "themeSetting": "2 AM Study HQ Coffee Table",
+      "coldOpenGag": "Dan tries singing PESTEL to a pop tune while spilling coffee over Anthony's Performance Hierarchy.",
+      "models": [
+        "Strategic vs Operational Planning & Control",
+        "Anthony / Performance Hierarchy (Mission -> Objectives -> CSFs -> KPIs)",
+        "CSF 4-Way Matrix (Internal/External x Monitoring/Building)",
+        "KPI Smart Traps & What Gets Measured Gets Done",
+        "Benchmarking Process & 3 Types (Internal, Competitor, Process)",
+        "Rational Strategic Planning (Analysis -> Choice -> Implementation)",
+        "SWOT & PESTEL Analysis",
+        "Porter's 5 Forces & Generic Strategies (Cost Leadership, Differentiation, Focus)",
+        "Porter's Value Chain (Primary & Support Activities)",
+        "Ansoff's Growth Matrix & BCG Matrix (Stars, Cash Cows, Question Marks, Dogs)",
+        "Gap Analysis & Strategic Fit"
+      ],
+      "formulasRefs": [],
+      "questionTypes": [
+        "Section A Q1: Critique mission-to-CSF-to-KPI alignment in a corporate report",
+        "Evaluate & critique an existing Benchmarking exercise (data comparability, type choice, behavioral traps)",
+        "Section B: Strategic choice & performance implications using Ansoff Matrix, BCG Portfolio & Porter's Generic Strategies"
+      ],
+      "cbeIds": [
+        "cbe-q1",
+        "cbe-q20",
+        "cbe-q22"
+      ],
+      "audioUrl": "./hub/audio/finale/ep01.mp3",
+      "audioSizeBytes": 6621164,
+      "durationSec": 552,
+      "wordCount": 1295,
+      "ttsEngine": "gemini-3.8-flash-tts",
+      "acts": [
+        {
+          "act": 1,
+          "actLabel": "cold_open",
+          "setName": "Study HQ at 2 AM",
+          "layout": "cold_open",
+          "sfxCue": "pop",
+          "spec": {
+            "setting": "APM Study HQ",
+            "hookHeadline": "The 2 AM Strategy Panic",
+            "subLine": "Singing PESTEL into a cold coffee mug while Anthony's Hierarchy melts!",
+            "starring": [
+              "Dan",
+              "Denitta",
+              "PESTEL Rap",
+              "Anthony Pyramid"
+            ]
+          },
+          "startSec": 0.0,
+          "endSec": 73.595
+        },
+        {
+          "act": 2,
+          "actLabel": "title_card",
+          "setName": "Chapter Overview Stage",
+          "layout": "title_card",
+          "sfxCue": "title_sting",
+          "spec": {
+            "bannerTitle": "CHAPTER 1 & 2: STRATEGIC PLANNING, PERFORMANCE HIERARCHY & EXTERNAL ANALYSIS"
+          },
+          "startSec": 73.595,
+          "endSec": 144.712
+        },
+        {
+          "act": 3,
+          "actLabel": "models_atlas",
+          "setName": "Core Models Atlas",
+          "layout": "models_atlas",
+          "sfxCue": "swoosh",
+          "spec": {
+            "bannerTitle": "FLAGSHIP APM MODELS ATLAS",
+            "cards": [
+              {
+                "title": "Anthony Pyramid",
+                "detail": "Mission -> Strategic -> Tactical -> Operational planning cascade across organizational levels.",
+                "trap": "Confusing long-term strategic horizon with short-term operational fire-fighting.",
+                "theme": "blue"
+              },
+              {
+                "title": "Porter's 5 Forces",
+                "detail": "Evaluates industry attractiveness via rivalry, entrants, substitutes, buyer and supplier power.",
+                "trap": "Listing forces without linking them to specific performance indicators or ROI.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Ansoff Growth Matrix",
+                "detail": "Market penetration, product development, market development, and diversification strategies.",
+                "trap": "Ignoring the efficiency gap before jumping straight to high-risk diversification.",
+                "theme": "indigo"
+              },
+              {
+                "title": "BCG Portfolio Matrix",
+                "detail": "Stars, Cash Cows, Question Marks, and Dogs managed across market share and growth.",
+                "trap": "Treating BCG as a static snapshot instead of a dynamic cash-generation lifecycle.",
+                "theme": "amber"
+              }
+            ]
+          },
+          "startSec": 144.712,
+          "endSec": 220.691
+        },
+        {
+          "act": 4,
+          "actLabel": "micro_spotlight",
+          "setName": "Micro Models Spotlight",
+          "layout": "micro_spotlight",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "MICRO-SPOTLIGHT: DON'T FORGET THE NICHES!",
+            "cards": [
+              {
+                "title": "CSF 4-Way Matrix",
+                "detail": "Internal vs External combined with Monitoring vs Building strategic success factors.",
+                "trap": "Forgetting that building CSFs require change management while monitoring tracks status quo.",
+                "theme": "rose"
+              },
+              {
+                "title": "KPI SMART Traps",
+                "detail": "Specific, Measurable, Achievable, Relevant, Time-bound metrics ensuring goal congruence.",
+                "trap": "What gets measured gets done perversely—gaming metrics and ignoring unmeasured quality.",
+                "theme": "amber"
+              },
+              {
+                "title": "Benchmarking Trio",
+                "detail": "Internal, Competitor, and Process benchmarking to identify performance gaps and best practice.",
+                "trap": "Comparing against flawed internal data or copying competitors blindly without context.",
+                "theme": "indigo"
+              },
+              {
+                "title": "SWOT & PESTEL Fit",
+                "detail": "External macro-trends matched with internal capabilities to exploit opportunities.",
+                "trap": "Listing political or economic factors without showing their direct operational impact.",
+                "theme": "emerald"
+              }
+            ]
+          },
+          "startSec": 220.691,
+          "endSec": 293.303
+        },
+        {
+          "act": 5,
+          "actLabel": "formula_lab",
+          "setName": "Strategic Metrics & Gap Logic Lab",
+          "layout": "formula_lab",
+          "sfxCue": "ding",
+          "spec": {
+            "bannerTitle": "STRATEGIC METRICS & GAP ANALYSIS LAB",
+            "formulas": [
+              {
+                "name": "Initial Planning Gap",
+                "equation": "Target Revenue (T) minus Initial Forecast (F0)",
+                "takeaway": "The total shortfall between corporate ambitions and baseline performance projections.",
+                "theme": "blue"
+              },
+              {
+                "name": "Efficiency Gap",
+                "equation": "Forecast after cost & productivity improvements (F1)",
+                "takeaway": "Closed via internal operational streamlining before taking external growth risks.",
+                "theme": "emerald"
+              },
+              {
+                "name": "Expansion & Diversification Gap",
+                "equation": "Target minus Efficient Forecast (F2)",
+                "takeaway": "Closed using Ansoff matrix options: market penetration, product/market development, diversification.",
+                "theme": "indigo"
+              }
+            ]
+          },
+          "startSec": 293.653,
+          "endSec": 362.948
+        },
+        {
+          "act": 6,
+          "actLabel": "compare_split",
+          "setName": "Debate Arena",
+          "layout": "compare_split",
+          "sfxCue": "rimshot",
+          "spec": {
+            "bannerTitle": "EXAMINER MYTHS VS APM REALITY",
+            "leftTitle": "MYTH: Textbook Strategy",
+            "leftItems": [
+              "Models guarantee success if drawn",
+              "Mission statements drive daily tasks",
+              "Benchmarking is purely copying rivals",
+              "Short-term profit equals long-term value"
+            ],
+            "rightTitle": "REALITY: APM Professional Mark Scheme",
+            "rightItems": [
+              "Critical evaluation in scenario context",
+              "Cascading CSFs & KPIs prevent drift",
+              "Process benchmarking finds best practice",
+              "Goal congruence balances stakeholders"
+            ]
+          },
+          "startSec": 362.948,
+          "endSec": 429.063
+        },
+        {
+          "act": 7,
+          "actLabel": "exam_sketch",
+          "setName": "Exam Clinic",
+          "layout": "exam_sketch",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "EXAM QUESTION CLINIC & CBE BLUEPRINTS",
+            "scenario": "Section A & B exam scenarios like SOULSEAT, VATTEN & MORLICH requiring critical evaluation of performance reports and benchmarking exercises.",
+            "archetypes": [
+              {
+                "verb": "Critique",
+                "blueprint": "Assess mission-to-CSF-to-KPI alignment; identify perversities where 'what gets measured gets done' fails."
+              },
+              {
+                "verb": "Evaluate",
+                "blueprint": "Examine benchmarking data comparability, type selection (internal vs competitor), and staff resistance."
+              },
+              {
+                "verb": "Recommend",
+                "blueprint": "Justify strategic choices using Ansoff, BCG or Porter based on exhibit data and risk profile."
+              }
+            ]
+          },
+          "startSec": 429.063,
+          "endSec": 491.478
+        },
+        {
+          "act": 8,
+          "actLabel": "cliffhanger_tag",
+          "setName": "Cliffhanger Tag Stage",
+          "layout": "cliffhanger_tag",
+          "sfxCue": "celebrate",
+          "spec": {
+            "bannerTitle": "GOLDEN EXAM RULES & NEXT EPISODE",
+            "cliffhanger": "Dan thinks he has strategy mastered until Denitta drops Chapter 3: Performance Pyramid & Balanced Scorecard complexity!",
+            "rules": [
+              "Always link strategic models to real exhibit data—never drop uncontextualized theory.",
+              "Ensure every Critical Success Factor has a measurable, non-perverse Key Performance Indicator.",
+              "Evaluate benchmarking data comparability and behavioral resistance before accepting gap conclusions."
+            ]
+          },
+          "startSec": 491.478,
+          "endSec": 551.667
+        }
+      ],
+      "cues": [
+        {
+          "turn": 1,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "pop",
+          "text": "Political, economic, social, technological, environmental, legal! I am desperately trying to sing PESTEL to a catchy pop tune, Denitta, but I just spilled my triple espresso all over Anthony's Performance Hierarchy diagram! The overarching mission statement is soaked, the operational targets are dripping with dark roast, and I have zero clue how high-level strategic planning actually connects to the exam room tomorrow morning!",
+          "startSec": 0.0,
+          "endSec": 28.46,
+          "startFraction": 0.0,
+          "endFraction": 0.05159
+        },
+        {
+          "turn": 2,
+          "act": 1,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Stop hyperventilating over your soggy desk notes right now, Dan. Spilling coffee on Anthony Pyramid does not exempt you from knowing how broad corporate missions cascade down into tactical budgets and operational key performance indicators. APM Section A and B exams love testing whether your strategic frameworks actually drive real corporate performance or just sit in an annual report gathering dust.",
+          "startSec": 28.46,
+          "endSec": 52.655,
+          "startFraction": 0.05159,
+          "endFraction": 0.09545
+        },
+        {
+          "turn": 3,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Gathering dust is practically my middle name right now! But seriously, if the professional level examiner drops a complex scenario like SOULSEAT or VATTEN, do I start with PESTEL, Porter's Five Forces, or just weep quietly into my financial calculator? Give me the executive breakdown before I completely lose my remaining sanity.",
+          "startSec": 52.655,
+          "endSec": 73.595,
+          "startFraction": 0.09545,
+          "endFraction": 0.13341
+        },
+        {
+          "turn": 4,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Welcome to Chapter 1 and Chapter 2 of Advanced Performance Management. We are covering the bedrock of Syllabus Area A: Strategic Management, Planning, and Value Creation. Chapter 1 establishes planning systems, control mechanisms, performance hierarchies, critical success factors, key performance indicators, and benchmarking. Chapter 2 dives straight into strategic analysis, choice, PESTEL, SWOT, Porter's Five Forces, BCG, and Ansoff gap analysis.",
+          "startSec": 73.595,
+          "endSec": 99.477,
+          "startFraction": 0.13341,
+          "endFraction": 0.18032
+        },
+        {
+          "turn": 5,
+          "act": 2,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "So Chapter 1 builds the operational ladder from high-level mission statements down to daily numerical metrics, while Chapter 2 checks whether our external environment and product portfolio will actually let us climb it without crashing into a competitive brick wall. Am I summarizing that accurately, or is there a mountain of trap-laden theory coming our way?",
+          "startSec": 99.827,
+          "endSec": 122.257,
+          "startFraction": 0.18096,
+          "endFraction": 0.22162
+        },
+        {
+          "turn": 6,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Spot on, Dan. Strategic planning is never done in a vacuum. You must master how senior management establishes long-term direction, how middle management handles tactical resource allocation, and how operational managers control day-to-day execution. Let us examine the core flagship models that examiners test every single sitting in Section A and Section B.",
+          "startSec": 122.257,
+          "endSec": 144.712,
+          "startFraction": 0.22162,
+          "endFraction": 0.26232
+        },
+        {
+          "turn": 7,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Look at this incredible lineup on the whiteboard! Anthony's Pyramid cascades corporate missions down to operational targets, Porter's Five Forces maps out industry sharks, Ansoff fills planning gaps, and the BCG matrix categorizes our cash cows and dogs. But Denitta, how do I avoid writing generic textbook definitions that score zero marks in the ACCA Advanced Performance Management exam?",
+          "startSec": 144.712,
+          "endSec": 168.872,
+          "startFraction": 0.26232,
+          "endFraction": 0.30612
+        },
+        {
+          "turn": 8,
+          "act": 3,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Examiners heavily penalize mere model regurgitation without context. When you discuss Porter's Five Forces in cases like VATTEN or SOULSEAT, you must evaluate how buyer power or supplier bargaining chips directly impact profit margins and dictate your Key Performance Indicators. For instance, if supplier power is high, your critical success factor must be robust supply chain resilience and multi-sourcing strategy.",
+          "startSec": 168.872,
+          "endSec": 196.746,
+          "startFraction": 0.30612,
+          "endFraction": 0.35664
+        },
+        {
+          "turn": 9,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Ah, so the model is just the skeleton! The real meat of the answer is connecting strategic choices like cost leadership or differentiation to the actual financial and non-financial metrics used in the company's performance dashboard. No wonder my previous mock exams bombed so miserably when I just listed definitions without applying them to the exhibit data!",
+          "startSec": 197.096,
+          "endSec": 220.691,
+          "startFraction": 0.35728,
+          "endFraction": 0.40005
+        },
+        {
+          "turn": 10,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "trap_buzzer",
+          "text": "Trap buzzer! Too many candidates completely ignore micro-frameworks like the Critical Success Factor 4-Way Matrix. You must classify critical success factors across internal versus external axes, and monitoring versus building dimensions. If a critical success factor is external and building-focused, like entering a greenfield digital market, your KPI cannot be a backward-looking historical variance report from last quarter!",
+          "startSec": 220.691,
+          "endSec": 247.566,
+          "startFraction": 0.40005,
+          "endFraction": 0.44877
+        },
+        {
+          "turn": 11,
+          "act": 4,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "And what about the classic exam trap that what gets measured gets done? I read in the study notes that if you measure the wrong thing, employees will game the system, boost short-term sales by slashing essential maintenance, and torpedo long-term strategic value just to hit their quarterly bonus targets without sustainable value creation!",
+          "startSec": 247.566,
+          "endSec": 270.731,
+          "startFraction": 0.44877,
+          "endFraction": 0.49076
+        },
+        {
+          "turn": 12,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Precisely! That is why benchmarking must also be executed carefully across internal business units, direct market competitors, or superior external processes. When evaluating a MORLICH or VATTEN benchmarking exhibit, always critique data comparability, definition consistency, and whether operational staff are genuinely committed to closing identified performance gaps rather than hiding them.",
+          "startSec": 270.731,
+          "endSec": 293.303,
+          "startFraction": 0.49076,
+          "endFraction": 0.53167
+        },
+        {
+          "turn": 13,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "ding",
+          "text": "Let us step into the whiteboard lab for strategic gap analysis math. The total planning gap is the chasm between your long-term corporate target revenue T and your initial baseline forecast F0. Management must never jump straight to high-risk product diversification without first addressing the efficiency gap F1 through internal cost controls and strict process optimization.",
+          "startSec": 293.653,
+          "endSec": 316.523,
+          "startFraction": 0.53231,
+          "endFraction": 0.57376
+        },
+        {
+          "turn": 14,
+          "act": 5,
+          "speaker": "Denitta",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "So F1 squeezes more juice out of existing operations, while F2 covers expansion into new products and markets using Ansoff! That is brilliant. If an exam question asks how a company can bridge its revenue shortfall, I map out efficiency gains first, then market penetration, and leave wild diversification as the absolute last resort for sustainable growth.",
+          "startSec": 316.523,
+          "endSec": 340.238,
+          "startFraction": 0.57376,
+          "endFraction": 0.61675
+        },
+        {
+          "turn": 15,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Exactly. Examiners love seeing candidates demonstrate logical sequencing and sound professional judgment. Proposing a multi-million-dollar unrelated acquisition when the firm hasn't even fixed its internal manufacturing bottlenecks is an instant fail in professional skepticism and judgment. Always address operational efficiency before funding speculative strategic gambles across unfamiliar global markets.",
+          "startSec": 340.238,
+          "endSec": 362.948,
+          "startFraction": 0.61675,
+          "endFraction": 0.65792
+        },
+        {
+          "turn": 16,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "rimshot",
+          "text": "Time for our head-to-head debate arena! Myth number one: drawing a neat PESTEL or BCG matrix guarantees high marks. Reality? The professional marker does not care about your artistic drawing skills. They want to see whether you can critique why a particular PESTEL political threat invalidates the company's current financial assumptions and strategic objectives.",
+          "startSec": 362.948,
+          "endSec": 387.283,
+          "startFraction": 0.65792,
+          "endFraction": 0.70203
+        },
+        {
+          "turn": 17,
+          "act": 6,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "And myth number two: if top management writes an inspiring mission statement about being the world's most customer-centric widget maker, operational staff will naturally stop yelling at customers. Reality check: without robust critical success factors and KPIs tied directly to staff remuneration incentives, that mission statement is just expensive office wall art!",
+          "startSec": 387.633,
+          "endSec": 409.518,
+          "startFraction": 0.70267,
+          "endFraction": 0.74234
+        },
+        {
+          "turn": 18,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Spot on, Dan. You are finally thinking like an APM senior management consultant. Strategic alignment requires absolute harmony between what the board dreams up in executive suites, what middle managers measure as critical success factors, and what operational floor clerks actually capture on their daily shift reports.",
+          "startSec": 409.518,
+          "endSec": 429.063,
+          "startFraction": 0.74234,
+          "endFraction": 0.77777
+        },
+        {
+          "turn": 19,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "trap_buzzer",
+          "text": "Let us look at the Exam Question Clinic! In past computer-based case studies like SOULSEAT and VATTEN, the examiner gives us four messy exhibits and asks us to critique the current performance reporting and benchmarking scheme. What is our exact attack blueprint when the timer starts ticking down in the exam?",
+          "startSec": 429.063,
+          "endSec": 447.218,
+          "startFraction": 0.77777,
+          "endFraction": 0.81068
+        },
+        {
+          "turn": 20,
+          "act": 7,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "When you see 'Critique mission alignment', immediately test whether the reported KPIs actually measure the stated Critical Success Factors. If the corporate mission talks about product innovation but all performance measures track short-term cost cutting, you have found your core critique! Explain the behavioral perversity and draft a smarter balanced KPI.",
+          "startSec": 447.218,
+          "endSec": 469.588,
+          "startFraction": 0.81068,
+          "endFraction": 0.85123
+        },
+        {
+          "turn": 21,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "And for benchmarking questions like MORLICH, I must check if they are comparing apples to oranges! If they benchmark retail stores against automated factories without adjusting for local market wage differences and currency fluctuations, the performance gap is completely meaningless. I will rip their data comparability apart line by line!",
+          "startSec": 469.938,
+          "endSec": 491.478,
+          "startFraction": 0.85186,
+          "endFraction": 0.89091
+        },
+        {
+          "turn": 22,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "celebrate",
+          "text": "Brilliant work, Dan! You survived Chapter 1 and Chapter 2 with your coffee cup half empty and your brain fully wired. Remember our top three golden exam rules: tie strategic models to exhibits, make sure every critical success factor has a robust KPI, and always scrutinize benchmarking data comparability before recommending strategic action.",
+          "startSec": 491.478,
+          "endSec": 513.883,
+          "startFraction": 0.89091,
+          "endFraction": 0.93152
+        },
+        {
+          "turn": 23,
+          "act": 8,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "I feel completely unstoppable! PESTEL, Porter, Ansoff, BCG, and Anthony's Hierarchy are locked and loaded in my brain. Bring on the CBE exam! I am ready to crush Section A and Section B with professional polish, precise calculations, and razor-sharp strategic arguments that secure top marks!",
+          "startSec": 513.883,
+          "endSec": 533.453,
+          "startFraction": 0.93152,
+          "endFraction": 0.967
+        },
+        {
+          "turn": 24,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "That confidence is wonderful, because in Episode 2 we are tackling Chapter 3: The Balanced Scorecard and Lynch and Cross Performance Pyramid. Get ready to cascade performance measures down complex business operating systems without breaking your spreadsheet model or losing sight of shareholder value!",
+          "startSec": 533.453,
+          "endSec": 551.667,
+          "startFraction": 0.967,
+          "endFraction": 1.0
+        }
+      ]
+    },
+    {
+      "ep": 2,
+      "title": "Rolling the Dice on ESG",
+      "tagline": "Ch 3 & Ch 4 · Uncertainty Rules, Mendelow, Cyert & March, <IR>, GRI & US EPA Environmental Costs",
+      "chapters": [
+        3,
+        4
+      ],
+      "themeSetting": "Study HQ Casino & Green Audit Desk",
+      "coldOpenGag": "Dan flips a coin between Maximax and Minimax Regret while Denitta slaps a factory Input-Output mass balance sheet onto his mug.",
+      "models": [
+        "Risk vs Uncertainty & Stakeholder Risk Appetite (Seeking, Neutral, Averse)",
+        "Payoff Decision Rules: Maximax, Maximin & Minimax Regret",
+        "Expected Value (EV), Variance, Standard Deviation & Normal Distribution Rule",
+        "Decision Trees, Value of Perfect Information (VOPI) & Sensitivity Analysis",
+        "Mendelow's Stakeholder Matrix (Power vs Interest)",
+        "Cyert & March Stakeholder Coalition Bargaining",
+        "Triple Bottom Line (TBL: People, Planet, Profit) & Sustainable Business Models",
+        "Global Reporting Initiative (GRI) & ISSB (IFRS S1/S2)",
+        "Integrated Reporting (<IR>) 6 Capitals (Financial, Manufactured, Intellectual, Human, Social, Natural)",
+        "Environmental Management Accounting (EMA): Input/Output, Flow Cost, Env ABC, Life-Cycle Costing",
+        "US EPA 4 Environmental Cost Categories (Conventional, Potentially Hidden, Contingent, Image & Relationship)"
+      ],
+      "formulasRefs": [],
+      "questionTypes": [
+        "Calculate & recommend decisions under Maximax, Maximin, Minimax Regret & EV linking to board risk appetite",
+        "Classify environmental costs using US EPA 4 categories & apply EMA Input/Output mass balance waste analysis",
+        "Map conflicting stakeholders with Mendelow's Matrix & evaluate <IR> / TBL / GRI strategic trade-offs"
+      ],
+      "cbeIds": [
+        "cbe-q25",
+        "cbe-q32"
+      ],
+      "audioUrl": "",
+      "audioSizeBytes": 0,
+      "durationSec": 600,
+      "wordCount": 0,
+      "ttsEngine": "",
+      "acts": [],
+      "cues": []
+    },
+    {
+      "ep": 3,
+      "title": "Budgets, Matrix Rebels & The SHIP Problem",
+      "tagline": "Ch 5 & Ch 6 · ZBB, ABB, Beyond Budgeting 12 Principles, Variances, McKinsey 7S, BPR & SHIP",
+      "chapters": [
+        5,
+        6
+      ],
+      "themeSetting": "The Budgeting Tribunal & Org Chart Board",
+      "coldOpenGag": "Dan submits a lazy '+5% Incremental Budget' memo and Denitta slams the Trap Siren to summon the Beyond Budgeting Tribunal.",
+      "models": [
+        "Incremental Budgeting & Budgetary Slack",
+        "Zero-Based Budgeting (ZBB: Decision Units, Packages & Ranking)",
+        "Activity-Based Budgeting (ABB), ABC Cost Drivers & Strategic vs Operational ABM",
+        "Rolling Budgets vs Traditional Annual Budgets",
+        "Beyond Budgeting (12 Principles: 6 Adaptive Processes + 6 Decentralised Leadership)",
+        "High-Low, Linear Regression (y = a + bx), Time Series & Learning Curve (Y = aX^b)",
+        "Feedback vs Feedforward Control & Flexed Budgets",
+        "Planning vs Operational Variances + Material/Sales Mix & Yield Variances",
+        "Organisational Structures (Functional, Divisional, Matrix, Network & Virtual)",
+        "Complex Structures (Joint Ventures, Strategic Alliances, Supply Chains, Franchises)",
+        "McKinsey 7S Framework & Porter's Value Chain Structure Fit",
+        "Modern Services SHIP Characteristics (Simultaneity, Heterogeneity, Intangibility, Perishability)",
+        "Business Process Re-engineering (BPR), Outsourcing & Offshoring Risks"
+      ],
+      "formulasRefs": [],
+      "questionTypes": [
+        "Evaluate migrating from Incremental to ZBB, ABB, Rolling Budgets or Beyond Budgeting in a changing market",
+        "Calculate/interpret Planning vs Operational & Mix/Yield variances and Learning Curve impacts in scenario narrative",
+        "Assess performance challenges in Complex JVs/Alliances, Service firms (SHIP), McKinsey 7S shifts & BPR proposals"
+      ],
+      "cbeIds": [
+        "cbe-q50",
+        "cbe-q2"
+      ],
+      "audioUrl": "",
+      "audioSizeBytes": 0,
+      "durationSec": 600,
+      "wordCount": 0,
+      "ttsEngine": "",
+      "acts": [],
+      "cues": []
+    },
+    {
+      "ep": 4,
+      "title": "Attack of the 5 Vs & Data Silos",
+      "tagline": "Ch 7 · TPS/MIS/EIS/ERP, Unified Databases, Big Data 5 Vs, Analytics Levels, RFID, AI/RPA & Ethics",
+      "chapters": [
+        7
+      ],
+      "themeSetting": "Server Rack Chaos Corner",
+      "coldOpenGag": "Dan tries reconciling 47 conflicting CSV files from three legacy departmental databases before Study HQ's Wi-Fi catches fire.",
+      "models": [
+        "Information Systems Pyramid (TPS, MIS, EIS, ERP, CRM, OLAP, BI)",
+        "Siloed Departmental Databases vs Single Unified Enterprise Database",
+        "Cloud Computing & SaaS Adoption (Elasticity, Capex-to-Opex, Vendor Lock-In, Data Sovereignty)",
+        "Big Data 5 Vs (Volume, Velocity, Variety, Veracity, Value)",
+        "Structured, Semi-Structured & Unstructured Data",
+        "4 Levels of Data Analytics (Descriptive, Diagnostic, Predictive, Prescriptive)",
+        "Data Visualisation & Executive Dashboards",
+        "Emerging Tech: RFID / IoT Sensors, AI / Machine Learning & Robotic Process Automation (RPA)",
+        "Data Governance, GDPR, Cybersecurity Controls & Algorithmic Ethical Bias"
+      ],
+      "formulasRefs": [],
+      "questionTypes": [
+        "Evaluate upgrading legacy siloed MIS/spreadsheets to Cloud ERP / EIS (strategic, cost & control trade-offs)",
+        "Apply Big Data 5 Vs & Predictive/Prescriptive Analytics to a scenario (Curra / Barscobe style)",
+        "Critique ethical, privacy, algorithmic bias & data-quality controls over customer/AI analytics"
+      ],
+      "cbeIds": [
+        "cbe-q58",
+        "cbe-q59",
+        "cbe-q6"
+      ],
+      "audioUrl": "",
+      "audioSizeBytes": 0,
+      "durationSec": 600,
+      "wordCount": 0,
+      "ttsEngine": "",
+      "acts": [],
+      "cues": []
+    },
+    {
+      "ep": 5,
+      "title": "The Psychology of Cheating Targets",
+      "tagline": "Ch 8 & Ch 9 · Report Evaluation, Info Costs, Hopwood Styles, Vroom & All 7 Dysfunctional Behaviours",
+      "chapters": [
+        8,
+        9
+      ],
+      "themeSetting": "KPI Interrogation Room",
+      "coldOpenGag": "Dan hides defective stock under the desk to hit his monthly bonus KPI, setting off all seven Dysfunctional Behaviour alarms.",
+      "models": [
+        "Management Report Evaluation (Purpose, Audience, Information Quality & Layout)",
+        "Presenting Quantitative Data (Sampling Bias, Causation vs Correlation, Tables vs Charts)",
+        "Information Overload & Direct/Processing/Distraction Costs of Information",
+        "Goal Congruence, Budget Bias & Optimal Target-Setting Difficulty",
+        "Hopwood's 3 Management Styles (Budget-Constrained, Profit-Constrained, Non-Accounting)",
+        "Vroom's Expectancy Theory (Force = Valence x Expectancy x Instrumentality)",
+        "Maslow's Hierarchy & Herzberg Motivation-Hygiene Links",
+        "All 7 Dysfunctional Behaviours (Tunnel Vision, Sub-optimisation, Myopia, Measure Fixation, Misrepresentation, Gaming, Ossification)",
+        "Reward Schemes (Fixed vs PRP, Bonus Banks, Executive Share Options / ESOPs, EVA-linked Rewards)"
+      ],
+      "formulasRefs": [],
+      "questionTypes": [
+        "Mandatory 50-mark Q1 Staple: Evaluate an existing Board Performance Report (Purpose, Audience, Layout & KPI gaps)",
+        "Critique a toxic managerial bonus / target scheme using Hopwood's styles & Vroom's Expectancy Theory",
+        "Spot & name exact Dysfunctional Behaviours in case exhibits (Gaming vs Measure Fixation vs Tunnel Vision vs Myopia)"
+      ],
+      "cbeIds": [
+        "cbe-q1",
+        "cbe-q4",
+        "cbe-q5",
+        "cbe-q19",
+        "cbe-q56"
+      ],
+      "audioUrl": "",
+      "audioSizeBytes": 0,
+      "durationSec": 600,
+      "wordCount": 0,
+      "ttsEngine": "",
+      "acts": [],
+      "cues": []
+    },
+    {
+      "ep": 6,
+      "title": "EBITDA & The Excel =NPV() Trap",
+      "tagline": "Ch 10 · Value-Based Management, ROCE Pyramid, Investor Ratios, Working Capital, Op Gearing & MIRR",
+      "chapters": [
+        10
+      ],
+      "themeSetting": "The Finance Desk & Valuation War Room",
+      "coldOpenGag": "Dan celebrates skyrocketing ROCE until Denitta reveals he hasn't bought a single new machine since 1998.",
+      "models": [
+        "Value-Based Management (VBM) & Profit vs Cash Flow Tension",
+        "EBITDA & Cash Conversion Analysis",
+        "ROCE Pyramid (ROCE = Operating Margin x Asset Turnover) & ROE",
+        "Investor & Stock Market Ratios (EPS, DPS, Dividend Yield, Dividend Cover, P/E Ratio, Earnings Yield, TSR)",
+        "Liquidity & Working Capital Cash Cycle (Current, Quick/Acid Test, Inventory/RM/WIP/FG/Receivables/Payables Days)",
+        "Financial Gearing (D/E, D/(D+E), Interest Cover) vs Operational Gearing (Contribution / PBIT)",
+        "Project Appraisal: NPV, IRR Reinvestment Flaw, MIRR, Annuity/Perpetuity Factors & Sensitivity Margin",
+        "The Classic ACCA CBE Excel =NPV() Period-Zero Trap (=NPV(r, C1:Cn) + C0)"
+      ],
+      "formulasRefs": [],
+      "questionTypes": [
+        "Assess overall financial performance & position across Profitability, Liquidity, Gearing & Investor value",
+        "Diagnose Operational Gearing risk in high fixed-cost tech/service expansion scenarios",
+        "Spot & fix flawed capital appraisal (NPV/IRR conflicts, inflation, working capital recovery, Excel =NPV() trap)"
+      ],
+      "cbeIds": [
+        "cbe-q4",
+        "cbe-q7"
+      ],
+      "audioUrl": "",
+      "audioSizeBytes": 0,
+      "durationSec": 600,
+      "wordCount": 0,
+      "ttsEngine": "",
+      "acts": [],
+      "cues": []
+    },
+    {
+      "ep": 7,
+      "title": "EVA®, NOPAT & The Divisional Civil War",
+      "tagline": "Ch 11 · Controllable Profit, ROI vs RI vs Full EVA® Adjustments, MVA & International Transfer Pricing",
+      "chapters": [
+        11
+      ],
+      "themeSetting": "Customs Border Between Division A & Division B",
+      "coldOpenGag": "Division A builds a cardboard tollbooth in Study HQ refusing internal components unless paid external luxury prices.",
+      "models": [
+        "Responsibility Accounting Centres (Cost, Revenue, Profit, Investment)",
+        "Controllable Profit vs Traceable Profit (Head Office Cost Allocation Trap)",
+        "ROI (Short-termism & Depreciating Asset Age Distortion) vs Residual Income (RI) (Imputed Interest & Size Bias)",
+        "Economic Value Added (EVA® = NOPAT - Adjusted Capital Employed x WACC)",
+        "All EVA® NOPAT & Capital Adjustments (R&D/Marketing/Training capitalised, Econ Depn vs Acct Depn, Non-cash Provisions, Goodwill Add-back, Operating Leases, Cash Tax Paid)",
+        "WACC & Post-Tax Cost of Debt Kd(1-T) + Market Value Added (MVA)",
+        "Transfer Pricing Bounds (Min TP = Marginal Cost + Opportunity Cost; Max TP = External Market - Avoidable Selling Costs)",
+        "Transfer Pricing Mechanisms (Market, Full/Marginal Cost, Negotiated, Dual-Rate, Two-Part Tariff & Multinational Tax/Tariff Arbitrage)"
+      ],
+      "formulasRefs": [],
+      "questionTypes": [
+        "Compute EVA® cleanly from management accounts with full adjustment justifications & critique existing bonus links",
+        "Compare Divisional vs Managerial performance (Controllable vs Traceable profit) & ROI vs RI rejection conflicts",
+        "Resolve multi-division Transfer Pricing disputes with spare vs full capacity, external market caps & tax effects"
+      ],
+      "cbeIds": [
+        "cbe-q7",
+        "cbe-q50"
+      ],
+      "audioUrl": "",
+      "audioSizeBytes": 0,
+      "durationSec": 600,
+      "wordCount": 0,
+      "ttsEngine": "",
+      "acts": [],
+      "cues": []
+    },
+    {
+      "ep": 8,
+      "title": "The 3 E's & Public Sector Madness",
+      "tagline": "Ch 12 · Not-for-Profit Constraints, Value for Money (Economy, Efficiency, Effectiveness) & League Tables",
+      "chapters": [
+        12
+      ],
+      "themeSetting": "Town Hall & Charity Boardroom",
+      "coldOpenGag": "Dan writes 'Profit Margin +40%' on a charity hospital's scorecard and immediately triggers Denitta's NFPO Trap Siren.",
+      "models": [
+        "NFPO & Public Sector Characteristics (Multiple Conflicting Stakeholders, Non-Quantifiable Outcomes, Cash-Limited Budgets, Political Oversight)",
+        "Value for Money (VFM) Framework: Economy (Input Cost Quality), Efficiency (Input-to-Output Productivity), Effectiveness (Strategic Outcome Delivery)",
+        "3 E's Conflict Analysis (Cheaper inputs ruining effectiveness vs excessive cost inflating inputs)",
+        "Mendelow Stakeholder Power/Interest Application in Public Agencies & Charities",
+        "Public Sector League Tables & Government Targets (Gaming, Cream-Skimming, Tunnel Vision, Morale Collapse, Demographic Bias)"
+      ],
+      "formulasRefs": [],
+      "questionTypes": [
+        "Evaluate an NFPO/Public Body using VFM (strictly separating Economy, Efficiency & Effectiveness with distinct KPIs!)",
+        "Critique published League Tables for hospitals/schools/councils & propose fairer contextual adjustments",
+        "Balance donor/taxpayer Economy demands vs beneficiary Effectiveness under capped funding"
+      ],
+      "cbeIds": [
+        "cbe-q18",
+        "cbe-q21"
+      ],
+      "audioUrl": "",
+      "audioSizeBytes": 0,
+      "durationSec": 600,
+      "wordCount": 0,
+      "ttsEngine": "",
+      "acts": [],
+      "cues": []
+    },
+    {
+      "ep": 9,
+      "title": "The Famous Trio: BSC, Building Blocks & Pyramid",
+      "tagline": "Ch 13 · Balanced Scorecard, Fitzgerald & Moon Building Block Model, Lynch & Cross Pyramid & NPS",
+      "chapters": [
+        13
+      ],
+      "themeSetting": "Multi-Dimensional Blueprint Lab",
+      "coldOpenGag": "Dan stacks three different performance diagrams upside down and accuses Kaplan, Fitzgerald, and Lynch of copying each other's homework.",
+      "models": [
+        "Drawbacks of Pure Financial Reporting & Balancing Financial with NFPIs",
+        "Challenges of Qualitative & Subjective NFPI Data",
+        "Key Operational NFPIs (Net Promoter Score [NPS], Rejection Rate, Absenteeism, Productivity, Customer Retention)",
+        "Kaplan & Norton Balanced Scorecard (4 Perspectives: Financial, Customer, Internal Business Process, Innovation & Learning)",
+        "Fitzgerald & Moon Building Block Model (Services!: 6 Dimensions [Results: Competitiveness, Financial | Determinants: Quality, Flexibility, Resource Utilisation, Innovation], 3 Standards [Ownership, Achievability, Equity], 3 Rewards [Clarity, Motivation, Controllability])",
+        "Lynch & Cross Performance Pyramid (Corporate Vision -> Business Units -> Operating Systems -> Work Centres; External Effectiveness vs Internal Efficiency)"
+      ],
+      "formulasRefs": [],
+      "questionTypes": [
+        "Critique an inadequate Consultant/Director Balanced Scorecard & redesign missing perspective goals/KPIs (Neaty / JMR style)",
+        "Evaluate a service business using ALL THREE pillars of Fitzgerald & Moon (Dimensions + Standards + Rewards!)",
+        "Audit strategic cascade vs day-to-day operational waste/delivery/cycle metrics using Lynch & Cross Performance Pyramid (Borralan style)"
+      ],
+      "cbeIds": [
+        "cbe-q3",
+        "cbe-q21",
+        "cbe-q56",
+        "cbe-q58"
+      ],
+      "audioUrl": "",
+      "audioSizeBytes": 0,
+      "durationSec": 600,
+      "wordCount": 0,
+      "ttsEngine": "",
+      "acts": [],
+      "cues": []
+    },
+    {
+      "ep": 10,
+      "title": "Quality, 7 Wastes & 20 Free Marks",
+      "tagline": "Ch 14, Ch 15 & Ch 16 · Cost of Quality, Six Sigma DMAIC, Kaizen, Target Cost, 5Ss, 7 Wastes & Prof Skills",
+      "chapters": [
+        14,
+        15,
+        16
+      ],
+      "themeSetting": "Zero-Defect Factory & CBE Exam Desk",
+      "coldOpenGag": "Dan finally notices a shiny folder labelled '20 Free Professional Skills Marks' sitting untouched next to the Six Sigma Lean assembly line.",
+      "models": [
+        "Total Quality Management (TQM) Culture & Quality Control vs Quality Assurance",
+        "4 Categories of Quality Costs (Conformance: Prevention, Appraisal | Non-Conformance: Internal Failure, External Failure)",
+        "Six Sigma (DMAIC: Define, Measure, Analyse, Improve, Control; 3.4 Defects per Million / 99.99966%)",
+        "Pareto 80/20 & Ishikawa Fishbone Root-Cause Thinking",
+        "Target Costing & Cost Gap + Value Analysis (Use/Functional vs Esteem/Aesthetic Value)",
+        "Kaizen Costing vs Target Costing (Production Phase Continuous Incremental Cuts vs Design Phase)",
+        "Product Life-Cycle Costing (R&D through Decommissioning)",
+        "Lean Production: 5 Ss (Sort, Set in Order, Shine, Standardise, Sustain), JIT & Lean MIS",
+        "All 7 Wastes of Lean / TIMWOOD (Over-production, Inventory, Waiting, Defective Units, Motion, Transportation, Over-processing)",
+        "Ch 15 & 16 Exam Split: 20 Professional Skills Marks (Communication, Analysis & Evaluation, Scepticism, Commercial Acumen) + CBE Workspace Tactics"
+      ],
+      "formulasRefs": [],
+      "questionTypes": [
+        "Classify & interpret Cost of Quality report (Prevention/Appraisal shift reducing Internal/External Failure costs)",
+        "Apply Kaizen Costing, Target Costing Cost Gap closure & Lean 7 Wastes / JIT to a manufacturing/tech case (Belivat / Assynt)",
+        "Maximize all 20 Professional Skills marks (proper Memo/Report headers, challenging board assumptions with Scepticism, commercial realism & clean CBE Spreadsheet formulas)"
+      ],
+      "cbeIds": [
+        "cbe-q2",
+        "cbe-q40",
+        "cbe-q32"
+      ],
+      "audioUrl": "",
+      "audioSizeBytes": 0,
+      "durationSec": 600,
+      "wordCount": 0,
+      "ttsEngine": "",
+      "acts": [],
+      "cues": []
+    },
+    {
+      "ep": 11,
+      "title": "The 123-Formula & Variance Vault",
+      "tagline": "Complete Quantitative Blitz · All 101 Formulas, All 17 Variances & All 5 Cost-Sheet Rules in One Sitcom",
+      "chapters": [
+        3,
+        4,
+        5,
+        7,
+        10,
+        11,
+        13,
+        14
+      ],
+      "themeSetting": "Babi's Locked Steel Formula Vault",
+      "coldOpenGag": "With 10 minutes on a flashing red sitcom clock, Dan cracks open Babi's steel vault holding all 123 formula cards from the entire syllabus.",
+      "models": [
+        "Complete Risk Math Suite (EV, Variance, Std Dev, Sensitivity Margin)",
+        "EMA Math Suite (Env Cost %, Material Loss Mass Balance, ABC Cost Driver Rate, Life-Cycle Cost)",
+        "Forecasting & Learning Curve Suite (High-Low, Regression Slope b & Intercept a, Learning Curve Y = aX^b)",
+        "Full 17-Variance Architecture (Sales Price/Vol/Mix/Qty, Material Price/Usage/Mix/Yield, Labour Rate/Eff/Idle, VOH/FOH Exp/Vol, Planning & Operational)",
+        "Analytics & Quality Math (r, r², NPS, Quality Cost %, Target Cost & Gap, Six Sigma 3.4 DPMO)",
+        "Wastage Gross-Up Trap (Required Input = Net / (1 - w)) & Labour Idle Time Gross-Up (Paid Hours = Productive / (1 - idle))",
+        "Full Ratio & Valuation Toolkit (ROCE Pyramid, ROE, EPS/P/E/TSR/Dividend Cover, Working Capital Days, Operational vs Financial Gearing, NPV/IRR/MIRR)",
+        "Divisional Math Vault (ROI, RI, EVA®, NOPAT, WACC, Kd(1-t), MVA, Min/Max Transfer Price Bounds)"
+      ],
+      "formulasRefs": [],
+      "questionTypes": [
+        "Spot subtle calculation exam traps instantly (Wastage 100/(100-w) gross-up, Opening Capital Employed in EVA®, Operational Gearing = Contribution/PBIT, Excel =NPV() Period 0)",
+        "Bridge numbers straight to marks: NEVER dump an un-interpreted ratio — tie every variance or metric back to scenario cause & strategic effect"
+      ],
+      "cbeIds": [
+        "cbe-q7",
+        "cbe-q4",
+        "cbe-q32",
+        "cbe-q40"
+      ],
+      "audioUrl": "",
+      "audioSizeBytes": 0,
+      "durationSec": 600,
+      "wordCount": 0,
+      "ttsEngine": "",
+      "acts": [],
+      "cues": []
+    },
+    {
+      "ep": 12,
+      "title": "The Grand Question Blueprint",
+      "tagline": "Grand Series Finale · Section A (50m) & Section B (2×25m) Requirement Archetypes & Exam Day Playbook",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "themeSetting": "Exam Morning Auditorium & Ghost of the Examiner Stage",
+      "coldOpenGag": "Exam morning dawns — the Ghost of the APM Examiner materializes at the whiteboard holding both Section A and Section B scripts while Dan's pen runs out of ink.",
+      "models": [
+        "Exam Archetype 1: Evaluate Board Report & Current Performance Metrics (Ch 1 + 8 + 10 -> Report Structure, Strategic Alignment & Missing KPIs)",
+        "Exam Archetype 2: Strategy Selection + Model Critique + Redesign (Ch 2 + 12 + 13 -> BSC, Building Block, Performance Pyramid or VFM 3 Es)",
+        "Exam Archetype 3: Divisional Appraisal, EVA®/ROI/RI/Transfer Pricing + Behavioural Fallout (Ch 9 + 11 -> Hopwood, Vroom, Dysfunctional Behaviours)",
+        "Exam Archetype 4: Uncertainty, Beyond Budgeting, Structures & Quality/Lean Redesign (Ch 3 + 5 + 6 + 14 -> Regret/EV, ZBB/Beyond Budgeting, SHIP/7S/BPR, CoQ/Kaizen/7 Wastes)",
+        "Exam Archetype 5: ESG, EMA, Big Data 5 Vs & Algorithmic/Data Ethics (Ch 4 + 7 -> <IR>, US EPA, Predictive Analytics & Governance)",
+        "100-Mark Time & Professional Skills Battle Plan (97.5m Sec A [40+10], 48.75m x 2 Sec B [20+5], Scepticism & Commercial Acumen on every exhibit)"
+      ],
+      "formulasRefs": [],
+      "questionTypes": [
+        "Cross-Syllabus Synthesis: How Section A stitches Strategy + Reporting Critique + Divisional/ESG/Tech Models seamlessly",
+        "Command Verb Decoding: 'Evaluate' vs 'Assess' vs 'Critique' vs 'Recommend' & earning full Professional Skills marks"
+      ],
+      "cbeIds": [
+        "cbe-q1",
+        "cbe-q3",
+        "cbe-q7",
+        "cbe-q18",
+        "cbe-q21",
+        "cbe-q58"
+      ],
+      "audioUrl": "",
+      "audioSizeBytes": 0,
+      "durationSec": 600,
+      "wordCount": 0,
+      "ttsEngine": "",
+      "acts": [],
+      "cues": []
+    }
+  ]
+}
