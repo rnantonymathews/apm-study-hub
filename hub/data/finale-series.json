@@ -6270,7 +6270,109 @@
         "Exam Archetype 5: ESG, EMA, Big Data 5 Vs & Algorithmic/Data Ethics (Ch 4 + 7 -> <IR>, US EPA, Predictive Analytics & Governance)",
         "100-Mark Time & Professional Skills Battle Plan (97.5m Sec A [40+10], 48.75m x 2 Sec B [20+5], Scepticism & Commercial Acumen on every exhibit)"
       ],
-      "formulasRefs": [],
+      "formulasRefs": [
+        "Expected Value (EV)",
+        "Mean",
+        "Variance",
+        "Standard deviation",
+        "Sensitivity analysis",
+        "Environmental cost percentage",
+        "Total environmental costs",
+        "Material loss",
+        "Material loss percentage",
+        "Material cost of loss",
+        "ABC cost driver rate",
+        "ABC cost allocated",
+        "Life-cycle cost",
+        "Flexible budget",
+        "High-low variable cost per unit",
+        "High-low fixed cost",
+        "Regression equation",
+        "Regression slope (b)",
+        "Regression intercept (a)",
+        "Learning curve",
+        "Total time",
+        "Sales price variance",
+        "Sales volume profit variance",
+        "Material price variance",
+        "Material usage variance",
+        "Labour rate variance",
+        "Labour efficiency variance",
+        "Labour idle time variance",
+        "Variable overhead expenditure variance",
+        "Variable overhead efficiency variance",
+        "Fixed overhead expenditure variance",
+        "Fixed overhead volume variance",
+        "Material mix variance",
+        "Material yield variance",
+        "Sales mix variance",
+        "Sales quantity variance",
+        "Planning variance",
+        "Operational variance",
+        "Correlation coefficient (r)",
+        "Coefficient of determination (r²)",
+        "Regression equation",
+        "Expected value",
+        "Standard deviation",
+        "Net Promoter Score (NPS)",
+        "Gross profit margin",
+        "Operating profit margin",
+        "ROCE",
+        "Capital employed",
+        "ROE",
+        "Asset turnover",
+        "EPS",
+        "TSR",
+        "DPS",
+        "Dividend yield",
+        "Dividend cover",
+        "P/E ratio",
+        "Earnings yield",
+        "EBITDA",
+        "NPV",
+        "Present value",
+        "Discount factor",
+        "Excel NPV",
+        "Sensitivity analysis",
+        "Current ratio",
+        "Quick ratio / Acid test",
+        "Inventory holding period",
+        "Raw material holding period",
+        "WIP period",
+        "Finished goods holding period",
+        "Receivables collection period",
+        "Payables payment period",
+        "Financial gearing: debt/equity",
+        "Financial gearing: debt/capital",
+        "Operational gearing",
+        "Interest cover",
+        "ROI",
+        "Residual income (RI)",
+        "EVA",
+        "NOPAT",
+        "WACC",
+        "Post-tax cost of debt",
+        "NPV",
+        "MVA",
+        "Net Promoter Score",
+        "Productivity",
+        "Rejection rate",
+        "Absenteeism rate",
+        "Customer retention",
+        "Total cost of quality",
+        "Quality cost percentage",
+        "Target cost",
+        "Cost gap",
+        "Profit margin",
+        "Target cost at margin",
+        "High-low variable overhead rate",
+        "Fixed overhead",
+        "Overhead absorption rate",
+        "Material allowance for wastage",
+        "Labour allowance for idle time",
+        "Cost per unit",
+        "Six Sigma benchmark"
+      ],
       "questionTypes": [
         "Cross-Syllabus Synthesis: How Section A stitches Strategy + Reporting Critique + Divisional/ESG/Tech Models seamlessly",
         "Command Verb Decoding: 'Evaluate' vs 'Assess' vs 'Critique' vs 'Recommend' & earning full Professional Skills marks"
@@ -6283,13 +6385,520 @@
         "cbe-q21",
         "cbe-q58"
       ],
-      "audioUrl": "",
-      "audioSizeBytes": 0,
-      "durationSec": 600,
-      "wordCount": 0,
-      "ttsEngine": "",
-      "acts": [],
-      "cues": []
+      "audioUrl": "./hub/audio/finale/ep12.mp3",
+      "audioSizeBytes": 6777836,
+      "durationSec": 565,
+      "wordCount": 1439,
+      "ttsEngine": "gemini-2.5-flash-preview-tts",
+      "acts": [
+        {
+          "act": 1,
+          "actLabel": "Act 1: Cold Open",
+          "setName": "Study HQ Boardroom",
+          "layout": "cold_open",
+          "sfxCue": "pop",
+          "spec": {
+            "setting": "Study HQ at 5 AM on APM Exam Morning",
+            "hookHeadline": "The Ghost of the APM Examiner Arrives",
+            "subLine": "Pens running dry, caffeine depleted, and the 100-mark paper awaits!",
+            "starring": [
+              "Dan",
+              "Denitta",
+              "The APM Examiner",
+              "Dry Ink Pen"
+            ]
+          },
+          "startSec": 0.0,
+          "endSec": 69.245
+        },
+        {
+          "act": 2,
+          "actLabel": "Act 2: Title Card & Master Chapters",
+          "setName": "Master Class Stage",
+          "layout": "title_card",
+          "sfxCue": "title_sting",
+          "spec": {
+            "bannerTitle": "Episode 12: The Grand Question Blueprint & Exam Day Playbook"
+          },
+          "startSec": 69.245,
+          "endSec": 144.046
+        },
+        {
+          "act": 3,
+          "actLabel": "Act 3: Core Models Atlas",
+          "setName": "Model Command Center",
+          "layout": "models_atlas",
+          "sfxCue": "swoosh",
+          "spec": {
+            "bannerTitle": "Flagship Exam Archetypes & Strategic Frameworks",
+            "cards": [
+              {
+                "title": "Exam Archetype 1: Board Report",
+                "detail": "Evaluate current performance metrics, board reports, and strategic alignment in cases like SOULSEAT.",
+                "trap": "Ignoring narrative spin and focusing only on numbers.",
+                "theme": "blue"
+              },
+              {
+                "title": "Exam Archetype 2: Strategy & BSC",
+                "detail": "Critique consultant Balanced Scorecards, Building Block models, or VFM frameworks like in JMR.",
+                "trap": "Failing to link non-financial measures back to strategic goals.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Exam Archetype 3: Divisional Appraisal",
+                "detail": "Analyze ROI, RI, EVA, and transfer pricing alongside behavioral fallout and Hopwood management styles.",
+                "trap": "Confusing manager performance with divisional economic reality.",
+                "theme": "amber"
+              },
+              {
+                "title": "Exam Archetype 4: Lean & Quality",
+                "detail": "Evaluate ZBB, Beyond Budgeting, SHIP characteristics, and Cost of Quality / Kaizen / 7 Wastes.",
+                "trap": "Treating quality costs as fixed overheads rather than controllable drivers.",
+                "theme": "indigo"
+              }
+            ]
+          },
+          "startSec": 144.046,
+          "endSec": 222.626
+        },
+        {
+          "act": 4,
+          "actLabel": "Act 4: Micro Spotlight",
+          "setName": "Niche Model Laboratory",
+          "layout": "micro_spotlight",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "Don't Forget the Little Models & Niche Frameworks!",
+            "cards": [
+              {
+                "title": "Mendelow's Matrix",
+                "detail": "Maps stakeholder power and interest to determine appropriate engagement strategies.",
+                "trap": "Treating stakeholder power as static during crisis.",
+                "theme": "rose"
+              },
+              {
+                "title": "Integrated Reporting (IR)",
+                "detail": "Connects strategy, governance, and performance across the 6 capitals (Financial, Manufactured, Intellectual, Human, Social, Natural).",
+                "trap": "Omitting natural and human capitals in sustainability reviews.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Big Data 5 Vs",
+                "detail": "Volume, Velocity, Variety, Veracity, and Value in modern data analytics and cloud systems.",
+                "trap": "Collecting massive volume without checking veracity or governance.",
+                "theme": "blue"
+              },
+              {
+                "title": "US EPA Cost Taxonomy",
+                "detail": "Classifies environmental costs into Conventional, Hidden, Contingent, and Reputational.",
+                "trap": "Ignoring contingent remediation liabilities and future fines.",
+                "theme": "amber"
+              }
+            ]
+          },
+          "startSec": 222.626,
+          "endSec": 299.038
+        },
+        {
+          "act": 5,
+          "actLabel": "Act 5: Formula Lab",
+          "setName": "Whiteboard Equations Lab",
+          "layout": "formula_lab",
+          "sfxCue": "ding",
+          "spec": {
+            "bannerTitle": "Master Whiteboard: Formulas, Variances & Calculations",
+            "formulas": [
+              {
+                "name": "Expected Value (EV) & SD",
+                "equation": "EV = Σpx | SD = √[Σp(x − EV)²]",
+                "takeaway": "Always evaluate risk spread alongside EV; never rely on averages alone for one-off projects.",
+                "theme": "blue"
+              },
+              {
+                "name": "Sensitivity Analysis (%)",
+                "equation": "(Current NPV ÷ PV of variable cash flows) × 100",
+                "takeaway": "Smaller percentage indicates higher sensitivity and greater vulnerability to forecast errors.",
+                "theme": "emerald"
+              },
+              {
+                "name": "Material Loss & Cost",
+                "equation": "Loss = Input − Output | Cost = Loss Qty × Unit Cost",
+                "takeaway": "Use Material Input as denominator for loss percentage; remember to include system and disposal costs.",
+                "theme": "indigo"
+              },
+              {
+                "name": "Learning Curve Total Time",
+                "equation": "y = axᵇ | Total Time = Cumulative Avg Time × Cumulative Units",
+                "takeaway": "To find unit N, subtract Total Time(N-1) from Total Time(N); watch out for steady-state caps.",
+                "theme": "amber"
+              }
+            ]
+          },
+          "startSec": 299.388,
+          "endSec": 369.758
+        },
+        {
+          "act": 6,
+          "actLabel": "Act 6: Compare Split & Examiner Traps",
+          "setName": "Debate Arena",
+          "layout": "compare_split",
+          "sfxCue": "rimshot",
+          "spec": {
+            "bannerTitle": "Head-to-Head: Common Myths vs Examiner Realities",
+            "leftTitle": "Candidate Myopia",
+            "leftItems": [
+              "Focusing purely on financial numbers",
+              "Treating models as rigid textbook checklists",
+              "Ignoring professional skills marks",
+              "Accepting EV and budgets at face value"
+            ],
+            "rightTitle": "Senior APM Reality",
+            "rightItems": [
+              "Integrating ESG, risk, and strategy seamlessly",
+              "Tailoring frameworks to messy case exhibits",
+              "Demonstrating commercial acumen and skepticism",
+              "Challenging data integrity and narrative spin"
+            ]
+          },
+          "startSec": 369.758,
+          "endSec": 437.906
+        },
+        {
+          "act": 7,
+          "actLabel": "Act 7: Exam Question Clinic",
+          "setName": "Exam Simulator Clinic",
+          "layout": "exam_sketch",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "The 100-Mark Time & Professional Skills Battle Plan",
+            "scenario": "Section A (50 marks: 40 technical + 10 professional) & Section B (2 × 25 marks: 20 technical + 5 professional each)",
+            "archetypes": [
+              {
+                "verb": "Evaluate & Critique",
+                "blueprint": "Deconstruct existing reports, identify strategic misalignments, and propose robust non-financial KPIs."
+              },
+              {
+                "verb": "Recommend & Advise",
+                "blueprint": "Justify strategic choices, address stakeholder risk appetites, and resolve divisional transfer pricing conflicts."
+              },
+              {
+                "verb": "Assess & Calculate",
+                "blueprint": "Run sensitivity, EVA, or lifecycle cost numbers and interpret their strategic implications for executive boards."
+              }
+            ]
+          },
+          "startSec": 437.906,
+          "endSec": 504.976
+        },
+        {
+          "act": 8,
+          "actLabel": "Act 8: Cliffhanger Tag",
+          "setName": "Victory Stage",
+          "layout": "cliffhanger_tag",
+          "sfxCue": "celebrate",
+          "spec": {
+            "bannerTitle": "Grand Finale: Top 3 Golden Exam Rules & Exam Day Playbook",
+            "cliffhanger": "The exam doors open... Dan strides in with a working pen, absolute confidence, and fully mastered APM strategy!",
+            "rules": [
+              "1. Answer the specific requirement using case context, never generic textbook regurgitation.",
+              "2. Integrate financial rigor with non-financial strategic models (BSC, Building Blocks, VFM).",
+              "3. Maintain professional skepticism and commercial acumen on every single exhibit."
+            ]
+          },
+          "startSec": 504.976,
+          "endSec": 564.728
+        }
+      ],
+      "cues": [
+        {
+          "turn": 1,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "pop",
+          "text": "My pen is dry! It literally stopped working right as the ghost of the APM Examiner materialized at the whiteboard holding both Section A and Section B scripts! Denitta, wake up! The 100-mark exam monster is here, and my brain has officially devolved into a puddle of scrambled spreadsheets and half-remembered variance formulas that make zero commercial sense under pressure!",
+          "startSec": 0.0,
+          "endSec": 21.505,
+          "startFraction": 0.0,
+          "endFraction": 0.03808
+        },
+        {
+          "turn": 2,
+          "act": 1,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Breathe, Dan! Put down the dry pen and step away from the coffee machine immediately. The ghost of the examiner isn't here to haunt you; it's here to remind you that APM isn't about memorizing textbook definitions. It's about commercial acumen, applying strategic models to messy exhibits, and tearing through both Section A and Section B with icy professional precision, deep strategic insight, and unwavering exam confidence.",
+          "startSec": 21.505,
+          "endSec": 47.145,
+          "startFraction": 0.03808,
+          "endFraction": 0.08348
+        },
+        {
+          "turn": 3,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Easy for you to say! You don't have twenty professional skills marks hanging over your head while trying to remember whether EVA is superior to Residual Income when divisions have different capital bases! Walk me through the ultimate game plan, Denitta, before my coffee wears off and I start hallucinating variance charts and dysfunctional goal congruence loops across every single manufacturing division!",
+          "startSec": 47.145,
+          "endSec": 69.245,
+          "startFraction": 0.08348,
+          "endFraction": 0.12262
+        },
+        {
+          "turn": 4,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "title_sting",
+          "text": "Welcome to our grand finale! Across all sixteen chapters, we've journeyed from strategic planning and risk management frameworks in Chapter 3, through environmental cost accounting and ESG factors in Chapter 4, to advanced budgeting, divisional appraisal, and total quality management systems. Everything connects directly to how modern businesses create sustainable long-term value, manage complex global structures, and handle stakeholder pressures in fast-paced markets.",
+          "startSec": 69.245,
+          "endSec": 93.061,
+          "startFraction": 0.12262,
+          "endFraction": 0.16479
+        },
+        {
+          "turn": 5,
+          "act": 2,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "",
+          "text": "And we can't forget Chapter 7 on big data analytics and cloud computing, Chapter 8 on narrative reporting traps, or Chapter 13's Balanced Scorecard and Fitzgerald and Moon's Building Block model! It feels like a massive strategic puzzle where every single piece is designed to test whether we can advise corporate boards like seasoned senior management consultants facing intense market disruption and digital transformation challenges.",
+          "startSec": 93.411,
+          "endSec": 119.001,
+          "startFraction": 0.16541,
+          "endFraction": 0.21073
+        },
+        {
+          "turn": 6,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "Precisely, Dan. The syllabus isn't a collection of isolated silos to memorize blindly. Section A tests your ability to synthesize strategy, reporting critiques, and financial appraisal under intense time pressure, while Section B targets deep divisional control, quality systems, and non-financial performance indicators. Let's break down the core models and exam archetypes right now before tackling the calculation traps and professional marks!",
+          "startSec": 119.001,
+          "endSec": 144.046,
+          "startFraction": 0.21073,
+          "endFraction": 0.25508
+        },
+        {
+          "turn": 7,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "swoosh",
+          "text": "Look at these four distinct exam archetypes! Whenever I see a messy board report in Section A, like in Soulseat or Neaty cases, I know I've got to critique their financial KPIs, check for information overload, and expose any misleading narrative commentary where management glosses over declining customer satisfaction with upbeat PR spin and vanity metrics that hide operational rot beneath impressive top-line revenue growth across all regional sectors.",
+          "startSec": 144.046,
+          "endSec": 170.856,
+          "startFraction": 0.25508,
+          "endFraction": 0.30255
+        },
+        {
+          "turn": 8,
+          "act": 3,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Spot on, Dan. And when you tackle divisional appraisal, remember that managers evaluated purely on ROI will reject projects yielding less than their division's current ROI, even if the company's overall cost of capital is lower, causing severe dysfunctional goal congruence fallout. Residual Income and Economic Value Added solve that exact distortion by charging capital explicitly and driving truly wealth-maximizing managerial decisions for shareholders.",
+          "startSec": 170.856,
+          "endSec": 195.671,
+          "startFraction": 0.30255,
+          "endFraction": 0.34649
+        },
+        {
+          "turn": 9,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Right, EVA adds back non-cash marketing and R&D distortions and charges capital explicitly. And for Archetype 4, we tie together Just-in-Time, Kaizen costing, and the 7 Wastes of lean production. If a manufacturing exhibit shows excessive work-in-progress or machine downtime, we instantly recommend value stream mapping and Six Sigma DMAIC cycles to eliminate waste and optimize operational efficiency throughout the entire factory floor.",
+          "startSec": 196.021,
+          "endSec": 222.626,
+          "startFraction": 0.34711,
+          "endFraction": 0.39422
+        },
+        {
+          "turn": 10,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "trap_buzzer",
+          "text": "Don't let the examiner catch you off guard with niche frameworks! Mendelow's Matrix is essential when environmental pressure groups or activist shareholders emerge in the exhibits. You must assess whether they sit in the 'Keep Satisfied' or 'Key Players' quadrant and how that critical stakeholder power influences management's long-term sustainability targets and corporate governance reporting across global operations and supply chains.",
+          "startSec": 222.626,
+          "endSec": 247.651,
+          "startFraction": 0.39422,
+          "endFraction": 0.43854
+        },
+        {
+          "turn": 11,
+          "act": 4,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "And Integrated Reporting! I always remember the six capitals like financial, manufactured, intellectual, human, social, and natural. If an engineering firm cuts human capital training to boost short-term operating profit, Integrated Reporting exposes the long-term destruction of intellectual and human capital. It bridges the gap between financial results and sustainable value creation for all legitimate stakeholders in the wider community.",
+          "startSec": 247.651,
+          "endSec": 274.896,
+          "startFraction": 0.43854,
+          "endFraction": 0.48678
+        },
+        {
+          "turn": 12,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Exactly. Coupled with the Big Data 5 Vs framework and US EPA environmental cost categories prevention, appraisal, internal failure, and external failure you have the exact toolkit needed to dissect modern digital and ESG exhibits. Never treat sustainability as a marketing add-on; integrate it directly into operational KPIs, strategic budgeting models, and long-term corporate governance frameworks to satisfy modern investors.",
+          "startSec": 274.896,
+          "endSec": 299.038,
+          "startFraction": 0.48678,
+          "endFraction": 0.52953
+        },
+        {
+          "turn": 13,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "ding",
+          "text": "The formula lab is locked in! From Expected Value and Standard Deviation in Chapter 3 to sensitivity percentages and learning curve exponents in Chapter 5, I've got the math down. Remember: learning curve variable y represents cumulative average time per unit, so always multiply by total units and subtract previous total time to get incremental batch hours for accurate project pricing and tender bids!",
+          "startSec": 299.388,
+          "endSec": 324.043,
+          "startFraction": 0.53015,
+          "endFraction": 0.57381
+        },
+        {
+          "turn": 14,
+          "act": 5,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Brilliant calculation hygiene, Dan. And don't forget your variance analysis golden rules. When evaluating material price and usage variances, always check if cheap bulk purchasing caused an adverse usage and scrap variance downstream. Cost control is holistic; never celebrate a favorable price variance that ruins product quality, damages brand reputation, and destroys customer retention in highly competitive markets.",
+          "startSec": 324.043,
+          "endSec": 347.818,
+          "startFraction": 0.57381,
+          "endFraction": 0.61591
+        },
+        {
+          "turn": 15,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "And fixed overhead volume variance only applies under absorption costing! If managers overproduce into inventory to create a favorable volume variance and boost short-term profit, we call them out for dysfunctional behavior under the classic trap of What Gets Measured Gets Done, highlighting distorted inventory valuations to the board of directors before audit season begins.",
+          "startSec": 347.818,
+          "endSec": 369.758,
+          "startFraction": 0.61591,
+          "endFraction": 0.65476
+        },
+        {
+          "turn": 16,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "rimshot",
+          "text": "Let's demolish the biggest myth in APM: the belief that you can pass by crunching numbers and dropping model names. The examiner awards twenty professional skills marks across communication, analysis, evaluation, skepticism, and commercial acumen. If you don't challenge management's rosy narrative and underlying assumptions using exhibit evidence, you leave half your marks on the table and fail the exam!",
+          "startSec": 369.758,
+          "endSec": 392.076,
+          "startFraction": 0.65476,
+          "endFraction": 0.69428
+        },
+        {
+          "turn": 17,
+          "act": 6,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "Skepticism is my middle name now! Whenever an exhibit claims customer satisfaction is soaring because total sales revenue is up, I immediately check if repeat purchase rates or Net Promoter Scores actually dropped. That's commercial acumen in action connecting top-line sales figures to customer retention reality and broader market share dynamics across the industry against aggressive foreign competitors.",
+          "startSec": 392.426,
+          "endSec": 415.001,
+          "startFraction": 0.6949,
+          "endFraction": 0.73488
+        },
+        {
+          "turn": 18,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "Spot on. Never accept data at face value in any exhibit. Ask where the data came from, whether data silos are distorting cross-departmental insights, and if management's executive bonus scheme creates perverse short-term incentives. That critical mindset separates an ordinary pass from a brilliant prize-winning performance under strict examination conditions set by the global marking team.",
+          "startSec": 415.001,
+          "endSec": 437.906,
+          "startFraction": 0.73488,
+          "endFraction": 0.77544
+        },
+        {
+          "turn": 19,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "trap_buzzer",
+          "text": "Here is our 100-mark battle plan! Section A gives us 97.5 minutes for a massive 50-mark scenario combining strategy, performance reporting, and ESG or tech integration. Section B gives us 48.75 minutes per question for divisional appraisal, quality management, or budgeting critiques. How do we allocate our precious time without panicking under severe exam pressure and looming deadlines?",
+          "startSec": 437.906,
+          "endSec": 461.756,
+          "startFraction": 0.77544,
+          "endFraction": 0.81767
+        },
+        {
+          "turn": 20,
+          "act": 7,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Spend the first ten minutes reading the exhibits with a highlighter in hand. Map every single requirement to the specific exhibits and models required. When the command verb is 'evaluate', don't just describe the model weigh up pros and cons in the context of the company's specific industry, whether it's manufacturing, healthcare, or tech services, to earn maximum evaluation marks.",
+          "startSec": 461.756,
+          "endSec": 482.996,
+          "startFraction": 0.81767,
+          "endFraction": 0.85528
+        },
+        {
+          "turn": 21,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "And remember professional formatting! Use clear headings, structured sub-sections, and an executive tone throughout your answers. If we write like senior consultants advising the board rather than stressed students crammed in a tiny revision room at 5 AM, those professional skills marks are completely guaranteed and our pass is secured for the upcoming graduation ceremony!",
+          "startSec": 483.346,
+          "endSec": 504.976,
+          "startFraction": 0.8559,
+          "endFraction": 0.89421
+        },
+        {
+          "turn": 22,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "celebrate",
+          "text": "We've reached the end of our twelve-episode epic! You have mastered every framework, every formula, and every exam trap from Chapter 1 to Chapter 16. Follow our top three golden rules: ground every answer firmly in case context, blend financial and non-financial metrics seamlessly, and maintain unyielding professional skepticism throughout every single section of the computer-based exam platform.",
+          "startSec": 504.976,
+          "endSec": 529.026,
+          "startFraction": 0.89421,
+          "endFraction": 0.93679
+        },
+        {
+          "turn": 23,
+          "act": 8,
+          "speaker": "Dan",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "My pen is refilled, my coffee cup is empty, and my brain is overflowing with strategic brilliance. Thanks to Study HQ and Denitta's merciless coaching, I'm walking into that exam hall ready to crush Section A, conquer Section B, and claim my official ACCA Affiliate status with total confidence and a massive smile on my face!",
+          "startSec": 529.026,
+          "endSec": 548.951,
+          "startFraction": 0.93679,
+          "endFraction": 0.97208
+        },
+        {
+          "turn": 24,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Go show the examiner what true strategic performance management looks like under real exam conditions. Good luck, future APM affiliates now go pass that exam with flying colors and make us immensely proud as you step into senior leadership roles across the global business landscape!",
+          "startSec": 548.951,
+          "endSec": 564.728,
+          "startFraction": 0.97208,
+          "endFraction": 1.0
+        }
+      ]
     }
   ]
 }
