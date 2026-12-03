@@ -526,10 +526,11 @@ def synth_4turn_chunk(turns_4: list[dict], keys: list[tuple[str, str]], ch_num: 
         "gemini-2.5-flash-preview-tts",
     )
     for model in models:
+        pt_day = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 8 * 3600))
         for kname, api_key in keys:
-            if (kname, model) in _EXHAUSTED_DAILY:
+            if (kname, model, pt_day) in _EXHAUSTED_DAILY:
                 continue
-            payload = v25_payload if model.startswith("gemini-2.5") else v3_payload
+            payload = v25_payload if model.startswith(("gemini-2.5", "gemini-3.1")) else v3_payload
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={urllib.parse.quote(api_key)}"
             for att in range(1, 5):
                 req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
@@ -548,16 +549,16 @@ def synth_4turn_chunk(turns_4: list[dict], keys: list[tuple[str, str]], ch_num: 
                 except urllib.error.HTTPError as e:
                     body = e.read().decode("utf-8", "replace")
                     if e.code == 404:
-                        _EXHAUSTED_DAILY.add((kname, model))
+                        _EXHAUSTED_DAILY.add((kname, model, pt_day))
                         break
-                    if e.code == 400 and not model.startswith("gemini-2.5") and "speech_metadata" in body.lower():
+                    if e.code == 400 and ("speech_metadata" in body.lower() or "speech metadata" in body.lower()) and payload != v25_payload:
                         payload = v25_payload
                         continue
                     if e.code == 429:
                         bl = body.lower()
                         if any(tok in bl for tok in ("perday", "per_day", "daily", '"limit": 0', '"limit":0')):
                             print(f"  Daily quota reached on {kname}/{model}, switching...", flush=True)
-                            _EXHAUSTED_DAILY.add((kname, model))
+                            _EXHAUSTED_DAILY.add((kname, model, pt_day))
                             break
                         m_w = re.search(r"retry in\s+([\d.]+)s", body, re.I)
                         wait_s = float(m_w.group(1)) + 2.0 if m_w else 22.0

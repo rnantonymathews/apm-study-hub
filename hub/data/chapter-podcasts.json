@@ -1610,111 +1610,174 @@
     "turns": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to APM revision with Dan and Denitta. Today we are cracking Chapter 10 from the Kaplan Pocket Notes, focusing on financial performance measures in the private sector. Denitta, let us kick off with the ultimate goal of any profit-seeking business."
+        "text": "Denitta, in ACCA APM exam scenarios, companies always talk about chasing high profits. But is profit maximization really the ultimate target for financial success? Shareholders care about dividends and growth, so how should management balance this fundamental corporate objective against competing operational pressures?"
       },
       {
         "speaker": "Denitta",
-        "text": "It is all about the shareholders, Dan, because they are the legal owners. The main objective of the business is to maximise shareholder wealth. But remember, APM is a critical exam. You cannot just crunch numbers in isolation. You must compare your ratios against previous periods, competitors, industry averages, or set targets, and then give proper performance management advice."
+        "text": "Spot on Dan, profits alone can deceive shareholders completely. Shareholders are the legal owners, so our primary financial objective is maximizing shareholder wealth over the long term. While short-term profit keeps the doors open, focusing on it exclusively damages innovation, customer satisfaction, and overall enterprise survival. Drucker also highlights market standing, productivity, and public responsibility as vital targets that support sustainable wealth creation."
       },
       {
         "speaker": "Dan",
-        "text": "Got it. Context is king. Let us talk profitability measures. We have gross and operating profit margins, ROCE, which is operating profit divided by capital employed, and EPS, which is earnings per share. What is the big catch with all of them?"
+        "text": "Every PM student knows Gross Profit, Operating Profit, and ROCE. Why do we need to relearn them in Advanced Performance Management where numbers are just the starting point of a much bigger critical discussion and strategic evaluation?"
       },
       {
         "speaker": "Denitta",
-        "text": "They all have poor correlation to shareholder wealth and can be distorted by accounting policies. Then there is EBITDA, which stands for earnings before interest, tax, depreciation, and amortisation. It is a proxy for operating cash flow because it strips out non-cash write-offs and external financing costs. However, it can be easily manipulated and ignores working capital changes and asset replacements."
+        "text": "Because in APM you do not just calculate, you critique! ROCE uses Operating Profit divided by Capital Employed, which is Debt plus Equity. The trap is using Net Profit instead of PBIT, or ignoring how capital employed is valued at book or replacement cost. Watch out for rising production costs eating up your gross margins while overheads quietly explode. Information is readily available, but accounting policies can easily distort comparisons between companies."
       },
       {
         "speaker": "Dan",
-        "text": "And we also have other vital whole-organisation metrics like asset turnover, return on equity, dividend cover, dividend yield, price-earnings ratio, and earnings yield. But profitability is only half the story, right?"
+        "text": "So EPS is universally loved by stock markets, but how does TSR give a much truer picture of shareholder return compared to traditional earnings metrics while avoiding standard corporate blind spots and accounting distortions?"
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly, because you have to balance profitability with liquidity and risk. For liquidity, we look at the current ratio, acid test, inventory period, receivables period, and payables period. Always watch out for the trade-off between liquidity and profitability."
+        "text": "EPS is easily manipulated by accounting treatments, capital reconstructions, and share buybacks, showing poor correlation to shareholder wealth. TSR combines capital growth in share price plus cash dividends received, reflecting true investor returns. However, TSR is useless for unlisted divisions and swings wildly with external market sentiment. Always check dividend cover calculated as profit after tax over dividends paid, along with dividend yield, to evaluate actual cash distributions and safeguard long-term investor confidence."
       },
       {
         "speaker": "Dan",
-        "text": "Then for risk, we evaluate financial gearing, which is long-term debt and preference shares over shareholders funds, operating gearing, which is contribution over PBIT, and interest cover, which is PBIT over interest. High financial gearing means higher financial risk if profits drop, while high operating gearing means higher business risk from sales volume fluctuations."
+        "text": "Private equity loves EBITDA! Every time I read a case study, EBITDA is touted as the holy grail of cash flow generation and underlying performance across multiple sectors, but is it ever misleading?"
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on, Dan. Finally, let us touch on short versus long-term performance. Focusing too much on short-term financial measures causes managers to cut asset investment, training, and development, which destroys shareholder wealth. To fix short-termism, companies should use a mix of financial and non-financial measures, shift away from a budget-constrained style, link bonuses to long-term performance, and use DCF techniques like NPV, IRR, and MIRR for projects."
+        "text": "And that is a massive exam trap, Dan! EBITDA strips out depreciation, interest, and tax, but it completely ignores working capital changes and capital expenditure replacement needs. A company can show record EBITDA while quietly running out of cash and sliding into bankruptcy because it deferred necessary non-current asset replacements. Value-based management aligns strategic decisions with true wealth creation instead of relying blindly on flawed accounting proxies."
       },
       {
         "speaker": "Dan",
-        "text": "NPV is brilliant because it uses cash flows and the time value of money, perfectly aligning with shareholder wealth. IRR is the discount rate where NPV equals zero, and MIRR gives the actual project return, eliminating multiple IRR issues."
+        "text": "When evaluating long-term projects, NPV is king because it incorporates the time value of money and whole-life cash flows. But what is the behavioral trap for managers facing annual reviews and short-term performance bonuses?"
       },
       {
         "speaker": "Denitta",
-        "text": "Perfect summary, Dan. Here is your golden exam takeaway. Never calculate ratios mechanically in an APM exam. Always evaluate their limitations, consider liquidity and risk alongside profitability, and tailor your strategic advice directly to the scenario."
+        "text": "The conflict between short-term accounting ROCE and long-term NPV! Managers appraised and rewarded on annual ROCE will reject positive NPV projects in year one because initial depreciation drags down their short-term bonus metrics. We must use strategic appraisal methods, consider internal rates of return alongside modified internal rate of return, and link executive bonuses to long-term value creation and sustainable corporate growth rather than volatile annual figures."
+      },
+      {
+        "speaker": "Dan",
+        "text": "We all know liquidity ratios like the current and quick ratio, but why does APM emphasize the dangerous trade-off between liquidity and profitability during rapid business expansion and aggressive sales growth periods?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Because high profitability ties up cash in inventory and receivables! If sales surge too fast without matching long-term capital, the company suffers from overtrading and sudden cash shortages. Always analyze inventory days, receivable periods, and payable days alongside your profit margins to ensure short-term obligations can be met successfully without defaulting on critical supplier debts, protecting the business from unexpected liquidity crises."
+      },
+      {
+        "speaker": "Dan",
+        "text": "Denitta, break down gearing for me. How do financial gearing and operational gearing differ in exam risk assessments for capital-intensive manufacturing firms operating in highly volatile competitive markets?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Financial gearing reflects long-term debt risk using long-term debt over shareholders funds, while operational gearing reflects fixed operating cost exposure using contribution over operating profit. If a company has high operational gearing and high debt, any small drop in sales volume wipes out contribution and interest cover completely! Low interest cover indicates severe difficulty in financing debts if operating profits fall unexpectedly."
+      },
+      {
+        "speaker": "Dan",
+        "text": "This chapter wraps up our financial performance toolkit. What is our golden rule for scoring high in Section A or B exam questions without wasting valuable time calculating every single ratio we memorized?"
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Never vomit a laundry list of unrequested ratios! Select three or four highly relevant indicators, benchmark them against prior years, budget targets, or industry competitors, and explain the strategic and operational reasons behind the numbers. Give real management advice based on calculated figures, proving your critical professional judgment to the marking team and demonstrating genuine senior business acumen."
       }
     ],
     "cues": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to APM revision with Dan and Denitta. Today we are cracking Chapter 10 from the Kaplan Pocket Notes, focusing on financial performance measures in the private sector. Denitta, let us kick off with the ultimate goal of any profit-seeking business.",
+        "text": "Denitta, in ACCA APM exam scenarios, companies always talk about chasing high profits. But is profit maximization really the ultimate target for financial success? Shareholders care about dividends and growth, so how should management balance this fundamental corporate objective against competing operational pressures?",
         "startFraction": 0.0,
-        "endFraction": 0.08074
+        "endFraction": 0.05273
       },
       {
         "speaker": "Denitta",
-        "text": "It is all about the shareholders, Dan, because they are the legal owners. The main objective of the business is to maximise shareholder wealth. But remember, APM is a critical exam. You cannot just crunch numbers in isolation. You must compare your ratios against previous periods, competitors, industry averages, or set targets, and then give proper performance management advice.",
-        "startFraction": 0.08074,
-        "endFraction": 0.1978
+        "text": "Spot on Dan, profits alone can deceive shareholders completely. Shareholders are the legal owners, so our primary financial objective is maximizing shareholder wealth over the long term. While short-term profit keeps the doors open, focusing on it exclusively damages innovation, customer satisfaction, and overall enterprise survival. Drucker also highlights market standing, productivity, and public responsibility as vital targets that support sustainable wealth creation.",
+        "startFraction": 0.05273,
+        "endFraction": 0.13344
       },
       {
         "speaker": "Dan",
-        "text": "Got it. Context is king. Let us talk profitability measures. We have gross and operating profit margins, ROCE, which is operating profit divided by capital employed, and EPS, which is earnings per share. What is the big catch with all of them?",
-        "startFraction": 0.1978,
-        "endFraction": 0.27967
+        "text": "Every PM student knows Gross Profit, Operating Profit, and ROCE. Why do we need to relearn them in Advanced Performance Management where numbers are just the starting point of a much bigger critical discussion and strategic evaluation?",
+        "startFraction": 0.13344,
+        "endFraction": 0.18626
       },
       {
         "speaker": "Denitta",
-        "text": "They all have poor correlation to shareholder wealth and can be distorted by accounting policies. Then there is EBITDA, which stands for earnings before interest, tax, depreciation, and amortisation. It is a proxy for operating cash flow because it strips out non-cash write-offs and external financing costs. However, it can be easily manipulated and ignores working capital changes and asset replacements.",
-        "startFraction": 0.27967,
-        "endFraction": 0.40418
+        "text": "Because in APM you do not just calculate, you critique! ROCE uses Operating Profit divided by Capital Employed, which is Debt plus Equity. The trap is using Net Profit instead of PBIT, or ignoring how capital employed is valued at book or replacement cost. Watch out for rising production costs eating up your gross margins while overheads quietly explode. Information is readily available, but accounting policies can easily distort comparisons between companies.",
+        "startFraction": 0.18626,
+        "endFraction": 0.26616
       },
       {
         "speaker": "Dan",
-        "text": "And we also have other vital whole-organisation metrics like asset turnover, return on equity, dividend cover, dividend yield, price-earnings ratio, and earnings yield. But profitability is only half the story, right?",
-        "startFraction": 0.40418,
-        "endFraction": 0.4772
+        "text": "So EPS is universally loved by stock markets, but how does TSR give a much truer picture of shareholder return compared to traditional earnings metrics while avoiding standard corporate blind spots and accounting distortions?",
+        "startFraction": 0.26711,
+        "endFraction": 0.3082
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly, because you have to balance profitability with liquidity and risk. For liquidity, we look at the current ratio, acid test, inventory period, receivables period, and payables period. Always watch out for the trade-off between liquidity and profitability.",
-        "startFraction": 0.4772,
-        "endFraction": 0.56502
+        "text": "EPS is easily manipulated by accounting treatments, capital reconstructions, and share buybacks, showing poor correlation to shareholder wealth. TSR combines capital growth in share price plus cash dividends received, reflecting true investor returns. However, TSR is useless for unlisted divisions and swings wildly with external market sentiment. Always check dividend cover calculated as profit after tax over dividends paid, along with dividend yield, to evaluate actual cash distributions and safeguard long-term investor confidence.",
+        "startFraction": 0.3082,
+        "endFraction": 0.40572
       },
       {
         "speaker": "Dan",
-        "text": "Then for risk, we evaluate financial gearing, which is long-term debt and preference shares over shareholders funds, operating gearing, which is contribution over PBIT, and interest cover, which is PBIT over interest. High financial gearing means higher financial risk if profits drop, while high operating gearing means higher business risk from sales volume fluctuations.",
-        "startFraction": 0.56502,
-        "endFraction": 0.68273
+        "text": "Private equity loves EBITDA! Every time I read a case study, EBITDA is touted as the holy grail of cash flow generation and underlying performance across multiple sectors, but is it ever misleading?",
+        "startFraction": 0.40572,
+        "endFraction": 0.43611
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on, Dan. Finally, let us touch on short versus long-term performance. Focusing too much on short-term financial measures causes managers to cut asset investment, training, and development, which destroys shareholder wealth. To fix short-termism, companies should use a mix of financial and non-financial measures, shift away from a budget-constrained style, link bonuses to long-term performance, and use DCF techniques like NPV, IRR, and MIRR for projects.",
-        "startFraction": 0.68273,
-        "endFraction": 0.83594
+        "text": "And that is a massive exam trap, Dan! EBITDA strips out depreciation, interest, and tax, but it completely ignores working capital changes and capital expenditure replacement needs. A company can show record EBITDA while quietly running out of cash and sliding into bankruptcy because it deferred necessary non-current asset replacements. Value-based management aligns strategic decisions with true wealth creation instead of relying blindly on flawed accounting proxies.",
+        "startFraction": 0.43611,
+        "endFraction": 0.53407
       },
       {
         "speaker": "Dan",
-        "text": "NPV is brilliant because it uses cash flows and the time value of money, perfectly aligning with shareholder wealth. IRR is the discount rate where NPV equals zero, and MIRR gives the actual project return, eliminating multiple IRR issues.",
-        "startFraction": 0.83594,
-        "endFraction": 0.91577
+        "text": "When evaluating long-term projects, NPV is king because it incorporates the time value of money and whole-life cash flows. But what is the behavioral trap for managers facing annual reviews and short-term performance bonuses?",
+        "startFraction": 0.53503,
+        "endFraction": 0.57468
       },
       {
         "speaker": "Denitta",
-        "text": "Perfect summary, Dan. Here is your golden exam takeaway. Never calculate ratios mechanically in an APM exam. Always evaluate their limitations, consider liquidity and risk alongside profitability, and tailor your strategic advice directly to the scenario.",
-        "startFraction": 0.91577,
+        "text": "The conflict between short-term accounting ROCE and long-term NPV! Managers appraised and rewarded on annual ROCE will reject positive NPV projects in year one because initial depreciation drags down their short-term bonus metrics. We must use strategic appraisal methods, consider internal rates of return alongside modified internal rate of return, and link executive bonuses to long-term value creation and sustainable corporate growth rather than volatile annual figures.",
+        "startFraction": 0.57468,
+        "endFraction": 0.66866
+      },
+      {
+        "speaker": "Dan",
+        "text": "We all know liquidity ratios like the current and quick ratio, but why does APM emphasize the dangerous trade-off between liquidity and profitability during rapid business expansion and aggressive sales growth periods?",
+        "startFraction": 0.66866,
+        "endFraction": 0.7192
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Because high profitability ties up cash in inventory and receivables! If sales surge too fast without matching long-term capital, the company suffers from overtrading and sudden cash shortages. Always analyze inventory days, receivable periods, and payable days alongside your profit margins to ensure short-term obligations can be met successfully without defaulting on critical supplier debts, protecting the business from unexpected liquidity crises.",
+        "startFraction": 0.7192,
+        "endFraction": 0.79133
+      },
+      {
+        "speaker": "Dan",
+        "text": "Denitta, break down gearing for me. How do financial gearing and operational gearing differ in exam risk assessments for capital-intensive manufacturing firms operating in highly volatile competitive markets?",
+        "startFraction": 0.79228,
+        "endFraction": 0.82421
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Financial gearing reflects long-term debt risk using long-term debt over shareholders funds, while operational gearing reflects fixed operating cost exposure using contribution over operating profit. If a company has high operational gearing and high debt, any small drop in sales volume wipes out contribution and interest cover completely! Low interest cover indicates severe difficulty in financing debts if operating profits fall unexpectedly.",
+        "startFraction": 0.82421,
+        "endFraction": 0.90278
+      },
+      {
+        "speaker": "Dan",
+        "text": "This chapter wraps up our financial performance toolkit. What is our golden rule for scoring high in Section A or B exam questions without wasting valuable time calculating every single ratio we memorized?",
+        "startFraction": 0.90278,
+        "endFraction": 0.93404
+      },
+      {
+        "speaker": "Denitta",
+        "text": "Never vomit a laundry list of unrequested ratios! Select three or four highly relevant indicators, benchmark them against prior years, budget targets, or industry competitors, and explain the strategic and operational reasons behind the numbers. Give real management advice based on calculated figures, proving your critical professional judgment to the marking team and demonstrating genuine senior business acumen.",
+        "startFraction": 0.93404,
         "endFraction": 1.0
       }
     ],
-    "podcastWords": 469,
+    "podcastWords": 798,
     "audioUrl": "./hub/audio/chapters/ch10.mp3",
-    "durationSec": 186,
-    "audioSizeBytes": 1491692
+    "durationSec": 368,
+    "audioSizeBytes": 3679244,
+    "videoUrl": "./hub/video/chapters/ch10.mp4",
+    "videoSizeBytes": 16713660,
+    "ttsEngine": "gemini-3.8-flash-tts"
   },
   {
     "chapter": 11,
