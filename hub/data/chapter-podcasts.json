@@ -1432,191 +1432,174 @@
     "turns": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to APM revision. Today we are tackling Chapter nine on human resource aspects of performance management. Denitta, why do people matter so much in APM?"
+        "text": "Denitta, why is HRM such a big deal in APM? I thought HR was just hiring, firing, and admin tasks, not advanced performance management! How does it tie into corporate strategy?"
       },
       {
         "speaker": "Denitta",
-        "text": "Because employees are no longer seen as just an expensive necessity, Dan. They are a strategic resource providing a competitive advantage. HRM covers everything from recruitment to termination, but in APM, our focus is squarely on performance measurement and reward practices."
+        "text": "Not anymore, Dan! HRM is now viewed as a strategic, coherent approach to managing your most valued assets. Depending on your corporate strategy, HR looks totally different. Under a differentiation strategy, we want creative, highly skilled innovators rewarded for long-term success. Under cost leadership, we need strict controls, standardized training, and short-term cost efficiency. Furthermore, HR policies govern recruitment, employee development, and termination, ensuring that the entire workforce actively contributes to sustainable competitive advantage."
       },
       {
         "speaker": "Dan",
-        "text": "Got it. And when managers are being appraised, Hopwood identified three distinct management styles we need to know for the exam. What are they?"
+        "text": "Hopwood identified three management styles of appraisal. Does a budget-constrained style always lead to bad behavior and toxic workplace stress? What about profit-conscious styles, and how do managers react under each approach?"
       },
       {
         "speaker": "Denitta",
-        "text": "First, budget constrained, where short-term financial targets like ROCE rule. It ensures targets are met, but it causes stress, short-termism, and data manipulation. Second, profit-conscious, linking rewards to long-term profitability like project NPV, reducing stress but risking cash flow issues or ignoring ESG factors."
+        "text": "It certainly pushes managers toward short-termism, data manipulation, and high stress because rewards depend strictly on hitting current budgets like ROCE! A profit-conscious style focuses on long-term NPV, giving greater flexibility and better working relationships. Meanwhile, a non-accounting style looks purely at operational drivers like customer satisfaction, though it can neglect financial realities. Examiners love testing how these distinct appraisal approaches alter manager motivation and operational risk, particularly in manufacturing or service divisions."
       },
       {
         "speaker": "Dan",
-        "text": "And the third Hopwood style?"
+        "text": "Those three maxims are everywhere in APM exams. What gets measured gets done, and what gets rewarded gets repeated. Simple right? Are there hidden strategic risks when these mechanisms fail?"
       },
       {
         "speaker": "Denitta",
-        "text": "Non-accounting, focusing on drivers like employee satisfaction and productivity. It targets causes rather than financial effects, though it can neglect financial implications. But remember, exam caution is needed with data manipulation. Accounting data isn't easily faked; manipulation usually means policy changes, not outright fraud."
+        "text": "Deceptively simple, Dan! If you reward the wrong behavior, employees will enthusiastically repeat inappropriate actions. Beyond motivation, reward systems must attract talent, control payroll costs, and align employee risk appetite with the firm. Poorly designed schemes trigger severe strategic, behavioral, financial, legal, and ethical risks that can ruin an organisation. Management must ensure rewards comply with regulatory requirements while actively fostering an ethical culture to prevent massive reputational damage."
       },
       {
         "speaker": "Dan",
-        "text": "That is a crucial tip for our APM answers. Now, what is the actual purpose of a reward system?"
+        "text": "Executive share option schemes sound fantastic for shareholder alignment. Why do examiners love grilling us on their dark side and manipulation risks in Section B case studies?"
       },
       {
         "speaker": "Denitta",
-        "text": "It is the monetary, non-monetary, and psychological payments for work done. The golden rules are what gets measured gets done, what gets measured and fed back gets done well, and what gets rewarded gets repeated. It aligns employee behaviour with strategic goals."
+        "text": "Because options can encourage reckless risk-seeking and intense temptation to manipulate short-term share price right before the exercise window! Basic pay is safe and cheap but uninspiring. Benefits tailor rewards nicely, while performance-related pay motivates achievement-if your targets are properly constructed and administered without excessive cost. Ultimately, executive schemes must balance long-term sustainable growth against the hazardous incentive of artificial share price inflation and costly administrative burdens."
       },
       {
         "speaker": "Dan",
-        "text": "Makes total sense. What methods of reward can companies use?"
+        "text": "So we tie executive and staff bonuses to targets. As long as they are SMART, everyone wins and feels motivated, correct? What if employees lack control over those metrics?"
       },
       {
         "speaker": "Denitta",
-        "text": "There is basic pay, which is cheap and meets basic needs but doesn't motivate performance. Then benefits like health insurance, executive share option schemes aligning management with shareholders, and performance-related pay linked to individual or group results."
+        "text": "Only if those targets are also fully controllable by the employee, small in number, prioritized, and fairly rewarded! If employees have zero control over the financial metric, performance-related pay becomes a stressful lottery, destroying morale, increasing staff turnover, and creating intense workplace friction across departments. Targets must specifically be attainable, relevant to the overall mission, and strictly time-bound to prevent employee disillusionment and ensure long-term commitment."
       },
       {
         "speaker": "Dan",
-        "text": "But poorly designed reward schemes bring massive risks, right?"
+        "text": "Myopia, gaming, ossification... this list of eight perils of poorly designed measurement systems sounds like a medical textbook for sickness! How do managers game this in practice?"
       },
       {
         "speaker": "Denitta",
-        "text": "Absolutely, Dan. We face strategic, behavioural, financial, and legal risks. If your reward scheme is out of sync, you attract the wrong people and encourage toxic, dysfunctional behaviour."
+        "text": "It essentially is, Dan! Poor performance measurement systems create toxic side-effects. Managers practice myopia by cutting R&D or training to boost this year's bonus, or sub-optimise by fighting other departments. Examiners frequently test your ability to spot these dysfunctional behaviors, such as revenue padding or cost deferral, in complex case study scenarios. Misrepresentation and tunnel vision further distort true corporate performance, misleading key investors and stakeholders regarding actual health."
       },
       {
         "speaker": "Dan",
-        "text": "So how do we design proper performance-related pay targets?"
+        "text": "How do examiners test this mathematically or structurally in Section A and B APM case studies, Denitta? Any specific calculation pointers for EVA or bonuses?"
       },
       {
         "speaker": "Denitta",
-        "text": "They must be SMART, controllable by the employee, kept as a small prioritised set, and rewarded appropriately. Linking them correctly makes everyone see that performance creates organisational success and continuous improvement."
+        "text": "They love examining EVA-linked reward schemes, economic profit calculations, or asking you to redesign dysfunctional bonus structures! Remember the golden rule of accountability: never hold managers responsible for costs or revenues completely outside their direct control, such as corporate overhead allocations or sudden macroeconomic currency shocks. Clear operational accountability guarantees fair performance evaluation and reduces dysfunctional managerial game-playing across global business units."
       },
       {
         "speaker": "Dan",
-        "text": "But get it wrong, and you trigger classic APM dysfunctions like myopia, gaming, measure fixation, sub-optimisation, tunnel vision, misrepresentation, misinterpretation, and ossification."
+        "text": "That wraps up Chapter 9! HR isn't just background admin; it's the beating heart of strategic performance management and control. Any final takeaway for our listeners?"
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on. Poorly designed systems destroy trust and create massive stress."
-      },
-      {
-        "speaker": "Dan",
-        "text": "That was a whistle-stop tour. What is our final takeaway for the exam?"
-      },
-      {
-        "speaker": "Denitta",
-        "text": "Always check if your reward schemes and SMART targets truly drive strategic alignment instead of triggering gaming and dysfunctional behaviour."
+        "text": "Spot on, Dan! Master Hopwood styles, know your reward methods inside out, and always critique bonus schemes for gaming and myopia. Nail these core principles in your exam answers, and you will secure those vital professional marks! Always remember that aligning human resource management with corporate strategy remains the definitive key to unlocking long-term sustainable competitive advantage and driving stellar organisational performance."
       }
     ],
     "cues": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to APM revision. Today we are tackling Chapter nine on human resource aspects of performance management. Denitta, why do people matter so much in APM?",
+        "text": "Denitta, why is HRM such a big deal in APM? I thought HR was just hiring, firing, and admin tasks, not advanced performance management! How does it tie into corporate strategy?",
         "startFraction": 0.0,
-        "endFraction": 0.0562
+        "endFraction": 0.03261
       },
       {
         "speaker": "Denitta",
-        "text": "Because employees are no longer seen as just an expensive necessity, Dan. They are a strategic resource providing a competitive advantage. HRM covers everything from recruitment to termination, but in APM, our focus is squarely on performance measurement and reward practices.",
-        "startFraction": 0.0562,
-        "endFraction": 0.14854
+        "text": "Not anymore, Dan! HRM is now viewed as a strategic, coherent approach to managing your most valued assets. Depending on your corporate strategy, HR looks totally different. Under a differentiation strategy, we want creative, highly skilled innovators rewarded for long-term success. Under cost leadership, we need strict controls, standardized training, and short-term cost efficiency. Furthermore, HR policies govern recruitment, employee development, and termination, ensuring that the entire workforce actively contributes to sustainable competitive advantage.",
+        "startFraction": 0.03261,
+        "endFraction": 0.13648
       },
       {
         "speaker": "Dan",
-        "text": "Got it. And when managers are being appraised, Hopwood identified three distinct management styles we need to know for the exam. What are they?",
-        "startFraction": 0.14854,
-        "endFraction": 0.19411
+        "text": "Hopwood identified three management styles of appraisal. Does a budget-constrained style always lead to bad behavior and toxic workplace stress? What about profit-conscious styles, and how do managers react under each approach?",
+        "startFraction": 0.13648,
+        "endFraction": 0.17341
       },
       {
         "speaker": "Denitta",
-        "text": "First, budget constrained, where short-term financial targets like ROCE rule. It ensures targets are met, but it causes stress, short-termism, and data manipulation. Second, profit-conscious, linking rewards to long-term profitability like project NPV, reducing stress but risking cash flow issues or ignoring ESG factors.",
-        "startFraction": 0.19411,
-        "endFraction": 0.31043
+        "text": "It certainly pushes managers toward short-termism, data manipulation, and high stress because rewards depend strictly on hitting current budgets like ROCE! A profit-conscious style focuses on long-term NPV, giving greater flexibility and better working relationships. Meanwhile, a non-accounting style looks purely at operational drivers like customer satisfaction, though it can neglect financial realities. Examiners love testing how these distinct appraisal approaches alter manager motivation and operational risk, particularly in manufacturing or service divisions.",
+        "startFraction": 0.17341,
+        "endFraction": 0.28099
       },
       {
         "speaker": "Dan",
-        "text": "And the third Hopwood style?",
-        "startFraction": 0.31043,
-        "endFraction": 0.32106
+        "text": "Those three maxims are everywhere in APM exams. What gets measured gets done, and what gets rewarded gets repeated. Simple right? Are there hidden strategic risks when these mechanisms fail?",
+        "startFraction": 0.28193,
+        "endFraction": 0.31189
       },
       {
         "speaker": "Denitta",
-        "text": "Non-accounting, focusing on drivers like employee satisfaction and productivity. It targets causes rather than financial effects, though it can neglect financial implications. But remember, exam caution is needed with data manipulation. Accounting data isn't easily faked; manipulation usually means policy changes, not outright fraud.",
-        "startFraction": 0.32106,
-        "endFraction": 0.43454
+        "text": "Deceptively simple, Dan! If you reward the wrong behavior, employees will enthusiastically repeat inappropriate actions. Beyond motivation, reward systems must attract talent, control payroll costs, and align employee risk appetite with the firm. Poorly designed schemes trigger severe strategic, behavioral, financial, legal, and ethical risks that can ruin an organisation. Management must ensure rewards comply with regulatory requirements while actively fostering an ethical culture to prevent massive reputational damage.",
+        "startFraction": 0.31189,
+        "endFraction": 0.40778
       },
       {
         "speaker": "Dan",
-        "text": "That is a crucial tip for our APM answers. Now, what is the actual purpose of a reward system?",
-        "startFraction": 0.43454,
-        "endFraction": 0.46767
+        "text": "Executive share option schemes sound fantastic for shareholder alignment. Why do examiners love grilling us on their dark side and manipulation risks in Section B case studies?",
+        "startFraction": 0.40778,
+        "endFraction": 0.46167
       },
       {
         "speaker": "Denitta",
-        "text": "It is the monetary, non-monetary, and psychological payments for work done. The golden rules are what gets measured gets done, what gets measured and fed back gets done well, and what gets rewarded gets repeated. It aligns employee behaviour with strategic goals.",
-        "startFraction": 0.46767,
-        "endFraction": 0.55018
+        "text": "Because options can encourage reckless risk-seeking and intense temptation to manipulate short-term share price right before the exercise window! Basic pay is safe and cheap but uninspiring. Benefits tailor rewards nicely, while performance-related pay motivates achievement-if your targets are properly constructed and administered without excessive cost. Ultimately, executive schemes must balance long-term sustainable growth against the hazardous incentive of artificial share price inflation and costly administrative burdens.",
+        "startFraction": 0.46167,
+        "endFraction": 0.53569
       },
       {
         "speaker": "Dan",
-        "text": "Makes total sense. What methods of reward can companies use?",
-        "startFraction": 0.55018,
-        "endFraction": 0.57257
+        "text": "So we tie executive and staff bonuses to targets. As long as they are SMART, everyone wins and feels motivated, correct? What if employees lack control over those metrics?",
+        "startFraction": 0.53663,
+        "endFraction": 0.56874
       },
       {
         "speaker": "Denitta",
-        "text": "There is basic pay, which is cheap and meets basic needs but doesn't motivate performance. Then benefits like health insurance, executive share option schemes aligning management with shareholders, and performance-related pay linked to individual or group results.",
-        "startFraction": 0.57257,
-        "endFraction": 0.65428
+        "text": "Only if those targets are also fully controllable by the employee, small in number, prioritized, and fairly rewarded! If employees have zero control over the financial metric, performance-related pay becomes a stressful lottery, destroying morale, increasing staff turnover, and creating intense workplace friction across departments. Targets must specifically be attainable, relevant to the overall mission, and strictly time-bound to prevent employee disillusionment and ensure long-term commitment.",
+        "startFraction": 0.56874,
+        "endFraction": 0.65945
       },
       {
         "speaker": "Dan",
-        "text": "But poorly designed reward schemes bring massive risks, right?",
-        "startFraction": 0.65428,
-        "endFraction": 0.6761
+        "text": "Myopia, gaming, ossification... this list of eight perils of poorly designed measurement systems sounds like a medical textbook for sickness! How do managers game this in practice?",
+        "startFraction": 0.65945,
+        "endFraction": 0.69033
       },
       {
         "speaker": "Denitta",
-        "text": "Absolutely, Dan. We face strategic, behavioural, financial, and legal risks. If your reward scheme is out of sync, you attract the wrong people and encourage toxic, dysfunctional behaviour.",
-        "startFraction": 0.6761,
-        "endFraction": 0.74224
+        "text": "It essentially is, Dan! Poor performance measurement systems create toxic side-effects. Managers practice myopia by cutting R&D or training to boost this year's bonus, or sub-optimise by fighting other departments. Examiners frequently test your ability to spot these dysfunctional behaviors, such as revenue padding or cost deferral, in complex case study scenarios. Misrepresentation and tunnel vision further distort true corporate performance, misleading key investors and stakeholders regarding actual health.",
+        "startFraction": 0.69033,
+        "endFraction": 0.79006
       },
       {
         "speaker": "Dan",
-        "text": "So how do we design proper performance-related pay targets?",
-        "startFraction": 0.74224,
-        "endFraction": 0.76327
+        "text": "How do examiners test this mathematically or structurally in Section A and B APM case studies, Denitta? Any specific calculation pointers for EVA or bonuses?",
+        "startFraction": 0.79101,
+        "endFraction": 0.81669
       },
       {
         "speaker": "Denitta",
-        "text": "They must be SMART, controllable by the employee, kept as a small prioritised set, and rewarded appropriately. Linking them correctly makes everyone see that performance creates organisational success and continuous improvement.",
-        "startFraction": 0.76327,
-        "endFraction": 0.83799
+        "text": "They love examining EVA-linked reward schemes, economic profit calculations, or asking you to redesign dysfunctional bonus structures! Remember the golden rule of accountability: never hold managers responsible for costs or revenues completely outside their direct control, such as corporate overhead allocations or sudden macroeconomic currency shocks. Clear operational accountability guarantees fair performance evaluation and reduces dysfunctional managerial game-playing across global business units.",
+        "startFraction": 0.81669,
+        "endFraction": 0.90085
       },
       {
         "speaker": "Dan",
-        "text": "But get it wrong, and you trigger classic APM dysfunctions like myopia, gaming, measure fixation, sub-optimisation, tunnel vision, misrepresentation, misinterpretation, and ossification.",
-        "startFraction": 0.83799,
-        "endFraction": 0.90743
+        "text": "That wraps up Chapter 9! HR isn't just background admin; it's the beating heart of strategic performance management and control. Any final takeaway for our listeners?",
+        "startFraction": 0.90085,
+        "endFraction": 0.92762
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on. Poorly designed systems destroy trust and create massive stress.",
-        "startFraction": 0.90743,
-        "endFraction": 0.93579
-      },
-      {
-        "speaker": "Dan",
-        "text": "That was a whistle-stop tour. What is our final takeaway for the exam?",
-        "startFraction": 0.93579,
-        "endFraction": 0.9584
-      },
-      {
-        "speaker": "Denitta",
-        "text": "Always check if your reward schemes and SMART targets truly drive strategic alignment instead of triggering gaming and dysfunctional behaviour.",
-        "startFraction": 0.9584,
+        "text": "Spot on, Dan! Master Hopwood styles, know your reward methods inside out, and always critique bonus schemes for gaming and myopia. Nail these core principles in your exam answers, and you will secure those vital professional marks! Always remember that aligning human resource management with corporate strategy remains the definitive key to unlocking long-term sustainable competitive advantage and driving stellar organisational performance.",
+        "startFraction": 0.92762,
         "endFraction": 1.0
       }
     ],
-    "podcastWords": 436,
+    "podcastWords": 769,
     "audioUrl": "./hub/audio/chapters/ch09.mp3",
-    "durationSec": 176,
-    "audioSizeBytes": 1408364
+    "durationSec": 372,
+    "audioSizeBytes": 3724844,
+    "videoUrl": "./hub/video/chapters/ch09.mp4",
+    "videoSizeBytes": 17607950,
+    "ttsEngine": "gemini-3.8-flash-lite-tts"
   },
   {
     "chapter": 10,
