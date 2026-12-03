@@ -188,24 +188,54 @@
               <p class="section-desc">12 × ~10-min sitcom episodes covering all 16 chapter summaries, every major &amp; niche model, all 123 formulas, and real Section A/B exam question blueprints.</p>
             </div>
             <div class="articles-hero-actions">
+              <button id="finaleOpenFlowBtn" class="pill-btn" type="button">🧭 APM Flowchart</button>
               <button id="finaleResumeBtn" class="pill-btn pill-btn-accent" type="button">▶ Start Ep 01</button>
               <span id="finaleSeasonSummary" class="badge-pill badge-slate">12 episodes · ~2h Sitcom</span>
             </div>
           </div>
 
-          <div class="toolbar-row">
-            <div class="search-box search-box-sm">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-              <input id="finaleSearch" type="search" placeholder="Search model, chapter, formula, or exam Q..." autocomplete="off" />
+          <div class="finale-mode-bar">
+            <div id="finaleShelfModeToggle" class="segmented-mini">
+              <button type="button" data-finale-shelf-tab="episodes" class="active">🎬 12 Sitcom Episodes</button>
+              <button type="button" data-finale-shelf-tab="flowchart">🧭 APM-Wide Flowchart ("Who Are You?")</button>
             </div>
-            <select id="finaleFilterSelect" class="select-pill" aria-label="Filter Finale episodes">
-              <option value="all">All 12 Episodes</option>
-              <option value="ready">Ready to Watch</option>
-              <option value="vault">Ep 11–12 Vault &amp; Blueprint</option>
-            </select>
           </div>
 
-          <div id="finaleEpisodesGrid" class="chapters-grid" aria-live="polite"></div>
+          <div id="finaleEpisodesSection">
+            <div class="toolbar-row">
+              <div class="search-box search-box-sm">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input id="finaleSearch" type="search" placeholder="Search model, chapter, formula, or exam Q..." autocomplete="off" />
+              </div>
+              <select id="finaleFilterSelect" class="select-pill" aria-label="Filter Finale episodes">
+                <option value="all">All 12 Episodes</option>
+                <option value="ready">Ready to Watch</option>
+                <option value="vault">Ep 11–12 Vault &amp; Blueprint</option>
+              </select>
+            </div>
+
+            <div id="finaleEpisodesGrid" class="chapters-grid" aria-live="polite"></div>
+          </div>
+
+          <div id="finaleFlowchartSection" class="hidden">
+            <div class="ff-controls-bar">
+              <div class="search-box search-box-sm">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input id="finaleFlowSearch" type="search" placeholder="Search model, little detail, formula, or trap..." autocomplete="off" />
+              </div>
+              <div id="finaleFlowFilters" class="ff-filter-group">
+                <button type="button" class="pill-btn-mini active" data-flow-filter="all">All Nodes</button>
+                <button type="button" class="pill-btn-mini" data-flow-filter="little">💎 Little Things</button>
+                <button type="button" class="pill-btn-mini" data-flow-filter="traps">⚠ Traps</button>
+                <button type="button" class="pill-btn-mini" data-flow-filter="formulas">📐 Formulas</button>
+              </div>
+              <div class="ff-expand-actions">
+                <button id="finaleFlowExpandAllBtn" class="pill-btn-mini" type="button">Expand All</button>
+                <button id="finaleFlowCollapseAllBtn" class="pill-btn-mini" type="button">Collapse</button>
+              </div>
+            </div>
+            <div id="finaleFlowTreeMount" class="ff-tree-mount"></div>
+          </div>
         </div>
 
         <div id="finalePlayerWrap" class="hidden">

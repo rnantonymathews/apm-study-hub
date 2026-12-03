@@ -3,6 +3,7 @@ import { ApmAiEngine } from './ai.js';
 import { BlankNotebookModal } from './notebook.js';
 import { GeminiLiveTutor } from './live-tutor.js';
 import { FinaleSitcomPlayer } from './finale-player.js';
+import { FinaleMasterFlowchart } from './finale-flowchart.js';
 
 const STORAGE = {
   readProgress: 'apm_read_progress_v1',
@@ -473,9 +474,28 @@ class ApmStudyHubApp {
       onEpisodeProgress: () => this._renderFinaleSpotlight(document.getElementById('chapterSearch')?.value.trim().toLowerCase() || ''),
     });
 
+    this.finaleFlowchart = new FinaleMasterFlowchart({
+      onWatchEpisodeAct: (epNum, actNum) => this.finalePlayer.openEpisode(epNum, actNum),
+      onOpenChapterFormulas: (chNum) => {
+        const chObj = this.chapters.find((c) => c.chapter === chNum);
+        this._showChapterFormulasModal(chNum, chObj?.title || '');
+      },
+      onOpenCbeCase: (cbeId) => {
+        const picked = this.cbeCases.find((c) => c.id === cbeId) || this.cbeCases[0];
+        this.switchView('write');
+        document.querySelector('[data-exam-mode="cbe"]')?.click();
+        if (picked) this._loadCbeCase(picked);
+      },
+    });
+
     await this._loadData();
-    await this.finalePlayer.loadSeriesData();
+    await Promise.all([
+      this.finalePlayer.loadSeriesData(),
+      this.finaleFlowchart.loadData(),
+    ]);
     this.finalePlayer.bindDom();
+    this.finaleFlowchart.bindDom();
+    this.finaleFlowchart.render();
     this._populateChapterFilters();
     this._renderChapters();
     this._renderLongbooks();
@@ -1089,7 +1109,7 @@ class ApmStudyHubApp {
     if (!el || !this.finalePlayer) return;
     const eps = this.finalePlayer.episodes || [];
     const matchHay = [
-      'the finale sitcom 2 hour 10 min master series all models niche formulas exam questions archetypes',
+      'the finale sitcom 2 hour 10 min master series all models niche formulas exam questions archetypes flowchart who are you management accountant map',
       ...eps.flatMap((e) => [e.title, e.tagline, ...(e.models || []), ...(e.questionTypes || [])]),
     ]
       .join(' ')
@@ -1100,22 +1120,29 @@ class ApmStudyHubApp {
     }
     const stats = this.finalePlayer.getSpotlightStats();
     const statusText = stats.ready > 0
-      ? `${stats.ready}/${stats.total} episodes live · ${stats.watched} watched`
-      : `${stats.total || 12} episodes planned · ~2 hours total`;
+      ? `${stats.ready}/${stats.total} episodes + Master Flowchart`
+      : `${stats.total || 12} episodes + Master Flowchart`;
     el.classList.remove('hidden');
     el.innerHTML = `
       <div>
-        <span class="chapter-num-badge" style="background:var(--amber-soft);color:var(--amber);border-color:rgba(217,119,6,0.3);">★ THE FINALE · SITCOM MASTER SERIES</span>
-        <h2 class="finale-spotlight-title">The Night Before APM — Complete 2-Hour Stickman Sitcom</h2>
-        <p class="finale-spotlight-desc">Dan &amp; Denitta cover every chapter summary, every major &amp; niche model, all 123 formulas, and Section A/B exam question blueprints across ${stats.total || 12} × ~10-min episodes.</p>
+        <span class="chapter-num-badge" style="background:var(--amber-soft);color:var(--amber);border-color:rgba(217,119,6,0.3);">★ THE FINALE · SITCOM + INTERACTIVE FLOWCHART</span>
+        <h2 class="finale-spotlight-title">The Night Before APM — 2-Hour Sitcom &amp; Full APM Master Map</h2>
+        <p class="finale-spotlight-desc">Watch all ${stats.total || 12} × ~10-min Dan &amp; Denitta episodes OR explore the click-to-expand "Who Are You as a Management Accountant?" flowchart connecting every model, little detail &amp; exam trap.</p>
       </div>
       <div class="finale-spotlight-cta">
         <span class="badge-pill badge-emerald">${escapeHtml(statusText)}</span>
-        <span class="pill-btn pill-btn-accent">Watch Series →</span>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;">
+          <button type="button" class="pill-btn" id="spotlightFlowchartBtn">🧭 Flowchart</button>
+          <span class="pill-btn pill-btn-accent">Watch Series →</span>
+        </div>
       </div>
     `;
-    const openFinale = () => this.finalePlayer.openSeriesShelf();
+    const openFinale = () => this.finalePlayer.openSeriesShelf('episodes');
     el.onclick = openFinale;
+    document.getElementById('spotlightFlowchartBtn')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      this.finalePlayer.openSeriesShelf('flowchart');
+    });
     el.onkeydown = (e) => {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();

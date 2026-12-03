@@ -652,6 +652,7 @@ export class FinaleSitcomPlayer {
     this.series = null;
     this.episodes = [];
     this.activeEp = null;
+    this.shelfMode = 'episodes'; // 'episodes' | 'flowchart'
     this.drawerTab = 'transcript'; // 'transcript' | 'vault'
     this.sfxEnabled = true;
 
@@ -718,6 +719,10 @@ export class FinaleSitcomPlayer {
 
     document.getElementById('finaleSearch')?.addEventListener('input', () => this.renderShelf());
     document.getElementById('finaleFilterSelect')?.addEventListener('change', () => this.renderShelf());
+    document.getElementById('finaleOpenFlowBtn')?.addEventListener('click', () => this.setShelfMode('flowchart'));
+    document.querySelectorAll('#finaleShelfModeToggle [data-finale-shelf-tab]').forEach((btn) => {
+      btn.addEventListener('click', () => this.setShelfMode(btn.dataset.finaleShelfTab || 'episodes'));
+    });
 
     document.getElementById('finalePlayerBackBtn')?.addEventListener('click', () => {
       this.stopPlayback();
@@ -809,7 +814,16 @@ export class FinaleSitcomPlayer {
     return { total: this.episodes.length, ready: readyEps.length, watched, totalMins };
   }
 
-  openSeriesShelf() {
+  setShelfMode(mode = 'episodes') {
+    this.shelfMode = mode === 'flowchart' ? 'flowchart' : 'episodes';
+    document.querySelectorAll('#finaleShelfModeToggle [data-finale-shelf-tab]').forEach((b) => {
+      b.classList.toggle('active', b.dataset.finaleShelfTab === this.shelfMode);
+    });
+    document.getElementById('finaleEpisodesSection')?.classList.toggle('hidden', this.shelfMode !== 'episodes');
+    document.getElementById('finaleFlowchartSection')?.classList.toggle('hidden', this.shelfMode !== 'flowchart');
+  }
+
+  openSeriesShelf(mode = 'episodes') {
     document.getElementById('read-chapters-view')?.classList.add('hidden');
     document.getElementById('read-longbooks-view')?.classList.add('hidden');
     document.getElementById('read-articles-view')?.classList.add('hidden');
@@ -817,6 +831,7 @@ export class FinaleSitcomPlayer {
     document.getElementById('read-finale-view')?.classList.remove('hidden');
     document.getElementById('finaleShelfWrap')?.classList.remove('hidden');
     document.getElementById('finalePlayerWrap')?.classList.add('hidden');
+    this.setShelfMode(mode);
     this.renderShelf();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -915,7 +930,7 @@ export class FinaleSitcomPlayer {
     }
   }
 
-  openEpisode(epNum) {
+  openEpisode(epNum, startActNum = null) {
     const ep = this.episodes.find((e) => e.ep === epNum);
     if (!ep || !ep.audioUrl) return;
     this.stopPlayback();
@@ -923,6 +938,11 @@ export class FinaleSitcomPlayer {
     this.lastCueIdx = -1;
     this.lastActIdx = -1;
 
+    document.getElementById('read-chapters-view')?.classList.add('hidden');
+    document.getElementById('read-longbooks-view')?.classList.add('hidden');
+    document.getElementById('read-articles-view')?.classList.add('hidden');
+    document.getElementById('read-pdf-view')?.classList.add('hidden');
+    document.getElementById('read-finale-view')?.classList.remove('hidden');
     document.getElementById('finaleShelfWrap')?.classList.add('hidden');
     document.getElementById('finalePlayerWrap')?.classList.remove('hidden');
     document.getElementById('finaleEpTitle').textContent = `EP ${String(ep.ep).padStart(2, '0')} · ${ep.title}`;
@@ -940,7 +960,8 @@ export class FinaleSitcomPlayer {
     }
     const dur = this._getDuration();
     document.getElementById('finaleTimeTotal').textContent = this._fmtTime(dur);
-    const savedSec = this.progress[ep.ep]?.completed ? 0 : (this.progress[ep.ep]?.timeSec || 0);
+    const targetAct = startActNum ? (ep.acts || []).find((a) => a.act === startActNum) : null;
+    const savedSec = targetAct ? targetAct.startSec : (this.progress[ep.ep]?.completed ? 0 : (this.progress[ep.ep]?.timeSec || 0));
     document.getElementById('finaleTimeCurrent').textContent = this._fmtTime(savedSec);
     const seekEl = document.getElementById('finaleSeekBar');
     if (seekEl) seekEl.value = dur > 0 ? Math.round((savedSec / dur) * 1000) : 0;
@@ -948,6 +969,9 @@ export class FinaleSitcomPlayer {
     this._renderActJumpPills();
     this.renderDrawer();
     this.drawFrameAt(savedSec);
+    if (targetAct) {
+      this._highlightActiveUi(Math.max(0, (ep.acts || []).indexOf(targetAct)), this._findCueIdx(savedSec));
+    }
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
