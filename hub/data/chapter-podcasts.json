@@ -1966,171 +1966,174 @@
     "turns": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your APM revision podcast. I am Dan, and with me is Denitta. Today we are tackling Chapter twelve on not-for-profit organisations. Denitta, what sets an NFP apart from the private sector?"
+        "text": "Denitta, in APM, why do not-for-profit organisations give candidates such headaches compared to standard commercial businesses? We always talk about profit maximization, but here the rules completely change. How should we approach their fundamental purpose in the exam?"
       },
       {
         "speaker": "Denitta",
-        "text": "Hi Dan. Simple. NFPs like charities, sports clubs, healthcare and defence do not aim to maximise shareholder wealth. Instead, their core goal is to maximise benefits for their beneficiaries."
+        "text": "Because they lack a clean profit motive, Dan! Without share prices or external shareholders, their primary goal is maximizing beneficiary value across social, cultural, and welfare dimensions. That turns traditional performance measurement entirely on its head! Think about organisations like the UK Ministry of Defence or Oxfam. Their targets are deeply philanthropic, focusing on long-lasting solutions to poverty or international peace rather than earnings per share. Examiners expect you to recognize these distinct operational drivers immediately."
       },
       {
         "speaker": "Dan",
-        "text": "That sounds straightforward, but Kaplan highlights major performance management problems. Let us break them down. First, non-quantifiable costs and benefits. How do we fix that?"
+        "text": "So when costs and benefits cannot be easily measured in monetary terms, how do managers even begin to evaluate decisions? It feels like trying to put a price tag on intangible community benefits or negative externalities."
       },
       {
         "speaker": "Denitta",
-        "text": "You use cost benefit analysis to try to quantify everything in monetary terms, or you assess value for money. Then there is the funding issue. Many public sector bodies do not generate revenue; funds are invested by the government. So how do we know if funds are well spent?"
+        "text": "They use Cost-Benefit Analysis to monetize stakeholder impacts, or turn to Value for Money frameworks! But watch out for negative externalities like traffic congestion from new council housing, or hidden cost trade-offs like cheaper cleaning firms increasing infection risks. When a museum offers free admission, there is no direct market scale for improved education or cultural awareness. Management must carefully weigh these non-financial factors against budgets, ensuring that third-party costs are fully recognized in decision-making."
       },
       {
         "speaker": "Dan",
-        "text": "Through a value for money framework. But wait, what about stakeholder conflict?"
+        "text": "Multiple stakeholders mean multiple conflicts! If patients want 24/7 care but staff want regular daytime hours, someone has to give. How can public sector entities balance these competing demands without causing a staffing crisis?"
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. Multiple stakeholders mean multiple, diverse, and often conflicting objectives. Solutions include prioritising objectives, making compromises, and using that same VFM framework. Plus, you cannot ignore politics. High public scrutiny makes health and education prime targets for political interference, demanding a long-term focus."
+        "text": "Exactly! Examiners love testing how NFP organizations resolve this through objective prioritization and stakeholder compromise. You balance staff shift work with generous rewards, then measure the agreed mission using a robust Value for Money framework. Stakeholder mapping helps identify who holds the most power and interest. By compromising on working patterns while prioritizing patient clinical outcomes, management ensures the core mission is achieved without completely alienating the workforce."
       },
       {
         "speaker": "Dan",
-        "text": "That is why we rely so heavily on non-financial performance indicators, right?"
+        "text": "Politicians love promising increased funding and improved health targets. But does political interference actually help performance, or does it just create administrative chaos for public sector managers trying to deliver real care?"
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on. NFPIs are vital because NFPs lack profit goals and revenue streams, making traditional financial indicators less relevant. They capture the subjective, non-financial mission."
+        "text": "Rarely, Dan! Political funding often targets vote-winning hotspots rather than genuine need. Managers get trapped chasing measurable elective surgery targets while emergency care collapses, spending more time on data manipulation than actual service delivery. This short-termism undermines long-term strategic goals. Furthermore, public scrutiny can force organizations to shift resources away from vital preventative services toward whatever metric currently looks best on a ministerial press release."
       },
       {
         "speaker": "Dan",
-        "text": "Which brings us straight to the classic three Es of value for money. Walk us through them, Denitta."
+        "text": "Value for Money is the cornerstone of NFP performance measurement. Walk us through the classic 3 Es framework and how we should apply them to complex public sector case studies in the exam."
       },
       {
         "speaker": "Denitta",
-        "text": "Economy checks if the appropriate quantity and quality of resources inputs are bought at the lowest cost possible. Efficiency measures how well those inputs are converted into outputs. And effectiveness looks at how well those actual outputs help achieve the organisation stated objectives. Sometimes a fourth E, equity, is also added."
+        "text": "It starts with Economy: acquiring resource inputs at the lowest cost without sacrificing quality. Efficiency measures how well those inputs convert into outputs. Effectiveness checks if outputs actually achieve the organizational objectives, plus Equity ensures fair distribution! You must choose appropriate financial and non-financial performance indicators for each E. Be careful, because conflicts frequently arise; driving down input costs too aggressively under economy can severely damage the overall effectiveness of patient care."
       },
       {
         "speaker": "Dan",
-        "text": "Brilliant. Now what about benchmarking and league tables in the public sector? What are the pros and cons?"
+        "text": "Government bodies love league tables to stimulate competition and show transparency. Why do APM examiners criticize them so much when they seem like such a straightforward way to compare public institutions?"
       },
       {
         "speaker": "Denitta",
-        "text": "Pros include stimulating competition, ensuring accountability, making performance transparent, and letting consumers choose. But the cons are brutal. You get weighted average score distortions, dysfunctional behaviour if targets miss the mission, gaming, creative reporting, and poor rankings destroying staff morale and public trust."
+        "text": "Because league tables rely on weighted average scores that hide terrible absolute performance! They trigger massive dysfunctional behavior, gaming, and creative reporting where managers obsess over ranking numbers while actual service quality nosedives. When an organization gets a poor ranking, public trust plummets and employee morale crashes, which paradoxically worsens future performance. Examiners expect you to question the validity of the underlying data inputs and weightings chosen for these rankings."
       },
       {
         "speaker": "Dan",
-        "text": "And targets have their own issues too, like central control struggles, setting the wrong difficulty level, all-or-nothing traps, and lack of staff ownership."
+        "text": "Targets should improve efficiency and accountability. When do public sector performance targets go completely off the rails and transform into tools that actively damage organizational culture and service delivery?"
       },
       {
         "speaker": "Denitta",
-        "text": "Absolutely, Dan. It is a minefield."
+        "text": "When they are set centrally by politicians with zero local input! If targets ignore local operating conditions, managers either game the metrics or treat failure as an all-or-nothing catastrophe, destroying employee motivation and ruining service quality. Centralized targets often encourage short-term gaming behaviour, such as discharging patients prematurely just to meet bed-turnover quotas before a reporting deadline, completely defeating the underlying purpose of healthcare provision."
       },
       {
         "speaker": "Dan",
-        "text": "So what is our killer exam takeaway for this chapter?"
+        "text": "That wraps up Not-for-Profit performance management! Any final golden rules for the exam room, Denitta, to ensure candidates pick up every available professional and technical mark on this topic?"
       },
       {
         "speaker": "Denitta",
-        "text": "Always evaluate NFP performance by balancing the three Es of value for money while critically assessing the dysfunctional behavioral risks of targets and league tables."
+        "text": "Always anchor your evaluation in the 3 Es of Value for Money, use non-financial performance indicators, and ruthlessly critique league table gaming and political interference. Ace that scenario and secure those passes! Make sure you clearly structure your answers using the case study exhibits, addressing stakeholder conflicts directly and demonstrating commercial acumen tailored specifically to the public and charitable sector environment."
       }
     ],
     "cues": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your APM revision podcast. I am Dan, and with me is Denitta. Today we are tackling Chapter twelve on not-for-profit organisations. Denitta, what sets an NFP apart from the private sector?",
+        "text": "Denitta, in APM, why do not-for-profit organisations give candidates such headaches compared to standard commercial businesses? We always talk about profit maximization, but here the rules completely change. How should we approach their fundamental purpose in the exam?",
         "startFraction": 0.0,
-        "endFraction": 0.07506
+        "endFraction": 0.04005
       },
       {
         "speaker": "Denitta",
-        "text": "Hi Dan. Simple. NFPs like charities, sports clubs, healthcare and defence do not aim to maximise shareholder wealth. Instead, their core goal is to maximise benefits for their beneficiaries.",
-        "startFraction": 0.07506,
-        "endFraction": 0.14882
+        "text": "Because they lack a clean profit motive, Dan! Without share prices or external shareholders, their primary goal is maximizing beneficiary value across social, cultural, and welfare dimensions. That turns traditional performance measurement entirely on its head! Think about organisations like the UK Ministry of Defence or Oxfam. Their targets are deeply philanthropic, focusing on long-lasting solutions to poverty or international peace rather than earnings per share. Examiners expect you to recognize these distinct operational drivers immediately.",
+        "startFraction": 0.04005,
+        "endFraction": 0.13409
       },
       {
         "speaker": "Dan",
-        "text": "That sounds straightforward, but Kaplan highlights major performance management problems. Let us break them down. First, non-quantifiable costs and benefits. How do we fix that?",
-        "startFraction": 0.14882,
-        "endFraction": 0.21409
+        "text": "So when costs and benefits cannot be easily measured in monetary terms, how do managers even begin to evaluate decisions? It feels like trying to put a price tag on intangible community benefits or negative externalities.",
+        "startFraction": 0.13409,
+        "endFraction": 0.16779
       },
       {
         "speaker": "Denitta",
-        "text": "You use cost benefit analysis to try to quantify everything in monetary terms, or you assess value for money. Then there is the funding issue. Many public sector bodies do not generate revenue; funds are invested by the government. So how do we know if funds are well spent?",
-        "startFraction": 0.21409,
-        "endFraction": 0.30545
+        "text": "They use Cost-Benefit Analysis to monetize stakeholder impacts, or turn to Value for Money frameworks! But watch out for negative externalities like traffic congestion from new council housing, or hidden cost trade-offs like cheaper cleaning firms increasing infection risks. When a museum offers free admission, there is no direct market scale for improved education or cultural awareness. Management must carefully weigh these non-financial factors against budgets, ensuring that third-party costs are fully recognized in decision-making.",
+        "startFraction": 0.16779,
+        "endFraction": 0.26822
       },
       {
         "speaker": "Dan",
-        "text": "Through a value for money framework. But wait, what about stakeholder conflict?",
-        "startFraction": 0.30545,
-        "endFraction": 0.33439
+        "text": "Multiple stakeholders mean multiple conflicts! If patients want 24/7 care but staff want regular daytime hours, someone has to give. How can public sector entities balance these competing demands without causing a staffing crisis?",
+        "startFraction": 0.26916,
+        "endFraction": 0.30773
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. Multiple stakeholders mean multiple, diverse, and often conflicting objectives. Solutions include prioritising objectives, making compromises, and using that same VFM framework. Plus, you cannot ignore politics. High public scrutiny makes health and education prime targets for political interference, demanding a long-term focus.",
-        "startFraction": 0.33439,
-        "endFraction": 0.45898
+        "text": "Exactly! Examiners love testing how NFP organizations resolve this through objective prioritization and stakeholder compromise. You balance staff shift work with generous rewards, then measure the agreed mission using a robust Value for Money framework. Stakeholder mapping helps identify who holds the most power and interest. By compromising on working patterns while prioritizing patient clinical outcomes, management ensures the core mission is achieved without completely alienating the workforce.",
+        "startFraction": 0.30773,
+        "endFraction": 0.39799
       },
       {
         "speaker": "Dan",
-        "text": "That is why we rely so heavily on non-financial performance indicators, right?",
-        "startFraction": 0.45898,
-        "endFraction": 0.48822
+        "text": "Politicians love promising increased funding and improved health targets. But does political interference actually help performance, or does it just create administrative chaos for public sector managers trying to deliver real care?",
+        "startFraction": 0.39799,
+        "endFraction": 0.43564
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on. NFPIs are vital because NFPs lack profit goals and revenue streams, making traditional financial indicators less relevant. They capture the subjective, non-financial mission.",
-        "startFraction": 0.48822,
-        "endFraction": 0.55851
+        "text": "Rarely, Dan! Political funding often targets vote-winning hotspots rather than genuine need. Managers get trapped chasing measurable elective surgery targets while emergency care collapses, spending more time on data manipulation than actual service delivery. This short-termism undermines long-term strategic goals. Furthermore, public scrutiny can force organizations to shift resources away from vital preventative services toward whatever metric currently looks best on a ministerial press release.",
+        "startFraction": 0.43564,
+        "endFraction": 0.53124
       },
       {
         "speaker": "Dan",
-        "text": "Which brings us straight to the classic three Es of value for money. Walk us through them, Denitta.",
-        "startFraction": 0.55851,
-        "endFraction": 0.59115
+        "text": "Value for Money is the cornerstone of NFP performance measurement. Walk us through the classic 3 Es framework and how we should apply them to complex public sector case studies in the exam.",
+        "startFraction": 0.53218,
+        "endFraction": 0.56482
       },
       {
         "speaker": "Denitta",
-        "text": "Economy checks if the appropriate quantity and quality of resources inputs are bought at the lowest cost possible. Efficiency measures how well those inputs are converted into outputs. And effectiveness looks at how well those actual outputs help achieve the organisation stated objectives. Sometimes a fourth E, equity, is also added.",
-        "startFraction": 0.59115,
-        "endFraction": 0.7044
+        "text": "It starts with Economy: acquiring resource inputs at the lowest cost without sacrificing quality. Efficiency measures how well those inputs convert into outputs. Effectiveness checks if outputs actually achieve the organizational objectives, plus Equity ensures fair distribution! You must choose appropriate financial and non-financial performance indicators for each E. Be careful, because conflicts frequently arise; driving down input costs too aggressively under economy can severely damage the overall effectiveness of patient care.",
+        "startFraction": 0.56482,
+        "endFraction": 0.66432
       },
       {
         "speaker": "Dan",
-        "text": "Brilliant. Now what about benchmarking and league tables in the public sector? What are the pros and cons?",
-        "startFraction": 0.7044,
-        "endFraction": 0.74121
+        "text": "Government bodies love league tables to stimulate competition and show transparency. Why do APM examiners criticize them so much when they seem like such a straightforward way to compare public institutions?",
+        "startFraction": 0.66432,
+        "endFraction": 0.69858
       },
       {
         "speaker": "Denitta",
-        "text": "Pros include stimulating competition, ensuring accountability, making performance transparent, and letting consumers choose. But the cons are brutal. You get weighted average score distortions, dysfunctional behaviour if targets miss the mission, gaming, creative reporting, and poor rankings destroying staff morale and public trust.",
-        "startFraction": 0.74121,
-        "endFraction": 0.85709
+        "text": "Because league tables rely on weighted average scores that hide terrible absolute performance! They trigger massive dysfunctional behavior, gaming, and creative reporting where managers obsess over ranking numbers while actual service quality nosedives. When an organization gets a poor ranking, public trust plummets and employee morale crashes, which paradoxically worsens future performance. Examiners expect you to question the validity of the underlying data inputs and weightings chosen for these rankings.",
+        "startFraction": 0.69858,
+        "endFraction": 0.78008
       },
       {
         "speaker": "Dan",
-        "text": "And targets have their own issues too, like central control struggles, setting the wrong difficulty level, all-or-nothing traps, and lack of staff ownership.",
-        "startFraction": 0.85709,
-        "endFraction": 0.90906
+        "text": "Targets should improve efficiency and accountability. When do public sector performance targets go completely off the rails and transform into tools that actively damage organizational culture and service delivery?",
+        "startFraction": 0.78102,
+        "endFraction": 0.81581
       },
       {
         "speaker": "Denitta",
-        "text": "Absolutely, Dan. It is a minefield.",
-        "startFraction": 0.90906,
-        "endFraction": 0.92696
+        "text": "When they are set centrally by politicians with zero local input! If targets ignore local operating conditions, managers either game the metrics or treat failure as an all-or-nothing catastrophe, destroying employee motivation and ruining service quality. Centralized targets often encourage short-term gaming behaviour, such as discharging patients prematurely just to meet bed-turnover quotas before a reporting deadline, completely defeating the underlying purpose of healthcare provision.",
+        "startFraction": 0.81581,
+        "endFraction": 0.90082
       },
       {
         "speaker": "Dan",
-        "text": "So what is our killer exam takeaway for this chapter?",
-        "startFraction": 0.92696,
-        "endFraction": 0.94445
+        "text": "That wraps up Not-for-Profit performance management! Any final golden rules for the exam room, Denitta, to ensure candidates pick up every available professional and technical mark on this topic?",
+        "startFraction": 0.90082,
+        "endFraction": 0.9313
       },
       {
         "speaker": "Denitta",
-        "text": "Always evaluate NFP performance by balancing the three Es of value for money while critically assessing the dysfunctional behavioral risks of targets and league tables.",
-        "startFraction": 0.94445,
+        "text": "Always anchor your evaluation in the 3 Es of Value for Money, use non-financial performance indicators, and ruthlessly critique league table gaming and political interference. Ace that scenario and secure those passes! Make sure you clearly structure your answers using the case study exhibits, addressing stakeholder conflicts directly and demonstrating commercial acumen tailored specifically to the public and charitable sector environment.",
+        "startFraction": 0.9313,
         "endFraction": 1.0
       }
     ],
-    "podcastWords": 423,
+    "podcastWords": 814,
     "audioUrl": "./hub/audio/chapters/ch12.mp3",
-    "durationSec": 168,
-    "audioSizeBytes": 1341356
+    "durationSec": 372,
+    "audioSizeBytes": 3724844,
+    "videoUrl": "./hub/video/chapters/ch12.mp4",
+    "videoSizeBytes": 17448788,
+    "ttsEngine": "gemini-3.8-flash-lite-tts"
   },
   {
     "chapter": 13,

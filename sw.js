@@ -1,4 +1,4 @@
-const CACHE_NAME = 'apm-study-hub-v33';
+const CACHE_NAME = 'apm-study-hub-v34';
 
 const APP_SHELL_URLS = [
   './',
