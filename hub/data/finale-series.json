@@ -5038,7 +5038,21 @@
         "All 7 Wastes of Lean / TIMWOOD (Over-production, Inventory, Waiting, Defective Units, Motion, Transportation, Over-processing)",
         "Ch 15 & 16 Exam Split: 20 Professional Skills Marks (Communication, Analysis & Evaluation, Scepticism, Commercial Acumen) + CBE Workspace Tactics"
       ],
-      "formulasRefs": [],
+      "formulasRefs": [
+        "Total cost of quality",
+        "Quality cost percentage",
+        "Target cost",
+        "Cost gap",
+        "Profit margin",
+        "Target cost at margin",
+        "High-low variable overhead rate",
+        "Fixed overhead",
+        "Overhead absorption rate",
+        "Material allowance for wastage",
+        "Labour allowance for idle time",
+        "Cost per unit",
+        "Six Sigma benchmark"
+      ],
       "questionTypes": [
         "Classify & interpret Cost of Quality report (Prevention/Appraisal shift reducing Internal/External Failure costs)",
         "Apply Kaizen Costing, Target Costing Cost Gap closure & Lean 7 Wastes / JIT to a manufacturing/tech case (Belivat / Assynt)",
@@ -5049,13 +5063,526 @@
         "cbe-q40",
         "cbe-q32"
       ],
-      "audioUrl": "",
-      "audioSizeBytes": 0,
-      "durationSec": 600,
-      "wordCount": 0,
-      "ttsEngine": "",
-      "acts": [],
-      "cues": []
+      "audioUrl": "./hub/audio/finale/ep10.mp3",
+      "audioSizeBytes": 7061228,
+      "durationSec": 588,
+      "wordCount": 1450,
+      "ttsEngine": "gemini-3.1-flash-tts-preview",
+      "acts": [
+        {
+          "act": 1,
+          "actLabel": "Act 1: Cold Open",
+          "setName": "Study HQ - Coffee & Sticky Notes",
+          "layout": "cold_open",
+          "sfxCue": "pop",
+          "spec": {
+            "setting": "Study HQ at 2:00 AM, surrounded by empty coffee mugs and Lean manufacturing flowcharts.",
+            "hookHeadline": "The 20 Free Professional Skills Marks Sitting In Plain Sight!",
+            "subLine": "Dan discovers that Section E professional marks are the ultimate exam cheat code.",
+            "starring": [
+              "Panicked Dan",
+              "Denitta",
+              "Six Sigma DMAIC",
+              "20 Free Marks"
+            ]
+          },
+          "startSec": 0.0,
+          "endSec": 74.49
+        },
+        {
+          "act": 2,
+          "actLabel": "Act 2: Title Card & Chapter Summaries",
+          "setName": "Study HQ - Master Screen",
+          "layout": "title_card",
+          "sfxCue": "title_sting",
+          "spec": {
+            "bannerTitle": "Episode 10: Quality, 7 Wastes & 20 Free Marks"
+          },
+          "startSec": 74.49,
+          "endSec": 147.096
+        },
+        {
+          "act": 3,
+          "actLabel": "Act 3: Core Models Atlas",
+          "setName": "Study HQ - Holographic Projector",
+          "layout": "models_atlas",
+          "sfxCue": "swoosh",
+          "spec": {
+            "bannerTitle": "Chapter 14 Flagship Quality & Cost Models",
+            "cards": [
+              {
+                "title": "TQM Culture",
+                "detail": "Total Quality Management coordinates planning and control across all activities to eliminate defects and foster zero-defect culture.",
+                "trap": "Treating TQM as a mere QA department slogan rather than holistic strategic philosophy.",
+                "theme": "blue"
+              },
+              {
+                "title": "4 Quality Costs",
+                "detail": "Conformance costs (Prevention + Appraisal) versus Non-Conformance costs (Internal + External Failure).",
+                "trap": "Slashing Prevention costs to save short-term cash, triggering massive External Failure recalls.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Six Sigma DMAIC",
+                "detail": "Define, Measure, Analyse, Improve, Control framework targeting under 3.4 defects per million opportunities.",
+                "trap": "Applying Six Sigma to trivial internal tasks where cost of measurement exceeds defect savings.",
+                "theme": "amber"
+              },
+              {
+                "title": "Target Costing",
+                "detail": "Market-driven backwards pricing: Competitive selling price minus desired profit margin equals allowable target cost.",
+                "trap": "Using cost-plus pricing in competitive price-taker markets instead of starting from market price.",
+                "theme": "indigo"
+              },
+              {
+                "title": "Kaizen Costing",
+                "detail": "Continuous, small incremental cost reductions applied throughout the production phase of the product lifecycle.",
+                "trap": "Confusing Kaizen design-stage targets with traditional static standard costing variances.",
+                "theme": "rose"
+              }
+            ]
+          },
+          "startSec": 147.096,
+          "endSec": 219.101
+        },
+        {
+          "act": 4,
+          "actLabel": "Act 4: Micro Frameworks Spotlight",
+          "setName": "Study HQ - Trap Siren Station",
+          "layout": "micro_spotlight",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "Don't Forget the Little Models! (Lean, TIMWOOD & Value)",
+            "cards": [
+              {
+                "title": "5 Ss Lean Workplace",
+                "detail": "Sort, Set in order, Shine, Standardise, Sustain. Creates an orderly, disciplined physical and digital work environment.",
+                "trap": "Treating 5S as spring cleaning rather than an ongoing operational discipline.",
+                "theme": "blue"
+              },
+              {
+                "title": "7 Wastes / TIMWOOD",
+                "detail": "Over-production, Inventory, Waiting, Defective units, Motion, Transportation, and Over-processing.",
+                "trap": "Forgetting over-processing—doing more work than the customer actually values or pays for.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Value Analysis",
+                "detail": "Examining product features to distinguish Use/Functional value from Esteem/Aesthetic value to eliminate cost gaps.",
+                "trap": "Cutting functional value and ruining core product reliability in the name of cost reduction.",
+                "theme": "amber"
+              },
+              {
+                "title": "Pareto & Ishikawa",
+                "detail": "80/20 rule focusing attention on vital few defects, paired with Fishbone root-cause diagrams.",
+                "trap": "Listing random symptoms on a fishbone instead of digging down to systemic root causes.",
+                "theme": "indigo"
+              }
+            ]
+          },
+          "startSec": 219.101,
+          "endSec": 297.601
+        },
+        {
+          "act": 5,
+          "actLabel": "Act 5: Formula Lab & Math Traps",
+          "setName": "Study HQ - Whiteboard Laboratory",
+          "layout": "formula_lab",
+          "sfxCue": "ding",
+          "spec": {
+            "bannerTitle": "APM Master Formula Sheet: Quality, Targets & Allowances",
+            "formulas": [
+              {
+                "name": "Total Cost of Quality",
+                "equation": "Prevention + Appraisal + Internal Failure + External Failure",
+                "takeaway": "PAIF total. Increasing prevention cuts failure exponentially.",
+                "theme": "blue"
+              },
+              {
+                "name": "Target Cost & Cost Gap",
+                "equation": "Target Cost = Price - Margin | Cost Gap = Estimated - Target",
+                "takeaway": "Market-driven backwards pricing. Positive gap = problem!",
+                "theme": "emerald"
+              },
+              {
+                "name": "Material Wastage Allowance",
+                "equation": "Gross = Net × [100 ÷ (100 - Wastage %)]",
+                "takeaway": "Never just add wastage percentage onto net input!",
+                "theme": "indigo"
+              },
+              {
+                "name": "Labour Idle Time Allowance",
+                "equation": "Paid Hours = Productive Hours × [100 ÷ (100 - Idle %)]",
+                "takeaway": "Divide by (100 - Idle %) to find required payroll hours.",
+                "theme": "amber"
+              }
+            ]
+          },
+          "startSec": 297.951,
+          "endSec": 369.381
+        },
+        {
+          "act": 6,
+          "actLabel": "Act 6: Compare & Split / Examiner Trap",
+          "setName": "Study HQ - Debate Arena",
+          "layout": "compare_split",
+          "sfxCue": "rimshot",
+          "spec": {
+            "bannerTitle": "Head-to-Head: Kaizen Costing vs Target Costing",
+            "leftTitle": "Target Costing (Design Phase)",
+            "leftItems": [
+              "Applied at product design stage",
+              "Market-driven backwards calculation",
+              "Achieves major structural cost cuts",
+              "Committed costs locked in early"
+            ],
+            "rightTitle": "Kaizen Costing (Production Phase)",
+            "rightItems": [
+              "Applied during active production",
+              "Continuous small incremental cuts",
+              "Empowers floor workers and teams",
+              "Drives ongoing efficiency gains"
+            ]
+          },
+          "startSec": 369.381,
+          "endSec": 443.842
+        },
+        {
+          "act": 7,
+          "actLabel": "Act 7: Exam Question Clinic",
+          "setName": "Study HQ - Exam Simulation Desk",
+          "layout": "exam_sketch",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "The Exam Question Clinic: Section A & B Blueprints",
+            "scenario": "Section A (50m case study) & Section B (25m modules) testing Quality, Cost Gaps, and 20 Professional Skills marks.",
+            "archetypes": [
+              {
+                "verb": "Evaluate",
+                "blueprint": "Critique board quality reports, challenge cost allocations with professional scepticism, and justify strategic recommendations."
+              },
+              {
+                "verb": "Calculate",
+                "blueprint": "Compute Cost of Quality breakdowns, Target Cost gaps, and material wastage allowances inside CBE spreadsheets."
+              },
+              {
+                "verb": "Discuss",
+                "blueprint": "Apply TIMWOOD lean wastes and Six Sigma DMAIC stages to operational bottlenecks with commercial realism."
+              }
+            ]
+          },
+          "startSec": 443.842,
+          "endSec": 513.714
+        },
+        {
+          "act": 8,
+          "actLabel": "Act 8: Cliffhanger Tag & Golden Rules",
+          "setName": "Study HQ - Victory Podium",
+          "layout": "cliffhanger_tag",
+          "sfxCue": "celebrate",
+          "spec": {
+            "bannerTitle": "Top 3 Golden Exam Rules for Quality & Professional Skills",
+            "cliffhanger": "With quality costs mastered and professional skills secured, Dan opens Episode 11's folder on Environmental Management Accounting and Sustainability—only to find a carbon footprint simulation breathing down his neck!",
+            "rules": [
+              "Never cut Prevention & Appraisal costs to save short-term cash—doing so triggers exponential External Failure costs.",
+              "Always distinguish Target Costing (design phase market pricing) from Kaizen Costing (production phase continuous cuts).",
+              "Earn your 20 Professional Skills marks organically by demonstrating Scepticism, Commercial Acumen and crisp CBE formatting."
+            ]
+          },
+          "startSec": 513.714,
+          "endSec": 588.343
+        }
+      ],
+      "cues": [
+        {
+          "turn": 1,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "Denitta, look! I was moving my empty coffee mugs off the Six Sigma assembly line simulation, and I found this shiny manila folder buried under a pile of Chapter 14 Kaizen cost sheets! It says Twenty Free Professional Skills Marks! Are these real ACCA APM marks or is this some cruel examiner hallucination from sleep deprivation causing me to lose my mind entirely?",
+          "startSec": 0.0,
+          "endSec": 23.565,
+          "startFraction": 0.0,
+          "endFraction": 0.04005
+        },
+        {
+          "turn": 2,
+          "act": 1,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "pop",
+          "text": "Step away from the caffeine drip, Dan! They are entirely real, accounting for twenty percent of your entire APM paper across Section A and Section B. But candidates treat them like bonus raffle tickets when they are actually earned directly through rigorous technical execution, professional scepticism, and commercial acumen. You cannot just sprinkle them on like fairy dust at the end of your professional answer script!",
+          "startSec": 23.565,
+          "endSec": 52.04,
+          "startFraction": 0.04005,
+          "endFraction": 0.08845
+        },
+        {
+          "turn": 3,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Twenty percent! That is the massive difference between a glorious pass and weeping over my CBE screen in September. If I write Dear Board of Directors in bold capitals and call everyone sceptical, do I automatically get all twenty marks? Tell me my bad math won't matter if I have good handwriting in the word processing window under intense exam pressure!",
+          "startSec": 52.04,
+          "endSec": 74.49,
+          "startFraction": 0.08845,
+          "endFraction": 0.12661
+        },
+        {
+          "turn": 4,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "title_sting",
+          "text": "Welcome to Episode 10 of The Finale! Tonight we conquer Chapter 14 on Quality, TQM, Six Sigma, Lean, Target Costing and Kaizen, paired directly with Chapters 15 and 16 on ACCA Professional Skills and CBE workspace mechanics. These crucial chapters test whether you can balance operational excellence with executive-level communication, deep critical scepticism, and flawless spreadsheet navigation under strict time limits.",
+          "startSec": 74.49,
+          "endSec": 98.636,
+          "startFraction": 0.12661,
+          "endFraction": 0.16765
+        },
+        {
+          "turn": 5,
+          "act": 2,
+          "speaker": "Dan",
+          "pose": "idle",
+          "sfx": "",
+          "text": "Chapters 14, 15, and 16 all colliding at once in our study schedule. Quality control sounds lovely until the examiner asks me to calculate a target cost gap while simultaneously proving my commercial acumen in a CBE spreadsheet without messing up my gridlines or dropping my professional tone during a high-stakes corporate governance crisis scenario involving angry shareholders across global markets!",
+          "startSec": 98.986,
+          "endSec": 124.426,
+          "startFraction": 0.16825,
+          "endFraction": 0.21149
+        },
+        {
+          "turn": 6,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Precisely. Chapter 14 evaluates your mastery of quality costs and continuous improvement. Chapter 15 breaks down the exact mark allocation for Communication, Analysis, Scepticism, and Commercial Acumen. Chapter 16 ensures you leverage the CBE workspace like a seasoned consultant rather than fumbling with basic software functions under exam pressure. Let us dive straight into the core flagship strategic models!",
+          "startSec": 124.426,
+          "endSec": 147.096,
+          "startFraction": 0.21149,
+          "endFraction": 0.25002
+        },
+        {
+          "turn": 7,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "swoosh",
+          "text": "Look at these heavy hitters! Total Quality Management, the four quality cost buckets, Six Sigma DMAIC, Target Costing, and Kaizen costing. If an exam case like Belivat or Assynt lands on my screen, I need to know why spending money on Prevention stops angry customers from returning exploding toaster ovens later while destroying our brand reputation completely across global markets and supply chains!",
+          "startSec": 147.096,
+          "endSec": 172.316,
+          "startFraction": 0.25002,
+          "endFraction": 0.29289
+        },
+        {
+          "turn": 8,
+          "act": 3,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Spot on, Dan. Remember that conformance costs including Prevention like staff training and Appraisal like product inspection are vital investments. When managed correctly, increasing Prevention causes Internal and External Failure costs to collapse rapidly. Meanwhile, Target Costing happens at the design phase when eighty percent of costs are locked in, whereas Kaizen takes over during active production for continuous incremental savings.",
+          "startSec": 172.316,
+          "endSec": 195.761,
+          "startFraction": 0.29289,
+          "endFraction": 0.33273
+        },
+        {
+          "turn": 9,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "And Six Sigma is just fancy talk for keeping defects below 3.4 per million units using DMAIC methodology. Define the mess, measure the chaos, analyse why the machine broke down, improve the process flow, and lock it down with control charts so it never happens again on the factory floor during peak audit season when external regulators are watching every single operational metric!",
+          "startSec": 196.111,
+          "endSec": 219.101,
+          "startFraction": 0.33333,
+          "endFraction": 0.37241
+        },
+        {
+          "turn": 10,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "trap_buzzer",
+          "text": "Time for the Trap Siren! Candidates always memorize TQM and forget the micro frameworks that examiners love to test in Section B. Let us look at the 5Ss, the 7 Wastes of TIMWOOD, Value Analysis, Pareto analysis, and Ishikawa root-cause thinking. If you miss these niche tools, you drop easy technical marks that could secure your pass in the ACCA advanced performance management exam sitting.",
+          "startSec": 219.101,
+          "endSec": 247.126,
+          "startFraction": 0.37241,
+          "endFraction": 0.42004
+        },
+        {
+          "turn": 11,
+          "act": 4,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "TIMWOOD is my absolute nemesis! Over-production, Inventory, Waiting, Defective units, Motion, Transportation, and Over-processing. I always forget Over-processing because I am too busy over-processing my own exam answers! And the 5Ss sound like a cleaning checklist for my messy desk rather than a lean manufacturing strategy for optimizing warehouse floor space efficiently while reducing unnecessary material handling overhead costs significantly.",
+          "startSec": 247.126,
+          "endSec": 272.191,
+          "startFraction": 0.42004,
+          "endFraction": 0.46264
+        },
+        {
+          "turn": 12,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Your desk certainly needs Sort, Set in order, and Shine, Dan! In the exam, when evaluating a lean MIS or manufacturing cell, you must connect TIMWOOD wastes directly to excess operational costs. Furthermore, Value Analysis requires you to separate functional use value from aesthetic esteem value so you can close target cost gaps without destroying customer satisfaction or compromising core product reliability.",
+          "startSec": 272.191,
+          "endSec": 297.601,
+          "startFraction": 0.46264,
+          "endFraction": 0.50583
+        },
+        {
+          "turn": 13,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "ding",
+          "text": "To the Formula Lab! The whiteboard is glowing with Chapter 14 calculations. We have Total Cost of Quality, Target Costing equations, Cost Gaps, Margin versus Mark-up traps, and those terrifying wastage and idle time allowance formulas where everyone divides incorrectly and loses precious mathematical marks under intense exam stress and time pressure in the computer-based exam environment today!",
+          "startSec": 297.951,
+          "endSec": 322.836,
+          "startFraction": 0.50643,
+          "endFraction": 0.54872
+        },
+        {
+          "turn": 14,
+          "act": 5,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Pay close attention to the material wastage and labour idle time formulas. If net material required is ninety kilograms and normal wastage is ten percent of gross input, you must calculate ninety multiplied by one hundred divided by ninety, giving one hundred kilograms gross. If you simply multiply ninety by one point one, you get ninety-nine and fail the calculation completely!",
+          "startSec": 322.836,
+          "endSec": 344.126,
+          "startFraction": 0.54872,
+          "endFraction": 0.58491
+        },
+        {
+          "turn": 15,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "And for Target Costing, remember that Margin is a percentage of Selling Price while Mark-up is a percentage of Cost! If the examiner gives me a twenty percent margin, I use the shortcut Selling Price multiplied by one minus zero point two. If I mix up margin and mark-up, my target cost calculation is completely fried and my variance analysis is ruined!",
+          "startSec": 344.126,
+          "endSec": 369.381,
+          "startFraction": 0.58491,
+          "endFraction": 0.62784
+        },
+        {
+          "turn": 16,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "rimshot",
+          "text": "Let us settle a classic exam confusion: Target Costing versus Kaizen Costing. Students constantly mix up when and how these techniques are deployed in real-world manufacturing environments. Let us put them head-to-head on the debate stage and demolish the examiner traps surrounding them once and for all for our eager APM students preparing for the upcoming global professional examination session!",
+          "startSec": 369.381,
+          "endSec": 393.192,
+          "startFraction": 0.62784,
+          "endFraction": 0.66831
+        },
+        {
+          "turn": 17,
+          "act": 6,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "I used to think they were interchangeable buzzwords! But Target Costing happens in the boardroom and design studio before a single unit is built, fixing eighty percent of product costs. Kaizen Costing takes over on the factory floor once manufacturing begins, wringing out tiny incremental savings every single month without fail through employee suggestion schemes and continuous process improvement teams.",
+          "startSec": 393.542,
+          "endSec": 418.112,
+          "startFraction": 0.6689,
+          "endFraction": 0.71066
+        },
+        {
+          "turn": 18,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Precisely! And in exam questions like Belivat from September 2022, you must demonstrate how Zero Based Budgeting and Kaizen interact during active production phases. Never suggest applying design-stage target costing to a mature product whose architecture is already fully committed and difficult to alter without massive redesign costs that would outweigh any potential operational savings achieved on the production line.",
+          "startSec": 418.112,
+          "endSec": 443.842,
+          "startFraction": 0.71066,
+          "endFraction": 0.7544
+        },
+        {
+          "turn": 19,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "trap_buzzer",
+          "text": "Welcome to the Exam Question Clinic! I am reading a Section A scenario featuring Assynt and Belivat. The requirement says: Evaluate the company's quality management system and calculate the target cost gap using Exhibit 3. How do I bag all ten Professional Skills marks while doing this complex calculation under extreme time pressure in the computer workspace?",
+          "startSec": 443.842,
+          "endSec": 466.687,
+          "startFraction": 0.7544,
+          "endFraction": 0.79323
+        },
+        {
+          "turn": 20,
+          "act": 7,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "By remembering that professional skills are earned through your technical points, not tacked on at the end! To score Analysis and Evaluation, you must dissect the exhibits thoroughly. For Scepticism, actively challenge the board's rosy assumptions about cutting prevention costs. For Commercial Acumen, ensure your recommendations reflect real-world market constraints and competitive pressures facing modern multinational corporate entities.",
+          "startSec": 466.687,
+          "endSec": 491.324,
+          "startFraction": 0.79323,
+          "endFraction": 0.8351
+        },
+        {
+          "turn": 21,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "And for Communication in Section A, I must use proper report formatting with clear headings, an introduction, and structured sections directed to the Board of Directors. No casual chit-chat in the CBE word processing window because professional presentation counts toward your final passing grade on results day when markers review your digital submission file carefully!",
+          "startSec": 491.674,
+          "endSec": 513.714,
+          "startFraction": 0.8357,
+          "endFraction": 0.87316
+        },
+        {
+          "turn": 22,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "celebrate",
+          "text": "Brilliant work tonight, Dan! You have conquered Chapter 14 quality models, Chapter 15 Professional Skills mark splits, and Chapter 16 CBE workspace mechanics. Let us review our Top 3 Golden Exam Rules before you touch another coffee mug and forget everything we just discussed in this high-energy study session designed specifically for ambitious ACCA strategic professional candidates worldwide.",
+          "startSec": 513.714,
+          "endSec": 539.339,
+          "startFraction": 0.87316,
+          "endFraction": 0.91671
+        },
+        {
+          "turn": 23,
+          "act": 8,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Rule one: Never slash Prevention and Appraisal costs blindly or External Failure warranty claims will eat our profit margins alive! Rule two: Target Costing happens in design, Kaizen happens in production. Rule three: Earn the twenty Professional Skills marks through deep technical scepticism and commercial realism every single time without fail during the computer-based exam session!",
+          "startSec": 539.339,
+          "endSec": 563.324,
+          "startFraction": 0.91671,
+          "endFraction": 0.95748
+        },
+        {
+          "turn": 24,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Spot on! And as you lean back to celebrate your newfound knowledge, let us open Episode 11 and tackle Chapter 17 on Environmental Management Accounting and Sustainability. Time to see if your green credentials match your financial acumen in our next intense study session preparing for the upcoming global exam sitting and ensuring you achieve that elusive strategic professional pass!",
+          "startSec": 563.324,
+          "endSec": 588.343,
+          "startFraction": 0.95748,
+          "endFraction": 1.0
+        }
+      ]
     },
     {
       "ep": 11,
