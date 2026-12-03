@@ -2302,191 +2302,174 @@
     "turns": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to APM revision with chapter fourteen on the role of quality in performance management. Denitta, quality is massive for strategy and competitive advantage, right?"
+        "text": "Denitta, in APM, why is quality tested so often in section A and B case studies? Is it just about making good products, or does it go deeper into corporate strategy and organizational alignment?"
       },
       {
         "speaker": "Denitta",
-        "text": "Absolutely Dan, because quality means being error free, fit for use, and meeting customer needs. And to manage it, companies track four key quality costs: prevention, appraisal, internal failure, and external failure costs."
+        "text": "Not at all, Dan! Quality is a core strategic differentiator that drives competitive advantage and shapes long-term profitability. A quality management system must align with organizational goals, ensuring products are free from errors, fit for use, and fully meet customer expectations. Furthermore, achieving ISO certification enhances international reputation and market penetration despite high bureaucratic costs and rigid policies. Examiners frequently test whether your quality controls align with critical success factors and strategic objectives across the board."
       },
       {
         "speaker": "Dan",
-        "text": "Got it. Now what about Six Sigma? That one sounds like a martial art."
+        "text": "I always get confused between appraisal and prevention costs in quality reports. How should APM candidates classify them properly in exam scenarios and calculations involving failure costs?"
       },
       {
         "speaker": "Denitta",
-        "text": "It is a powerhouse for reducing faults down to a strict tolerance level of three point four defects per one million units produced. The steps are DMAIC, which means Define, Measure, Analyse, Improve, and Control."
+        "text": "Think of prevention as upfront investment like employee training, quality planning, and process engineering to stop errors before they happen. Appraisal costs inspect defects after production, such as testing and quality audits, while internal and external failures drive up rework and warranty claims. Examiners expect you to show how investing heavily in prevention reduces massive failure costs. Monitoring these four categories helps management identify hidden operational inefficiencies and target rewards effectively."
       },
       {
         "speaker": "Dan",
-        "text": "Smooth. Next up is Kaizen costing versus target costing, which always confuses people in the exam."
+        "text": "What does that magical number 3.4 defects per million really mean in Six Sigma exam questions, Denitta, and how does DMAIC actually operate in practice within operational environments?"
       },
       {
         "speaker": "Denitta",
-        "text": "Let us clear that up. Target costing happens at the start. You take a competitive market price, subtract your desired profit margin, and find your cost gap. Then you use value analysis to close that gap during the design phase."
+        "text": "It means near-perfection! Six Sigma aims for no more than 3.4 defects per million opportunities using the five-step DMAIC framework: Define, Measure, Analyse, Improve, and Control. Remember its key limitation though: it assumes the existing process is correct, only focusing on process variation reduction. Green belts and black belts lead these data-driven projects to eliminate bottlenecks effectively. Statistical rigor ensures that customer expectations are met while operational processes remain robust and reliable under pressure."
       },
       {
         "speaker": "Dan",
-        "text": "And Kaizen costing takes over once production starts, right?"
+        "text": "Target costing sounds great on paper, but how do management accountants handle a massive cost gap during product design when competitive market prices drop unexpectedly?"
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on. Kaizen focuses on continuous, long term, small incremental cost reductions throughout the product's life. Traditional costing systems just do not work in a Kaizen environment."
+        "text": "They use value analysis to strip out features customers do not value! They redesign factory layouts, substitute cheaper materials without losing quality, and negotiate bulk supply deals before 80 percent of lifecycle costs become locked in. The cost gap is simply the estimated product cost minus the target cost derived from market pricing. Value engineering ensures that non-value-added activities are systematically eliminated right at the drawing board stage."
       },
       {
         "speaker": "Dan",
-        "text": "Moving on to Total Quality Management, or TQM. What are its core features?"
+        "text": "Examiners love comparing Kaizen and target costing in Section A questions. Can you break down their exact operational differences and budgeting impacts for us clearly?"
       },
       {
         "speaker": "Denitta",
-        "text": "Prevention of errors before they happen, total management commitment, continual improvement, and real participation by all staff. It links performance measures directly to critical success factors."
+        "text": "Target costing happens early at the design stage to achieve major cost reductions before production starts. Kaizen costing kicks in during manufacturing, focusing on ongoing, small, incremental cost reductions driven by empowered shopfloor staff. Traditional variance budgets do not work here because Kaizen relies on continuous baseline standard adjustments and strict variance analysis. Small daily improvements accumulate into significant competitive advantages over the product life cycle."
       },
       {
         "speaker": "Dan",
-        "text": "Then we have Just In Time, or JIT, which aims to produce components only as they are needed instead of holding inventory."
+        "text": "How do we measure TQM performance in an APM exam without falling into traditional financial variance traps, especially regarding continuous improvement and cultural change?"
       },
       {
         "speaker": "Denitta",
-        "text": "Remember that JIT requires high quality, speed, flexibility, and zero waste. Traditional measures like inventory turnover get replaced by metrics like head count and productivity."
+        "text": "We use the three Es! Effectiveness checks if quality goals are achieved, efficiency evaluates resource usage like labour and materials, and economy measures whether our prevention and appraisal costs are optimized against failure savings. TQM requires total management commitment and real participation by every single employee across the firm. Empowered teams take collective responsibility for error prevention and customer satisfaction daily."
       },
       {
         "speaker": "Dan",
-        "text": "Which brings us nicely to lean production, a philosophy of cutting out waste across seven classic areas."
+        "text": "JIT and lean production sound amazing for cutting waste like overproduction and inventory, but what happens if a supplier fails to deliver on time?"
       },
       {
         "speaker": "Denitta",
-        "text": "Name them: over production, inventory, waiting, defective units, motion, transportation, and over processing. Lean also uses the five Ss concept for workplace order."
+        "text": "The entire production line halts immediately! That is why JIT requires absolute supplier reliability, total defect-free inputs, flexible multi-skilled workers, and flawless implementation of the five Ss housekeeping standards covering sort, systematise, sanitise, standardise, and self-discipline to eliminate non-value-added activities and eliminate excess waste. Lean production also eliminates overprocessing, waiting, motion, and transportation bottlenecks."
       },
       {
         "speaker": "Dan",
-        "text": "Let us run through those five Ss quickly. Structure, systemise, sanitise, standardise, and self discipline."
+        "text": "This chapter connects everything from strategy to shopfloor operations! What is our golden rule for scoring top marks on quality questions in the exam?"
       },
       {
         "speaker": "Denitta",
-        "text": "Perfect. In the exam, you might get asked to evaluate whether systems are lean or apply techniques like Kaizen, target costing, JIT, Six Sigma, and cost of quality, just like past papers in September twenty twenty and March twenty twenty."
-      },
-      {
-        "speaker": "Dan",
-        "text": "Brilliant summary as always, Denitta."
-      },
-      {
-        "speaker": "Denitta",
-        "text": "Now go crush that quality question in the exam."
+        "text": "Always evaluate quality through a strategic lens! Whether calculating target cost gaps, evaluating Six Sigma limits, or analysing quality cost trade-offs, show the examiner that quality investments drive long-term competitive advantage. Link your performance measures directly to critical success factors and ensure your calculations are supported by sound commercial justifications for maximum credit. Contextual application is what separates passing scripts from failing ones."
       }
     ],
     "cues": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to APM revision with chapter fourteen on the role of quality in performance management. Denitta, quality is massive for strategy and competitive advantage, right?",
+        "text": "Denitta, in APM, why is quality tested so often in section A and B case studies? Is it just about making good products, or does it go deeper into corporate strategy and organizational alignment?",
         "startFraction": 0.0,
-        "endFraction": 0.06566
+        "endFraction": 0.03685
       },
       {
         "speaker": "Denitta",
-        "text": "Absolutely Dan, because quality means being error free, fit for use, and meeting customer needs. And to manage it, companies track four key quality costs: prevention, appraisal, internal failure, and external failure costs.",
-        "startFraction": 0.06566,
-        "endFraction": 0.15664
+        "text": "Not at all, Dan! Quality is a core strategic differentiator that drives competitive advantage and shapes long-term profitability. A quality management system must align with organizational goals, ensuring products are free from errors, fit for use, and fully meet customer expectations. Furthermore, achieving ISO certification enhances international reputation and market penetration despite high bureaucratic costs and rigid policies. Examiners frequently test whether your quality controls align with critical success factors and strategic objectives across the board.",
+        "startFraction": 0.03685,
+        "endFraction": 0.14002
       },
       {
         "speaker": "Dan",
-        "text": "Got it. Now what about Six Sigma? That one sounds like a martial art.",
-        "startFraction": 0.15664,
-        "endFraction": 0.1849
+        "text": "I always get confused between appraisal and prevention costs in quality reports. How should APM candidates classify them properly in exam scenarios and calculations involving failure costs?",
+        "startFraction": 0.14002,
+        "endFraction": 0.17463
       },
       {
         "speaker": "Denitta",
-        "text": "It is a powerhouse for reducing faults down to a strict tolerance level of three point four defects per one million units produced. The steps are DMAIC, which means Define, Measure, Analyse, Improve, and Control.",
-        "startFraction": 0.1849,
-        "endFraction": 0.26686
+        "text": "Think of prevention as upfront investment like employee training, quality planning, and process engineering to stop errors before they happen. Appraisal costs inspect defects after production, such as testing and quality audits, while internal and external failures drive up rework and warranty claims. Examiners expect you to show how investing heavily in prevention reduces massive failure costs. Monitoring these four categories helps management identify hidden operational inefficiencies and target rewards effectively.",
+        "startFraction": 0.17463,
+        "endFraction": 0.26703
       },
       {
         "speaker": "Dan",
-        "text": "Smooth. Next up is Kaizen costing versus target costing, which always confuses people in the exam.",
-        "startFraction": 0.26686,
-        "endFraction": 0.31027
+        "text": "What does that magical number 3.4 defects per million really mean in Six Sigma exam questions, Denitta, and how does DMAIC actually operate in practice within operational environments?",
+        "startFraction": 0.26804,
+        "endFraction": 0.30394
       },
       {
         "speaker": "Denitta",
-        "text": "Let us clear that up. Target costing happens at the start. You take a competitive market price, subtract your desired profit margin, and find your cost gap. Then you use value analysis to close that gap during the design phase.",
-        "startFraction": 0.31027,
-        "endFraction": 0.39422
+        "text": "It means near-perfection! Six Sigma aims for no more than 3.4 defects per million opportunities using the five-step DMAIC framework: Define, Measure, Analyse, Improve, and Control. Remember its key limitation though: it assumes the existing process is correct, only focusing on process variation reduction. Green belts and black belts lead these data-driven projects to eliminate bottlenecks effectively. Statistical rigor ensures that customer expectations are met while operational processes remain robust and reliable under pressure.",
+        "startFraction": 0.30394,
+        "endFraction": 0.41491
       },
       {
         "speaker": "Dan",
-        "text": "And Kaizen costing takes over once production starts, right?",
-        "startFraction": 0.39422,
-        "endFraction": 0.41909
+        "text": "Target costing sounds great on paper, but how do management accountants handle a massive cost gap during product design when competitive market prices drop unexpectedly?",
+        "startFraction": 0.41491,
+        "endFraction": 0.44541
       },
       {
         "speaker": "Denitta",
-        "text": "Spot on. Kaizen focuses on continuous, long term, small incremental cost reductions throughout the product's life. Traditional costing systems just do not work in a Kaizen environment.",
-        "startFraction": 0.41909,
-        "endFraction": 0.49338
+        "text": "They use value analysis to strip out features customers do not value! They redesign factory layouts, substitute cheaper materials without losing quality, and negotiate bulk supply deals before 80 percent of lifecycle costs become locked in. The cost gap is simply the estimated product cost minus the target cost derived from market pricing. Value engineering ensures that non-value-added activities are systematically eliminated right at the drawing board stage.",
+        "startFraction": 0.44541,
+        "endFraction": 0.53228
       },
       {
         "speaker": "Dan",
-        "text": "Moving on to Total Quality Management, or TQM. What are its core features?",
-        "startFraction": 0.49338,
-        "endFraction": 0.5233
+        "text": "Examiners love comparing Kaizen and target costing in Section A questions. Can you break down their exact operational differences and budgeting impacts for us clearly?",
+        "startFraction": 0.53329,
+        "endFraction": 0.56431
       },
       {
         "speaker": "Denitta",
-        "text": "Prevention of errors before they happen, total management commitment, continual improvement, and real participation by all staff. It links performance measures directly to critical success factors.",
-        "startFraction": 0.5233,
-        "endFraction": 0.59683
+        "text": "Target costing happens early at the design stage to achieve major cost reductions before production starts. Kaizen costing kicks in during manufacturing, focusing on ongoing, small, incremental cost reductions driven by empowered shopfloor staff. Traditional variance budgets do not work here because Kaizen relies on continuous baseline standard adjustments and strict variance analysis. Small daily improvements accumulate into significant competitive advantages over the product life cycle.",
+        "startFraction": 0.56431,
+        "endFraction": 0.65413
       },
       {
         "speaker": "Dan",
-        "text": "Then we have Just In Time, or JIT, which aims to produce components only as they are needed instead of holding inventory.",
-        "startFraction": 0.59683,
-        "endFraction": 0.63826
+        "text": "How do we measure TQM performance in an APM exam without falling into traditional financial variance traps, especially regarding continuous improvement and cultural change?",
+        "startFraction": 0.65413,
+        "endFraction": 0.68574
       },
       {
         "speaker": "Denitta",
-        "text": "Remember that JIT requires high quality, speed, flexibility, and zero waste. Traditional measures like inventory turnover get replaced by metrics like head count and productivity.",
-        "startFraction": 0.63826,
-        "endFraction": 0.70916
+        "text": "We use the three Es! Effectiveness checks if quality goals are achieved, efficiency evaluates resource usage like labour and materials, and economy measures whether our prevention and appraisal costs are optimized against failure savings. TQM requires total management commitment and real participation by every single employee across the firm. Empowered teams take collective responsibility for error prevention and customer satisfaction daily.",
+        "startFraction": 0.68574,
+        "endFraction": 0.76721
       },
       {
         "speaker": "Dan",
-        "text": "Which brings us nicely to lean production, a philosophy of cutting out waste across seven classic areas.",
-        "startFraction": 0.70916,
-        "endFraction": 0.74739
+        "text": "JIT and lean production sound amazing for cutting waste like overproduction and inventory, but what happens if a supplier fails to deliver on time?",
+        "startFraction": 0.76822,
+        "endFraction": 0.79906
       },
       {
         "speaker": "Denitta",
-        "text": "Name them: over production, inventory, waiting, defective units, motion, transportation, and over processing. Lean also uses the five Ss concept for workplace order.",
-        "startFraction": 0.74739,
-        "endFraction": 0.82213
+        "text": "The entire production line halts immediately! That is why JIT requires absolute supplier reliability, total defect-free inputs, flexible multi-skilled workers, and flawless implementation of the five Ss housekeeping standards covering sort, systematise, sanitise, standardise, and self-discipline to eliminate non-value-added activities and eliminate excess waste. Lean production also eliminates overprocessing, waiting, motion, and transportation bottlenecks.",
+        "startFraction": 0.79906,
+        "endFraction": 0.89209
       },
       {
         "speaker": "Dan",
-        "text": "Let us run through those five Ss quickly. Structure, systemise, sanitise, standardise, and self discipline.",
-        "startFraction": 0.82213,
-        "endFraction": 0.87079
+        "text": "This chapter connects everything from strategy to shopfloor operations! What is our golden rule for scoring top marks on quality questions in the exam?",
+        "startFraction": 0.89209,
+        "endFraction": 0.91951
       },
       {
         "speaker": "Denitta",
-        "text": "Perfect. In the exam, you might get asked to evaluate whether systems are lean or apply techniques like Kaizen, target costing, JIT, Six Sigma, and cost of quality, just like past papers in September twenty twenty and March twenty twenty.",
-        "startFraction": 0.87079,
-        "endFraction": 0.96407
-      },
-      {
-        "speaker": "Dan",
-        "text": "Brilliant summary as always, Denitta.",
-        "startFraction": 0.96407,
-        "endFraction": 0.98018
-      },
-      {
-        "speaker": "Denitta",
-        "text": "Now go crush that quality question in the exam.",
-        "startFraction": 0.98018,
+        "text": "Always evaluate quality through a strategic lens! Whether calculating target cost gaps, evaluating Six Sigma limits, or analysing quality cost trade-offs, show the examiner that quality investments drive long-term competitive advantage. Link your performance measures directly to critical success factors and ensure your calculations are supported by sound commercial justifications for maximum credit. Contextual application is what separates passing scripts from failing ones.",
+        "startFraction": 0.91951,
         "endFraction": 1.0
       }
     ],
-    "podcastWords": 395,
+    "podcastWords": 744,
     "audioUrl": "./hub/audio/chapters/ch14.mp3",
-    "durationSec": 156,
-    "audioSizeBytes": 1251692
+    "durationSec": 346,
+    "audioSizeBytes": 3462284,
+    "videoUrl": "./hub/video/chapters/ch14.mp4",
+    "videoSizeBytes": 15543283,
+    "ttsEngine": "gemini-3.1-flash-tts-preview"
   },
   {
     "chapter": 15,
