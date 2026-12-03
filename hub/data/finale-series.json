@@ -2280,13 +2280,526 @@
         "cbe-q19",
         "cbe-q56"
       ],
-      "audioUrl": "",
-      "audioSizeBytes": 0,
-      "durationSec": 600,
-      "wordCount": 0,
-      "ttsEngine": "",
-      "acts": [],
-      "cues": []
+      "audioUrl": "./hub/audio/finale/ep05.mp3",
+      "audioSizeBytes": 7056620,
+      "durationSec": 588,
+      "wordCount": 1380,
+      "ttsEngine": "gemini-3.8-flash-tts",
+      "acts": [
+        {
+          "act": 1,
+          "actLabel": "Act 1",
+          "setName": "Study HQ Cold Open",
+          "layout": "cold_open",
+          "sfxCue": "pop",
+          "spec": {
+            "setting": "Study HQ, 2 AM. Desks buried in coffee cups and sticky notes.",
+            "hookHeadline": "The Psychology of Cheating Targets",
+            "subLine": "When KPIs become toxic weapons and managers start hiding inventory!",
+            "starring": [
+              "Dan",
+              "Denitta",
+              "Defective Stock",
+              "KPI Alarm"
+            ]
+          },
+          "startSec": 0.0,
+          "endSec": 74.055
+        },
+        {
+          "act": 2,
+          "actLabel": "Act 2",
+          "setName": "Chapter Overview",
+          "layout": "title_card",
+          "sfxCue": "title_sting",
+          "spec": {
+            "bannerTitle": "CHAPTER 8 & 9 MASTERCLASS: REPORTS & HUMAN RESOURCES"
+          },
+          "startSec": 74.055,
+          "endSec": 156.117
+        },
+        {
+          "act": 3,
+          "actLabel": "Act 3",
+          "setName": "Models Atlas",
+          "layout": "models_atlas",
+          "sfxCue": "swoosh",
+          "spec": {
+            "bannerTitle": "CORE MODELS ATLAS",
+            "cards": [
+              {
+                "title": "Report Evaluation",
+                "detail": "Assess Purpose, Audience, Information Quality & Layout in board reports.",
+                "trap": "Ignoring non-financial metrics and qualitative data.",
+                "theme": "blue"
+              },
+              {
+                "title": "Hopwood Styles",
+                "detail": "Budget-constrained, Profit-conscious & Non-accounting management appraisal styles.",
+                "trap": "Assuming strict budgets encourage long-term innovation.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Vroom Expectancy",
+                "detail": "Force = Valence x Expectancy x Instrumentality driving effort.",
+                "trap": "Failing to link reward to performance clearly.",
+                "theme": "amber"
+              },
+              {
+                "title": "Information Costs",
+                "detail": "Direct acquisition, processing, and distraction costs of reporting.",
+                "trap": "Assuming more data always improves decision making.",
+                "theme": "indigo"
+              }
+            ]
+          },
+          "startSec": 156.117,
+          "endSec": 238.605
+        },
+        {
+          "act": 4,
+          "actLabel": "Act 4",
+          "setName": "Micro Spotlight",
+          "layout": "micro_spotlight",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "DYSFUNCTIONAL BEHAVIOURS & REWARD SCHEMES SPOTLIGHT",
+            "cards": [
+              {
+                "title": "Tunnel Vision",
+                "detail": "Focusing only on explicitly measured variables while ignoring broader goals.",
+                "trap": "Confusing a balanced scorecard with single-metric obsession.",
+                "theme": "rose"
+              },
+              {
+                "title": "Sub-optimisation",
+                "detail": "Managers pursuing departmental goals at the expense of overall firm strategy.",
+                "trap": "Ignoring inter-departmental conflict in case exhibits.",
+                "theme": "amber"
+              },
+              {
+                "title": "Myopia",
+                "detail": "Short-term focus that sacrifices long-term value creation like brand equity.",
+                "trap": "Cutting training budgets to boost Q4 profit.",
+                "theme": "blue"
+              },
+              {
+                "title": "Measure Fixation",
+                "detail": "Obsessing over the target metric itself rather than the underlying objective.",
+                "trap": "Treating KPIs as goals rather than indicators.",
+                "theme": "emerald"
+              },
+              {
+                "title": "Gaming & Misrep",
+                "detail": "Deliberately manipulating operational activities or data to hit targets.",
+                "trap": "Assuming accounting figures cannot be stretched.",
+                "theme": "indigo"
+              },
+              {
+                "title": "Ossification",
+                "detail": "Organizational rigidity where performance measures refuse to evolve.",
+                "trap": "Keeping outdated KPIs because managers resist change.",
+                "theme": "rose"
+              }
+            ]
+          },
+          "startSec": 238.605,
+          "endSec": 321.619
+        },
+        {
+          "act": 5,
+          "actLabel": "Act 5",
+          "setName": "Formula Lab",
+          "layout": "formula_lab",
+          "sfxCue": "ding",
+          "spec": {
+            "bannerTitle": "DATA VISUALISATION & QUANTITATIVE PITFALLS",
+            "formulas": [
+              {
+                "name": "Sampling Bias & Data",
+                "equation": "Unrepresentative Sample + Selective Figures = Misleading Trend",
+                "takeaway": "Always examine underlying sample sizes and data collection methods.",
+                "theme": "blue"
+              },
+              {
+                "name": "Correlation vs Causation",
+                "equation": "Coincidental Trend != Direct Cause-and-Effect Relationship",
+                "takeaway": "Do not assume rising advertising caused sales spikes without controls.",
+                "theme": "emerald"
+              },
+              {
+                "name": "Information Costs",
+                "equation": "Total Cost = Direct Acquisition + Processing + Distraction Costs",
+                "takeaway": "The marginal cost of extra reporting must not exceed marginal insight.",
+                "theme": "indigo"
+              }
+            ]
+          },
+          "startSec": 321.969,
+          "endSec": 394.919
+        },
+        {
+          "act": 6,
+          "actLabel": "Act 6",
+          "setName": "Compare Split",
+          "layout": "compare_split",
+          "sfxCue": "rimshot",
+          "spec": {
+            "bannerTitle": "EXAMINER DEBATE: TOXIC TARGETS VS STRATEGIC ALIGNMENT",
+            "leftTitle": "TOXIC SHORT-TERM TARGETS",
+            "leftItems": [
+              "Budget-constrained pressure",
+              "High risk of gaming & myopia",
+              "Focus on short-term profit",
+              "Distorted qualitative feedback"
+            ],
+            "rightTitle": "STRATEGIC ALIGNMENT & HORIZONS",
+            "rightItems": [
+              "Profit-conscious / non-accounting",
+              "Bonus banks & EVA rewards",
+              "Balanced financial & non-financial",
+              "True goal congruence"
+            ]
+          },
+          "startSec": 394.919,
+          "endSec": 465.145
+        },
+        {
+          "act": 7,
+          "actLabel": "Act 7",
+          "setName": "Exam Question Clinic",
+          "layout": "exam_sketch",
+          "sfxCue": "trap_buzzer",
+          "spec": {
+            "bannerTitle": "EXAM QUESTION CLINIC: SOULSEAT & FREUCHIE",
+            "scenario": "Section A Q1 asks you to evaluate an existing board performance report, identify missing qualitative metrics, and critique a dysfunctional bonus scheme.",
+            "archetypes": [
+              {
+                "verb": "Evaluate",
+                "blueprint": "Structure critique across Purpose, Audience, Information Quality & Layout."
+              },
+              {
+                "verb": "Advise",
+                "blueprint": "Apply Hopwood's styles and Vroom's expectancy theory to fix bonus schemes."
+              },
+              {
+                "verb": "Identify",
+                "blueprint": "Spot exact dysfunctional behaviours like myopia and gaming in exhibits."
+              }
+            ]
+          },
+          "startSec": 465.145,
+          "endSec": 536.668
+        },
+        {
+          "act": 8,
+          "actLabel": "Act 8",
+          "setName": "Cliffhanger Tag",
+          "layout": "cliffhanger_tag",
+          "sfxCue": "celebrate",
+          "spec": {
+            "bannerTitle": "GOLDEN EXAM RULES & NEXT EPISODE",
+            "cliffhanger": "Dan tries to explain Hopwood styles to the office vending machine and accidentally reprograms it to dispense coffee only when quarterly ROI targets are met!",
+            "rules": [
+              "Never evaluate a report without checking Purpose, Audience, Info & Layout.",
+              "Always link reward schemes to Hopwood's 3 management styles.",
+              "Spot and name specific dysfunctional behaviours in every case exhibit."
+            ]
+          },
+          "startSec": 536.668,
+          "endSec": 587.957
+        }
+      ],
+      "cues": [
+        {
+          "turn": 1,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "pop",
+          "text": "Look Denitta, I solved the monthly bonus crisis! If I just shove three pallets of defective widget casings under my standing desk, our scrap variance disappears, our production targets look immaculate, and my performance bonus is guaranteed! Why are all seven of those emergency sirens ringing at once? Is the coffee maker short-circuiting again or did I break APM Chapter Nine regarding human behavior?",
+          "startSec": 0.0,
+          "endSec": 28.03,
+          "startFraction": 0.0,
+          "endFraction": 0.04767
+        },
+        {
+          "turn": 2,
+          "act": 1,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "That is not a short circuit, Dan! That is the sound of all seven dysfunctional behaviors screaming simultaneously! You have just committed tunnel vision, sub-optimisation, myopia, measure fixation, misrepresentation, gaming, and ossification in a single thirty-second window. If you pull stunts like that in Section A of the APM exam, the markers will hand you a zero faster than you can say ethical meltdown.",
+          "startSec": 28.03,
+          "endSec": 52.59,
+          "startFraction": 0.04767,
+          "endFraction": 0.08945
+        },
+        {
+          "turn": 3,
+          "act": 1,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Thirty seconds? Wow, new personal record! But seriously, how was I supposed to know hiding inventory would trigger seven separate psychological landmines? I thought getting measured meant getting rewarded! Let us break down Chapter Eight and Chapter Nine right now before I accidentally liquidate the entire pension fund for a quarterly bonus that ruins shareholder value completely.",
+          "startSec": 52.59,
+          "endSec": 74.055,
+          "startFraction": 0.08945,
+          "endFraction": 0.12595
+        },
+        {
+          "turn": 4,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "title_sting",
+          "text": "Welcome to the psychological core of ACCA APM. Chapter Eight tackles Performance Reports for Management, teaching us how boards design executive dashboards, avoid information overload, and present quantitative and qualitative data without misleading vital stakeholders. Chapter Nine shifts to Human Resources, linking reward schemes, Hopwood management styles, Vroom expectancy theory, and the dark arts of target gaming within complex corporate case studies and rigorous exam scenarios.",
+          "startSec": 74.055,
+          "endSec": 102.797,
+          "startFraction": 0.12595,
+          "endFraction": 0.17484
+        },
+        {
+          "turn": 5,
+          "act": 2,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "So Chapter Eight is all about making pretty balanced scorecards and dashboards that do not lie to the board, while Chapter Nine explains why human employees will cheerfully cheat, fudge, or game those exact dashboards the second a juicy cash bonus is attached to them. That sounds like every corporate office I have ever interned at during summer break when revenue targets loom over everyone like a dark cloud.",
+          "startSec": 103.147,
+          "endSec": 132.602,
+          "startFraction": 0.17543,
+          "endFraction": 0.22553
+        },
+        {
+          "turn": 6,
+          "act": 2,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "Spot on, Dan. In professional exams like Soulseat, Freuchie, and Borralan, the examiners love testing whether you can critically evaluate a deeply flawed board report and diagnose a toxic remuneration structure. Let us open the models atlas and examine how reporting and human incentives collide in the real business world under heavy competitive pressures where every single decimal point carries serious financial consequences.",
+          "startSec": 132.602,
+          "endSec": 156.117,
+          "startFraction": 0.22553,
+          "endFraction": 0.26553
+        },
+        {
+          "turn": 7,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "swoosh",
+          "text": "Alright Denitta, walk me through Report Evaluation and Hopwood styles before my brain completely melts under pressure. When the board hands me a fifty-page performance report in Section One of the exam paper, what am I actually supposed to critique? Is it just a matter of complaining that there are far too many raw numbers and not enough pretty charts for busy directors to read over breakfast?",
+          "startSec": 156.117,
+          "endSec": 184.887,
+          "startFraction": 0.26553,
+          "endFraction": 0.31446
+        },
+        {
+          "turn": 8,
+          "act": 3,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Much deeper than that, Dan! You evaluate four critical pillars: Purpose, Audience, Information Quality, and Layout. Does the report align with the overarching corporate mission? Are senior directors drowning in granular operational details while operational managers lack drill-down tools? Then you layer on Hopwood's three styles: Budget-constrained creates massive short-term stress, Profit-conscious focuses on long-term NPV, while Non-accounting emphasizes qualitative drivers.",
+          "startSec": 184.887,
+          "endSec": 209.37,
+          "startFraction": 0.31446,
+          "endFraction": 0.3561
+        },
+        {
+          "turn": 9,
+          "act": 3,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Ah, so if a CEO is evaluated strictly on monthly budget variances under Hopwood's budget-constrained style, they will inevitably cut vital R&D, delay crucial asset maintenance, and hide defective stock just to survive the month! And Vroom's Expectancy Theory explains why employees will simply not care: if they do not believe extra effort leads to performance, or that performance leads to payout, motivational force equals zero!",
+          "startSec": 209.72,
+          "endSec": 238.605,
+          "startFraction": 0.3567,
+          "endFraction": 0.40583
+        },
+        {
+          "turn": 10,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "trap_buzzer",
+          "text": "Now let us shine the trap spotlight on all seven dysfunctional behaviours and reward schemes. When poorly designed performance systems link pay exclusively to short-term numbers, employees resort to tunnel vision, sub-optimisation, myopia, measure fixation, misrepresentation, gaming, and ossification. You must be able to spot every single one of these subtle traps in exam exhibits to score professional marks easily and impress the markers.",
+          "startSec": 238.605,
+          "endSec": 266.895,
+          "startFraction": 0.40583,
+          "endFraction": 0.45394
+        },
+        {
+          "turn": 11,
+          "act": 4,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "",
+          "text": "That is a truly terrifying lineup! Tunnel vision is when I stare only at units produced and ignore quality entirely. Sub-optimisation is when my sales team hoards inventory and starves other regional divisions. Myopia is slashing customer service staff to boost this quarter's ROI. Gaming is timing shipments right across the year-end boundary. I am guilty of at least four of these right now in my daily tasks!",
+          "startSec": 266.895,
+          "endSec": 293.79,
+          "startFraction": 0.45394,
+          "endFraction": 0.49969
+        },
+        {
+          "turn": 12,
+          "act": 4,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "And remember advanced reward structures like Bonus Banks, Executive Share Options, and EVA-linked rewards designed specifically to cure myopia. Bonus banks spread payouts across multiple years so managers cannot cash out on short-term tricks and leave the company holding a multi-million-dollar disaster. Examiners love asking how reward architecture alters executive risk appetite during highly volatile market cycles and unpredictable global economic downturns.",
+          "startSec": 293.79,
+          "endSec": 321.619,
+          "startFraction": 0.49969,
+          "endFraction": 0.54702
+        },
+        {
+          "turn": 13,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "explain",
+          "sfx": "ding",
+          "text": "Wait, Chapter Eight mentions quantitative data traps like confusing correlation and causation, selective use of figures, and ignoring sample bias. Does APM actually test us on basic statistics or is this pure narrative critique? My financial calculator is fully charged just in case the examiner throws a tricky numerical curveball at my review process during the exam right now today!",
+          "startSec": 321.969,
+          "endSec": 346.154,
+          "startFraction": 0.54761,
+          "endFraction": 0.58875
+        },
+        {
+          "turn": 14,
+          "act": 5,
+          "speaker": "Denitta",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Put the financial calculator away, Dan, but keep your critical thinking radar switched on! In case studies like Freuchie or Chairn, the board report might present a glowing customer satisfaction graph based on a survey of only twelve loyal customers who happened to be close relatives of the directors. That is selective sampling bias, and you must completely shred it in your professional report evaluation!",
+          "startSec": 346.154,
+          "endSec": 372.739,
+          "startFraction": 0.58875,
+          "endFraction": 0.63396
+        },
+        {
+          "turn": 15,
+          "act": 5,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "Classic board room trickery! They show a massive upward trend in brand perception right after a major advertising campaign, completely ignoring the fact that competitor strikes forced customers into their retail stores anyway. Correlation is definitely not causation. I will make sure to highlight information overload and processing costs in my formal evaluation to impress the external markers.",
+          "startSec": 372.739,
+          "endSec": 394.919,
+          "startFraction": 0.63396,
+          "endFraction": 0.67169
+        },
+        {
+          "turn": 16,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "rimshot",
+          "text": "Let us settle a classic examiner debate right now. Students often argue that tying manager pay strictly to annual budget targets is the absolute best way to maintain tight operational cost control across the enterprise. Why is that a dangerous trap according to Hopwood and Vroom theories in advanced performance management?",
+          "startSec": 394.919,
+          "endSec": 416.745,
+          "startFraction": 0.67169,
+          "endFraction": 0.70881
+        },
+        {
+          "turn": 17,
+          "act": 6,
+          "speaker": "Dan",
+          "pose": "point_board",
+          "sfx": "",
+          "text": "Because budget-constrained styles trigger extreme tunnel vision and short-termism! If managers only get paid when they hit rigid annual cost budgets, they will slash maintenance, defer training, and manipulate accruals. True strategic alignment requires profit-conscious or non-accounting styles backed by bonus banks that reward long-term sustainable value creation instead of quick accounting tricks.",
+          "startSec": 417.095,
+          "endSec": 442.095,
+          "startFraction": 0.70941,
+          "endFraction": 0.75193
+        },
+        {
+          "turn": 18,
+          "act": 6,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "",
+          "text": "Brilliant! You nailed the exact distinction the ACCA marker wants to see in your scripts. When managers operate under a budget-constrained shadow, dysfunctional behavior becomes their primary survival mechanism. Change the corporate reward structure, and you fundamentally change corporate psychology and long-term business performance outcomes across the entire organization today.",
+          "startSec": 442.095,
+          "endSec": 465.145,
+          "startFraction": 0.75193,
+          "endFraction": 0.79113
+        },
+        {
+          "turn": 19,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "panic",
+          "sfx": "trap_buzzer",
+          "text": "Okay, I am staring blankly at Section One of the exam paper for Soulseat. The exhibit shows a cluttered financial dashboard, zero customer metrics, and a CEO bonus scheme tied purely to quarterly ROCE. How do I structure my fifty-mark answer without panicking under severe exam hall pressure today?",
+          "startSec": 465.145,
+          "endSec": 491.255,
+          "startFraction": 0.79113,
+          "endFraction": 0.83554
+        },
+        {
+          "turn": 20,
+          "act": 7,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "Use professional headings mirroring report evaluation principles! First, evaluate purpose and audience: point out that operational managers cannot use high-level board summaries. Second, critique information quality: highlight missing non-financial indicators and data sampling flaws. Third, apply Hopwood: explain how quarterly ROCE forces budget-constrained myopia, and recommend transitioning to profit-conscious reward systems.",
+          "startSec": 491.255,
+          "endSec": 514.433,
+          "startFraction": 0.83554,
+          "endFraction": 0.87496
+        },
+        {
+          "turn": 21,
+          "act": 7,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "That gives me a crystal-clear tactical roadmap! I will systematically dismantle their bad report design, name-drop Vroom and Hopwood, call out all seven dysfunctional behaviours hiding in the appendices, and wrap it up with a professional narrative commentary recommendation that satisfies every single professional skill requirement in the marking matrix.",
+          "startSec": 514.783,
+          "endSec": 536.668,
+          "startFraction": 0.87556,
+          "endFraction": 0.91278
+        },
+        {
+          "turn": 22,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "celebrate",
+          "sfx": "celebrate",
+          "text": "We have conquered performance reporting, information costs, data visualisation traps, Hopwood styles, Vroom expectancy, and all seven dysfunctional behaviours. You are officially ready to tackle any board evaluation question the examiner throws your way with absolute confidence and strategic poise during the exam!",
+          "startSec": 536.668,
+          "endSec": 554.878,
+          "startFraction": 0.91278,
+          "endFraction": 0.94375
+        },
+        {
+          "turn": 23,
+          "act": 8,
+          "speaker": "Dan",
+          "pose": "coffee",
+          "sfx": "",
+          "text": "And I promise to leave the defective stock under my office desk completely alone! What absolute masterpiece of the APM syllabus are we tackling in Episode Six, Denitta? Please tell me it involves fewer ways for humans to cheat their performance targets.",
+          "startSec": 554.878,
+          "endSec": 574.263,
+          "startFraction": 0.94375,
+          "endFraction": 0.97672
+        },
+        {
+          "turn": 24,
+          "act": 8,
+          "speaker": "Denitta",
+          "pose": "explain",
+          "sfx": "",
+          "text": "In Episode Six, we dive deep into Divisional Performance Measurement, Transfer Pricing, and ROI versus Residual Income! Get your mathematical engines warmed up nicely, because transfer pricing disputes are where sibling rivalry meets intense corporate divisional warfare!",
+          "startSec": 574.263,
+          "endSec": 587.957,
+          "startFraction": 0.97672,
+          "endFraction": 1.0
+        }
+      ]
     },
     {
       "ep": 6,
