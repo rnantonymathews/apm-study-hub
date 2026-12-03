@@ -364,251 +364,174 @@
     "turns": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your APM pocket notes review. I'm Dan."
+        "text": "Hey Denitta, why do exam markers get so fussy about distinguishing risk from uncertainty in APM? Surely they are basically the same headache for management when planning future strategies? How should we tackle these definitions in the exam?"
       },
       {
         "speaker": "Denitta",
-        "text": "And I'm Denitta. Chapter three is all about managing risk and uncertainty in strategic planning. Let's dive straight in."
+        "text": "Not quite, Dan! Risk means multiple outcomes exist and we know their mathematical probabilities from past data. Uncertainty means those probabilities are completely unknown because the future is unprecedented. Plus, we split variables into exogenous factors outside our control like government policy, weather, and competitor actions, and endogenous internal factors managed directly by us. Understanding this split is vital for strategic planning."
       },
       {
         "speaker": "Dan",
-        "text": "So what's the actual difference between risk and uncertainty? It sounds like jargon."
+        "text": "So once we spot these variables, how do we actually measure the volatility and risk attached to a strategic project before committing capital? Is standard deviation our only statistical weapon here, or is there more to normal distribution?"
       },
       {
         "speaker": "Denitta",
-        "text": "It's all about probabilities. Risk means there are multiple possible outcomes, but you know the probability of each one happening. Uncertainty means those probabilities are completely unknown."
+        "text": "We use standard deviation as our primary volatility yardstick, Dan. It measures how far actual outcomes deviate from the mean return. Under a normal distribution, roughly sixty-eight percent of observations fall within one standard deviation of the mean. Greater variation in possible returns indicates greater volatility, signaling higher risk that management must evaluate carefully before signing off on major investments."
       },
       {
         "speaker": "Dan",
-        "text": "Got it. And what about where these variables come from?"
+        "text": "I remember reading how Shell survived past crises using scenario planning. What other heavy-duty tools do firms deploy here to model multiple moving parts? How does sensitivity analysis help us stress-test strategic choices?"
       },
       {
         "speaker": "Denitta",
-        "text": "Exogenous variables originate outside the organisation and management can't control them. Endogenous variables are internal factors that management can control. Now, let's hit the four key decision-making tools."
+        "text": "Firms rely on scenario planning for plausible futures, computer simulations to model multiple variables shifting simultaneously, and sensitivity analysis. Sensitivity is brilliant because it examines one uncertain factor at a time and calculates exactly how much that specific factor must change before your original decision reverses entirely, giving managers crucial safety margins during turbulent trading conditions."
       },
       {
         "speaker": "Dan",
-        "text": "First up, expected values. What's the deal there?"
+        "text": "Let us hit the math lab, Denitta. How does the Expected Value formula work, and when is it actually dangerous to rely on it blindly in an exam scenario? Is it ever safe to use for single, unique projects?"
       },
       {
         "speaker": "Denitta",
-        "text": "Expected values give you the average return if a decision is repeated over and over. It's suited for risk-neutral organisations. But exam trap, it's useless for one-off decisions, or if your probabilities and values are shaky."
+        "text": "EV equals the sum of probability times outcome, or EV equals Sigma px. It represents the long-run average return if a decision is repeated endlessly. But beware in exams! If it is a one-off strategic choice, the average may never actually occur, making EV useless for non-risk-neutral decision-makers and causing severe planning errors if applied blindly."
       },
       {
         "speaker": "Dan",
-        "text": "Next is Maximax. My personal favourite."
+        "text": "When managers are not risk neutral, we switch to payoff tables. Can you break down Maximax, Maximin, and Minimax Regret for me? How do these three distinct approaches handle different psychological attitudes toward potential losses?"
       },
       {
         "speaker": "Denitta",
-        "text": "Of course it is, because it's for risk-seeking optimists. You look at the maximum return for each course of action and pick the highest. The limitation? It's overly optimistic and risks terrible losses if the best-case scenario fails."
+        "text": "You got it! Maximax chases the highest possible profit for risk-seeking optimists making bold bets. Maximin guarantees the highest minimum payoff for risk-averse pessimists wanting to avoid disaster. Minimax Regret minimizes maximum opportunity loss by building a regret table, ensuring you never kick yourself over missing out on the best alternative, even if profits are slightly lower overall."
       },
       {
         "speaker": "Dan",
-        "text": "Then we have Maximin. The total opposite."
+        "text": "APM examiners love testing stakeholder risk appetites in Section C questions. How do shareholders differ from conservative lenders like commercial banks when evaluating strategic risk and selecting appropriate decision tools?"
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. Maximin is for the risk-averse pessimist. You look at the minimum return for each option and choose the highest minimum. You play it safe, but you miss out on massive profits."
+        "text": "Healthy shareholders hold diversified portfolios, making them risk-seeking fans of Maximax who love high returns. But if the firm hits financial distress, they flip to risk-averse, preferring Maximin or EVs. Banks are always conservative lenders aiming to secure loan recovery and guarantee returns, making them firmly risk-neutral or risk-averse, often relying on Maximin models."
       },
       {
         "speaker": "Dan",
-        "text": "And the fourth tool is Minimax regret."
+        "text": "What about Venture Capitalists and everyday employees? Do they share the same appetite for high-stakes strategic gambles, or do personal incentives distort their professional decision-making process during major corporate restructuring?"
       },
       {
         "speaker": "Denitta",
-        "text": "That's where you look at the maximum regret or opportunity cost for each action, and choose the option that minimises that maximum regret. You want to avoid making the wrong call."
+        "text": "VCs accept failures across a portfolio as long as one startup rockets, using Maximax and placing representatives on management teams to monitor exit strategies. Regular managers and employees are often risk-averse because performance evaluations and job security are on the line. However, massive reward schemes and bonuses can suddenly push them into risk-seeking behavior."
       },
       {
         "speaker": "Dan",
-        "text": "Now, how do stakeholder risk appetites link to these tools?"
+        "text": "This chapter packs a serious analytical punch for Section B and C exam scenarios. What is our golden rule to lock in full marks and demonstrate professional competence across all the required Kaplan performance objectives?"
       },
       {
         "speaker": "Denitta",
-        "text": "This is crucial for APM section B and C exam questions. Shareholders are commonly risk-seeking because they hold diversified portfolios, so Maximax suits them. But if the company's in financial distress, they turn risk-averse, making Maximin or expected values better."
-      },
-      {
-        "speaker": "Dan",
-        "text": "What about banks?"
-      },
-      {
-        "speaker": "Denitta",
-        "text": "Banks are conservative. They want to secure their funds and returns, so Maximin or expected values fit best."
-      },
-      {
-        "speaker": "Dan",
-        "text": "And venture capitalists?"
-      },
-      {
-        "speaker": "Denitta",
-        "text": "They're rational investors seeking maximum returns for minimum risk. They use portfolios, monitor progress, and place their own people on the board, so Maximax is very suitable."
-      },
-      {
-        "speaker": "Dan",
-        "text": "Finally, what about employees and managers?"
-      },
-      {
-        "speaker": "Denitta",
-        "text": "They're conflicted. They might be risk-averse if job security or base pay is on the line, pushing them toward Maximin. But if huge bonuses hang on stellar results, they'll happily pivot to risk-seeking Maximax."
-      },
-      {
-        "speaker": "Dan",
-        "text": "That's a lot of strategic depth packed into one chapter."
-      },
-      {
-        "speaker": "Denitta",
-        "text": "It sure is. Always match your decision-making technique directly to the stakeholder's risk appetite in your exam answers to score those vital professional marks."
+        "text": "Always match your decision tool directly to stakeholder risk appetite! Explain why an EV fails on one-off projects, critique subjective probabilities, evaluate exogenous versus endogenous variables, and you will ace any APM risk and uncertainty question while displaying top-tier professional skepticism and judgment across all strategic frameworks."
       }
     ],
     "cues": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your APM pocket notes review. I'm Dan.",
+        "text": "Hey Denitta, why do exam markers get so fussy about distinguishing risk from uncertainty in APM? Surely they are basically the same headache for management when planning future strategies? How should we tackle these definitions in the exam?",
         "startFraction": 0.0,
-        "endFraction": 0.02254
+        "endFraction": 0.04174
       },
       {
         "speaker": "Denitta",
-        "text": "And I'm Denitta. Chapter three is all about managing risk and uncertainty in strategic planning. Let's dive straight in.",
-        "startFraction": 0.02254,
-        "endFraction": 0.06493
+        "text": "Not quite, Dan! Risk means multiple outcomes exist and we know their mathematical probabilities from past data. Uncertainty means those probabilities are completely unknown because the future is unprecedented. Plus, we split variables into exogenous factors outside our control like government policy, weather, and competitor actions, and endogenous internal factors managed directly by us. Understanding this split is vital for strategic planning.",
+        "startFraction": 0.04174,
+        "endFraction": 0.13486
       },
       {
         "speaker": "Dan",
-        "text": "So what's the actual difference between risk and uncertainty? It sounds like jargon.",
-        "startFraction": 0.06493,
-        "endFraction": 0.09352
+        "text": "So once we spot these variables, how do we actually measure the volatility and risk attached to a strategic project before committing capital? Is standard deviation our only statistical weapon here, or is there more to normal distribution?",
+        "startFraction": 0.13486,
+        "endFraction": 0.1762
       },
       {
         "speaker": "Denitta",
-        "text": "It's all about probabilities. Risk means there are multiple possible outcomes, but you know the probability of each one happening. Uncertainty means those probabilities are completely unknown.",
-        "startFraction": 0.09352,
-        "endFraction": 0.15774
+        "text": "We use standard deviation as our primary volatility yardstick, Dan. It measures how far actual outcomes deviate from the mean return. Under a normal distribution, roughly sixty-eight percent of observations fall within one standard deviation of the mean. Greater variation in possible returns indicates greater volatility, signaling higher risk that management must evaluate carefully before signing off on major investments.",
+        "startFraction": 0.1762,
+        "endFraction": 0.25718
       },
       {
         "speaker": "Dan",
-        "text": "Got it. And what about where these variables come from?",
-        "startFraction": 0.15774,
-        "endFraction": 0.17618
+        "text": "I remember reading how Shell survived past crises using scenario planning. What other heavy-duty tools do firms deploy here to model multiple moving parts? How does sensitivity analysis help us stress-test strategic choices?",
+        "startFraction": 0.25829,
+        "endFraction": 0.30293
       },
       {
         "speaker": "Denitta",
-        "text": "Exogenous variables originate outside the organisation and management can't control them. Endogenous variables are internal factors that management can control. Now, let's hit the four key decision-making tools.",
-        "startFraction": 0.17618,
-        "endFraction": 0.24733
+        "text": "Firms rely on scenario planning for plausible futures, computer simulations to model multiple variables shifting simultaneously, and sensitivity analysis. Sensitivity is brilliant because it examines one uncertain factor at a time and calculates exactly how much that specific factor must change before your original decision reverses entirely, giving managers crucial safety margins during turbulent trading conditions.",
+        "startFraction": 0.30293,
+        "endFraction": 0.3903
       },
       {
         "speaker": "Dan",
-        "text": "First up, expected values. What's the deal there?",
-        "startFraction": 0.24733,
-        "endFraction": 0.26887
+        "text": "Let us hit the math lab, Denitta. How does the Expected Value formula work, and when is it actually dangerous to rely on it blindly in an exam scenario? Is it ever safe to use for single, unique projects?",
+        "startFraction": 0.3903,
+        "endFraction": 0.43392
       },
       {
         "speaker": "Denitta",
-        "text": "Expected values give you the average return if a decision is repeated over and over. It's suited for risk-neutral organisations. But exam trap, it's useless for one-off decisions, or if your probabilities and values are shaky.",
-        "startFraction": 0.26887,
-        "endFraction": 0.34807
+        "text": "EV equals the sum of probability times outcome, or EV equals Sigma px. It represents the long-run average return if a decision is repeated endlessly. But beware in exams! If it is a one-off strategic choice, the average may never actually occur, making EV useless for non-risk-neutral decision-makers and causing severe planning errors if applied blindly.",
+        "startFraction": 0.43392,
+        "endFraction": 0.50913
       },
       {
         "speaker": "Dan",
-        "text": "Next is Maximax. My personal favourite.",
-        "startFraction": 0.34807,
-        "endFraction": 0.36779
+        "text": "When managers are not risk neutral, we switch to payoff tables. Can you break down Maximax, Maximin, and Minimax Regret for me? How do these three distinct approaches handle different psychological attitudes toward potential losses?",
+        "startFraction": 0.51023,
+        "endFraction": 0.55973
       },
       {
         "speaker": "Denitta",
-        "text": "Of course it is, because it's for risk-seeking optimists. You look at the maximum return for each course of action and pick the highest. The limitation? It's overly optimistic and risks terrible losses if the best-case scenario fails.",
-        "startFraction": 0.36779,
-        "endFraction": 0.44599
+        "text": "You got it! Maximax chases the highest possible profit for risk-seeking optimists making bold bets. Maximin guarantees the highest minimum payoff for risk-averse pessimists wanting to avoid disaster. Minimax Regret minimizes maximum opportunity loss by building a regret table, ensuring you never kick yourself over missing out on the best alternative, even if profits are slightly lower overall.",
+        "startFraction": 0.55973,
+        "endFraction": 0.64114
       },
       {
         "speaker": "Dan",
-        "text": "Then we have Maximin. The total opposite.",
-        "startFraction": 0.44599,
-        "endFraction": 0.46319
+        "text": "APM examiners love testing stakeholder risk appetites in Section C questions. How do shareholders differ from conservative lenders like commercial banks when evaluating strategic risk and selecting appropriate decision tools?",
+        "startFraction": 0.64114,
+        "endFraction": 0.68242
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. Maximin is for the risk-averse pessimist. You look at the minimum return for each option and choose the highest minimum. You play it safe, but you miss out on massive profits.",
-        "startFraction": 0.46319,
-        "endFraction": 0.52812
+        "text": "Healthy shareholders hold diversified portfolios, making them risk-seeking fans of Maximax who love high returns. But if the firm hits financial distress, they flip to risk-averse, preferring Maximin or EVs. Banks are always conservative lenders aiming to secure loan recovery and guarantee returns, making them firmly risk-neutral or risk-averse, often relying on Maximin models.",
+        "startFraction": 0.68242,
+        "endFraction": 0.76087
       },
       {
         "speaker": "Dan",
-        "text": "And the fourth tool is Minimax regret.",
-        "startFraction": 0.52812,
-        "endFraction": 0.54321
+        "text": "What about Venture Capitalists and everyday employees? Do they share the same appetite for high-stakes strategic gambles, or do personal incentives distort their professional decision-making process during major corporate restructuring?",
+        "startFraction": 0.76197,
+        "endFraction": 0.8058
       },
       {
         "speaker": "Denitta",
-        "text": "That's where you look at the maximum regret or opportunity cost for each action, and choose the option that minimises that maximum regret. You want to avoid making the wrong call.",
-        "startFraction": 0.54321,
-        "endFraction": 0.59957
+        "text": "VCs accept failures across a portfolio as long as one startup rockets, using Maximax and placing representatives on management teams to monitor exit strategies. Regular managers and employees are often risk-averse because performance evaluations and job security are on the line. However, massive reward schemes and bonuses can suddenly push them into risk-seeking behavior.",
+        "startFraction": 0.8058,
+        "endFraction": 0.88655
       },
       {
         "speaker": "Dan",
-        "text": "Now, how do stakeholder risk appetites link to these tools?",
-        "startFraction": 0.59957,
-        "endFraction": 0.62029
+        "text": "This chapter packs a serious analytical punch for Section B and C exam scenarios. What is our golden rule to lock in full marks and demonstrate professional competence across all the required Kaplan performance objectives?",
+        "startFraction": 0.88655,
+        "endFraction": 0.92735
       },
       {
         "speaker": "Denitta",
-        "text": "This is crucial for APM section B and C exam questions. Shareholders are commonly risk-seeking because they hold diversified portfolios, so Maximax suits them. But if the company's in financial distress, they turn risk-averse, making Maximin or expected values better.",
-        "startFraction": 0.62029,
-        "endFraction": 0.71739
-      },
-      {
-        "speaker": "Dan",
-        "text": "What about banks?",
-        "startFraction": 0.71739,
-        "endFraction": 0.72837
-      },
-      {
-        "speaker": "Denitta",
-        "text": "Banks are conservative. They want to secure their funds and returns, so Maximin or expected values fit best.",
-        "startFraction": 0.72837,
-        "endFraction": 0.76752
-      },
-      {
-        "speaker": "Dan",
-        "text": "And venture capitalists?",
-        "startFraction": 0.76752,
-        "endFraction": 0.7785
-      },
-      {
-        "speaker": "Denitta",
-        "text": "They're rational investors seeking maximum returns for minimum risk. They use portfolios, monitor progress, and place their own people on the board, so Maximax is very suitable.",
-        "startFraction": 0.7785,
-        "endFraction": 0.84132
-      },
-      {
-        "speaker": "Dan",
-        "text": "Finally, what about employees and managers?",
-        "startFraction": 0.84132,
-        "endFraction": 0.85852
-      },
-      {
-        "speaker": "Denitta",
-        "text": "They're conflicted. They might be risk-averse if job security or base pay is on the line, pushing them toward Maximin. But if huge bonuses hang on stellar results, they'll happily pivot to risk-seeking Maximax.",
-        "startFraction": 0.85852,
-        "endFraction": 0.92897
-      },
-      {
-        "speaker": "Dan",
-        "text": "That's a lot of strategic depth packed into one chapter.",
-        "startFraction": 0.92897,
-        "endFraction": 0.94716
-      },
-      {
-        "speaker": "Denitta",
-        "text": "It sure is. Always match your decision-making technique directly to the stakeholder's risk appetite in your exam answers to score those vital professional marks.",
-        "startFraction": 0.94716,
+        "text": "Always match your decision tool directly to stakeholder risk appetite! Explain why an EV fails on one-off projects, critique subjective probabilities, evaluate exogenous versus endogenous variables, and you will ace any APM risk and uncertainty question while displaying top-tier professional skepticism and judgment across all strategic frameworks.",
+        "startFraction": 0.92735,
         "endFraction": 1.0
       }
     ],
-    "podcastWords": 447,
+    "podcastWords": 725,
     "audioUrl": "./hub/audio/chapters/ch03.mp3",
-    "durationSec": 170,
-    "audioSizeBytes": 1363436
+    "durationSec": 316,
+    "audioSizeBytes": 3160124,
+    "videoUrl": "./hub/video/chapters/ch03.mp4",
+    "videoSizeBytes": 14167614,
+    "ttsEngine": "gemini-3.8-flash-tts"
   },
   {
     "chapter": 4,

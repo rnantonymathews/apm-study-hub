@@ -347,7 +347,9 @@ CRITICAL REQUIREMENTS:
         'Return strict JSON object: {"scenes": [{"scene": 1, "sceneTitle": "...", "layout": "...", "spec": {...}, "danText": "...", "denittaText": "..."}, ...]} with 8 scenes total.'
     )
     doc = _call_gemini_json(system_prompt, user_msg, keys)
-    if not doc or len(doc.get("scenes", [])) != 8:
+    if isinstance(doc, list):
+        doc = {"scenes": doc}
+    if not isinstance(doc, dict) or len(doc.get("scenes", [])) != 8:
         raise RuntimeError(f"Failed generating 8-scene storyboard for Ch {ch['chapter']}")
 
     words = sum(len(s["danText"].split()) + len(s["denittaText"].split()) for s in doc["scenes"])
@@ -356,7 +358,7 @@ CRITICAL REQUIREMENTS:
     best_dist = abs(words - 815)
 
     for round_i in range(4):
-        if 740 <= words <= 910:
+        if 725 <= words <= 915:
             break
         cur_turns = [
             {
@@ -368,7 +370,7 @@ CRITICAL REQUIREMENTS:
             }
             for s in best_doc["scenes"]
         ]
-        if words < 740:
+        if words < 725:
             need = max(120, 815 - words)
             targets = [t for t in cur_turns if t["currentWords"] < 105] or sorted(cur_turns, key=lambda x: x["currentWords"])[:5]
             exp_msg = (
@@ -389,7 +391,7 @@ CRITICAL REQUIREMENTS:
             )
         exp_sys = "You refine spoken educational podcast scripts for ACCA APM (Dan = student co-host, Denitta = expert tutor). Hit exact target word counts cleanly. Output ONLY JSON."
         exp_doc = _call_gemini_json(exp_sys, exp_msg, keys)
-        t_list = exp_doc.get("turns", []) if exp_doc else []
+        t_list = exp_doc if isinstance(exp_doc, list) else (exp_doc.get("turns", []) if isinstance(exp_doc, dict) else [])
         if t_list:
             by_sc = {tr.get("scene"): tr for tr in t_list if isinstance(tr, dict) and tr.get("scene")}
             merged = json.loads(json.dumps(best_doc))
