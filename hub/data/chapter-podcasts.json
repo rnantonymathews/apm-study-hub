@@ -2658,170 +2658,173 @@
     "turns": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your go-to APM revision podcast. I am Dan, and with me is Denitta, our resident APM guru. Today we are tackling Chapter Sixteen, focusing on Employability and Technology Skills. Denitta, why does APM even care about software skills? We are accountants, not IT techs."
+        "text": "Denitta, why does ACCA make us use fancy computer software instead of traditional answer booklets? Does it actually help in real professional life? How does the computer-based examination setup mirror modern office tasks?"
       },
       {
         "speaker": "Denitta",
-        "text": "Think about the modern workplace, Dan. ACCA wants you equipped with practical, applied software skills alongside your technical knowledge. The computer-based exam platform replicates real-world accounting software, and knowing how to use its tools efficiently can make or break your exam performance."
+        "text": "Absolutely, Dan! ACCA exams replicate modern workplace tools precisely. You use word processors for discussions and spreadsheets for calculations. Mastering these response options prepares you for real-world professional accounting environments! By utilizing computer-based exams across all applied skills and strategic professional levels, ACCA ensures candidates can efficiently access, manipulate, and present information just as modern management accountants do daily. Navigating windows and screens efficiently gives you a vital professional edge."
       },
       {
         "speaker": "Dan",
-        "text": "So it is all about mastering the workspace tools in the CBE platform. What tools are we actually dealing with in the exam?"
+        "text": "When should I drop the spreadsheet and fire up the word processor in APM? I always get tempted to type numbers everywhere. Are there specific document formats we should stick to?"
       },
       {
         "speaker": "Denitta",
-        "text": "You have three main areas to master: the word processor, the spreadsheet, and the exhibits with the scratch pad. Each has a specific job. Don't mix them up or you will waste precious time."
+        "text": "Use the word processor for discursive answers like evaluating strategic performance, discussing ethical issues, or analysing divisional reports! It lets you format clean bullet points and professional paragraphs, but never try doing complex math there. The word processor cannot automatically perform calculations, and numerical tables can become difficult to align properly. It is best suited for external letters, audit reports, meeting agendas, and structured strategic evaluations."
       },
       {
         "speaker": "Dan",
-        "text": "Let us start with the word processor. How do we maximize marks there?"
+        "text": "Spreadsheets intimidate me during exams. What basic formula functions do I actually need to know for APM calculations? Can I use shortcuts to speed things up?"
       },
       {
         "speaker": "Denitta",
-        "text": "For discursive answers, always use the word processor. Make it easy for the marker to award marks by using clear headings, bullet points, and concise narrative commentary. Structure your professional reports logically with appropriate headings for each section."
+        "text": "Master basic sums, power functions, brackets, and sensitivity modeling! Spreadsheets let you instantly copy tables for multiple scenarios. Just watch out for messy cell widths that spill text across pages and ruin your presentation score. Shortcut icons quickly round figures and change numbers to percentages. Always remember that spreadsheets are ubiquitous for operational controls, expense claims, project appraisals, sample size selection, and complex tax computations."
       },
       {
         "speaker": "Dan",
-        "text": "Got it. Headings and bullets keep the marker happy. What about crunching numbers in the exam?"
+        "text": "How do I get my hands on these CBE resources before exam day? Can I just wing it on actual exam morning? Where do I find official past exams?"
       },
       {
         "speaker": "Denitta",
-        "text": "That is where the spreadsheet tool takes center stage. Use the spreadsheet for all calculations. Make sure you use proper formulas like SUM and NPV, and always include clear row and column labels so the marker knows what your numbers actually represent."
+        "text": "Never wing it, Dan! Log into MyACCA, access the Exam Practice Platform, and assign official past exams to your self-assigned listing. Practicing beforehand ensures you are completely familiar with the digital workspace environment. Once inside your dashboard, you can browse available exams, filter by variants, and load blank workspaces or official ACCA resources to simulate real timed exam conditions. Support videos and advice are also available."
       },
       {
         "speaker": "Dan",
-        "text": "NPV formulas in the exam spreadsheet? I need to practice that. How should we handle the exhibits and the scratch pad?"
+        "text": "Wait, are there hidden differences between the practice platform and the live exam software? That sounds like an exam trap! What specific interface changes should I look out for?"
       },
       {
         "speaker": "Denitta",
-        "text": "Use the exhibits to highlight key numbers and context from the scenario before you start typing. And use the scratch pad to plan your answer structure. Scribble your main headings and arguments there first so your final response flows logically without rambling."
+        "text": "Spot on! In live exams, you must click the Text Tool before selecting PDF text, and selected text greys out instead of highlighting. The Find tool is also on the left! Knowing these quirks prevents panic. Additionally, copying and pasting into spreadsheet cells requires double-clicking or using the formula bar alongside Ctrl and V in both environments. Pay close attention to these minor toolbar layout variations."
       },
       {
         "speaker": "Dan",
-        "text": "It sounds like time management is huge here. Is there any excuse for not knowing the software layout?"
+        "text": "Does learning these CBE tools actually benefit my career outside of passing this specific APM exam? How do employers view these applied technological competencies?"
       },
       {
         "speaker": "Denitta",
-        "text": "None at all. Candidates must use the ACCA Exam Practice Platform to get fully familiar with the software interface before exam day. If you are learning how to use the spreadsheet tool during the live exam, you have already lost the battle."
+        "text": "Unquestionably! Spreadsheets and word processors are ubiquitous in modern business. You will use them daily for management accounts, project appraisals, data analytics, and corporate reporting. ACCA bridges education and real workplace capability. The software simulates tasks performed by accountants globally, ensuring your acquired skillset transfers seamlessly from the classroom straight into industry practice, boosting your overall employability."
       },
       {
         "speaker": "Dan",
-        "text": "That is a scary thought. So match your task to the tool. Word processor for prose, spreadsheet for math, scratch pad for planning."
+        "text": "What are the most frequent ways students throw away easy marks by misusing the CBE software? Are examiners strict about how we lay out our exhibits?"
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. Master the CBE workspace tools, practice your spreadsheet formulas, and structure your discursive answers professionally to sail through the technology requirements of APM."
+        "text": "Students lose marks by hardcoding spreadsheet numbers instead of using formulas, omitting row labels, or writing math calculations inside word processor text boxes. Always show your formula logic clearly so markers can reward your steps! Another common error is letting spreadsheet text spill across multiple pages without adjusting column widths to label lengths. Clean data presentation is vital for APM success."
       },
       {
         "speaker": "Dan",
-        "text": "Time for our final golden rule. Denitta, drop the ultimate exam takeaway."
+        "text": "So to wrap up Chapter 16, it is all about picking the right tool for the job and practicing on the platform, right? Any final words of wisdom?"
       },
       {
         "speaker": "Denitta",
-        "text": "To conquer APM technology skills, match your task to the right CBE tool by using the word processor for discursive narrative commentary and the spreadsheet for labeled calculations with proper formulas."
+        "text": "Precisely! Use word processors for narratives, spreadsheets for calculations, and practice relentlessly on the ACCA platform before exam day. Master your tools, present data cleanly, and you will secure those vital APM professional marks! Remember that technical knowledge combined with efficient software navigation is the ultimate recipe for strategic professional success across all corporate environments."
       }
     ],
     "cues": [
       {
         "speaker": "Dan",
-        "text": "Welcome back to your go-to APM revision podcast. I am Dan, and with me is Denitta, our resident APM guru. Today we are tackling Chapter Sixteen, focusing on Employability and Technology Skills. Denitta, why does APM even care about software skills? We are accountants, not IT techs.",
+        "text": "Denitta, why does ACCA make us use fancy computer software instead of traditional answer booklets? Does it actually help in real professional life? How does the computer-based examination setup mirror modern office tasks?",
         "startFraction": 0.0,
-        "endFraction": 0.11399
+        "endFraction": 0.04507
       },
       {
         "speaker": "Denitta",
-        "text": "Think about the modern workplace, Dan. ACCA wants you equipped with practical, applied software skills alongside your technical knowledge. The computer-based exam platform replicates real-world accounting software, and knowing how to use its tools efficiently can make or break your exam performance.",
-        "startFraction": 0.11399,
-        "endFraction": 0.21164
+        "text": "Absolutely, Dan! ACCA exams replicate modern workplace tools precisely. You use word processors for discussions and spreadsheets for calculations. Mastering these response options prepares you for real-world professional accounting environments! By utilizing computer-based exams across all applied skills and strategic professional levels, ACCA ensures candidates can efficiently access, manipulate, and present information just as modern management accountants do daily. Navigating windows and screens efficiently gives you a vital professional edge.",
+        "startFraction": 0.04507,
+        "endFraction": 0.14119
       },
       {
         "speaker": "Dan",
-        "text": "So it is all about mastering the workspace tools in the CBE platform. What tools are we actually dealing with in the exam?",
-        "startFraction": 0.21164,
-        "endFraction": 0.25275
+        "text": "When should I drop the spreadsheet and fire up the word processor in APM? I always get tempted to type numbers everywhere. Are there specific document formats we should stick to?",
+        "startFraction": 0.14119,
+        "endFraction": 0.18788
       },
       {
         "speaker": "Denitta",
-        "text": "You have three main areas to master: the word processor, the spreadsheet, and the exhibits with the scratch pad. Each has a specific job. Don't mix them up or you will waste precious time.",
-        "startFraction": 0.25275,
-        "endFraction": 0.31937
+        "text": "Use the word processor for discursive answers like evaluating strategic performance, discussing ethical issues, or analysing divisional reports! It lets you format clean bullet points and professional paragraphs, but never try doing complex math there. The word processor cannot automatically perform calculations, and numerical tables can become difficult to align properly. It is best suited for external letters, audit reports, meeting agendas, and structured strategic evaluations.",
+        "startFraction": 0.18788,
+        "endFraction": 0.27757
       },
       {
         "speaker": "Dan",
-        "text": "Let us start with the word processor. How do we maximize marks there?",
-        "startFraction": 0.31937,
-        "endFraction": 0.34372
+        "text": "Spreadsheets intimidate me during exams. What basic formula functions do I actually need to know for APM calculations? Can I use shortcuts to speed things up?",
+        "startFraction": 0.27865,
+        "endFraction": 0.3136
       },
       {
         "speaker": "Denitta",
-        "text": "For discursive answers, always use the word processor. Make it easy for the marker to award marks by using clear headings, bullet points, and concise narrative commentary. Structure your professional reports logically with appropriate headings for each section.",
-        "startFraction": 0.34372,
-        "endFraction": 0.4322
+        "text": "Master basic sums, power functions, brackets, and sensitivity modeling! Spreadsheets let you instantly copy tables for multiple scenarios. Just watch out for messy cell widths that spill text across pages and ruin your presentation score. Shortcut icons quickly round figures and change numbers to percentages. Always remember that spreadsheets are ubiquitous for operational controls, expense claims, project appraisals, sample size selection, and complex tax computations.",
+        "startFraction": 0.3136,
+        "endFraction": 0.40922
       },
       {
         "speaker": "Dan",
-        "text": "Got it. Headings and bullets keep the marker happy. What about crunching numbers in the exam?",
-        "startFraction": 0.4322,
-        "endFraction": 0.46529
+        "text": "How do I get my hands on these CBE resources before exam day? Can I just wing it on actual exam morning? Where do I find official past exams?",
+        "startFraction": 0.40922,
+        "endFraction": 0.43178
       },
       {
         "speaker": "Denitta",
-        "text": "That is where the spreadsheet tool takes center stage. Use the spreadsheet for all calculations. Make sure you use proper formulas like SUM and NPV, and always include clear row and column labels so the marker knows what your numbers actually represent.",
-        "startFraction": 0.46529,
-        "endFraction": 0.55056
+        "text": "Never wing it, Dan! Log into MyACCA, access the Exam Practice Platform, and assign official past exams to your self-assigned listing. Practicing beforehand ensures you are completely familiar with the digital workspace environment. Once inside your dashboard, you can browse available exams, filter by variants, and load blank workspaces or official ACCA resources to simulate real timed exam conditions. Support videos and advice are also available.",
+        "startFraction": 0.43178,
+        "endFraction": 0.52965
       },
       {
         "speaker": "Dan",
-        "text": "NPV formulas in the exam spreadsheet? I need to practice that. How should we handle the exhibits and the scratch pad?",
-        "startFraction": 0.55056,
-        "endFraction": 0.59124
+        "text": "Wait, are there hidden differences between the practice platform and the live exam software? That sounds like an exam trap! What specific interface changes should I look out for?",
+        "startFraction": 0.53074,
+        "endFraction": 0.56306
       },
       {
         "speaker": "Denitta",
-        "text": "Use the exhibits to highlight key numbers and context from the scenario before you start typing. And use the scratch pad to plan your answer structure. Scribble your main headings and arguments there first so your final response flows logically without rambling.",
-        "startFraction": 0.59124,
-        "endFraction": 0.67565
+        "text": "Spot on! In live exams, you must click the Text Tool before selecting PDF text, and selected text greys out instead of highlighting. The Find tool is also on the left! Knowing these quirks prevents panic. Additionally, copying and pasting into spreadsheet cells requires double-clicking or using the formula bar alongside Ctrl and V in both environments. Pay close attention to these minor toolbar layout variations.",
+        "startFraction": 0.56306,
+        "endFraction": 0.65305
       },
       {
         "speaker": "Dan",
-        "text": "It sounds like time management is huge here. Is there any excuse for not knowing the software layout?",
-        "startFraction": 0.67565,
-        "endFraction": 0.70741
+        "text": "Does learning these CBE tools actually benefit my career outside of passing this specific APM exam? How do employers view these applied technological competencies?",
+        "startFraction": 0.65305,
+        "endFraction": 0.68826
       },
       {
         "speaker": "Denitta",
-        "text": "None at all. Candidates must use the ACCA Exam Practice Platform to get fully familiar with the software interface before exam day. If you are learning how to use the spreadsheet tool during the live exam, you have already lost the battle.",
-        "startFraction": 0.70741,
-        "endFraction": 0.78745
+        "text": "Unquestionably! Spreadsheets and word processors are ubiquitous in modern business. You will use them daily for management accounts, project appraisals, data analytics, and corporate reporting. ACCA bridges education and real workplace capability. The software simulates tasks performed by accountants globally, ensuring your acquired skillset transfers seamlessly from the classroom straight into industry practice, boosting your overall employability.",
+        "startFraction": 0.68826,
+        "endFraction": 0.77628
       },
       {
         "speaker": "Dan",
-        "text": "That is a scary thought. So match your task to the tool. Word processor for prose, spreadsheet for math, scratch pad for planning.",
-        "startFraction": 0.78745,
-        "endFraction": 0.83555
+        "text": "What are the most frequent ways students throw away easy marks by misusing the CBE software? Are examiners strict about how we lay out our exhibits?",
+        "startFraction": 0.77736,
+        "endFraction": 0.80718
       },
       {
         "speaker": "Denitta",
-        "text": "Exactly. Master the CBE workspace tools, practice your spreadsheet formulas, and structure your discursive answers professionally to sail through the technology requirements of APM.",
-        "startFraction": 0.83555,
-        "endFraction": 0.90247
+        "text": "Students lose marks by hardcoding spreadsheet numbers instead of using formulas, omitting row labels, or writing math calculations inside word processor text boxes. Always show your formula logic clearly so markers can reward your steps! Another common error is letting spreadsheet text spill across multiple pages without adjusting column widths to label lengths. Clean data presentation is vital for APM success.",
+        "startFraction": 0.80718,
+        "endFraction": 0.89373
       },
       {
         "speaker": "Dan",
-        "text": "Time for our final golden rule. Denitta, drop the ultimate exam takeaway.",
-        "startFraction": 0.90247,
-        "endFraction": 0.9315
+        "text": "So to wrap up Chapter 16, it is all about picking the right tool for the job and practicing on the platform, right? Any final words of wisdom?",
+        "startFraction": 0.89373,
+        "endFraction": 0.91577
       },
       {
         "speaker": "Denitta",
-        "text": "To conquer APM technology skills, match your task to the right CBE tool by using the word processor for discursive narrative commentary and the spreadsheet for labeled calculations with proper formulas.",
-        "startFraction": 0.9315,
+        "text": "Precisely! Use word processors for narratives, spreadsheets for calculations, and practice relentlessly on the ACCA platform before exam day. Master your tools, present data cleanly, and you will secure those vital APM professional marks! Remember that technical knowledge combined with efficient software navigation is the ultimate recipe for strategic professional success across all corporate environments.",
+        "startFraction": 0.91577,
         "endFraction": 1.0
       }
     ],
-    "podcastWords": 468,
+    "podcastWords": 732,
     "audioUrl": "./hub/audio/chapters/ch16.mp3",
-    "durationSec": 165,
-    "audioSizeBytes": 1317740
+    "durationSec": 323,
+    "audioSizeBytes": 3232364,
+    "videoUrl": "./hub/video/chapters/ch16.mp4",
+    "videoSizeBytes": 15005196,
+    "ttsEngine": "gemini-3.1-flash-tts-preview"
   }
 ]
