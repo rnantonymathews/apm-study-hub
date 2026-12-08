@@ -3,7 +3,6 @@ import { ApmAiEngine } from './ai.js';
 import { BlankNotebookModal } from './notebook.js';
 import { GeminiLiveTutor } from './live-tutor.js';
 import { FinaleSitcomPlayer } from './finale-player.js';
-import { FinaleMasterFlowchart } from './finale-flowchart.js';
 
 const STORAGE = {
   readProgress: 'apm_read_progress_v1',
@@ -61,6 +60,14 @@ const LONGBOOKS = [
 ];
 
 const GLANCE_DOCS = [
+  {
+    id: 'glance-runthrough',
+    kind: 'pdf',
+    title: 'RunThrough',
+    meta: '72 pages · Unified Babi + KapPok syllabus narrative (~8 min/topic, continuous KapPok style)',
+    url: './newshyy/RunThrough.pdf',
+    tag: 'RunThrough',
+  },
   {
     id: 'glance-examiners',
     kind: 'pdf',
@@ -512,28 +519,9 @@ class ApmStudyHubApp {
       onEpisodeProgress: () => this._renderChapters(),
     });
 
-    this.finaleFlowchart = new FinaleMasterFlowchart({
-      onWatchEpisodeAct: (epNum, actNum) => this.finalePlayer.openEpisode(epNum, actNum),
-      onOpenChapterFormulas: (chNum) => {
-        const chObj = this.chapters.find((c) => c.chapter === chNum);
-        this._showChapterFormulasModal(chNum, chObj?.title || '');
-      },
-      onOpenCbeCase: (cbeId) => {
-        const picked = this.cbeCases.find((c) => c.id === cbeId) || this.cbeCases[0];
-        this.switchView('write');
-        document.querySelector('[data-exam-mode="cbe"]')?.click();
-        if (picked) this._loadCbeCase(picked);
-      },
-    });
-
     await this._loadData();
-    await Promise.all([
-      this.finalePlayer.loadSeriesData(),
-      this.finaleFlowchart.loadData(),
-    ]);
+    await this.finalePlayer.loadSeriesData();
     this.finalePlayer.bindDom();
-    this.finaleFlowchart.bindDom();
-    this.finaleFlowchart.render();
     this._populateChapterFilters();
     this._renderChapters();
     this._renderLongbooks();
@@ -542,7 +530,6 @@ class ApmStudyHubApp {
     this._startNewQuizSession();
     this._initCbeModule();
     this._initFlashcardDeck();
-    this._renderFlowcharts();
     this._initAudiobooks();
     this._renderFormulas();
     this._renderExplanations();
@@ -1305,7 +1292,7 @@ class ApmStudyHubApp {
     const finaleEps = this.finalePlayer?.episodes || [];
     const finaleStats = this.finalePlayer?.getSpotlightStats() || { total: 12, ready: 12, watched: 0 };
     const finaleMatchHay = [
-      'the finale sitcom 2 hour 10 min master series all models niche formulas exam questions archetypes flowchart who are you management accountant',
+      'the finale sitcom 2 hour 10 min master series all models niche formulas exam questions archetypes',
       ...finaleEps.flatMap((e) => [e.title, e.tagline, ...(e.models || []), ...(e.questionTypes || [])]),
     ]
       .join(' ')
@@ -1313,21 +1300,18 @@ class ApmStudyHubApp {
     const finaleCard =
       !query || finaleMatchHay.includes(query)
         ? `
-          <article class="chapter-block finale-block" id="openFinaleCard" tabindex="0" role="button" aria-label="Open The Finale 2-Hour Stickman Sitcom and Master Flowchart">
+          <article class="chapter-block finale-block" id="openFinaleCard" tabindex="0" role="button" aria-label="Open The Finale 2-Hour Stickman Sitcom">
             <div>
               <div class="chapter-block-top">
                 <span class="chapter-num-badge" style="background:var(--amber-soft);color:var(--amber);border-color:rgba(217,119,6,0.3);">★ THE FINALE</span>
                 <span class="badge-pill badge-emerald">${finaleStats.ready}/${finaleStats.total} eps · ~2 hrs</span>
               </div>
               <h2 class="chapter-title" style="margin-top:10px;">The Finale</h2>
-              <p class="section-desc" style="font-size:0.83rem;">12 × 10-min Dan &amp; Denitta Stickman Sitcom episodes covering every model, formula &amp; exam type + interactive "Who Are You?" APM Flowchart.</p>
+              <p class="section-desc" style="font-size:0.83rem;">12 × 10-min Dan &amp; Denitta Stickman Sitcom episodes covering every chapter summary, model, formula &amp; exam type.</p>
             </div>
             <div class="chapter-block-foot">
               <span>${finaleStats.watched} watched</span>
-              <div class="chapter-foot-actions">
-                <button class="babi-chip" type="button" id="openFinaleFlowChip">🧭 Flowchart</button>
-                <strong style="color:var(--accent-deep);">Open Finale →</strong>
-              </div>
+              <strong style="color:var(--accent-deep);">Open Finale →</strong>
             </div>
           </article>
         `
@@ -1417,11 +1401,8 @@ class ApmStudyHubApp {
 
     const finCard = document.getElementById('openFinaleCard');
     if (finCard) {
-      const openFin = () => this.finalePlayer?.openSeriesShelf('episodes');
-      finCard.addEventListener('click', (e) => {
-        if (e.target.closest('#openFinaleFlowChip')) return;
-        openFin();
-      });
+      const openFin = () => this.finalePlayer?.openSeriesShelf();
+      finCard.addEventListener('click', openFin);
       finCard.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
@@ -1429,10 +1410,6 @@ class ApmStudyHubApp {
         }
       });
     }
-    document.getElementById('openFinaleFlowChip')?.addEventListener('click', (e) => {
-      e.stopPropagation();
-      this.finalePlayer?.openSeriesShelf('flowchart');
-    });
   }
 
   _bindArticleEvents() {
@@ -1985,10 +1962,10 @@ class ApmStudyHubApp {
             <span class="badge-pill badge-amber">${GLANCE_DOCS.length} Files</span>
           </div>
           <h2 class="chapter-title" style="margin-top:10px;">Glance</h2>
-          <p class="section-desc" style="font-size:0.83rem;">Exam-morning revision pack: Examiner's Notes, Long-Answer Playbook, Key Terms &amp; Master Formula Excel workbook.</p>
+          <p class="section-desc" style="font-size:0.83rem;">Exam-morning revision pack: RunThrough unified guide, Examiner's Notes, Long-Answer Playbook, Key Terms &amp; Master Formula Excel workbook.</p>
         </div>
         <div class="chapter-block-foot">
-          <span>3 PDFs + Excel Sheet</span>
+          <span>4 PDFs + Excel Sheet</span>
           <strong style="color:#B45309;">Open Glance →</strong>
         </div>
       </article>`;
@@ -3527,7 +3504,6 @@ class ApmStudyHubApp {
     document.getElementById('eyesScopeFilter').addEventListener('change', (e) => {
       this.eyesScope = e.target.value;
       this._initFlashcardDeck();
-      this._renderFlowcharts();
       this._renderAudioTrackList();
       this._renderFormulas();
       this._renderExplanations();
@@ -3691,47 +3667,6 @@ class ApmStudyHubApp {
     document.getElementById('fcHint').textContent = fc.hint ? `Memory cue: ${fc.hint}` : '';
     document.getElementById('fcDefinition').textContent = fc.definition;
     document.getElementById('fcSource').textContent = fc.source;
-  }
-
-  _renderFlowcharts() {
-    const scope = this.eyesScope;
-    const list = this.flowcharts.filter((fc) => scope === 'all' || fc.chapter === Number(scope));
-    const container = document.getElementById('flowchartsContainer');
-
-    container.innerHTML = list
-      .map((fc) => {
-        const chObj = this.chapters.find((c) => c.chapter === fc.chapter);
-        const secHtml = fc.sections
-          .map(
-            (sec) => `
-          <div class="fc-node-sec">
-            <div class="fc-node-title">${escapeHtml(sec.title)}</div>
-            <div class="fc-branches">
-              ${sec.branches
-                .map(
-                  (br) => `
-                <div class="fc-branch-card">
-                  <div class="fc-branch-label">${escapeHtml(br.label)}</div>
-                  ${br.points?.length ? `<ul class="fc-branch-points">${br.points.map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}</ul>` : ''}
-                </div>`
-                )
-                .join('')}
-            </div>
-          </div>`
-          )
-          .join('');
-
-        return `
-        <article class="flowchart-chapter-card">
-          <div class="chapter-block-top">
-            <span class="chapter-num-badge">CH ${String(fc.chapter).padStart(2, '0')} FLOWCHART</span>
-            <span class="syllabus-tag">${escapeHtml(chObj?.syllabusArea || '')}</span>
-          </div>
-          <h3 class="chapter-title" style="margin-top:8px;">${escapeHtml(chObj?.title || `Chapter ${fc.chapter}`)}</h3>
-          <div class="fc-tree">${secHtml}</div>
-        </article>`;
-      })
-      .join('');
   }
 
   _formatMmSs(seconds) {

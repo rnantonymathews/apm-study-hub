@@ -92,7 +92,7 @@
               <button id="glanceBackBtn" class="pill-btn" type="button" style="margin-bottom:10px;">← Back to Longbooks</button>
               <p class="eyebrow">Golden Exam-Morning Pack · Revision PDFs &amp; Formula Excel</p>
               <h1 class="section-title">Glance — Quick Revision Vault</h1>
-              <p class="section-desc">Examiner's Notes, Long-Answer Playbook, Question Patterns &amp; Key Terms, and the complete Master Formula Excel workbook.</p>
+              <p class="section-desc">RunThrough unified narrative guide, Examiner's Notes, Long-Answer Playbook, Question Patterns &amp; Key Terms, and the complete Master Formula Excel workbook.</p>
             </div>
           </div>
           <div id="glanceGrid" class="chapters-grid"></div>
@@ -223,16 +223,8 @@
               <p class="section-desc">12 × ~10-min sitcom episodes covering all 16 chapter summaries, every major &amp; niche model, all 123 formulas, and real Section A/B exam question blueprints.</p>
             </div>
             <div class="articles-hero-actions">
-              <button id="finaleOpenFlowBtn" class="pill-btn" type="button">🧭 APM Flowchart</button>
               <button id="finaleResumeBtn" class="pill-btn pill-btn-accent" type="button">▶ Start Ep 01</button>
               <span id="finaleSeasonSummary" class="badge-pill badge-slate">12 episodes · ~2h Sitcom</span>
-            </div>
-          </div>
-
-          <div class="finale-mode-bar">
-            <div id="finaleShelfModeToggle" class="segmented-mini">
-              <button type="button" data-finale-shelf-tab="episodes" class="active">🎬 12 Sitcom Episodes</button>
-              <button type="button" data-finale-shelf-tab="flowchart">🧭 APM-Wide Flowchart ("Who Are You?")</button>
             </div>
           </div>
 
@@ -250,26 +242,6 @@
             </div>
 
             <div id="finaleEpisodesGrid" class="chapters-grid" aria-live="polite"></div>
-          </div>
-
-          <div id="finaleFlowchartSection" class="hidden">
-            <div class="ff-controls-bar">
-              <div class="search-box search-box-sm">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-                <input id="finaleFlowSearch" type="search" placeholder="Search model, little detail, formula, or trap..." autocomplete="off" />
-              </div>
-              <div id="finaleFlowFilters" class="ff-filter-group">
-                <button type="button" class="pill-btn-mini active" data-flow-filter="all">All Nodes</button>
-                <button type="button" class="pill-btn-mini" data-flow-filter="little">💎 Little Things</button>
-                <button type="button" class="pill-btn-mini" data-flow-filter="traps">⚠ Traps</button>
-                <button type="button" class="pill-btn-mini" data-flow-filter="formulas">📐 Formulas</button>
-              </div>
-              <div class="ff-expand-actions">
-                <button id="finaleFlowExpandAllBtn" class="pill-btn-mini" type="button">Expand All</button>
-                <button id="finaleFlowCollapseAllBtn" class="pill-btn-mini" type="button">Collapse</button>
-              </div>
-            </div>
-            <div id="finaleFlowTreeMount" class="ff-tree-mount"></div>
           </div>
         </div>
 
@@ -625,7 +597,7 @@
         <div>
           <p class="eyebrow">Visual &amp; Conceptual Mastery</p>
           <h1 class="section-title">Think &amp; Explore</h1>
-          <p class="section-desc">Flashcards, interactive chapter flowcharts, spoken audiobooks, Master Formula Sheet, and deep explanations.</p>
+          <p class="section-desc">Flashcards, spoken audiobooks, Master Formula Sheet, and deep explanations.</p>
         </div>
         <div class="scope-select-wrap">
           <select id="eyesScopeFilter" class="select-pill" aria-label="View whole APM or specific chapter">
@@ -634,9 +606,8 @@
         </div>
       </div>
 
-      <div class="think-subtabs think-subtabs-5" role="tablist" aria-label="Study modes">
+      <div class="think-subtabs" role="tablist" aria-label="Study modes">
         <button class="subtab active" role="tab" aria-selected="true" data-think-tab="flashcards" type="button">Flashcards</button>
-        <button class="subtab" role="tab" aria-selected="false" data-think-tab="flowcharts" type="button">Flowcharts</button>
         <button class="subtab" role="tab" aria-selected="false" data-think-tab="audiobooks" type="button">Audiobooks</button>
         <button class="subtab" role="tab" aria-selected="false" data-think-tab="formulas" type="button">Formulas</button>
         <button class="subtab" role="tab" aria-selected="false" data-think-tab="explanations" type="button">Explanations</button>
@@ -681,11 +652,6 @@
             <button id="fcNextBtn" class="pill-btn" type="button">Next →</button>
           </div>
         </div>
-      </div>
-
-      <!-- 3B. FLOWCHARTS -->
-      <div id="think-flowcharts" class="think-panel">
-        <div id="flowchartsContainer" class="flowcharts-list"></div>
       </div>
 
       <!-- 3C. AUDIOBOOKS (Chapter Blocks -> Synced Lyrics Audio Player) -->
@@ -790,7 +756,7 @@
           <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-2.04Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-2.04Z"/></svg>
         </button>
         <!-- Eyes Icon -->
-        <button id="tab-think" class="dock-item" data-view="think" type="button" aria-label="Visual Study (Flashcards, Flowcharts, Audio, Formulas)" title="Visual Study &amp; Formulas">
+        <button id="tab-think" class="dock-item" data-view="think" type="button" aria-label="Visual Study (Flashcards, Audio, Formulas)" title="Visual Study &amp; Formulas">
           <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
         </button>
       </nav>

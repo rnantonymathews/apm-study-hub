@@ -1,4 +1,4 @@
-const CACHE_NAME = 'apm-study-hub-v51';
+const CACHE_NAME = 'apm-study-hub-v53';
 
 const APP_SHELL_URLS = [
   './',
@@ -7,7 +7,6 @@ const APP_SHELL_URLS = [
   './hub/styles.css',
   './hub/app.js',
   './hub/finale-player.js',
-  './hub/finale-flowchart.js',
   './hub/ai.js',
   './hub/live-tutor.js',
   './hub/live-pcm-worklet.js',
@@ -22,7 +21,6 @@ const APP_SHELL_URLS = [
   './hub/data/chapters.json',
   './hub/data/chapter-podcasts.json',
   './hub/data/finale-series.json',
-  './hub/data/finale-flowchart.json',
   './hub/data/glance-excel.json',
   './hub/data/formulas.json',
   './hub/data/flashcards.json',
@@ -67,7 +65,6 @@ self.addEventListener('fetch', (event) => {
     url.pathname.endsWith('/acca-articles.json') ||
     url.pathname.endsWith('/chapter-podcasts.json') ||
     url.pathname.endsWith('/finale-series.json') ||
-    url.pathname.endsWith('/finale-flowchart.json') ||
     url.pathname.endsWith('/glance-excel.json') ||
     url.pathname.endsWith('/cbe-cases.json') ||
     url.pathname.endsWith('/');

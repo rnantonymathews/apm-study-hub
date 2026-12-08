@@ -652,7 +652,6 @@ export class FinaleSitcomPlayer {
     this.series = null;
     this.episodes = [];
     this.activeEp = null;
-    this.shelfMode = 'episodes'; // 'episodes' | 'flowchart'
     this.drawerTab = 'transcript'; // 'transcript' | 'vault'
     this.sfxEnabled = true;
 
@@ -719,10 +718,6 @@ export class FinaleSitcomPlayer {
 
     document.getElementById('finaleSearch')?.addEventListener('input', () => this.renderShelf());
     document.getElementById('finaleFilterSelect')?.addEventListener('change', () => this.renderShelf());
-    document.getElementById('finaleOpenFlowBtn')?.addEventListener('click', () => this.setShelfMode('flowchart'));
-    document.querySelectorAll('#finaleShelfModeToggle [data-finale-shelf-tab]').forEach((btn) => {
-      btn.addEventListener('click', () => this.setShelfMode(btn.dataset.finaleShelfTab || 'episodes'));
-    });
 
     document.getElementById('finalePlayerBackBtn')?.addEventListener('click', () => {
       this.stopPlayback();
@@ -814,16 +809,7 @@ export class FinaleSitcomPlayer {
     return { total: this.episodes.length, ready: readyEps.length, watched, totalMins };
   }
 
-  setShelfMode(mode = 'episodes') {
-    this.shelfMode = mode === 'flowchart' ? 'flowchart' : 'episodes';
-    document.querySelectorAll('#finaleShelfModeToggle [data-finale-shelf-tab]').forEach((b) => {
-      b.classList.toggle('active', b.dataset.finaleShelfTab === this.shelfMode);
-    });
-    document.getElementById('finaleEpisodesSection')?.classList.toggle('hidden', this.shelfMode !== 'episodes');
-    document.getElementById('finaleFlowchartSection')?.classList.toggle('hidden', this.shelfMode !== 'flowchart');
-  }
-
-  openSeriesShelf(mode = 'episodes') {
+  openSeriesShelf() {
     document.getElementById('read-chapters-view')?.classList.add('hidden');
     document.getElementById('read-longbooks-view')?.classList.add('hidden');
     document.getElementById('read-glance-view')?.classList.add('hidden');
@@ -832,7 +818,6 @@ export class FinaleSitcomPlayer {
     document.getElementById('read-finale-view')?.classList.remove('hidden');
     document.getElementById('finaleShelfWrap')?.classList.remove('hidden');
     document.getElementById('finalePlayerWrap')?.classList.add('hidden');
-    this.setShelfMode(mode);
     this.renderShelf();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
