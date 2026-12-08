@@ -68,7 +68,6 @@
         </div>
 
         <div id="continueReadingCard" class="continue-card hidden"></div>
-        <div id="finaleSpotlightCard" class="finale-spotlight-card hidden" role="button" tabindex="0" aria-label="Open The Finale 2-Hour Stickman Sitcom Series"></div>
         <div id="chaptersGrid" class="chapters-grid" aria-live="polite"></div>
       </div>
 
@@ -79,10 +78,46 @@
             <button id="longbooksBackBtn" class="pill-btn" type="button" style="margin-bottom:10px;">← Back to Chapters</button>
             <p class="eyebrow">Complete Source Library</p>
             <h1 class="section-title">Longbooks &amp; Exam Kits</h1>
-            <p class="section-desc">Full Kaplan Study Text, Exam Kit Questions &amp; Answers, and Pocket Notes.</p>
+            <p class="section-desc">Full Kaplan Study Text, Exam Kit Questions &amp; Answers, Pocket Notes, and the golden Glance vault.</p>
           </div>
         </div>
         <div id="longbooksGrid" class="chapters-grid"></div>
+      </div>
+
+      <!-- Glance Quick Revision & Formula Excel Subview -->
+      <div id="read-glance-view" class="hidden">
+        <div id="glanceShelfWrap">
+          <div class="section-hero">
+            <div>
+              <button id="glanceBackBtn" class="pill-btn" type="button" style="margin-bottom:10px;">← Back to Longbooks</button>
+              <p class="eyebrow">Golden Exam-Morning Pack · Revision PDFs &amp; Formula Excel</p>
+              <h1 class="section-title">Glance — Quick Revision Vault</h1>
+              <p class="section-desc">Examiner's Notes, Long-Answer Playbook, Question Patterns &amp; Key Terms, and the complete Master Formula Excel workbook.</p>
+            </div>
+          </div>
+          <div id="glanceGrid" class="chapters-grid"></div>
+        </div>
+
+        <div id="glanceExcelWrap" class="hidden">
+          <div class="pdf-toolbar">
+            <button id="glanceExcelBackBtn" class="pill-btn" type="button">← Back to Glance</button>
+            <div class="pdf-title-wrap">
+              <div class="pdf-doc-title">ACCA_APM_Master_Formula_Sheet.xlsx</div>
+              <div id="glanceExcelMeta" class="pdf-doc-meta">2 Sheets · Formula Sheet &amp; Chapter 13</div>
+            </div>
+            <div class="pdf-toolbar-actions">
+              <a class="pill-btn pill-btn-accent" href="./Babi/ACCA_APM_Master_Formula_Sheet.xlsx" download>⬇ Download .xlsx</a>
+            </div>
+          </div>
+          <div class="toolbar-row" style="margin-top:12px;">
+            <div id="glanceExcelTabs" class="segmented-mini"></div>
+            <div class="search-box search-box-sm">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input id="glanceExcelSearch" type="search" placeholder="Filter formulas, chapters, variances..." autocomplete="off" />
+            </div>
+          </div>
+          <div id="glanceExcelTableWrap" class="glance-excel-wrap"></div>
+        </div>
       </div>
 
       <!-- ACCA Articles & Dan/Denitta Podcasts Subview -->

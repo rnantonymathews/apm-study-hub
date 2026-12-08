@@ -98,9 +98,15 @@
 :root[data-theme="dark"] .continue-card,
 :root[data-theme="dark"] .longbooks-block,
 :root[data-theme="dark"] .articles-block,
+:root[data-theme="dark"] .finale-block,
 :root[data-theme="dark"] .audio-player-card,
 :root[data-theme="dark"] .flashcard-back {
   background: linear-gradient(135deg, rgba(37, 99, 235, 0.16), rgba(16, 185, 129, 0.14));
+}
+
+:root[data-theme="dark"] .glance-gold-card {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.25), rgba(217, 119, 6, 0.12));
+  border-color: rgba(251, 191, 36, 0.55);
 }
 
 :root[data-theme="dark"] .validation-box.pass,
@@ -4641,4 +4647,69 @@ textarea {
   .ff-pillar-head {
     flex-direction: column;
   }
+}
+
+/* ==================== FINALE GRID CARD & GOLDEN GLANCE VAULT ==================== */
+.finale-block {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.13) 0%, rgba(59, 130, 246, 0.1) 100%);
+  border: 1.5px solid rgba(217, 119, 6, 0.42);
+}
+
+.glance-gold-card {
+  background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 55%, #FFFBEB 100%);
+  border: 1.8px solid #D97706;
+  box-shadow: 0 6px 20px rgba(217, 119, 6, 0.14);
+}
+
+.glance-gold-card:hover {
+  border-color: #B45309;
+  box-shadow: 0 10px 26px rgba(217, 119, 6, 0.22);
+}
+
+.glance-gold-badge {
+  background: linear-gradient(135deg, #F59E0B, #D97706);
+  color: #FFFFFF;
+  border-color: #B45309;
+}
+
+.glance-excel-wrap {
+  margin-top: 12px;
+  border-radius: 16px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  overflow-x: auto;
+  box-shadow: var(--shadow-sm);
+}
+
+.glance-excel-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+}
+
+.glance-excel-table th,
+.glance-excel-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.45;
+}
+
+.glance-excel-table td:last-child,
+.glance-excel-table th:last-child {
+  border-right: none;
+}
+
+.glance-excel-row-hdr td {
+  background: rgba(245, 158, 11, 0.12);
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.glance-excel-row-sec td {
+  background: rgba(59, 130, 246, 0.08);
+  font-weight: 800;
+  color: var(--accent-deep);
 }

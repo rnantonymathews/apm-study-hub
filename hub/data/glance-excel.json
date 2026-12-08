@@ -1,0 +1,1338 @@
+{
+  "filename": "ACCA_APM_Master_Formula_Sheet.xlsx",
+  "url": "./Babi/ACCA_APM_Master_Formula_Sheet.xlsx",
+  "sheets": [
+    {
+      "name": "Formula Sheet",
+      "cols": 3,
+      "rows": [
+        {
+          "bold": true,
+          "cells": [
+            "ACCA APM – MASTER FORMULA SHEET",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter",
+            "Formula / Measure",
+            "Formula / Calculation"
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 3 – Managing Risk and Uncertainty",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 3",
+            "Expected Value (EV)",
+            "EV = Σ (Probability × Outcome) = Σpx | p = probability; x = outcome."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 3",
+            "Mean",
+            "Mean = Total of observations ÷ Number of observations."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 3",
+            "Variance",
+            "Variance = Σ[p × (Outcome − EV)²] for probability-weighted outcomes."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 3",
+            "Standard deviation",
+            "Standard deviation = √Variance."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 3",
+            "Sensitivity analysis",
+            "For an NPV-based decision: Sensitivity (%) = (Current NPV ÷ Present value of cash flows relating to the variable) × 100. Use the relevant variable’s PV as denominator."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 4 – Environmental, Social and Governance Factors",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 4",
+            "Environmental cost percentage",
+            "(Environmental cost ÷ Turnover) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 4",
+            "Total environmental costs",
+            "Conventional costs + Hidden costs + Contingent costs + Reputational costs."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 4",
+            "Material loss",
+            "Material loss = Material input − Product output."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 4",
+            "Material loss percentage",
+            "(Material loss ÷ Material input) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 4",
+            "Material cost of loss",
+            "Material loss quantity × Material cost per unit."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 4",
+            "ABC cost driver rate",
+            "Total cost pool ÷ Total cost driver units."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 4",
+            "ABC cost allocated",
+            "Cost driver rate × Product’s cost driver usage."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 4",
+            "Life-cycle cost",
+            "Sum of all costs incurred throughout the product’s life cycle."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5 – Budgeting and Control",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Flexible budget",
+            "Fixed costs + (Variable cost per unit × Actual activity)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "High-low variable cost per unit",
+            "(Cost at highest activity − Cost at lowest activity) ÷ (Highest activity − Lowest activity)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "High-low fixed cost",
+            "Total cost − (Variable cost per unit × Activity)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Regression equation",
+            "y = a + bx | y = dependent variable; x = independent variable; a = intercept; b = slope."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Regression slope (b)",
+            "[nΣxy − (Σx × Σy)] ÷ [nΣx² − (Σx)²]."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Regression intercept (a)",
+            "Average y − (b × Average x)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Learning curve",
+            "y = axᵇ | y = average time/cost per unit or batch; a = first unit/batch time/cost; x = cumulative output; b = log(r) ÷ log(2); r = learning rate as a decimal."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Total time",
+            "Average time per unit × Cumulative output."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Sales price variance",
+            "Actual quantity sold × (Actual selling price − Standard selling price)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Sales volume profit variance",
+            "(Actual quantity sold − Budgeted quantity sold) × Standard profit per unit."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Material price variance",
+            "Actual quantity × (Standard price − Actual price)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Material usage variance",
+            "Standard price × (Standard quantity for actual output − Actual quantity)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Labour rate variance",
+            "Actual hours × (Standard rate − Actual rate)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Labour efficiency variance",
+            "Standard rate × (Standard hours for actual output − Actual hours)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Labour idle time variance",
+            "Idle hours × Standard labour rate."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Variable overhead expenditure variance",
+            "(Actual hours × Standard variable overhead rate) − Actual variable overhead."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Variable overhead efficiency variance",
+            "Standard variable overhead rate × (Standard hours − Actual hours)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Fixed overhead expenditure variance",
+            "Budgeted fixed overhead − Actual fixed overhead."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Fixed overhead volume variance",
+            "(Actual output − Budgeted output) × Standard fixed overhead absorption rate per unit."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Material mix variance",
+            "Standard price × (Revised standard quantity − Actual quantity)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Material yield variance",
+            "Standard material cost per unit of output × (Actual yield − Standard yield from actual input)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Sales mix variance",
+            "Standard profit per unit × (Actual sales mix quantity − Revised standard sales mix quantity)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Sales quantity variance",
+            "Standard profit per unit × (Actual total quantity − Budgeted total quantity), using budgeted sales mix."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Planning variance",
+            "Revised standard result − Original standard result."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 5",
+            "Operational variance",
+            "Actual result − Revised standard result."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 7 – Information Systems and Developments in Technology",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 7",
+            "Correlation coefficient (r)",
+            "r ranges from −1 to +1: +1 perfect positive; 0 no linear correlation; −1 perfect negative."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 7",
+            "Coefficient of determination (r²)",
+            "r² × 100 = percentage of variation in the dependent variable explained by the regression equation."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 7",
+            "Regression equation",
+            "y = a + bx."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 7",
+            "Expected value",
+            "EV = Σ (Probability × Outcome)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 7",
+            "Standard deviation",
+            "Standard deviation = √Variance."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 7",
+            "Net Promoter Score (NPS)",
+            "% Promoters − % Detractors | Promoters 9–10; Passives 7–8; Detractors 0–6."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10 – Financial Performance Measures in the Private Sector",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Gross profit margin",
+            "(Gross profit ÷ Revenue) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Operating profit margin",
+            "(Operating profit ÷ Revenue) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "ROCE",
+            "(Operating profit ÷ Capital employed) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Capital employed",
+            "Total assets − Current liabilities OR Equity + Long-term debt."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "ROE",
+            "(Profit after tax ÷ Average equity) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Asset turnover",
+            "Revenue ÷ Capital employed."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "EPS",
+            "(Profit after tax − Preference dividends) ÷ Weighted average number of ordinary shares."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "TSR",
+            "[(Dividend per share + Change in share price) ÷ Opening share price] × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "DPS",
+            "Total ordinary dividends ÷ Number of ordinary shares."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Dividend yield",
+            "(Dividend per share ÷ Current share price) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Dividend cover",
+            "Profit after tax ÷ Total ordinary dividends."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "P/E ratio",
+            "Market price per share ÷ Earnings per share."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Earnings yield",
+            "(EPS ÷ Market price per share) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "EBITDA",
+            "Earnings before interest, tax, depreciation and amortisation."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "NPV",
+            "Present value of future cash inflows − Initial investment."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Present value",
+            "Cash flow × Discount factor."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Discount factor",
+            "1 ÷ (1 + r)ⁿ | r = discount rate; n = number of periods."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Excel NPV",
+            "= NPV(@discount rate, future cash flows) +@ Initial cash flow. Excel’s NPV function excludes time-@zero cash flow."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Sensitivity analysis",
+            "(NPV ÷ Present value of cash flows relating to the variable) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Current ratio",
+            "Current assets ÷ Current liabilities."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Quick ratio / Acid test",
+            "(Current assets − Inventory) ÷ Current liabilities."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Inventory holding period",
+            "(Average inventory ÷ Cost of sales) × 365 days."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Raw material holding period",
+            "(Average raw materials ÷ Purchases) × 365 days."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "WIP period",
+            "(Average WIP ÷ Cost of sales) × 365 days."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Finished goods holding period",
+            "(Average finished goods ÷ Cost of sales) × 365 days."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Receivables collection period",
+            "(Average receivables ÷ Revenue) × 365 days."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Payables payment period",
+            "(Average payables ÷ Purchases) × 365 days."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Financial gearing: debt/equity",
+            "(Debt ÷ Equity) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Financial gearing: debt/capital",
+            "[Debt ÷ (Debt + Equity)] × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Operational gearing",
+            "Contribution ÷ Profit before interest and tax (PBIT)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 10",
+            "Interest cover",
+            "PBIT ÷ Interest charges."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 11 – Divisional Performance Appraisal",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 11",
+            "ROI",
+            "(Operating profit ÷ Capital employed) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 11",
+            "Residual income (RI)",
+            "Operating profit − (Capital employed × Cost of capital)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 11",
+            "EVA",
+            "NOPAT − (Adjusted capital employed × WACC)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 11",
+            "NOPAT",
+            "Adjusted operating profit − Cash taxes; apply Kaplan’s specified adjustments when converting accounting profit."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 11",
+            "WACC",
+            "(Equity proportion × Cost of equity) + (Debt proportion × Post-tax cost of debt)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 11",
+            "Post-tax cost of debt",
+            "Pre-tax cost of debt × (1 − Tax rate)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 11",
+            "NPV",
+            "Present value of future cash flows − Initial investment."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 11",
+            "MVA",
+            "Market value of the organisation’s capital − Capital invested."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 13 – Non-Financial Performance Indicators",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 13",
+            "Net Promoter Score",
+            "% Promoters − % Detractors | Promoters 9–10; Passives 7–8; Detractors 0–6."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 13",
+            "Productivity",
+            "Output ÷ Input."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 13",
+            "Rejection rate",
+            "(Number of rejected units ÷ Total units produced) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 13",
+            "Absenteeism rate",
+            "(Staff absence days ÷ Total available staff working days) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 13",
+            "Customer retention",
+            "(Customers retained ÷ Customers at start of period) × 100. Apply the organisation’s defined convention."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 14 – The Role of Quality in Performance Measurement",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 14",
+            "Total cost of quality",
+            "Prevention + Appraisal + Internal failure + External failure costs. Opportunity costs may be shown separately."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 14",
+            "Quality cost percentage",
+            "(Quality cost category ÷ Turnover) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 14",
+            "Target cost",
+            "Selling price − Desired profit."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 14",
+            "Cost gap",
+            "Estimated cost − Target cost. Positive = estimated cost exceeds target."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 14",
+            "Profit margin",
+            "(Profit ÷ Selling price) × 100."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 14",
+            "Target cost at margin",
+            "Selling price × (1 − Desired profit margin), where margin is expressed as a decimal of selling price."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 14",
+            "High-low variable overhead rate",
+            "(High cost − Low cost) ÷ (High activity − Low activity)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 14",
+            "Fixed overhead",
+            "Total overhead − (Variable overhead rate × Activity)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 14",
+            "Overhead absorption rate",
+            "Budgeted overhead ÷ Budgeted activity."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 14",
+            "Material allowance for wastage",
+            "Net material required × 100 ÷ (100 − Wastage percentage)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 14",
+            "Labour allowance for idle time",
+            "Productive time required × 100 ÷ (100 − Idle time percentage)."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 14",
+            "Cost per unit",
+            "Total cost ÷ Number of units produced."
+          ]
+        },
+        {
+          "bold": true,
+          "cells": [
+            "Chapter 14",
+            "Six Sigma benchmark",
+            "Fewer than 3.4 defects per million opportunities."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chapter 13",
+      "cols": 13,
+      "rows": [
+        {
+          "bold": false,
+          "cells": [
+            "Chapter 13",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "Sales Variance",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Cost sheet"
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "1",
+            "Sales price variance",
+            "",
+            "=",
+            "ASQ × (ASP-BSP)",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "SALES"
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "2",
+            "Sales volume variance",
+            "",
+            "=",
+            "(ASQ − BSQ) × BSP",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "less : variable cost"
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "3",
+            "Sales mix variance",
+            "",
+            "=",
+            "(ASQ - BSMQ) × BSP",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Contribution"
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "4",
+            "Sales quantity variance",
+            "",
+            "=",
+            "(BSMQ - BSQ) × BSP",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "less : Fixed cost"
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "Material Variance",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Profit"
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "5",
+            "Material price variance",
+            "",
+            "=",
+            "AQ × (BP − AP).",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "6",
+            "Material usage variance",
+            "",
+            "=",
+            "BP × (BQ − AQ).",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "7",
+            "Material mix variance",
+            "",
+            "=",
+            "BP × (BMQ − AQ).",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Direct Cost"
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "8",
+            "Material yield variance",
+            "",
+            "=",
+            "BC × (AQ − BMQ).",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Material"
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "Labour Variance",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Labour"
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "9",
+            "Labour rate variance",
+            "",
+            "=",
+            "AH × (BR − AR).",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "10",
+            "Labour efficiency variance",
+            "",
+            "=",
+            "BR × (BH − AH).",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Overheads"
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "11",
+            "Labour idle time variance",
+            "",
+            "=",
+            "Idle hours × BR.",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Variable"
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "Variable Overhead",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "Fixed"
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "12",
+            "VOH expenditure variance",
+            "",
+            "=",
+            "(BR - AR)  × AH",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "13",
+            "VOH efficiency variance",
+            "",
+            "=",
+            "BR × (BH − AH).",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "Fixed Overhead",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "14",
+            "FOH expenditure variance",
+            "",
+            "=",
+            "BFOH − AFOH.",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "15",
+            "FOH volume variance",
+            "",
+            "=",
+            "(AO − BO) × SFOH Absorption Rate p.u",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "Advanced Variance",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "16",
+            "Planning variance",
+            "",
+            "=",
+            "Revised Budget − Original Budget.",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "bold": false,
+          "cells": [
+            "17",
+            "Operational variance",
+            "",
+            "=",
+            "Actual Budget− Revised Budget.",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      ]
+    }
+  ]
+}

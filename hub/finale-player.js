@@ -826,6 +826,7 @@ export class FinaleSitcomPlayer {
   openSeriesShelf(mode = 'episodes') {
     document.getElementById('read-chapters-view')?.classList.add('hidden');
     document.getElementById('read-longbooks-view')?.classList.add('hidden');
+    document.getElementById('read-glance-view')?.classList.add('hidden');
     document.getElementById('read-articles-view')?.classList.add('hidden');
     document.getElementById('read-pdf-view')?.classList.add('hidden');
     document.getElementById('read-finale-view')?.classList.remove('hidden');
@@ -940,6 +941,7 @@ export class FinaleSitcomPlayer {
 
     document.getElementById('read-chapters-view')?.classList.add('hidden');
     document.getElementById('read-longbooks-view')?.classList.add('hidden');
+    document.getElementById('read-glance-view')?.classList.add('hidden');
     document.getElementById('read-articles-view')?.classList.add('hidden');
     document.getElementById('read-pdf-view')?.classList.add('hidden');
     document.getElementById('read-finale-view')?.classList.remove('hidden');

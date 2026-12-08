@@ -6,8 +6,8 @@ node_modules/
 .DS_Store
 Thumbs.db
 
-# Exclude redundant full Study Text & non-app personal study files (already indexed in hub/data/corpus-chunks.json)
-00_Source_Materials/*.pdf
+# Keep redundant duplicate Kit PDF/MD & personal Studyplan out, while publishing the 5 Longbooks PDFs cleanly on GitHub Pages
+00_Source_Materials/APM Exam Kit 2026-27 ISDC.pdf
 00_Source_Materials/*.md
-PocketNote_Chapter 4.*
+PocketNote_Chapter 4.md
 Studyplan.xlsx

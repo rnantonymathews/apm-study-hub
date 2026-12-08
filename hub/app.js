@@ -47,16 +47,51 @@ const LONGBOOKS = [
   {
     id: 'lb-pocket-risk',
     title: 'Pocket Note: Managing Risk & Uncertainty',
-    meta: 'Focused revision booklet · Chapter 3',
+    meta: '8 pages · Focused revision booklet · Chapter 3',
     url: './00_Source_Materials/Pocket note for Managing risk and uncertainty.pdf',
     tag: 'Pocket Note',
   },
   {
     id: 'lb-pocket-ch4',
     title: 'Pocket Note: Chapter 4 (ESG Factors)',
-    meta: 'Detailed ESG & EMA companion notes',
+    meta: '14 pages · Detailed ESG & EMA companion notes',
     url: './PocketNote_Chapter 4.pdf',
     tag: 'Pocket Note',
+  },
+];
+
+const GLANCE_DOCS = [
+  {
+    id: 'glance-examiners',
+    kind: 'pdf',
+    title: "APM Cumulative Examiner's Notes",
+    meta: '5 pages · Consolidated recurring examiner warnings & mark-scheme insights',
+    url: './newshyy/APM_Cumulative_Examiners_Notes.pdf',
+    tag: 'Examiner Notes',
+  },
+  {
+    id: 'glance-playbook',
+    kind: 'pdf',
+    title: 'APM Long-Answer Playbook (Exam Morning)',
+    meta: '7 pages · How to turn a point into a full high-scoring Section A/B answer',
+    url: './newshyy/APM_Long_Answer_Playbook_Exam_Morning.pdf',
+    tag: 'Playbook',
+  },
+  {
+    id: 'glance-keyterms',
+    kind: 'pdf',
+    title: 'Question Pattern, Key Terms & BS Audit',
+    meta: '11 pages · Repeated requirements, Study Text chapter map & answer structures',
+    url: './newshyy/keyterms_and_bs.pdf',
+    tag: 'Key Terms & Patterns',
+  },
+  {
+    id: 'glance-excel',
+    kind: 'excel',
+    title: 'ACCA APM Master Formula Sheet (Excel)',
+    meta: '2 sheets · Master Formula Sheet (111 rows) + Chapter 13 Variance & Cost Sheet',
+    url: './Babi/ACCA_APM_Master_Formula_Sheet.xlsx',
+    tag: 'Excel Workbook',
   },
 ];
 
@@ -316,6 +351,9 @@ class ApmStudyHubApp {
     this.currentChapterObj = null;
     this.currentDocKind = 'babi'; // 'babi' | 'pocket' | 'study' | 'longbook'
     this.openedFromLongbooks = false;
+    this.openedFromGlance = false;
+    this.glanceExcelData = null;
+    this.glanceActiveSheetIdx = 0;
 
     // Rapid Write state
     this.quizSession = [];
@@ -471,7 +509,7 @@ class ApmStudyHubApp {
         const chObj = this.chapters.find((c) => c.chapter === chNum);
         this._showChapterFormulasModal(chNum, chObj?.title || '');
       },
-      onEpisodeProgress: () => this._renderFinaleSpotlight(document.getElementById('chapterSearch')?.value.trim().toLowerCase() || ''),
+      onEpisodeProgress: () => this._renderChapters(),
     });
 
     this.finaleFlowchart = new FinaleMasterFlowchart({
@@ -499,6 +537,7 @@ class ApmStudyHubApp {
     this._populateChapterFilters();
     this._renderChapters();
     this._renderLongbooks();
+    this._renderGlance();
     this._renderArticles();
     this._startNewQuizSession();
     this._initCbeModule();
@@ -937,7 +976,7 @@ class ApmStudyHubApp {
   }
 
   async _loadData() {
-    const [chapters, formulasData, flashcards, discussions, questions, cbeCases, flowcharts, accaData, chapterPodcasts] = await Promise.all([
+    const [chapters, formulasData, flashcards, discussions, questions, cbeCases, flowcharts, accaData, chapterPodcasts, glanceExcelData] = await Promise.all([
       fetch('./hub/data/chapters.json').then((r) => r.json()),
       fetch('./hub/data/formulas.json').then((r) => r.json()),
       fetch('./hub/data/flashcards.json').then((r) => r.json()),
@@ -951,6 +990,9 @@ class ApmStudyHubApp {
       fetch('./hub/data/chapter-podcasts.json')
         .then((r) => (r.ok ? r.json() : []))
         .catch(() => []),
+      fetch('./hub/data/glance-excel.json')
+        .then((r) => (r.ok ? r.json() : null))
+        .catch(() => null),
     ]);
     this.chapters = chapters;
     this.formulasData = formulasData;
@@ -961,6 +1003,7 @@ class ApmStudyHubApp {
     this.flowcharts = flowcharts;
     this.accaData = accaData || { articles: [], videos: [] };
     this.chapterPodcasts = Array.isArray(chapterPodcasts) ? chapterPodcasts : [];
+    this.glanceExcelData = glanceExcelData;
   }
 
   _bindChrome() {
@@ -1039,8 +1082,23 @@ class ApmStudyHubApp {
 
     document.getElementById('longbooksBackBtn').addEventListener('click', () => {
       document.getElementById('read-longbooks-view').classList.add('hidden');
+      document.getElementById('read-glance-view')?.classList.add('hidden');
       document.getElementById('read-chapters-view').classList.remove('hidden');
     });
+
+    document.getElementById('glanceBackBtn')?.addEventListener('click', () => {
+      document.getElementById('read-glance-view')?.classList.add('hidden');
+      document.getElementById('read-longbooks-view')?.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    document.getElementById('glanceExcelBackBtn')?.addEventListener('click', () => {
+      document.getElementById('glanceExcelWrap')?.classList.add('hidden');
+      document.getElementById('glanceShelfWrap')?.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    document.getElementById('glanceExcelSearch')?.addEventListener('input', () => this._renderGlanceExcelSheet());
 
     this._bindArticleEvents();
     this._bindChapterPodcastEvents();
@@ -1051,7 +1109,11 @@ class ApmStudyHubApp {
       this.lastReaderPage = null;
       this.currentChapterObj = null;
       document.getElementById('read-pdf-view').classList.add('hidden');
-      if (this.openedFromLongbooks) {
+      if (this.openedFromGlance) {
+        this.openedFromGlance = false;
+        document.getElementById('read-glance-view')?.classList.remove('hidden');
+      } else if (this.openedFromLongbooks) {
+        this.openedFromLongbooks = false;
         document.getElementById('read-longbooks-view').classList.remove('hidden');
       } else {
         document.getElementById('read-chapters-view').classList.remove('hidden');
@@ -1104,58 +1166,10 @@ class ApmStudyHubApp {
     this._openModal(`Chapter ${chNum} Formulas${chTitle ? ` — ${chTitle}` : ''}`, `<div style="display:flex;flex-direction:column;gap:12px;">${html}</div>`);
   }
 
-  _renderFinaleSpotlight(query = '') {
-    const el = document.getElementById('finaleSpotlightCard');
-    if (!el || !this.finalePlayer) return;
-    const eps = this.finalePlayer.episodes || [];
-    const matchHay = [
-      'the finale sitcom 2 hour 10 min master series all models niche formulas exam questions archetypes flowchart who are you management accountant map',
-      ...eps.flatMap((e) => [e.title, e.tagline, ...(e.models || []), ...(e.questionTypes || [])]),
-    ]
-      .join(' ')
-      .toLowerCase();
-    if (query && !matchHay.includes(query)) {
-      el.classList.add('hidden');
-      return;
-    }
-    const stats = this.finalePlayer.getSpotlightStats();
-    const statusText = stats.ready > 0
-      ? `${stats.ready}/${stats.total} episodes + Master Flowchart`
-      : `${stats.total || 12} episodes + Master Flowchart`;
-    el.classList.remove('hidden');
-    el.innerHTML = `
-      <div>
-        <span class="chapter-num-badge" style="background:var(--amber-soft);color:var(--amber);border-color:rgba(217,119,6,0.3);">★ THE FINALE · SITCOM + INTERACTIVE FLOWCHART</span>
-        <h2 class="finale-spotlight-title">The Night Before APM — 2-Hour Sitcom &amp; Full APM Master Map</h2>
-        <p class="finale-spotlight-desc">Watch all ${stats.total || 12} × ~10-min Dan &amp; Denitta episodes OR explore the click-to-expand "Who Are You as a Management Accountant?" flowchart connecting every model, little detail &amp; exam trap.</p>
-      </div>
-      <div class="finale-spotlight-cta">
-        <span class="badge-pill badge-emerald">${escapeHtml(statusText)}</span>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;">
-          <button type="button" class="pill-btn" id="spotlightFlowchartBtn">🧭 Flowchart</button>
-          <span class="pill-btn pill-btn-accent">Watch Series →</span>
-        </div>
-      </div>
-    `;
-    const openFinale = () => this.finalePlayer.openSeriesShelf('episodes');
-    el.onclick = openFinale;
-    document.getElementById('spotlightFlowchartBtn')?.addEventListener('click', (e) => {
-      e.stopPropagation();
-      this.finalePlayer.openSeriesShelf('flowchart');
-    });
-    el.onkeydown = (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        openFinale();
-      }
-    };
-  }
-
   _renderChapters() {
     const query = document.getElementById('chapterSearch').value.trim().toLowerCase();
     const grid = document.getElementById('chaptersGrid');
     const contCard = document.getElementById('continueReadingCard');
-    this._renderFinaleSpotlight(query);
 
     if (this.lastRead && !query) {
       const ch = this.chapters.find((c) => c.chapter === this.lastRead.chapter);
@@ -1288,7 +1302,38 @@ class ApmStudyHubApp {
         `
         : '';
 
-    grid.innerHTML = chaptersHtml + longbooksCard + articlesCard;
+    const finaleEps = this.finalePlayer?.episodes || [];
+    const finaleStats = this.finalePlayer?.getSpotlightStats() || { total: 12, ready: 12, watched: 0 };
+    const finaleMatchHay = [
+      'the finale sitcom 2 hour 10 min master series all models niche formulas exam questions archetypes flowchart who are you management accountant',
+      ...finaleEps.flatMap((e) => [e.title, e.tagline, ...(e.models || []), ...(e.questionTypes || [])]),
+    ]
+      .join(' ')
+      .toLowerCase();
+    const finaleCard =
+      !query || finaleMatchHay.includes(query)
+        ? `
+          <article class="chapter-block finale-block" id="openFinaleCard" tabindex="0" role="button" aria-label="Open The Finale 2-Hour Stickman Sitcom and Master Flowchart">
+            <div>
+              <div class="chapter-block-top">
+                <span class="chapter-num-badge" style="background:var(--amber-soft);color:var(--amber);border-color:rgba(217,119,6,0.3);">★ THE FINALE</span>
+                <span class="badge-pill badge-emerald">${finaleStats.ready}/${finaleStats.total} eps · ~2 hrs</span>
+              </div>
+              <h2 class="chapter-title" style="margin-top:10px;">The Finale</h2>
+              <p class="section-desc" style="font-size:0.83rem;">12 × 10-min Dan &amp; Denitta Stickman Sitcom episodes covering every model, formula &amp; exam type + interactive "Who Are You?" APM Flowchart.</p>
+            </div>
+            <div class="chapter-block-foot">
+              <span>${finaleStats.watched} watched</span>
+              <div class="chapter-foot-actions">
+                <button class="babi-chip" type="button" id="openFinaleFlowChip">🧭 Flowchart</button>
+                <strong style="color:var(--accent-deep);">Open Finale →</strong>
+              </div>
+            </div>
+          </article>
+        `
+        : '';
+
+    grid.innerHTML = chaptersHtml + longbooksCard + articlesCard + finaleCard;
 
     grid.querySelectorAll('[data-open-ch]').forEach((card) => {
       const chNum = Number(card.dataset.openCh);
@@ -1353,6 +1398,7 @@ class ApmStudyHubApp {
         this.finalePlayer?.stopPlayback();
         document.getElementById('read-chapters-view').classList.add('hidden');
         document.getElementById('read-longbooks-view').classList.add('hidden');
+        document.getElementById('read-glance-view')?.classList.add('hidden');
         document.getElementById('read-finale-view')?.classList.add('hidden');
         document.getElementById('read-articles-view').classList.remove('hidden');
         document.getElementById('articlesListWrap').classList.remove('hidden');
@@ -1368,6 +1414,25 @@ class ApmStudyHubApp {
         }
       });
     }
+
+    const finCard = document.getElementById('openFinaleCard');
+    if (finCard) {
+      const openFin = () => this.finalePlayer?.openSeriesShelf('episodes');
+      finCard.addEventListener('click', (e) => {
+        if (e.target.closest('#openFinaleFlowChip')) return;
+        openFin();
+      });
+      finCard.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openFin();
+        }
+      });
+    }
+    document.getElementById('openFinaleFlowChip')?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      this.finalePlayer?.openSeriesShelf('flowchart');
+    });
   }
 
   _bindArticleEvents() {
@@ -1895,7 +1960,7 @@ class ApmStudyHubApp {
 
   _renderLongbooks() {
     const grid = document.getElementById('longbooksGrid');
-    grid.innerHTML = LONGBOOKS.map(
+    const booksHtml = LONGBOOKS.map(
       (lb) => `
       <article class="chapter-block" data-longbook-id="${lb.id}" tabindex="0" role="button">
         <div>
@@ -1912,12 +1977,169 @@ class ApmStudyHubApp {
       </article>`
     ).join('');
 
+    const glanceCard = `
+      <article class="chapter-block glance-gold-card" id="openGlanceCard" tabindex="0" role="button" aria-label="Open Glance Revision Vault">
+        <div>
+          <div class="chapter-block-top">
+            <span class="chapter-num-badge glance-gold-badge">★ GLANCE</span>
+            <span class="badge-pill badge-amber">${GLANCE_DOCS.length} Files</span>
+          </div>
+          <h2 class="chapter-title" style="margin-top:10px;">Glance</h2>
+          <p class="section-desc" style="font-size:0.83rem;">Exam-morning revision pack: Examiner's Notes, Long-Answer Playbook, Key Terms &amp; Master Formula Excel workbook.</p>
+        </div>
+        <div class="chapter-block-foot">
+          <span>3 PDFs + Excel Sheet</span>
+          <strong style="color:#B45309;">Open Glance →</strong>
+        </div>
+      </article>`;
+
+    grid.innerHTML = booksHtml + glanceCard;
+
     grid.querySelectorAll('[data-longbook-id]').forEach((card) => {
-      card.addEventListener('click', () => {
+      const openFn = () => {
         const lb = LONGBOOKS.find((x) => x.id === card.dataset.longbookId);
         if (lb) this._openLongbookPdf(lb);
+      };
+      card.addEventListener('click', openFn);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openFn();
+        }
       });
     });
+
+    const gCard = document.getElementById('openGlanceCard');
+    if (gCard) {
+      gCard.addEventListener('click', () => this._openGlance());
+      gCard.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          this._openGlance();
+        }
+      });
+    }
+  }
+
+  _openGlance() {
+    this.finalePlayer?.stopPlayback();
+    document.getElementById('read-chapters-view')?.classList.add('hidden');
+    document.getElementById('read-longbooks-view')?.classList.add('hidden');
+    document.getElementById('read-articles-view')?.classList.add('hidden');
+    document.getElementById('read-finale-view')?.classList.add('hidden');
+    document.getElementById('read-pdf-view')?.classList.add('hidden');
+    document.getElementById('read-glance-view')?.classList.remove('hidden');
+    document.getElementById('glanceShelfWrap')?.classList.remove('hidden');
+    document.getElementById('glanceExcelWrap')?.classList.add('hidden');
+    this._renderGlance();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  _renderGlance() {
+    const grid = document.getElementById('glanceGrid');
+    if (!grid) return;
+    grid.innerHTML = GLANCE_DOCS.map((doc) => `
+      <article class="chapter-block ${doc.kind === 'excel' ? 'glance-gold-card' : ''}" data-glance-id="${doc.id}" tabindex="0" role="button">
+        <div>
+          <div class="chapter-block-top">
+            <span class="chapter-num-badge ${doc.kind === 'excel' ? 'glance-gold-badge' : ''}">${escapeHtml(doc.tag)}</span>
+            <span class="badge-pill ${doc.kind === 'excel' ? 'badge-amber' : 'badge-emerald'}">${doc.kind === 'excel' ? '.XLSX' : 'PDF'}</span>
+          </div>
+          <h2 class="chapter-title" style="margin-top:10px;">${escapeHtml(doc.title)}</h2>
+          <p class="section-desc" style="font-size:0.83rem;">${escapeHtml(doc.meta)}</p>
+        </div>
+        <div class="chapter-block-foot">
+          <a href="${encodeURI(doc.url)}" target="_blank" rel="noopener" class="babi-chip" onclick="event.stopPropagation()">${doc.kind === 'excel' ? '⬇ Download' : 'Open Raw ↗'}</a>
+          <strong style="color:var(--accent-deep);">${doc.kind === 'excel' ? 'View Sheet →' : 'Read →'}</strong>
+        </div>
+      </article>
+    `).join('');
+
+    grid.querySelectorAll('[data-glance-id]').forEach((card) => {
+      const openDoc = () => {
+        const doc = GLANCE_DOCS.find((d) => d.id === card.dataset.glanceId);
+        if (!doc) return;
+        if (doc.kind === 'excel') this._openGlanceExcel();
+        else this._openGlancePdf(doc);
+      };
+      card.addEventListener('click', openDoc);
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openDoc();
+        }
+      });
+    });
+  }
+
+  _openGlancePdf(doc) {
+    this._stopChapterPodcast();
+    this.currentChapterObj = null;
+    this.currentDocKind = 'glance';
+    this.openedFromLongbooks = false;
+    this.openedFromGlance = true;
+
+    document.getElementById('read-glance-view')?.classList.add('hidden');
+    document.getElementById('read-pdf-view').classList.remove('hidden');
+    document.getElementById('chapterPodcastView')?.classList.add('hidden');
+    document.getElementById('pdfControlsBar')?.classList.remove('hidden');
+    document.getElementById('pdfPagesContainer')?.classList.remove('hidden');
+    document.getElementById('pdfExternalLink')?.classList.remove('hidden');
+    document.getElementById('pdfBackLabel').textContent = 'Glance';
+    document.getElementById('pdfDocTitle').textContent = doc.title;
+    document.getElementById('pdfExternalLink').href = encodeURI(doc.url);
+    document.getElementById('pdfDocSourceToggle').classList.add('hidden');
+    document.getElementById('pdfChapterFormulasBtn').classList.add('hidden');
+
+    this.lastReaderPage = null;
+    this.reader.load(doc.url, 1);
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+
+  _openGlanceExcel() {
+    document.getElementById('glanceShelfWrap')?.classList.add('hidden');
+    document.getElementById('glanceExcelWrap')?.classList.remove('hidden');
+    const tabsEl = document.getElementById('glanceExcelTabs');
+    const sheets = this.glanceExcelData?.sheets || [];
+    if (tabsEl) {
+      tabsEl.innerHTML = sheets
+        .map((s, idx) => `<button type="button" data-excel-sheet="${idx}" class="${idx === this.glanceActiveSheetIdx ? 'active' : ''}">${escapeHtml(s.name)} (${s.rows.length})</button>`)
+        .join('');
+      tabsEl.querySelectorAll('[data-excel-sheet]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          this.glanceActiveSheetIdx = Number(btn.dataset.excelSheet || 0);
+          tabsEl.querySelectorAll('[data-excel-sheet]').forEach((b) => b.classList.toggle('active', b === btn));
+          this._renderGlanceExcelSheet();
+        });
+      });
+    }
+    this._renderGlanceExcelSheet();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  _renderGlanceExcelSheet() {
+    const wrap = document.getElementById('glanceExcelTableWrap');
+    const meta = document.getElementById('glanceExcelMeta');
+    if (!wrap) return;
+    const sheets = this.glanceExcelData?.sheets || [];
+    const sheet = sheets[this.glanceActiveSheetIdx];
+    if (!sheet) {
+      wrap.innerHTML = '<div style="padding:18px;">Workbook data not available. Use Download .xlsx above.</div>';
+      return;
+    }
+    const q = (document.getElementById('glanceExcelSearch')?.value || '').trim().toLowerCase();
+    const rows = (sheet.rows || []).filter((r) => !q || r.cells.join(' ').toLowerCase().includes(q));
+    if (meta) {
+      meta.textContent = `${sheet.name} · ${rows.length} of ${sheet.rows.length} rows`;
+    }
+    const bodyHtml = rows
+      .map((r, idx) => {
+        const nonEmpty = r.cells.filter(Boolean).length;
+        const rowCls = idx === 0 || (r.bold && nonEmpty >= 2) ? 'glance-excel-row-hdr' : (nonEmpty === 1 && r.bold ? 'glance-excel-row-sec' : '');
+        return `<tr class="${rowCls}">${r.cells.map((c) => `<td>${escapeHtml(c)}</td>`).join('')}</tr>`;
+      })
+      .join('');
+    wrap.innerHTML = `<table class="glance-excel-table"><tbody>${bodyHtml || '<tr><td>No matching rows.</td></tr>'}</tbody></table>`;
   }
 
   _openLongbookPdf(lb) {
@@ -1925,8 +2147,10 @@ class ApmStudyHubApp {
     this.currentChapterObj = null;
     this.currentDocKind = 'longbook';
     this.openedFromLongbooks = true;
+    this.openedFromGlance = false;
 
     document.getElementById('read-longbooks-view').classList.add('hidden');
+    document.getElementById('read-glance-view')?.classList.add('hidden');
     document.getElementById('read-pdf-view').classList.remove('hidden');
     document.getElementById('chapterPodcastView')?.classList.add('hidden');
     document.getElementById('pdfControlsBar')?.classList.remove('hidden');
@@ -1946,6 +2170,7 @@ class ApmStudyHubApp {
   _openChapterPdf(chapterObj, page = 1, kind = 'babi') {
     this.currentChapterObj = chapterObj;
     this.openedFromLongbooks = false;
+    this.openedFromGlance = false;
 
     const chPod = this.chapterPodcasts.find((p) => p.chapter === chapterObj.chapter);
 
@@ -1968,6 +2193,7 @@ class ApmStudyHubApp {
 
     document.getElementById('read-chapters-view').classList.add('hidden');
     document.getElementById('read-longbooks-view').classList.add('hidden');
+    document.getElementById('read-glance-view')?.classList.add('hidden');
     document.getElementById('read-articles-view')?.classList.add('hidden');
     document.getElementById('read-finale-view')?.classList.add('hidden');
     this.finalePlayer?.stopPlayback();
